@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-11-28T11:33:02.629867+00:00",
+  "fetched_at": "2026-11-29T11:44:58.315164+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -10,13 +10,13 @@
   "source_stats": {
     "SemiAnalysis（半导体深度）": 10,
     "EE Times": 10,
-    "HN · TSMC": 2,
+    "HN · TSMC": 3,
     "HN · Nvidia": 37,
     "HN · semiconductor": 2,
     "HN · 电子信息与芯片": 0
   },
   "subtopics": [],
-  "total": 61,
+  "total": 62,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -397,6 +397,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50683380",
+      "title": "TSMC's A14 1.4nm-class node is ready for chip design",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-a14-1-4nm-class-node-is-ready-for-chip-design-boost-cells-promise-14-percent-performance-uplift-or-23-percent-power-cut-over-n2p",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50683380",
+        "name": "gmays",
+        "hn_url": "https://news.ycombinator.com/item?id=50683380"
+      },
+      "duration_sec": null,
+      "views": 11,
+      "comments": 2,
+      "published_at": "2026-11-28T23:42:21+00:00",
+      "summary": "",
+      "matched_keyword": "TSMC",
+      "lang": "en"
+    },
+    {
       "id": "hn:50611576",
       "title": "Nvidia Reinstates Jensen Huang as CEO",
       "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
@@ -408,8 +427,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50611576"
       },
       "duration_sec": null,
-      "views": 2860,
-      "comments": 3832,
+      "views": 2864,
+      "comments": 3833,
       "published_at": "2026-11-23T14:00:18+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -473,25 +492,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50501631",
-      "title": "Nvidia deliberately kept GPU prices high through circular financing deals",
-      "url": "https://www.techspot.com/news/114558-nvidia-deliberately-kept-gpu-prices-high-through-circular.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50501631",
-        "name": "madihaa",
-        "hn_url": "https://news.ycombinator.com/item?id=50501631"
-      },
-      "duration_sec": null,
-      "views": 453,
-      "comments": 242,
-      "published_at": "2026-11-14T22:26:30+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50638503",
       "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
       "url": "https://gpu-demo-gallery.pages.dev/",
@@ -503,7 +503,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50638503"
       },
       "duration_sec": null,
-      "views": 356,
+      "views": 358,
       "comments": 80,
       "published_at": "2026-11-25T04:31:48+00:00",
       "summary": "",
@@ -587,25 +587,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50497155",
-      "title": "Serving GLM-5.3 at 607.8 tok/s across two Nvidia DGX stations with vLLM",
-      "url": "https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50497155",
-        "name": "wondersky",
-        "hn_url": "https://news.ycombinator.com/item?id=50497155"
-      },
-      "duration_sec": null,
-      "views": 150,
-      "comments": 74,
-      "published_at": "2026-11-14T14:09:25+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50509883",
       "title": "Jensen Huang discusses comeback as Nvidia CEO with allies",
       "url": "https://www.ft.com/content/45383d86-33c4-4d99-86e5-5e058d3567c1",
@@ -636,7 +617,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50630245"
       },
       "duration_sec": null,
-      "views": 130,
+      "views": 131,
       "comments": 68,
       "published_at": "2026-11-24T16:08:29+00:00",
       "summary": "",
@@ -1043,25 +1024,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50498051",
-      "title": "Smuggling of 1.5M AI GPUs could be the cause of Huang's departure",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mass-smuggling-of-nvidia-ai-gpus-could-be-the-underlying-cause-of-jensen-huangs-departure-analysts-claim-more-than-1-5-gigawatts-of-banned-chips-tracked-to-china-despite-export-controls",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50498051",
-        "name": "marginalia_nu",
-        "hn_url": "https://news.ycombinator.com/item?id=50498051"
-      },
-      "duration_sec": null,
-      "views": 61,
-      "comments": 43,
-      "published_at": "2026-11-14T15:58:57+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50526264",
       "title": "Claude Mythos slashed software work to onboard AMD GPUs to around three days",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat",
@@ -1095,6 +1057,63 @@
       "views": 47,
       "comments": 41,
       "published_at": "2026-11-17T05:50:41+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50632308",
+      "title": "Jensen Huang Disclosed More Affairs to Board Before Reinstatement, Report Says",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/nvidia-ceo-jensen-huang-disclosed-more-affairs-to-board-before-reinstatement-report-says/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50632308",
+        "name": "realjensenhuang",
+        "hn_url": "https://news.ycombinator.com/item?id=50632308"
+      },
+      "duration_sec": null,
+      "views": 43,
+      "comments": 20,
+      "published_at": "2026-11-24T18:26:29+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50573972",
+      "title": "Threats, Insults, Settlements: How Jensen Huang Made Humiliation Routine",
+      "url": "https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50573972",
+        "name": "cainxinth",
+        "hn_url": "https://news.ycombinator.com/item?id=50573972"
+      },
+      "duration_sec": null,
+      "views": 40,
+      "comments": 12,
+      "published_at": "2026-11-20T12:49:23+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50618834",
+      "title": "Jensen Huang's Apology May Be the Only Correct Use of AI",
+      "url": "https://www.theatlantic.com/newsletters/2026/11/jensen-huang-ai-apology-nvidia/689366/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50618834",
+        "name": "Bluestein",
+        "hn_url": "https://news.ycombinator.com/item?id=50618834"
+      },
+      "duration_sec": null,
+      "views": 29,
+      "comments": 4,
+      "published_at": "2026-11-23T20:33:07+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"

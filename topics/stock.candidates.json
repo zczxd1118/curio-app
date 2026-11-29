@@ -2,7 +2,7 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-11-28T11:32:49.865458+00:00",
+  "fetched_at": "2026-11-29T11:44:45.472816+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -11,14 +11,14 @@
     "华尔街见闻 API": 0,
     "HN · stock market": 14,
     "HN · IPO": 29,
-    "HN · earnings": 2,
+    "HN · earnings": 1,
     "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
     "Bilibili · A股": 0,
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 60,
+  "total": 59,
   "items": [
     {
       "id": "hn:50556287",
@@ -146,7 +146,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50574383"
       },
       "duration_sec": null,
-      "views": 532,
+      "views": 533,
       "comments": 943,
       "published_at": "2026-11-20T13:29:59+00:00",
       "summary": "",
@@ -317,8 +317,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50627836"
       },
       "duration_sec": null,
-      "views": 434,
-      "comments": 803,
+      "views": 435,
+      "comments": 805,
       "published_at": "2026-11-24T13:23:47+00:00",
       "summary": "",
       "matched_keyword": "IPO",
@@ -394,7 +394,7 @@
       },
       "duration_sec": null,
       "views": 151,
-      "comments": 19,
+      "comments": 20,
       "published_at": "2026-11-23T23:03:13+00:00",
       "summary": "",
       "matched_keyword": "IPO",
@@ -757,25 +757,6 @@
       "views": 56,
       "comments": 47,
       "published_at": "2026-11-17T22:08:34+00:00",
-      "summary": "",
-      "matched_keyword": "earnings",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50542361",
-      "title": "Interesting Learnings Working for a Startup",
-      "url": "https://news.ycombinator.com/item?id=50542361",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50542361",
-        "name": "Jessiejia11",
-        "hn_url": "https://news.ycombinator.com/item?id=50542361"
-      },
-      "duration_sec": null,
-      "views": 22,
-      "comments": 11,
-      "published_at": "2026-11-18T05:52:37+00:00",
       "summary": "",
       "matched_keyword": "earnings",
       "lang": "en"

@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-11-28T11:32:57.262003+00:00",
+  "fetched_at": "2026-11-29T11:44:53.649989+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -16,10 +16,10 @@
     "HN · inflation": 0,
     "HN · Tesla": 2,
     "HN · finance": 15,
-    "HN · fed": 10
+    "HN · fed": 13
   },
   "subtopics": [],
-  "total": 57,
+  "total": 60,
   "items": [
     {
       "id": "rss:https://stratechery.com/2026/the-individual-exception/",
@@ -722,6 +722,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50683882",
+      "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+      "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50683882",
+        "name": "vismit2000",
+        "hn_url": "https://news.ycombinator.com/item?id=50683882"
+      },
+      "duration_sec": null,
+      "views": 67,
+      "comments": 63,
+      "published_at": "2026-11-29T00:57:07+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
       "id": "hn:50582280",
       "title": "Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall Street",
       "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
@@ -755,25 +774,6 @@
       "views": 66,
       "comments": 62,
       "published_at": "2026-11-15T10:53:50+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50291902",
-      "title": "Alphabet heads for a $500B drop in market value, biggest in its history",
-      "url": "https://finance.yahoo.com/markets/article/alphabet-heads-for-a-500-billion-drop-in-market-value-the-biggest-in-its-history-134824763.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50291902",
-        "name": "rawgabbit",
-        "hn_url": "https://news.ycombinator.com/item?id=50291902"
-      },
-      "duration_sec": null,
-      "views": 62,
-      "comments": 8,
-      "published_at": "2026-10-29T16:39:55+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -988,6 +988,44 @@
       "lang": "en"
     },
     {
+      "id": "hn:50603397",
+      "title": "SFO will flood this week from tides, federal expert says",
+      "url": "https://www.sfchronicle.com/travel/article/sfo-airport-flood-weather-22543280.php",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50603397",
+        "name": "donohoe",
+        "hn_url": "https://news.ycombinator.com/item?id=50603397"
+      },
+      "duration_sec": null,
+      "views": 20,
+      "comments": 1,
+      "published_at": "2026-11-22T20:09:16+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50477699",
+      "title": "Waymo robotaxis kept illegally passing school buses after software fix, feds say",
+      "url": "https://techcrunch.com/2026/11/09/waymo-robotaxis-kept-illegally-passing-school-buses-after-software-fix-feds-say/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50477699",
+        "name": "gmays",
+        "hn_url": "https://news.ycombinator.com/item?id=50477699"
+      },
+      "duration_sec": null,
+      "views": 20,
+      "comments": 1,
+      "published_at": "2026-11-13T03:13:21+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
       "id": "hn:50532613",
       "title": "Brazil's tax authority open-sources its tax calculator on GitHub under MIT",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
@@ -1040,6 +1078,25 @@
       "views": 37,
       "comments": 35,
       "published_at": "2026-11-18T07:51:58+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50637507",
+      "title": "Bosses who pushed AI at work are now drowning in \"workslop\"",
+      "url": "https://www.businessinsider.com/ai-generated-workslop-leads-to-policies-firings-boss-fed-up-2026-11",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50637507",
+        "name": "madihaa",
+        "hn_url": "https://news.ycombinator.com/item?id=50637507"
+      },
+      "duration_sec": null,
+      "views": 18,
+      "comments": 1,
+      "published_at": "2026-11-25T02:08:48+00:00",
       "summary": "",
       "matched_keyword": "fed",
       "lang": "en"
