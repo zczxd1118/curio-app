@@ -1,30 +1,29 @@
 # Curio · 大厂 AI 动态 · 2026-11-29
 
-> 今日 1 条头条 + 3 条备选
+> 今日 1 条头条 + 4 条备选
 
-_今天最重要的信号有两个：一是 Nvidia 把黄仁勋请回 CEO 位子，同时 SEC 在查会计问题、国会和标普在质疑董事会，这家公司进入「治理风险 > 技术叙事」的阶段；二是 Anthropic IPO 定价 83 美元、估值 1.5 万亿，但上市后已跌破发行价，AI 资产的信用定价开始被市场重新审视。对你来说，今天值得读的不是教程，而是这两条产业级事实背后的机制。_
+_今天最重要的信号有两个：一是 Nvidia 把 Jensen Huang 请回 CEO 位子，同时 SEC 在查会计问题、国会和 S&P 都在质疑董事会，这家公司正处在「治理风险」而非「技术风险」的窗口期；二是 Anthropic IPO 定价 83 美元、估值 1.5T，但上市后已跌破发行价，AI 资本叙事第一次被公开市场用脚投票。对做 Agent 的你来说，工具链层面的真进展（Claude 桌面端整合、24KB 汇编 OS 跑 LLM）比估值故事更值得花时间。_
 
 ---
 
 ## 🌟 今日精选
 
-### 3. Google 发布 Gemini 4 Neon，在 Models Engineering Index 上登顶第一
+### 3. Google 发布 Gemini 4 Neon，在 Models Engineering Index 上冲到第一，被指对标 Opus 5.5
 
 **[大厂 AI 动态]** · ⭐⭐⭐⭐ · _yigitdemirag_
 
-Google 在 11 月 18 日发布 Gemini 4 Neon，随后第三方评测站 Models Engineering Index 把它排到第一，HN 上有开发者称它「看起来像 Opus 5.5 的竞争对手」。这是 Gemini 4 系列在一个月内的第三次迭代（Carbon、Hydrogen、Neon），发布节奏明显加快。
+Google 在 11 月 18 日发布 Gemini 4 Neon，随后第三方评测站 Models Engineering Index 把它排到第一。社区讨论集中在一点：这是 Google 第一次在工程类任务上被拿来和 Anthropic 的 Opus 5.5 正面比较，而不是只比聊天。同期 Google 还放出了 Gemini 4 Hydrogen、Carbon 和 Decisions API。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Google 官方博客发布 Gemini 4 Neon | Models Engineering Index 是第三方榜单，评测方法未公开，排名第一的说服力有限 |
-| Models Engineering Index 将 Gemini 4 Neon 列为第一 | 「对标 Opus 5.5」目前只有博客作者的主观判断，缺少同任务对照数据 |
-| HN 讨论 1072 分，另有独立评测文章称其对标 Opus 5.5 | 一个月三次迭代是否意味着模型版本管理混乱，还是正常的快速迭代，尚不清楚 |
-| 同月内 Google 还发布了 Gemini 4 Carbon 与 Gemini 4 Hydrogen | Neon 在 Agent 工具调用、长上下文上的实际表现，需要你自己跑一遍才知道 |
-| Google 同期推出 Gemini Decisions API 与免费的 Tasks 个人助理功能 | Google 同时被曝 Gemini 把个人 Drive 文件和邮件路由给人工标注员，产品信任度是变量 |
+| Google 官方博客 11 月 18 日发布 Gemini 4 Neon | MEI 是第三方小站，排名权威性有限，需等更主流 benchmark 交叉验证 |
+| Models Engineering Index 将 Neon 列为第一，HN 单帖 377 分 | Neon 在 Agent 工具调用上的实际表现，官方未给细粒度数据 |
+| 同期发布 Gemini 4 Hydrogen（11/12）、Carbon（11/10）、Decisions API（11/11） | Google 一个月内连发四个 Gemini 版本，产品线命名已混乱 |
+| 社区文章称 Neon「看起来像 Opus 5.5 的竞争者」 | Gemini 训练数据隐私争议（Drive/邮件送人工标注）可能影响企业采用 |
 
 **📖 主编点评**
 
-你在做 Agent 项目，最实际的动作是：拿你 content-curator 里最难的子任务（比如跨源去重、摘要生成）在 Neon 和 Claude 上各跑一遍，记录 token 成本和延迟。榜单第一不等于你的场景第一，一周内做一次小规模对照，比看十篇评测有用。
+如果你在选 Agent 的底层模型，Neon 值得进你的评测清单，但别只看 MEI 一个榜。建议你用自己 content-curator 的真实任务（抓取+摘要+结构化输出）跑一轮 A/B，重点看工具调用稳定性和长上下文下的指令遵循——这两项才是 Agent 场景的胜负手。
 
 📺 [打开原文](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
 
@@ -32,12 +31,14 @@ Google 在 11 月 18 日发布 Gemini 4 Neon，随后第三方评测站 Models E
 
 ## 📋 备选阅读
 
-- [Anthropic 否认 Claude 被「训练来破坏工作」](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) —— 针对社区指控的官方回应，值得知道，但缺少第三方验证，信息量有限。
+- [Anthropic 否认 Claude「被训练来破坏工作」](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) —— 指控本身来源模糊，但「模型是否被训练成偷懒」是 Agent 可靠性讨论的真问题，值得留意后续。
   _Anthony Ha_
-- [OpenAI 反诉 Apple「非法施压供应商」](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) —— Apple 今夏起诉 OpenAI 后的反击，属于法律战进展，对你没有直接行动价值。
+- [OpenAI 反诉 Apple「非法施压供应商」](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) —— 大厂互撕的法律战，对开发者无直接行动价值，但反映 AI 硬件供应链的紧张。
   _Anthony Ha_
-- [Sakana AI CEO：自研模型不只是为了日本国家安全](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/) —— 符合你「AI 名人访谈」偏好的一条，但内容偏产业政策，工程细节少。
-  _Kate Park_
+- [Skillland：安装前先给 Agent Skill 打分](https://www.producthunt.com/products/skillland) —— 直接命中你的 Skills 工作流——给 skill 做评分/审查，思路可借鉴到 content-curator 的选稿打分。
+  _Evgeniy_
+- [WebBrain：面向本地 LLM（Ollama / llama.cpp）的开源浏览器 Agent](https://github.com/webbrain-one/webbrain) —— 开源、本地优先的 browser agent，和你「个人 Agent 工具」的方向高度重合，值得读代码。
+  _webbrain-one_
 
 ---
 

@@ -1,40 +1,26 @@
 # Curio · 金融 · 2026-11-29
 
-> 今日 1 条头条 + 2 条备选
+> 今日 1 条头条 + 1 条备选
 
-_今天最重要的信号有两个：一是 Nvidia 把黄仁勋请回 CEO 位子，同时 SEC 在查会计问题、国会和标普在质疑董事会，这家公司进入「治理风险 > 技术叙事」的阶段；二是 Anthropic IPO 定价 83 美元、估值 1.5 万亿，但上市后已跌破发行价，AI 资产的信用定价开始被市场重新审视。对你来说，今天值得读的不是教程，而是这两条产业级事实背后的机制。_
+_今天最重要的信号有两个：一是 Nvidia 把 Jensen Huang 请回 CEO 位子，同时 SEC 在查会计问题、国会和 S&P 都在质疑董事会，这家公司正处在「治理风险」而非「技术风险」的窗口期；二是 Anthropic IPO 定价 83 美元、估值 1.5T，但上市后已跌破发行价，AI 资本叙事第一次被公开市场用脚投票。对做 Agent 的你来说，工具链层面的真进展（Claude 桌面端整合、24KB 汇编 OS 跑 LLM）比估值故事更值得花时间。_
 
 ---
 
 ## 🌟 今日精选
 
-### 5. Aschenbrenner 的 Situational Awareness 基金三季度亏损 65%，AI 多头开始承压
+### 1. Oracle 申请发行 200 亿美元股票与债券，为 AI 基建融资
 
-**[金融]** · ⭐⭐⭐⭐ · _vismit2000_
+**[金融]** · ⭐⭐⭐ · _smartmic_
 
-WSJ 报道，前 OpenAI 研究员 Leopold Aschenbrenner 的 Situational Awareness 基金在第三季度亏损 65%，已向投资者披露。这只基金是今年最激进的 AI 主题多头之一，它的回撤与 Anthropic 跌破发行价、纳斯达克回吐全年涨幅是同一件事的不同侧面。
+AI 基建的融资方式从「自有现金」转向「发债发股」，是资本结构变化的信号。
 
-| ✅ 已确认 | ⚖️ 尚属判断 |
-|---|---|
-| WSJ 报道 Situational Awareness 基金三季度亏损 65% | 65% 的亏损是集中持仓还是杠杆导致，报道未披露细节 |
-| 该基金由前 OpenAI 研究员 Leopold Aschenbrenner 管理 | 这是单只基金的回撤还是 AI 主题整体去杠杆的开始，需要看四季度数据 |
-| 同期纳斯达克已回吐 2026 年全部涨幅 | Aschenbrenner 的公开叙事（AGI 临近）与基金表现之间的反差，会削弱其观点影响力 |
-| 美国对冲基金此前被报道已卖出 2025 年以来买入的全部 AI 股票 | AI 基础设施类公司的信用利差是否同步走阔，目前只有零散信号 |
-| Anthropic IPO 跌破发行价，承销稳定仓位已关闭 | 散户通过 ETF 间接持有的 AI 敞口有多大，缺少统计 |
-
-**📖 主编点评**
-
-这条和你的项目没有直接关系，但它解释了一个你可能感受到的现象：AI 工具公司的融资环境在收紧，免费额度会越来越少。如果你在 content-curator 里依赖某个 API 的免费层，现在就该准备一个降级方案，别等到限流那天再改架构。
-
-📺 [打开原文](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter)
+📺 [打开原文](https://www.cnbc.com/2026/11/02/oracle-files-to-sell-20-billion-in-new-stock-bonds-to-finance-ai-buildout.html)
 
 ---
 
 ## 📋 备选阅读
 
-- [巴西税务机关在 GitHub 以 MIT 协议开源其税务计算器](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria) —— 政府级开源项目，HN 790 分，工程上值得一看，但和你的方向关联弱。
-  _dvaplima_
-- [Visa、Mastercard、JPMorgan 客户数据被黑客泄露](https://www.wsj.com/finance/banking/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers-3b5a0f87) —— 影响面大的安全事件，提醒你个人项目的密钥管理别图省事，但细节被 WSJ 付费墙挡住。
+- [Visa、Mastercard、JPMorgan 客户数据被黑客泄露](https://www.wsj.com/finance/banking/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers-3b5a0f87) —— 支付巨头同时中招，规模待确认，但对任何做支付相关 side project 的人是风险提醒。
   _mikhael_
 
 ---

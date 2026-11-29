@@ -1,33 +1,33 @@
 # Curio · AI · 2026-11-29
 
-> 今日 1 条头条 + 4 条备选
+> 今日 1 条头条 + 0 条备选
 
-_今天最重要的信号有两个：一是 Nvidia 把黄仁勋请回 CEO 位子，同时 SEC 在查会计问题、国会和标普在质疑董事会，这家公司进入「治理风险 > 技术叙事」的阶段；二是 Anthropic IPO 定价 83 美元、估值 1.5 万亿，但上市后已跌破发行价，AI 资产的信用定价开始被市场重新审视。对你来说，今天值得读的不是教程，而是这两条产业级事实背后的机制。_
+_今天最重要的信号有两个：一是 Nvidia 把 Jensen Huang 请回 CEO 位子，同时 SEC 在查会计问题、国会和 S&P 都在质疑董事会，这家公司正处在「治理风险」而非「技术风险」的窗口期；二是 Anthropic IPO 定价 83 美元、估值 1.5T，但上市后已跌破发行价，AI 资本叙事第一次被公开市场用脚投票。对做 Agent 的你来说，工具链层面的真进展（Claude 桌面端整合、24KB 汇编 OS 跑 LLM）比估值故事更值得花时间。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Claude(Code) 桌面 APP 全攻略：Code 编程、Design 设计、Cowork 办公收进同一客户端
+### 5. Claude 桌面端把 Code、Design、Cowork 收进同一个客户端，配 Opus 5.5 已成「完全体」
 
-**[AI]** · ⭐⭐⭐ · _技术爬爬虾_
+**[AI]** · ⭐⭐⭐⭐ · _技术爬爬虾_
 
-11 月 8 日发布，是目前对 Claude 桌面端整合形态讲得最细的一条，含 Opus 5.5 实测；放备选是因为它是教程不是新事实。
+技术爬爬虾 11 月 8 日的视频拆解了 Claude Desktop 的一波更新：Claude Code 从命令行工具进化为桌面客户端形态，和 Claude Design、Claude Cowork 合并进同一个 app，底层配 Opus 5.5。这条值得看的原因是它展示了「Agent 产品」的形态收敛——不再是多个工具拼装，而是一个客户端承载多种 agent 能力。
+
+| ✅ 已确认 | ⚖️ 尚属判断 |
+|---|---|
+| 视频发布于 2026-11-08，B 站播放 47 万+ | 桌面端整合是否牺牲了 CLI 的可脚本化能力，视频未深入 |
+| Claude Desktop 已整合 Code、Design、Cowork 三类能力 | Opus 5.5 在 Agent 长任务上的稳定性，缺少量化对比 |
+| 底层模型为 Opus 5.5 | 「完全体」是 UP 主判断，官方未用此措辞 |
+| Claude Code 从 CLI 迁移到桌面客户端形态 | 对第三方 API 接入的限制是否收紧，尚不明朗 |
+
+**📖 主编点评**
+
+你做 content-curator 时可以直接参考这个形态：与其拼三个工具，不如想清楚「一个入口 + 多个 skill」的架构。建议你花 20 分钟看这期，重点看它怎么组织 Code/Cowork 的切换逻辑——这正是你项目里「子 Agent 编排」要解决的问题。注意这是 UP 主实测，不是官方文档，结论要自己验证。
 
 📺 [打开原文](http://www.bilibili.com/video/av117580048108571)
 
 ---
-
-## 📋 备选阅读
-
-- [Claude Code 零基础终极教程：Hooks、Skills、Subagents、实战项目一次讲透](http://www.bilibili.com/video/av116529475622752) —— 覆盖 Skills 和 Subagents 的系统教程，工程细节密度高，适合你补 Claude Code 的进阶用法。
-  _木子不写代码_
-- [认真用 Claude Code 的人，迟早会遇见 Everything Claude Code（116K star 配置项目）](http://www.bilibili.com/video/av116319122885806) —— 讲 GitHub 上 116K star 的 Claude Code 配置项目，斜杠命令、子代理、Hooks 都有拆解，对你的项目直接可用。
-  _极客魔导师_
-- [DeepSeek Harness 实测：同一模型在 Claude Code 和 Harness 里差距比想象大](http://www.bilibili.com/video/av117100337236191) —— 用同一模型对比两套工具链，结论是 Harness 的插件化和缓存命中影响很大，对理解 Agent 工程有参考价值。
-  _程序员晓刘_
-- [从 LLM 到 Agent Skill，一期打通底层逻辑](http://www.bilibili.com/video/av116227955497963) —— 把 Token、Context、MCP、Agent Skill 串成一条线，适合当概念地图，但发布时间较早，新颖度一般。
-  _马克的技术工作坊_
 
 ---
 
