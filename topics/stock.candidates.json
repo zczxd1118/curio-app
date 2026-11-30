@@ -2,23 +2,23 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-11-29T11:44:45.472816+00:00",
+  "fetched_at": "2026-11-30T13:17:09.966293+00:00",
   "platforms": [
     "hackernews",
     "rss"
   ],
   "source_stats": {
     "华尔街见闻 API": 0,
-    "HN · stock market": 14,
-    "HN · IPO": 29,
+    "HN · stock market": 13,
+    "HN · IPO": 30,
     "HN · earnings": 1,
-    "HN · Federal Reserve": 0,
+    "HN · Federal Reserve": 1,
     "Bilibili · 股票分析": 0,
     "Bilibili · A股": 0,
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 59,
+  "total": 60,
   "items": [
     {
       "id": "hn:50556287",
@@ -51,28 +51,9 @@
         "hn_url": "https://news.ycombinator.com/item?id=50626861"
       },
       "duration_sec": null,
-      "views": 292,
+      "views": 293,
       "comments": 167,
       "published_at": "2026-11-24T11:51:05+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50510005",
-      "title": "Do House members' stock trades beat the market? A test of 8,900 trades",
-      "url": "https://arkanumdata.com/research/house-trades",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50510005",
-        "name": "Bluestein",
-        "hn_url": "https://news.ycombinator.com/item?id=50510005"
-      },
-      "duration_sec": null,
-      "views": 129,
-      "comments": 134,
-      "published_at": "2026-11-15T19:46:02+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -318,7 +299,7 @@
       },
       "duration_sec": null,
       "views": 435,
-      "comments": 805,
+      "comments": 806,
       "published_at": "2026-11-24T13:23:47+00:00",
       "summary": "",
       "matched_keyword": "IPO",
@@ -339,25 +320,6 @@
       "views": 406,
       "comments": 324,
       "published_at": "2026-11-02T22:30:47+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50307219",
-      "title": "Anthropic may not secure investment-grade rating after IPO, Blackstone says",
-      "url": "https://www.ft.com/content/59383c7f-8d82-493f-bf01-d2e862a1018f",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50307219",
-        "name": "petethomas",
-        "hn_url": "https://news.ycombinator.com/item?id=50307219"
-      },
-      "duration_sec": null,
-      "views": 327,
-      "comments": 297,
-      "published_at": "2026-10-30T17:27:25+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
@@ -396,25 +358,6 @@
       "views": 151,
       "comments": 20,
       "published_at": "2026-11-23T23:03:13+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50311311",
-      "title": "Anthropic to receive high 'junk' rating from credit agencies following IPO",
-      "url": "https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50311311",
-        "name": "jnord",
-        "hn_url": "https://news.ycombinator.com/item?id=50311311"
-      },
-      "duration_sec": null,
-      "views": 104,
-      "comments": 79,
-      "published_at": "2026-10-30T23:08:12+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
@@ -648,6 +591,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50445463",
+      "title": "Anthropic Targets $1.4T Valuation in IPO",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-10/anthropic-targets-1-4-trillion-valuation-in-ipo-video",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50445463",
+        "name": "rndsignals",
+        "hn_url": "https://news.ycombinator.com/item?id=50445463"
+      },
+      "duration_sec": null,
+      "views": 16,
+      "comments": 2,
+      "published_at": "2026-11-10T19:56:11+00:00",
+      "summary": "",
+      "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
       "id": "hn:50337454",
       "title": "Jobless tech workers are being left out of San Francisco's AI boom",
       "url": "https://www.bloomberg.com/news/features/2026-09-17/san-francisco-s-ai-wealth-boom-skirts-engineers-as-openai-anthropic-ipos-near",
@@ -743,6 +705,44 @@
       "lang": "en"
     },
     {
+      "id": "hn:50326281",
+      "title": "Ant: Can unprecedented revenue growth outrun irresponsibly large investment",
+      "url": "https://leonlins.com/writing/anthropic_ipo",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50326281",
+        "name": "avoidboringppl",
+        "hn_url": "https://news.ycombinator.com/item?id=50326281"
+      },
+      "duration_sec": null,
+      "views": 16,
+      "comments": 3,
+      "published_at": "2026-11-01T14:56:13+00:00",
+      "summary": "",
+      "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50323575",
+      "title": "We're Living in the Age of the Imperial CEO",
+      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-dual-class-stock-founder-control-4c43a56d",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50323575",
+        "name": "pretext",
+        "hn_url": "https://news.ycombinator.com/item?id=50323575"
+      },
+      "duration_sec": null,
+      "views": 16,
+      "comments": 0,
+      "published_at": "2026-11-01T08:09:48+00:00",
+      "summary": "",
+      "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
       "id": "hn:50538942",
       "title": "Nvidia Chair Harvey Jones says board doesn't intend to reinstate Huang as CEO",
       "url": "https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html",
@@ -759,6 +759,25 @@
       "published_at": "2026-11-17T22:08:34+00:00",
       "summary": "",
       "matched_keyword": "earnings",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50690625",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50690625",
+        "name": "ryanedennis",
+        "hn_url": "https://news.ycombinator.com/item?id=50690625"
+      },
+      "duration_sec": null,
+      "views": 302,
+      "comments": 139,
+      "published_at": "2026-11-29T18:28:11+00:00",
+      "summary": "",
+      "matched_keyword": "Federal Reserve",
       "lang": "en"
     },
     {

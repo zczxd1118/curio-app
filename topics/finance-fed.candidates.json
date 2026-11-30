@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-11-29T11:44:53.649989+00:00",
+  "fetched_at": "2026-11-30T13:17:22.574389+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -12,15 +12,32 @@
     "Net Interest（金融行业深度）": 20,
     "华尔街见闻 API": 0,
     "arXiv q-fin（量化金融论文）": 0,
-    "HN · Federal Reserve": 0,
+    "HN · Federal Reserve": 1,
     "HN · inflation": 0,
     "HN · Tesla": 2,
     "HN · finance": 15,
-    "HN · fed": 13
+    "HN · fed": 10
   },
   "subtopics": [],
-  "total": 60,
+  "total": 57,
   "items": [
+    {
+      "id": "rss:https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+      "title": "Agentic Commerce and Cart Construction",
+      "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://stratechery.com/feed/",
+        "name": "Ben Thompson",
+        "feed_title": "Stratechery by Ben Thompson"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T11:00:00+00:00",
+      "summary": "Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity.",
+      "lang": "en"
+    },
     {
       "id": "rss:https://stratechery.com/2026/the-individual-exception/",
       "title": "The Individual Exception",
@@ -172,23 +189,6 @@
       "views": null,
       "published_at": "2026-11-13T18:00:00+00:00",
       "summary": "The best Stratechery content from the week of November 9, 2026, including the shocking demise of Jensen Huang; enterprise, consumer and Intel; and professional basketbal.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://stratechery.com/2026/sharp-tech-on-video-nvidia-after-jensen-huang-ominous-news-for-american-ai-d-c-gets-its-revenge/",
-      "title": "Sharp Tech on Video: Nvidia After Jensen Huang, Ominous News for American AI, D.C. Gets Its Revenge",
-      "url": "https://stratechery.com/2026/sharp-tech-on-video-nvidia-after-jensen-huang-ominous-news-for-american-ai-d-c-gets-its-revenge/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://stratechery.com/feed/",
-        "name": "Ben Thompson",
-        "feed_title": "Stratechery by Ben Thompson"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-13T03:47:52+00:00",
-      "summary": "Sharp Tech is, for the first time, available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
       "lang": "en"
     },
     {
@@ -532,6 +532,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50690625",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50690625",
+        "name": "ryanedennis",
+        "hn_url": "https://news.ycombinator.com/item?id=50690625"
+      },
+      "duration_sec": null,
+      "views": 302,
+      "comments": 139,
+      "published_at": "2026-11-29T18:28:11+00:00",
+      "summary": "",
+      "matched_keyword": "Federal Reserve",
+      "lang": "en"
+    },
+    {
       "id": "hn:50594937",
       "title": "Tesla launches FSD v15, targets its biggest weaknesses, from signs to potholes",
       "url": "https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view/",
@@ -620,7 +639,7 @@
       },
       "duration_sec": null,
       "views": 1147,
-      "comments": 2345,
+      "comments": 2346,
       "published_at": "2026-11-19T17:02:40+00:00",
       "summary": "",
       "matched_keyword": "finance",
@@ -733,8 +752,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50683882"
       },
       "duration_sec": null,
-      "views": 67,
-      "comments": 63,
+      "views": 72,
+      "comments": 67,
       "published_at": "2026-11-29T00:57:07+00:00",
       "summary": "",
       "matched_keyword": "finance",
@@ -855,25 +874,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50305573",
-      "title": "The federated code forge",
-      "url": "https://tangled.org/blog/forge/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50305573",
-        "name": "zlliang",
-        "hn_url": "https://news.ycombinator.com/item?id=50305573"
-      },
-      "duration_sec": null,
-      "views": 333,
-      "comments": 100,
-      "published_at": "2026-10-30T15:44:29+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
       "id": "hn:50602847",
       "title": "Canada recommits to federal funding for news",
       "url": "https://www.niemanlab.org/2026/11/a-government-that-gets-it-canada-recommits-to-federal-funding-for-news/",
@@ -886,7 +886,7 @@
       },
       "duration_sec": null,
       "views": 127,
-      "comments": 133,
+      "comments": 134,
       "published_at": "2026-11-22T19:10:38+00:00",
       "summary": "",
       "matched_keyword": "fed",
@@ -988,44 +988,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50603397",
-      "title": "SFO will flood this week from tides, federal expert says",
-      "url": "https://www.sfchronicle.com/travel/article/sfo-airport-flood-weather-22543280.php",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50603397",
-        "name": "donohoe",
-        "hn_url": "https://news.ycombinator.com/item?id=50603397"
-      },
-      "duration_sec": null,
-      "views": 20,
-      "comments": 1,
-      "published_at": "2026-11-22T20:09:16+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50477699",
-      "title": "Waymo robotaxis kept illegally passing school buses after software fix, feds say",
-      "url": "https://techcrunch.com/2026/11/09/waymo-robotaxis-kept-illegally-passing-school-buses-after-software-fix-feds-say/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50477699",
-        "name": "gmays",
-        "hn_url": "https://news.ycombinator.com/item?id=50477699"
-      },
-      "duration_sec": null,
-      "views": 20,
-      "comments": 1,
-      "published_at": "2026-11-13T03:13:21+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
       "id": "hn:50532613",
       "title": "Brazil's tax authority open-sources its tax calculator on GitHub under MIT",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
@@ -1078,25 +1040,6 @@
       "views": 37,
       "comments": 35,
       "published_at": "2026-11-18T07:51:58+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50637507",
-      "title": "Bosses who pushed AI at work are now drowning in \"workslop\"",
-      "url": "https://www.businessinsider.com/ai-generated-workslop-leads-to-policies-firings-boss-fed-up-2026-11",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50637507",
-        "name": "madihaa",
-        "hn_url": "https://news.ycombinator.com/item?id=50637507"
-      },
-      "duration_sec": null,
-      "views": 18,
-      "comments": 1,
-      "published_at": "2026-11-25T02:08:48+00:00",
       "summary": "",
       "matched_keyword": "fed",
       "lang": "en"

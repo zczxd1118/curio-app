@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-11-29T11:44:58.315164+00:00",
+  "fetched_at": "2026-11-30T13:17:30.108672+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -189,6 +189,57 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/heronic-uses-ai-to-bring-specialized-ai-hardware-within-reach-for-small-volumes/",
+      "title": "Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes",
+      "url": "https://www.eetimes.com/heronic-uses-ai-to-bring-specialized-ai-hardware-within-reach-for-small-volumes/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Sally Ward-Foxton",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T13:05:00+00:00",
+      "summary": "AI is bringing custom chips closer to the user, Heronic CEO Alex Montgomerie-Corcoran told EE Times. The post Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/cim-chips-hit-millions-shipped-actions-technology-overtakes-rivals-in-edge-ai/",
+      "title": "CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI",
+      "url": "https://www.eetimes.com/cim-chips-hit-millions-shipped-actions-technology-overtakes-rivals-in-edge-ai/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Jimmy Zhang",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T10:06:06+00:00",
+      "summary": "Actions Technology set an industry benchmark as the first company to bring CIM technology to commercial deployment. The post CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/lorawan-reaches-150-million-connected-devices-with-low-power-iot/",
+      "title": "LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT",
+      "url": "https://www.eetimes.com/lorawan-reaches-150-million-connected-devices-with-low-power-iot/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Pablo Valerio",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T08:30:00+00:00",
+      "summary": "With 150 million connected devices, LoRaWAN is expanding across cities seeking low-cost IoT networks and greater data sovereignty. The post LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/gta-grand-three-assumptions/",
       "title": "GTA: Grand Three Assumptions",
       "url": "https://www.eetimes.com/gta-grand-three-assumptions/",
@@ -308,57 +359,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/eu-rules-bring-new-safety-requirements-for-farm-robots/",
-      "title": "EU Rules Bring New Safety Requirements for Farm Robots",
-      "url": "https://www.eetimes.com/eu-rules-bring-new-safety-requirements-for-farm-robots/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Liam Critchley",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-26T08:55:48+00:00",
-      "summary": "New EU regulations will tighten safety and compliance requirements for farms deploying AI-powered robots and autonomous machinery. The post EU Rules Bring New Safety Requirements for Farm Robots appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/unikey-electronics-named-recom-global-authorized-distributor-at-electronica-2026/",
-      "title": "Unikey Electronics Named RECOM Global Authorized Distributor at electronica 2026",
-      "url": "https://www.eetimes.com/unikey-electronics-named-recom-global-authorized-distributor-at-electronica-2026/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Unikey Electronics Pte. Ltd.",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-26T08:31:51+00:00",
-      "summary": "Unikey signs a distribution agreement with RECOM, launching an online sourcing platform, and starting an industry interview series. The post Unikey Electronics Named RECOM Global Authorized Distributor at electronica 2026 appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/infineon-coolset-sip-enables-efficient-first-time-right-auxiliary-power-designs/",
-      "title": "Infineon CoolSET™ SiP Enables Efficient, ‘First-Time-Right’ Auxiliary Power Designs",
-      "url": "https://www.eetimes.com/infineon-coolset-sip-enables-efficient-first-time-right-auxiliary-power-designs/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Hubert Baierl, marketing director, Infineon Technologies AG",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-25T22:02:21+00:00",
-      "summary": "Auxiliary supply is indispensable, and designers need to facilitate high-efficiency solutions across a wide range of loads, in a limited PCB area, and deliver first-time-right designs. The post Infineon CoolSET™ SiP Enables Efficient, ‘First-Time-Right’ Auxiliary Power Designs appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
       "id": "hn:50479721",
       "title": "TSMC Hacked",
       "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm",
@@ -409,7 +409,7 @@
       },
       "duration_sec": null,
       "views": 11,
-      "comments": 2,
+      "comments": 4,
       "published_at": "2026-11-28T23:42:21+00:00",
       "summary": "",
       "matched_keyword": "TSMC",
@@ -427,8 +427,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50611576"
       },
       "duration_sec": null,
-      "views": 2864,
-      "comments": 3833,
+      "views": 2867,
+      "comments": 3836,
       "published_at": "2026-11-23T14:00:18+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -473,25 +473,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50512235",
-      "title": "What's Next for Nvidia?",
-      "url": "https://steveblank.com/2026/11/15/whats-next-for-nvidia/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50512235",
-        "name": "zdw",
-        "hn_url": "https://news.ycombinator.com/item?id=50512235"
-      },
-      "duration_sec": null,
-      "views": 486,
-      "comments": 592,
-      "published_at": "2026-11-15T23:55:55+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50638503",
       "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
       "url": "https://gpu-demo-gallery.pages.dev/",
@@ -506,6 +487,25 @@
       "views": 358,
       "comments": 80,
       "published_at": "2026-11-25T04:31:48+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50689389",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50689389",
+        "name": "DeepLogin",
+        "hn_url": "https://news.ycombinator.com/item?id=50689389"
+      },
+      "duration_sec": null,
+      "views": 346,
+      "comments": 94,
+      "published_at": "2026-11-29T16:24:27+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -530,6 +530,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50690625",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50690625",
+        "name": "ryanedennis",
+        "hn_url": "https://news.ycombinator.com/item?id=50690625"
+      },
+      "duration_sec": null,
+      "views": 302,
+      "comments": 139,
+      "published_at": "2026-11-29T18:28:11+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
       "id": "hn:50626861",
       "title": "Who in Washington owns and trades Nvidia stock",
       "url": "https://www.kadoa.com/congress/insights/trump-nvidia",
@@ -541,7 +560,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50626861"
       },
       "duration_sec": null,
-      "views": 292,
+      "views": 293,
       "comments": 167,
       "published_at": "2026-11-24T11:51:05+00:00",
       "summary": "",
@@ -568,39 +587,20 @@
       "lang": "en"
     },
     {
-      "id": "hn:50511982",
-      "title": "Jensen Huang might return to Nvidia as CEO",
-      "url": "https://www.reuters.com/world/china/jensen-huang-discusses-comeback-nvidia-ceo-with-allies-ft-reports-2026-11-15/",
+      "id": "hn:50694304",
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50511982",
-        "name": "YakubYilmaz",
-        "hn_url": "https://news.ycombinator.com/item?id=50511982"
+        "id": "50694304",
+        "name": "extasetoi12",
+        "hn_url": "https://news.ycombinator.com/item?id=50694304"
       },
       "duration_sec": null,
-      "views": 178,
-      "comments": 192,
-      "published_at": "2026-11-15T23:24:53+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50509883",
-      "title": "Jensen Huang discusses comeback as Nvidia CEO with allies",
-      "url": "https://www.ft.com/content/45383d86-33c4-4d99-86e5-5e058d3567c1",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50509883",
-        "name": "eyalitki",
-        "hn_url": "https://news.ycombinator.com/item?id=50509883"
-      },
-      "duration_sec": null,
-      "views": 136,
-      "comments": 135,
-      "published_at": "2026-11-15T19:31:11+00:00",
+      "views": 234,
+      "comments": 195,
+      "published_at": "2026-11-30T00:53:27+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -617,7 +617,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50630245"
       },
       "duration_sec": null,
-      "views": 131,
+      "views": 132,
       "comments": 68,
       "published_at": "2026-11-24T16:08:29+00:00",
       "summary": "",
@@ -637,8 +637,27 @@
       },
       "duration_sec": null,
       "views": 69,
-      "comments": 56,
+      "comments": 55,
       "published_at": "2026-11-23T20:13:18+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50698903",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50698903",
+        "name": "rreyes1979",
+        "hn_url": "https://news.ycombinator.com/item?id=50698903"
+      },
+      "duration_sec": null,
+      "views": 57,
+      "comments": 29,
+      "published_at": "2026-11-30T12:24:47+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -715,44 +734,6 @@
       "views": 39,
       "comments": 21,
       "published_at": "2026-11-16T18:17:18+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50513876",
-      "title": "Nvidia's Days as an Open Checkbook for the AI Economy Are Numbered",
-      "url": "https://www.wsj.com/tech/ai/nvidias-days-as-an-open-checkbook-for-the-ai-economy-are-numbered-90c7b388",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50513876",
-        "name": "mfiguiere",
-        "hn_url": "https://news.ycombinator.com/item?id=50513876"
-      },
-      "duration_sec": null,
-      "views": 38,
-      "comments": 10,
-      "published_at": "2026-11-16T04:03:51+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50511763",
-      "title": "Huang Discusses Comeback as Nvidia Chief with Allies, FT Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-15/huang-discusses-comeback-as-nvidia-chief-with-allies-ft-says",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50511763",
-        "name": "nstj",
-        "hn_url": "https://news.ycombinator.com/item?id=50511763"
-      },
-      "duration_sec": null,
-      "views": 35,
-      "comments": 1,
-      "published_at": "2026-11-15T22:53:51+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -948,6 +929,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50625602",
+      "title": "Nvidia CEO Jensen Huang Disclosed More Affairs to Board Before Reinstatement",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/nvidia-ceo-jensen-huang-disclosed-more-affairs-to-board-before-reinstatement-report-says/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50625602",
+        "name": "TrackerFF",
+        "hn_url": "https://news.ycombinator.com/item?id=50625602"
+      },
+      "duration_sec": null,
+      "views": 23,
+      "comments": 11,
+      "published_at": "2026-11-24T08:59:17+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
       "id": "hn:50626578",
       "title": "Investigation of Polymarket Insider Trading on the Reinstatement of Jensen Huang",
       "url": "https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/",
@@ -959,7 +959,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50626578"
       },
       "duration_sec": null,
-      "views": 481,
+      "views": 483,
       "comments": 278,
       "published_at": "2026-11-24T11:13:55+00:00",
       "summary": "",
@@ -979,7 +979,7 @@
       },
       "duration_sec": null,
       "views": 351,
-      "comments": 265,
+      "comments": 266,
       "published_at": "2026-11-23T23:11:38+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -1017,7 +1017,7 @@
       },
       "duration_sec": null,
       "views": 63,
-      "comments": 49,
+      "comments": 51,
       "published_at": "2026-11-24T02:11:52+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -1130,7 +1130,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50546253"
       },
       "duration_sec": null,
-      "views": 38,
+      "views": 39,
       "comments": 33,
       "published_at": "2026-11-18T13:46:35+00:00",
       "summary": "",
