@@ -2,17 +2,17 @@
 
 > 今日 1 条头条 + 1 条备选
 
-_今天最大的信号是 Nvidia 的权力剧变：黄仁勋被董事会重新任命为 CEO，同时面临 SEC 会计调查、国会听证、芯片走私案和 Polymarket 内幕交易调查四条线同时压来。另一条是 Anthropic IPO 定价 $83 后迅速跌破发行价，AI 泡沫叙事第一次有了可量化的裂口。这两件事合起来说明：AI 资本周期的转折点可能已经出现，但基础设施层的需求还没停。_
+_今天最重的信号有两个：一是 Nvidia 的治理危机进入新阶段——黄仁勋被重新任命为 CEO，国会、SEC、Polymarket 内幕交易调查同时压上来，芯片股和 AI 资本叙事都在被重新定价；二是 Anthropic 上市后股价跌破 83 美元发行价，1.5T 估值的故事开始接受二级市场检验。对做 AI 产品的人来说，工具层仍在快速迭代（Gemini 4 系列、Claude 桌面端、Agent Skills），但资本层的波动会先影响你手上的 API 额度和招聘节奏。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Polymarket 上黄仁勋回归事件的内幕交易调查
+### 1. Polymarket 黄仁勋回归内幕交易调查
 
 **[电子信息与芯片]** · ⭐⭐⭐ · _oska_
 
-链上数据追踪到两个可疑账户在黄仁勋回归上获利超 $340K，是今天头条的补充证据链。
+和头条同源但更偏取证细节，适合做头条的补充阅读，不单独上头条。
 
 📺 [打开原文](https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/)
 
@@ -20,8 +20,8 @@ _今天最大的信号是 Nvidia 的权力剧变：黄仁勋被董事会重新�
 
 ## 📋 备选阅读
 
-- [黄仁勋的回归是美国历史上最大的国家安全丑闻](https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/) —— Foreign Policy 的强硬立场评论，代表华盛顿对这次 CEO 回归最敌视的一派观点。
-  _ortusdux_
+- [WSJ 社论：恢复黄仁勋 CEO 将带来重大国家安全与政治成本](https://www.wsj.com/opinion/nvidia-jensen-huang-donald-trump-130e644c) —— 观点稿，立场鲜明但属评论，作为头条的对照视角放备选。
+  _tedd4u_
 
 ---
 

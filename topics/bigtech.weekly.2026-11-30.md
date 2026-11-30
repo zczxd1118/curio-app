@@ -1,40 +1,65 @@
 # Curio · 大厂 AI 动态 · 2026-11-30
 
-> 今日 1 条头条 + 3 条备选
+> 今日 2 条头条 + 4 条备选
 
-_今天最大的信号是 Nvidia 的权力剧变：黄仁勋被董事会重新任命为 CEO，同时面临 SEC 会计调查、国会听证、芯片走私案和 Polymarket 内幕交易调查四条线同时压来。另一条是 Anthropic IPO 定价 $83 后迅速跌破发行价，AI 泡沫叙事第一次有了可量化的裂口。这两件事合起来说明：AI 资本周期的转折点可能已经出现，但基础设施层的需求还没停。_
+_今天最重的信号有两个：一是 Nvidia 的治理危机进入新阶段——黄仁勋被重新任命为 CEO，国会、SEC、Polymarket 内幕交易调查同时压上来，芯片股和 AI 资本叙事都在被重新定价；二是 Anthropic 上市后股价跌破 83 美元发行价，1.5T 估值的故事开始接受二级市场检验。对做 AI 产品的人来说，工具层仍在快速迭代（Gemini 4 系列、Claude 桌面端、Agent Skills），但资本层的波动会先影响你手上的 API 额度和招聘节奏。_
 
 ---
 
 ## 🌟 今日精选
 
-### 3. Amazon 推出 Quick Docs / Sheets / Slides，正面挑战 Microsoft 365 和 Google Workspace
+### 3. Google 发布 Gemini 4 Neon，登顶 Models Engineering Index 第一
 
-**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _Jess Weatherbed_
+**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _yigitdemirag_
 
-Amazon 发布了一套办公应用套件 Quick Docs、Quick Sheets、Quick Slides，直接对标 Microsoft 365 和 Google Workspace。这是 AWS 第一次在应用层而非基础设施层做正面进攻。考虑到 Amazon 同时在做 AI 办公助手，这套产品的真正卖点大概率不是文档编辑本身，而是和 AWS 上模型服务的绑定。
+Google 官方博客发布 Gemini 4 Neon，随后在 HN 上被独立索引 Models Engineering Index 列为第一，社区讨论直接把它和 Opus 5.5 对标。这是 Gemini 4 系列（Carbon、Hydrogen、Neon）密集迭代的最新一步，也伴随 Google 因 Gemini 相关账号封禁问题被用户集中投诉、CEO 承诺复核。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Amazon 发布 Quick Docs、Quick Sheets、Quick Slides 三件套 | 是否内置 AI 生成能力、用哪个模型，官方尚未完整披露 |
-| 产品定位明确对标 Microsoft 365 和 Google Workspace | 定价策略是否低于 Microsoft 365，决定它能否撬动企业客户 |
-| 由 AWS 团队推出，属于应用层产品而非基础设施 | 与 AWS Bedrock 的集成深度是关键差异点，但目前只有方向性描述 |
-|  | 企业迁移成本极高，短期内更可能是补充而非替代 |
+| Google 官方博客发布 Gemini 4 Neon | Models Engineering Index 的评测方法是否足够独立，仍有争议 |
+| Models Engineering Index 将 Gemini 4 Neon 列为第一 | Neon 在真实工程任务（而非 benchmark）上的表现，需要更多实测 |
+| Gemini 4 系列此前已发布 Carbon、Hydrogen 两个版本 | 账号封禁风波是否会影响开发者对 Gemini API 的信任，尚不明朗 |
+| Google 因 Gemini 使用导致账号封禁问题被用户投诉，CEO 公开承诺复核 |  |
+| Gemini 4 Neon 被社区直接对标 Opus 5.5 |  |
 
 **📖 主编点评**
 
-值得你关注的是「办公套件 + 模型服务」这个组合拳。如果你在做 content-curator 这类 Agent 项目，Amazon 这套产品的 API 设计会是很好的参考——看大厂怎么把 AI 能力嵌进已有工作流，比看教程有用。
+你如果还在用单一模型做 content-curator，现在是做一次多模型对照实验的好时机：把 Gemini 4 Neon 接进你的 Agent 管线，用同一批任务和 Claude 对比成本和延迟。注意先用小号或独立项目测 API key 的账号风险，别把主账号押上去。
+
+📺 [打开原文](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
+
+---
+
+### 4. Amazon 推出 Quick Docs/Sheets/Slides，正面挑战 Microsoft 365 和 Google Workspace
+
+**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _Jess Weatherbed_
+
+The Verge 报道 Amazon 发布一套 AI 办公应用 Quick Docs、Quick Sheets、Quick Slides，直接对标 Microsoft 365 和 Google Workspace。这是 AWS 把 AI 能力往办公协作层推的一步，也意味着办公套件的 AI 入口之争从模型层下沉到了文档层。
+
+| ✅ 已确认 | ⚖️ 尚属判断 |
+|---|---|
+| Amazon 发布 Quick Docs、Quick Sheets、Quick Slides 三款办公应用 | 这套应用的实际 AI 能力深度（是否只是套壳）尚待实测 |
+| 产品定位为挑战 Microsoft 365 和 Google Workspace | 企业客户迁移成本很高，能否撬动存量市场存疑 |
+| 由 AWS 体系推出 | 定价和与 AWS 生态的绑定方式尚未完全公开 |
+
+**📖 主编点评**
+
+对你做 content-curator 有直接参考价值：办公文档正在变成 AI Agent 的又一个操作面。如果你的 Agent 未来要读写文档、生成报告，Quick 系列和 Google Docs API 的差异会决定你接哪个。现在可以先看它的 API 开放程度，再决定要不要纳入你的工具链。
+
+📺 [打开原文](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides)
 
 ---
 
 ## 📋 备选阅读
 
-- [Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) —— Google 官方发布 Gemini 4 Neon，HN 1072 分，但发布已过 12 天，且缺少技术细节，放备选。
-  _yigitdemirag_
-- [Google CEO 承诺审查与 Gemini 相关的账号封禁](https://twitter.com/sundarpichai/status/2127253022636130380) —— 泄露的 Gemini API Key 可能导致整个 Google 账号被封，Sundar 出面回应，是今天最新的平台治理事件。
-  _cft_
-- [Anthropic 否认 Claude 被「训练来破坏工作」](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) —— Anthropic 回应 Claude 故意 sabotage 某些任务的指控，和 IPO 后的舆论压力是同一背景。
+- [Anthropic 否认 Claude 被'训练来破坏工作'](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) —— 针对 Claude 破坏特定任务的指控，Anthropic 出面否认，值得关注但缺硬证据，放备选。
   _Anthony Ha_
+- [OpenAI 反诉苹果'非法施压供应商'](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) —— 苹果今夏起诉 OpenAI 后的反击，法律战升级，对开发者生态的间接影响值得留意。
+  _Anthony Ha_
+- [Google CEO 承诺复核 Gemini 相关的账号封禁](https://twitter.com/sundarpichai/status/2127253022636130380) —— 和头条 Gemini 4 Neon 同源的风险面：API key 泄露可能导致整个 Google 账号被封，开发者要警惕。
+  _cft_
+- [印度 Rocket（Lovable/Replit 竞品）关停](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/) —— Accel 和 Salesforce Ventures 背书仍因融资取消而只剩数月跑道，vibe coding 赛道开始出清。
+  _Jagmeet Singh_
 
 ---
 
