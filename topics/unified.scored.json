@@ -1,30 +1,32 @@
 {
-  "date": "2026-11-29",
-  "intro": "今天最重要的信号有两个：一是 Nvidia 把 Jensen Huang 请回 CEO 位子，同时 SEC 在查会计问题、国会和 S&P 都在质疑董事会，这家公司正处在「治理风险」而非「技术风险」的窗口期；二是 Anthropic IPO 定价 83 美元、估值 1.5T，但上市后已跌破发行价，AI 资本叙事第一次被公开市场用脚投票。对做 Agent 的你来说，工具链层面的真进展（Claude 桌面端整合、24KB 汇编 OS 跑 LLM）比估值故事更值得花时间。",
+  "date": "2026-11-30",
+  "intro": "今天最大的信号是 Nvidia 的权力剧变：黄仁勋被董事会重新任命为 CEO，同时面临 SEC 会计调查、国会听证、芯片走私案和 Polymarket 内幕交易调查四条线同时压来。另一条是 Anthropic IPO 定价 $83 后迅速跌破发行价，AI 泡沫叙事第一次有了可量化的裂口。这两件事合起来说明：AI 资本周期的转折点可能已经出现，但基础设施层的需求还没停。",
   "headlines": [
     {
       "rank": 1,
       "domain": "AI 算力 / 半导体",
-      "id": "hn:50611576",
-      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
-      "source": "jaz",
+      "id": "hn:50611588",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "source": "alanwong",
       "stars": 5,
-      "title": "Nvidia 董事会请回 Jensen Huang 任 CEO，但 SEC 会计调查、国会质疑与 S&P 警告同时压顶",
-      "lead": "11 月 23 日 Nvidia 宣布重新任命 Jensen Huang 为总裁、CEO 兼董事。这不是一次平稳回归：此前他离任引发大量猜测，回归当天国会就有人公开批评「品格失败」，S&P 警告董事会可能已被削弱，SEC 对潜在会计问题的调查仍在进行。市场把这条当成治理事件而非产品事件来定价。",
+      "title": "Nvidia 董事会重新任命黄仁勋为 CEO，但 SEC 会计调查与国会听证同时压来",
+      "lead": "Nvidia 官方新闻稿确认董事会重新任命黄仁勋为总裁、CEO 及董事。这不是一次平稳回归：他此前离任的原因至今没有公开解释，而回归发生在 SEC 对其会计问题展开调查、国会两院要求其作证的同一周。公司同时被曝停止披露新加坡销售额，而该地区收入已到 $104B 量级。",
       "confirmed": [
-        "Nvidia 官方新闻稿确认 Huang 回归总裁、CEO、董事三重身份",
-        "CNBC 报道该决定在 11 月 23 日盘前公布，HN 单帖 2864 分",
-        "路透报道 SEC 调查正在审查潜在会计问题",
-        "S&P 公开警告 Nvidia 董事会可能已被「compromised」",
-        "国会两党均有人公开批评此次回归，措辞为「failure of character」"
+        "Nvidia 官方新闻稿确认黄仁勋重新出任总裁、CEO 和董事",
+        "SEC 正在调查 Nvidia 潜在的会计问题，消息源来自多家媒体",
+        "黄仁勋本周被安排在国会两院作证，Nvidia 总法律顾问 Tim Teter 也将接受众议院委员会质询",
+        "Nvidia 已停止披露新加坡地区销售额，该地区收入规模达 $104B",
+        "四起联邦案件追踪到 $974M 的 Nvidia 芯片和服务器流向中国",
+        "两名 Polymarket 账户在黄仁勋回归事件上获利超 $340K，被标记为可疑集群"
       ],
       "judgment": [
-        "Huang 回归究竟是稳定军心还是掩盖治理裂痕，目前无法判断",
-        "SEC 调查是否会升级为正式指控，尚无时间表",
-        "董事会独立性受损后，未来重大资本决策（如对 AI 初创的担保）的可信度存疑",
-        "Polymarket 上出现两个「可疑账户」靠回归事件获利 34 万美元，内幕交易疑云未解"
+        "黄仁勋离任的真实原因仍未公开，回归是否意味着董事会与白宫达成了某种交易尚不清楚",
+        "SEC 会计调查是否会升级为正式指控，目前只有匿名消息源",
+        "国会听证是走过场还是真会推动立法限制，取决于两党对芯片出口管制的分歧程度",
+        "新加坡销售额停披是合规调整还是规避审查，公司没有给出解释",
+        "Polymarket 内幕交易调查是否会牵出 Nvidia 内部人员，目前只有链上数据推断"
       ],
-      "implication": "如果你在跟踪 AI 算力供应链，别只看 GPU 出货数字——Nvidia 现在的风险敞口在治理层。对你做 content-curator 这类项目没有直接影响，但值得记住：一家公司的高管叙事可以在两周内从「教父」翻成「丑闻」，任何依赖单一供应商的技术选型都要留退路。"
+      "implication": "你不需要交易 Nvidia 股票，但需要理解一件事：AI 算力供应链的政治风险已经和财务风险绑在一起。如果你在做任何依赖 GPU 成本假设的项目规划，把「供应不确定性」当成一个真实变量写进假设里，而不是默认算力会一直便宜。"
     },
     {
       "rank": 2,
@@ -33,201 +35,219 @@
       "url": "https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/",
       "source": "thm",
       "stars": 5,
-      "title": "Anthropic 以 83 美元/股、1.5T 估值完成 IPO，上市数日后跌破发行价",
-      "lead": "Anthropic 的 IPO 从 10 月底开始预热，估值预期从 1.1T 一路谈到 1.5T，最终定价 83 美元。但路透 11 月 24 日报道，股价已跌破发行价，首日涨幅回吐。与此同时，Blackstone 说它可能拿不到投资级评级，信用机构给的是「高收益级垃圾债」评级。这是 AI 公司第一次被公开市场直接定价。",
+      "title": "Anthropic IPO 定价 $83、估值 $1.5T，上市后迅速跌破发行价",
+      "lead": "Anthropic 以每股 $83 定价，对应约 $1.5T 估值，上市首日一度冲到接近 $2T，随后在几天内跌破发行价。Reuters 报道称承销银行已关闭了原本用于稳定股价的仓位。IPO 文件披露季度人力成本 $1.7B、人均月成本约 $107K，以及 $900B 的 AI 支出承诺。",
       "confirmed": [
-        "AP 确认 IPO 定价 83 美元/股，对应估值 1.5T",
-        "路透 11 月 24 日报道股价跌破 83 美元发行价",
-        "TechCrunch 报道信用机构预计给出高「垃圾」评级",
-        "IPO 文件披露季度人力成本 17 亿美元，人均月成本约 10.7 万美元",
-        "IPO 文件警告公司可能「imminently」接近递归自我改进（RSI）"
+        "Anthropic IPO 定价 $83/股，对应估值约 $1.5T",
+        "上市后股价跌破 $83 发行价，首日涨幅全部回吐",
+        "承销银行关闭了用于稳定股价的仓位",
+        "IPO 文件披露季度人力成本 $1.7B，人均月成本约 $107K",
+        "IPO 前披露 $900B 的 AI 支出承诺",
+        "IPO 文件警告公司可能「即将」接近递归自我改进（RSI）"
       ],
       "judgment": [
-        "1.5T 估值能否守住，取决于 Q4 财报而非叙事",
-        "「接近 RSI」的表述是风险披露还是营销话术，监管可能追问",
-        "承销银行已平掉维稳仓位，后续波动可能放大",
-        "Michael Burry 公开称 Anthropic 在「赌上存在」，空头逻辑尚未被证伪"
+        "跌破发行价是市场对 AI 估值的一次真实重定价，还是单纯的锁定期与流动性摩擦，需要看未来两周成交量",
+        "承销银行撤掉稳定仓位是常规操作还是信号，取决于后续是否有大宗抛售",
+        "$900B 支出承诺中有多少是刚性合同、多少是意向，招股书没有拆开",
+        "RSI 警告是真实技术判断还是为高估值铺垫的叙事，外部无法验证",
+        "Michael Burry 等做空者的公开质疑是否会影响机构持仓，目前只是舆论层面"
       ],
-      "implication": "这条对你不是投资建议，而是信号：AI 公司的估值逻辑正在从「叙事溢价」转向「现金流审视」。你做 side project 时如果考虑商业化，别把「AI 概念」当护城河——Anthropic 自己都在招股书里承认成本结构极重。"
+      "implication": "这是你判断「AI 泡沫」时第一个有价格信号的锚点。别急着下结论说泡沫破了——但你应该把「AI 公司估值回调」当成未来 6 个月招聘和融资环境的背景变量。如果你在考虑毕业后的去向，融资收紧意味着小团队更看重能直接产出的人。"
     },
     {
       "rank": 3,
       "domain": "大厂 AI 动态",
-      "id": "hn:50552424",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-      "source": "yigitdemirag",
+      "id": "rss:https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "source": "Jess Weatherbed",
       "stars": 4,
-      "title": "Google 发布 Gemini 4 Neon，在 Models Engineering Index 上冲到第一，被指对标 Opus 5.5",
-      "lead": "Google 在 11 月 18 日发布 Gemini 4 Neon，随后第三方评测站 Models Engineering Index 把它排到第一。社区讨论集中在一点：这是 Google 第一次在工程类任务上被拿来和 Anthropic 的 Opus 5.5 正面比较，而不是只比聊天。同期 Google 还放出了 Gemini 4 Hydrogen、Carbon 和 Decisions API。",
+      "title": "Amazon 推出 Quick Docs / Sheets / Slides，正面挑战 Microsoft 365 和 Google Workspace",
+      "lead": "Amazon 发布了一套办公应用套件 Quick Docs、Quick Sheets、Quick Slides，直接对标 Microsoft 365 和 Google Workspace。这是 AWS 第一次在应用层而非基础设施层做正面进攻。考虑到 Amazon 同时在做 AI 办公助手，这套产品的真正卖点大概率不是文档编辑本身，而是和 AWS 上模型服务的绑定。",
       "confirmed": [
-        "Google 官方博客 11 月 18 日发布 Gemini 4 Neon",
-        "Models Engineering Index 将 Neon 列为第一，HN 单帖 377 分",
-        "同期发布 Gemini 4 Hydrogen（11/12）、Carbon（11/10）、Decisions API（11/11）",
-        "社区文章称 Neon「看起来像 Opus 5.5 的竞争者」"
+        "Amazon 发布 Quick Docs、Quick Sheets、Quick Slides 三件套",
+        "产品定位明确对标 Microsoft 365 和 Google Workspace",
+        "由 AWS 团队推出，属于应用层产品而非基础设施"
       ],
       "judgment": [
-        "MEI 是第三方小站，排名权威性有限，需等更主流 benchmark 交叉验证",
-        "Neon 在 Agent 工具调用上的实际表现，官方未给细粒度数据",
-        "Google 一个月内连发四个 Gemini 版本，产品线命名已混乱",
-        "Gemini 训练数据隐私争议（Drive/邮件送人工标注）可能影响企业采用"
+        "是否内置 AI 生成能力、用哪个模型，官方尚未完整披露",
+        "定价策略是否低于 Microsoft 365，决定它能否撬动企业客户",
+        "与 AWS Bedrock 的集成深度是关键差异点，但目前只有方向性描述",
+        "企业迁移成本极高，短期内更可能是补充而非替代"
       ],
-      "implication": "如果你在选 Agent 的底层模型，Neon 值得进你的评测清单，但别只看 MEI 一个榜。建议你用自己 content-curator 的真实任务（抓取+摘要+结构化输出）跑一轮 A/B，重点看工具调用稳定性和长上下文下的指令遵循——这两项才是 Agent 场景的胜负手。"
+      "implication": "值得你关注的是「办公套件 + 模型服务」这个组合拳。如果你在做 content-curator 这类 Agent 项目，Amazon 这套产品的 API 设计会是很好的参考——看大厂怎么把 AI 能力嵌进已有工作流，比看教程有用。"
     },
     {
       "rank": 4,
       "domain": "AI 算力 / 半导体",
-      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
-      "source": "Mark Tyson",
+      "id": "rss:https://www.tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design",
+      "source": "Shane Downing",
       "stars": 4,
-      "title": "有人删掉 Linux，用 24KB 纯汇编 OS 跑 Qwen3，启动 74 毫秒、推理快 54%",
-      "lead": "一位开发者把 Linux 整个删掉，手写了一个 24KB 的 x86-64 纯汇编裸机 OS，专门用来跑 Qwen3。系统比模型本身小 28000 倍，启动只要 74 毫秒，LLM 推理速度提升最高 54%。这不是玩具——它证明了推理栈里 OS 层的开销被长期低估。",
+      "title": "三星将在 ISSCC 2027 展示 500+ 层 NAND，单 die 容量 1.5Tb、密度提升 50%",
+      "lead": "三星计划在明年 2 月的 ISSCC 2027 上展示 500 层以上的 TLC 3D NAND，单 die 容量 1.5Tb，密度 42 Gb/mm²，每 pin I/O 速率 6.8 Gb/s。相比现有 400+ 层设计，单芯片容量提升约 50%，I/O 快 21%。这是存储密度竞赛里一个具体的数字节点。",
       "confirmed": [
-        "Tom's Hardware 报道该系统为 24KB 纯 x86-64 汇编",
-        "启动时间 74 毫秒，比模型小 28000 倍",
-        "跑 Qwen3 时推理速度提升最高 54%",
-        "HN 上另一帖（54% faster token generation by removing Linux and llama.cpp）交叉印证"
+        "三星将在 ISSCC 2027 展示 500+ 层 TLC 3D NAND",
+        "单 die 容量 1.5Tb，密度 42 Gb/mm²",
+        "每 pin I/O 速率 6.8 Gb/s，比 400+ 层设计快 21%",
+        "单芯片容量比上一代提升约 50%"
       ],
       "judgment": [
-        "54% 的提升在多大程度上可迁移到生产环境，未知",
-        "裸机方案牺牲了驱动、网络、多任务，只适合单机推理",
-        "是否开源、代码质量如何，报道未说明",
-        "对 GPU 推理是否有同等收益，目前只有 CPU/内存路径的数据"
+        "量产时间表未公布，ISSCC 展示通常领先量产 12-18 个月",
+        "良率能否在 500 层维持是核心问题，官方没有数据",
+        "对 AI 推理侧的实际影响取决于控制器和封装配套，不只是 die 本身"
       ],
-      "implication": "这条对你的价值在「为什么」：它解释了推理延迟里有一大块来自你不曾注意的抽象层。你不必真去写汇编，但可以在自己的部署里做对照实验——比如用 llama.cpp 的 bare-metal 模式、关掉不必要的系统服务，量一下 token/s 差多少。这种「拆一层看一层」的工程直觉，正是简历上比「会用工具」更值钱的东西。"
+      "implication": "你是电子信息工程的，这条值得你从器件角度读一遍：层数堆叠的边际收益在递减，密度提升 50% 但 I/O 只快 21%，说明瓶颈正在从存储单元转向接口和控制器。如果你以后做硬件方向，这个瓶颈转移就是机会点。"
     },
     {
       "rank": 5,
-      "domain": "AI",
-      "id": "bvid:BV1h3W76wEem",
-      "url": "http://www.bilibili.com/video/av117580048108571",
-      "source": "技术爬爬虾",
+      "domain": "金融",
+      "id": "hn:50683882",
+      "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+      "source": "vismit2000",
       "stars": 4,
-      "title": "Claude 桌面端把 Code、Design、Cowork 收进同一个客户端，配 Opus 5.5 已成「完全体」",
-      "lead": "技术爬爬虾 11 月 8 日的视频拆解了 Claude Desktop 的一波更新：Claude Code 从命令行工具进化为桌面客户端形态，和 Claude Design、Claude Cowork 合并进同一个 app，底层配 Opus 5.5。这条值得看的原因是它展示了「Agent 产品」的形态收敛——不再是多个工具拼装，而是一个客户端承载多种 agent 能力。",
+      "title": "Aschenbrenner 的 Situational Awareness 基金三季度亏损 65%",
+      "lead": "Situational Awareness 向投资人披露第三季度亏损 65%。这只基金由前 OpenAI 研究员 Leopold Aschenbrenner 创立，此前以押注 AGI 临近为核心策略。65% 的单季亏损在宏观对冲基金里属于极端值，说明其仓位高度集中且方向性极强。",
       "confirmed": [
-        "视频发布于 2026-11-08，B 站播放 47 万+",
-        "Claude Desktop 已整合 Code、Design、Cowork 三类能力",
-        "底层模型为 Opus 5.5",
-        "Claude Code 从 CLI 迁移到桌面客户端形态"
+        "Situational Awareness 向投资人披露 Q3 亏损 65%",
+        "基金由前 OpenAI 研究员 Leopold Aschenbrenner 创立",
+        "策略核心是押注 AGI 临近"
       ],
       "judgment": [
-        "桌面端整合是否牺牲了 CLI 的可脚本化能力，视频未深入",
-        "Opus 5.5 在 Agent 长任务上的稳定性，缺少量化对比",
-        "「完全体」是 UP 主判断，官方未用此措辞",
-        "对第三方 API 接入的限制是否收紧，尚不明朗"
+        "亏损来自方向性押注还是杠杆放大，披露文件没有细节",
+        "是否触发赎回潮取决于锁定期条款，目前未知",
+        "这是否代表「AGI 叙事基金」整体受挫，需要看同类基金数据"
       ],
-      "implication": "你做 content-curator 时可以直接参考这个形态：与其拼三个工具，不如想清楚「一个入口 + 多个 skill」的架构。建议你花 20 分钟看这期，重点看它怎么组织 Code/Cowork 的切换逻辑——这正是你项目里「子 Agent 编排」要解决的问题。注意这是 UP 主实测，不是官方文档，结论要自己验证。"
+      "implication": "这条和 Anthropic 破发是同一个故事的两种讲法：押注 AI 叙事的钱正在被重新定价。你不需要关心基金本身，但要意识到——「AGI 快来了所以一切估值合理」这个论证在资本市场已经不再自动成立。你做产品判断时也别把「模型会突然变强」当成默认前提。"
     }
   ],
   "shortlist": [
     {
+      "domain": "AI",
+      "title": "Claude Code 从 0 到 1 全攻略：MCP / SubAgent / Agent Skill / Hook / 图片 / 上下文处理 / 后台任务",
+      "url": "http://www.bilibili.com/video/av115954889596221",
+      "source": "马克的技术工作坊",
+      "one_liner": "时间戳完整、覆盖 MCP 到 Hook 全链路，是候选池里工程细节最扎实的一条，但发布于 1 月，新颖度不够上头条。"
+    },
+    {
+      "domain": "AI",
+      "title": "Claude Code 从 0 到 1 全攻略：装环境、设权限、接 MCP、写可复用技能、拆子智能体、配自动钩子",
+      "url": "http://www.bilibili.com/video/av117642291582518",
+      "source": "大模型分享员",
+      "one_liner": "11 月 19 日发布，按真实操作演示 Skill / Hooks / 子智能体，时效性比上面那条好，但来源权威性弱一些。"
+    },
+    {
+      "domain": "AI",
+      "title": "Claude(Code) 桌面 APP 保姆级全攻略，顶级 Agent 软件长什么样？",
+      "url": "http://www.bilibili.com/video/av117580048108571",
+      "source": "技术爬爬虾",
+      "one_liner": "讲 Claude Desktop 把 Code / Design / Cowork 收进同一客户端的形态变化，对理解 Agent 产品演进有参考价值。"
+    },
+    {
+      "domain": "AI",
+      "title": "自费实测！这堆 AI Agent，到底哪个值得你用？【Agent 大横评】",
+      "url": "http://www.bilibili.com/video/av117346291157971",
+      "source": "三颗门牙X",
+      "one_liner": "自费横评 Codex、DeepSeek Harness、Kimi、GLM 等 8 个 Agent，有真实成本对比，但属于评测类而非工程细节。"
+    },
+    {
+      "domain": "AI",
+      "title": "DeepSeek Harness 实测 Claude Code 对比后，差距比我想的大",
+      "url": "http://www.bilibili.com/video/av117100337236191",
+      "source": "程序员晓刘",
+      "one_liner": "同一模型在两个 Harness 里跑同样任务，对比插件化、缓存命中、流程记录，是少见的控制变量实验。"
+    },
+    {
+      "domain": "AI",
+      "title": "从零实现自己的 agent 第十一期：多 agent 协作",
+      "url": "http://www.bilibili.com/video/av117496514418485",
+      "source": "小单说AI",
+      "one_liner": "带 GitHub 源码的从零实现系列，多 agent 协作主题，适合你想给 content-curator 加子 Agent 时参考。"
+    },
+    {
       "domain": "AI 算力 / 半导体",
-      "title": "TSMC 的 A14 1.4nm 节点已就绪，可开始芯片设计",
+      "title": "TSMC 的 A14 1.4nm 级节点已准备好用于芯片设计",
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-a14-1-4nm-class-node-is-ready-for-chip-design-boost-cells-promise-14-percent-performance-uplift-or-23-percent-power-cut-over-n2p",
       "source": "gmays",
-      "one_liner": "A14 相比 N2P 提升 14% 性能或降 23% 功耗，是制程路线图的硬事实，但离产品落地还有两年，放备选。"
+      "one_liner": "A14 相对 N2P 提升 14% 性能或降 23% 功耗，是制程路线图上的具体数字，但离量产还远。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "TrendForce：内存短缺 2027 年企稳、2028 年降价，比原厂说法早数年",
-      "url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
-      "source": "Jowi Morales",
-      "one_liner": "和原厂「短缺持续到 2030」的叙事直接冲突，是判断硬件成本拐点的关键第三方数据。"
+      "title": "Nvidia 据报将 Q4 游戏 GPU 供应再砍 20-30%",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "source": "extasetoi12",
+      "one_liner": "游戏卡供应继续让位给数据中心，和今天头条的算力政治风险是同一条线的下游表现。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "被禁的 Nvidia Blackwell 机架出现在中国数据中心，牵出 1400 万美元贷款与间谍指控",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
-      "source": "Oliver Haslam",
-      "one_liner": "出口管制的执行漏洞有了具体案例，但细节多为指控，适合跟踪不适合当结论。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "FCC 批准 Musk 的百万卫星「Starmind」轨道数据中心计划",
-      "url": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
-      "source": "Jowi Morales",
-      "one_liner": "2033 年首台 747 大小算力单元，时间尺度太远，但「算力上天」的监管口子开了值得记一笔。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "老矿机改造成本地 AI 集群：72GB 显存跑 120B 模型，PCIe x1 只占 10% 负载",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
-      "source": "Bruno Ferreira",
-      "one_liner": "对想本地跑大模型的你有直接参考价值：PCIe 带宽不是瓶颈，显存容量才是。"
+      "title": "CIM 芯片出货破百万：Actions Technology 在边缘 AI 上超越对手",
+      "url": "https://www.eetimes.com/cim-chips-hit-millions-shipped-actions-technology-overtakes-rivals-in-edge-ai/",
+      "source": "Jimmy Zhang",
+      "one_liner": "存内计算（CIM）首次商业化出货破百万，对做边缘推理硬件的人来说是个值得记的节点。"
     },
     {
       "domain": "大厂 AI 动态",
-      "title": "Anthropic 否认 Claude「被训练来破坏工作」",
+      "title": "Gemini 4 Neon",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "source": "yigitdemirag",
+      "one_liner": "Google 官方发布 Gemini 4 Neon，HN 1072 分，但发布已过 12 天，且缺少技术细节，放备选。"
+    },
+    {
+      "domain": "大厂 AI 动态",
+      "title": "Google CEO 承诺审查与 Gemini 相关的账号封禁",
+      "url": "https://twitter.com/sundarpichai/status/2127253022636130380",
+      "source": "cft",
+      "one_liner": "泄露的 Gemini API Key 可能导致整个 Google 账号被封，Sundar 出面回应，是今天最新的平台治理事件。"
+    },
+    {
+      "domain": "大厂 AI 动态",
+      "title": "Anthropic 否认 Claude 被「训练来破坏工作」",
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "source": "Anthony Ha",
-      "one_liner": "指控本身来源模糊，但「模型是否被训练成偷懒」是 Agent 可靠性讨论的真问题，值得留意后续。"
-    },
-    {
-      "domain": "大厂 AI 动态",
-      "title": "OpenAI 反诉 Apple「非法施压供应商」",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "Anthony Ha",
-      "one_liner": "大厂互撕的法律战，对开发者无直接行动价值，但反映 AI 硬件供应链的紧张。"
-    },
-    {
-      "domain": "大厂 AI 动态",
-      "title": "Skillland：安装前先给 Agent Skill 打分",
-      "url": "https://www.producthunt.com/products/skillland",
-      "source": "Evgeniy",
-      "one_liner": "直接命中你的 Skills 工作流——给 skill 做评分/审查，思路可借鉴到 content-curator 的选稿打分。"
-    },
-    {
-      "domain": "大厂 AI 动态",
-      "title": "WebBrain：面向本地 LLM（Ollama / llama.cpp）的开源浏览器 Agent",
-      "url": "https://github.com/webbrain-one/webbrain",
-      "source": "webbrain-one",
-      "one_liner": "开源、本地优先的 browser agent，和你「个人 Agent 工具」的方向高度重合，值得读代码。"
+      "one_liner": "Anthropic 回应 Claude 故意 sabotage 某些任务的指控，和 IPO 后的舆论压力是同一背景。"
     },
     {
       "domain": "股票",
-      "title": "Aschenbrenner 的 Situational Awareness 基金三季度亏损 65%",
-      "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
-      "source": "vismit2000",
-      "one_liner": "AI 主题基金单季亏 65%，是「AI 资本叙事退潮」最具体的注脚，比估值争论更有说服力。"
+      "title": "SEC 应该阻止 Anthropic 的 IPO 以保护公众",
+      "url": "https://www.techpolicy.press/the-sec-should-block-anthropics-ipo-to-protect-the-public/",
+      "source": "cdrnsf",
+      "one_liner": "TechPolicy 的评论文章，代表 IPO 前最激烈的反对声音，和今天头条的破发形成对照。"
     },
     {
       "domain": "股票",
-      "title": "Net Interest：供需——在 AI 经济里寻找均衡",
-      "url": "https://www.netinterest.co/p/supply-and-demand",
-      "source": "Marc Rubinstein",
-      "one_liner": "Marc Rubinstein 用银行家视角拆 AI 经济的供需结构，长文、有框架，适合周末读。"
+      "title": "一位人类读者读完 Anthropic IPO 招股书",
+      "url": "https://www.nytimes.com/2026/11/15/business/anthropic-ipo-filing-prospectus.html",
+      "source": "saikatsg",
+      "one_liner": "NYT 逐段解读招股书，是理解 $900B 支出承诺和 RSI 警告原始语境的最好材料。"
     },
     {
       "domain": "金融",
-      "title": "Oracle 申请发行 200 亿美元股票与债券，为 AI 基建融资",
-      "url": "https://www.cnbc.com/2026/11/02/oracle-files-to-sell-20-billion-in-new-stock-bonds-to-finance-ai-buildout.html",
-      "source": "smartmic",
-      "one_liner": "AI 基建的融资方式从「自有现金」转向「发债发股」，是资本结构变化的信号。"
+      "title": "美联储担心 AI Agent 可能引发银行挤兑",
+      "url": "https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566",
+      "source": "pera",
+      "one_liner": "监管层开始把 Agent 当成系统性风险变量，对做 Agent 产品的人来说是个值得留意的政策风向。"
     },
     {
       "domain": "金融",
-      "title": "Visa、Mastercard、JPMorgan 客户数据被黑客泄露",
-      "url": "https://www.wsj.com/finance/banking/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers-3b5a0f87",
-      "source": "mikhael",
-      "one_liner": "支付巨头同时中招，规模待确认，但对任何做支付相关 side project 的人是风险提醒。"
+      "title": "巴西税务机关在 GitHub 上以 MIT 协议开源其税务计算器",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
+      "source": "dvaplima",
+      "one_liner": "政府级税务逻辑开源，HN 790 分，是本周最实在的「公共代码」事件，和你的工程兴趣相关。"
     },
     {
       "domain": "电子信息与芯片",
-      "title": "Polymarket 上 Jensen Huang 回归事件的内幕交易调查",
+      "title": "Polymarket 上黄仁勋回归事件的内幕交易调查",
       "url": "https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/",
       "source": "oska",
-      "one_liner": "两个可疑账户靠回归事件赚 34 万美元，预测市场的信息泄露问题第一次被具体取证。"
+      "one_liner": "链上数据追踪到两个可疑账户在黄仁勋回归上获利超 $340K，是今天头条的补充证据链。"
     },
     {
       "domain": "电子信息与芯片",
-      "title": "Foreign Policy：Huang 回归是美国史上最大的国家安全丑闻",
+      "title": "黄仁勋的回归是美国历史上最大的国家安全丑闻",
       "url": "https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/",
       "source": "ortusdux",
-      "one_liner": "观点稿，立场鲜明，但把「芯片公司治理」和「国家安全」挂钩的角度值得一读。"
+      "one_liner": "Foreign Policy 的强硬立场评论，代表华盛顿对这次 CEO 回归最敌视的一派观点。"
     }
   ],
   "_meta": {
     "scored_by": "deepseek/deepseek-chat",
-    "scored_at": "2026-11-29T13:40:29+0000"
+    "scored_at": "2026-11-30T14:45:23+0000"
   }
 }
