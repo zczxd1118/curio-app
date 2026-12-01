@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-11-30T13:17:22.574389+00:00",
+  "fetched_at": "2026-12-01T20:46:39.413475+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -14,13 +14,30 @@
     "arXiv q-fin（量化金融论文）": 0,
     "HN · Federal Reserve": 1,
     "HN · inflation": 0,
-    "HN · Tesla": 2,
+    "HN · Tesla": 1,
     "HN · finance": 15,
-    "HN · fed": 10
+    "HN · fed": 12
   },
   "subtopics": [],
-  "total": 57,
+  "total": 58,
   "items": [
+    {
+      "id": "rss:https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
+      "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+      "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://stratechery.com/feed/",
+        "name": "Ben Thompson",
+        "feed_title": "Stratechery by Ben Thompson"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-01T11:00:00+00:00",
+      "summary": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.",
+      "lang": "en"
+    },
     {
       "id": "rss:https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
       "title": "Agentic Commerce and Cart Construction",
@@ -172,23 +189,6 @@
       "views": null,
       "published_at": "2026-11-16T11:02:49+00:00",
       "summary": "The demise of Jensen Huang was the end of a great many things, including Nvidia's long-term prospects, the AI bubble, and the exceptional way in which the U.S. viewed itself in the world.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://stratechery.com/2026/the-end-of-jensen/",
-      "title": "2026.46: The End of Jensen",
-      "url": "https://stratechery.com/2026/the-end-of-jensen/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://stratechery.com/feed/",
-        "name": "Ben Thompson",
-        "feed_title": "Stratechery by Ben Thompson"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-13T18:00:00+00:00",
-      "summary": "The best Stratechery content from the week of November 9, 2026, including the shocking demise of Jensen Huang; enterprise, consumer and Intel; and professional basketbal.",
       "lang": "en"
     },
     {
@@ -543,8 +543,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50690625"
       },
       "duration_sec": null,
-      "views": 302,
-      "comments": 139,
+      "views": 335,
+      "comments": 159,
       "published_at": "2026-11-29T18:28:11+00:00",
       "summary": "",
       "matched_keyword": "Federal Reserve",
@@ -565,25 +565,6 @@
       "views": 33,
       "comments": 8,
       "published_at": "2026-11-22T00:14:05+00:00",
-      "summary": "",
-      "matched_keyword": "Tesla",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50528073",
-      "title": "Elderly people are buying Teslas for the 'full self-driving.' This is a problem",
-      "url": "https://www.fastcompany.com/91641371/elderly-people-are-buying-tesla-for-full-self-driving-this-is-a-problem",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50528073",
-        "name": "watermelon0",
-        "hn_url": "https://news.ycombinator.com/item?id=50528073"
-      },
-      "duration_sec": null,
-      "views": 18,
-      "comments": 4,
-      "published_at": "2026-11-17T06:20:11+00:00",
       "summary": "",
       "matched_keyword": "Tesla",
       "lang": "en"
@@ -638,8 +619,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50562754"
       },
       "duration_sec": null,
-      "views": 1147,
-      "comments": 2346,
+      "views": 1148,
+      "comments": 2347,
       "published_at": "2026-11-19T17:02:40+00:00",
       "summary": "",
       "matched_keyword": "finance",
@@ -931,25 +912,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50328462",
-      "title": "US Jobs Pickup May Keep Fed on Track to Hike Rates Again",
-      "url": "https://www.bloomberg.com/news/articles/2026-10-31/us-jobs-pickup-may-keep-fed-on-track-to-hike-rates-again",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50328462",
-        "name": "frank_clover",
-        "hn_url": "https://news.ycombinator.com/item?id=50328462"
-      },
-      "duration_sec": null,
-      "views": 36,
-      "comments": 53,
-      "published_at": "2026-11-01T18:51:29+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
       "id": "hn:50394771",
       "title": "Only 16% of U.S. fast-charging stations meet federal NEVI standards (open data)",
       "url": "https://chargingnear.me/data",
@@ -983,6 +945,44 @@
       "views": 27,
       "comments": 15,
       "published_at": "2026-11-16T21:12:02+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50603397",
+      "title": "SFO will flood this week from tides, federal expert says",
+      "url": "https://www.sfchronicle.com/travel/article/sfo-airport-flood-weather-22543280.php",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50603397",
+        "name": "donohoe",
+        "hn_url": "https://news.ycombinator.com/item?id=50603397"
+      },
+      "duration_sec": null,
+      "views": 20,
+      "comments": 1,
+      "published_at": "2026-11-22T20:09:16+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50477699",
+      "title": "Waymo robotaxis kept illegally passing school buses after software fix, feds say",
+      "url": "https://techcrunch.com/2026/11/09/waymo-robotaxis-kept-illegally-passing-school-buses-after-software-fix-feds-say/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50477699",
+        "name": "gmays",
+        "hn_url": "https://news.ycombinator.com/item?id=50477699"
+      },
+      "duration_sec": null,
+      "views": 20,
+      "comments": 1,
+      "published_at": "2026-11-13T03:13:21+00:00",
       "summary": "",
       "matched_keyword": "fed",
       "lang": "en"
@@ -1040,6 +1040,25 @@
       "views": 37,
       "comments": 35,
       "published_at": "2026-11-18T07:51:58+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50637507",
+      "title": "Bosses who pushed AI at work are now drowning in \"workslop\"",
+      "url": "https://www.businessinsider.com/ai-generated-workslop-leads-to-policies-firings-boss-fed-up-2026-11",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50637507",
+        "name": "madihaa",
+        "hn_url": "https://news.ycombinator.com/item?id=50637507"
+      },
+      "duration_sec": null,
+      "views": 18,
+      "comments": 1,
+      "published_at": "2026-11-25T02:08:48+00:00",
       "summary": "",
       "matched_keyword": "fed",
       "lang": "en"

@@ -2,7 +2,7 @@
   "domain": "AI 算力 / 半导体",
   "domain_id": "semiconductor",
   "topic_id": "default",
-  "fetched_at": "2026-11-30T13:16:30.123276+00:00",
+  "fetched_at": "2026-12-01T20:45:53.060994+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -13,8 +13,8 @@
     "AnandTech": 0,
     "Tom's Hardware": 30,
     "HN · TSMC": 3,
-    "HN · Nvidia": 32,
-    "HN · semiconductor": 3,
+    "HN · Nvidia": 35,
+    "HN · semiconductor": 2,
     "HN · ASML / EUV": 1,
     "HN · AI chip 厂商": 0,
     "HN · 数据中心 / 算力": 0
@@ -24,7 +24,7 @@
       "name": "default"
     }
   ],
-  "total": 88,
+  "total": 90,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -197,6 +197,159 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/metasilicon-at-electronica-2026-cto-on-automotive-cis-ai-vision-global-shutter-roadmap/",
+      "title": "MetaSilicon at electronica 2026: CTO on Automotive CIS, AI Vision, Global-Shutter Roadmap",
+      "url": "https://www.eetimes.com/metasilicon-at-electronica-2026-cto-on-automotive-cis-ai-vision-global-shutter-roadmap/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "EE Times",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-01T18:56:13+00:00",
+      "summary": "MetaSilicon debuts at electronica 2026 with automotive CIS, edge-AI vision and global-shutter plans—watch CTO Zheng Jianhua outline the roadmap. The post MetaSilicon at electronica 2026: CTO on Automotive CIS, AI Vision, Global-Shutter Roadmap appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/sowing-the-seeds-of-farm-autonomy/",
+      "title": "Sowing the Seeds of Farm Autonomy",
+      "url": "https://www.eetimes.com/sowing-the-seeds-of-farm-autonomy/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Anne-Françoise Pelé",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-01T16:10:16+00:00",
+      "summary": "Agriculture is a proving ground for autonomous systems. The post Sowing the Seeds of Farm Autonomy appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/direct-800v-to-6v-conversion-for-ai-compute-infrastructure/",
+      "title": "Direct 800V-to-6V Conversion for AI Compute Infrastructure",
+      "url": "https://www.eetimes.com/direct-800v-to-6v-conversion-for-ai-compute-infrastructure/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Marco Ruggeri, Director of Power System Architecture, Pietro Scalia, Head of Power System Marketing and Architecture, Gowri Sankaravarma Kuricheti, Principal System Engineer, Durga Rao N K, Senior Staff System Engineer, Renesas Electronics Corporation",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "summary": "AI&#8217;s rapid expansion is transforming the electrical architecture of data centers as demands from all components are driving rack power levels beyond what can be served by coventional server infrastrucutures. Read how a direct 800V to 6V conversion solution eliminates intermediate 48V and 12V stages from the xPU power chain, retains the benefits of high-voltage [&#8230;] The post Direct 800V-to-6V Conversion for AI Compute Infrastructure appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/accelerating-llm-inference-for-physical-ai-with-speculative-decoding/",
+      "title": "Accelerating LLM Inference for Physical AI with Speculative Decoding",
+      "url": "https://www.eetimes.com/accelerating-llm-inference-for-physical-ai-with-speculative-decoding/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Prasad Naik Software Engineer, Platform Architecture, SiMa.ai // Florian Voss Senior Machine Learning Engineer, SiMa.ai // David Olsen Senior Manager, Product Marketing, SiMa.ai",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "summary": "For Physical AI applications, responsive on-device intelligence is essential, yet traditional Large Language Model (LLM) inference can struggle to deliver fast responses within tight power and memory constraints. Accelerating LLM inference without increasing power consumption is critical for enabling more capable Physical AI systems. This paper explores how SiMa.ai has implemented speculative decoding on its [&#8230;] The post Accelerating LLM Inference for Physical AI with Speculative Decoding ...",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/understanding-accuracy-and-resolution-for-magnetic-angle-sensors/",
+      "title": "Understanding Accuracy and Resolution for Magnetic Angle Sensors",
+      "url": "https://www.eetimes.com/understanding-accuracy-and-resolution-for-magnetic-angle-sensors/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Monolithic Power Systems, Inc. (MPS)",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-01T14:00:00+00:00",
+      "summary": "Learn how magnetic angle sensor accuracy and resolution affect position measurement, and explore key factors for precise, reliable sensing applications. The post Understanding Accuracy and Resolution for Magnetic Angle Sensors appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips/",
+      "title": "Before Quantum Computers Scale, Someone Has to Test the Chips",
+      "url": "https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Pat Brans",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-01T09:26:18+00:00",
+      "summary": "QuantaMap and OrangeQS are tackling complementary problems: measuring qubit performance and finding the physical defects that might explain it. The post Before Quantum Computers Scale, Someone Has to Test the Chips appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/canada-tackles-lab-to-fab-skills-gap/",
+      "title": "Canada Tackles Lab-to-Fab Skills Gap",
+      "url": "https://www.eetimes.com/canada-tackles-lab-to-fab-skills-gap/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Gary Hilson",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "summary": "Hands-on training, accessible prototyping and testing facilities, and a larger base of Canadian employers could keep homegrown chip talent from leaving. The post Canada Tackles Lab-to-Fab Skills Gap appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth/",
+      "title": "Scaling Physical AI Requires More Memory Bandwidth",
+      "url": "https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Soham Mondal",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T19:44:05+00:00",
+      "summary": "Physical AI is memory-bound: Why AVs and robots need LPDDR6 and 1–2 TB/s. The post Scaling Physical AI Requires More Memory Bandwidth appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/ul-217-smoke-detector-module-with-nuisance-detection/",
+      "title": "UL-217 Smoke Detector Module with Nuisance Detection",
+      "url": "https://www.eetimes.com/ul-217-smoke-detector-module-with-nuisance-detection/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Analog Devices, Inc.",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "summary": "Modern smoke alarms must detect multiple fire types quickly while avoiding false alarms caused by everyday activities such as cooking. This paper explains a practical photoelectric reference design that uses dual-wavelength optical sensing and a tested detection algorithm to distinguish smoke and fire conditions from nuisance events. Engineers will learn how optical backscatter, obscuration, and [&#8230;] The post UL-217 Smoke Detector Module with Nuisance Detection appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/heronic-uses-ai-to-bring-specialized-ai-hardware-within-reach-for-small-volumes/",
       "title": "Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes",
       "url": "https://www.eetimes.com/heronic-uses-ai-to-bring-specialized-ai-hardware-within-reach-for-small-volumes/",
@@ -214,281 +367,77 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/cim-chips-hit-millions-shipped-actions-technology-overtakes-rivals-in-edge-ai/",
-      "title": "CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI",
-      "url": "https://www.eetimes.com/cim-chips-hit-millions-shipped-actions-technology-overtakes-rivals-in-edge-ai/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Jimmy Zhang",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-30T10:06:06+00:00",
-      "summary": "Actions Technology set an industry benchmark as the first company to bring CIM technology to commercial deployment. The post CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/lorawan-reaches-150-million-connected-devices-with-low-power-iot/",
-      "title": "LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT",
-      "url": "https://www.eetimes.com/lorawan-reaches-150-million-connected-devices-with-low-power-iot/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Pablo Valerio",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-30T08:30:00+00:00",
-      "summary": "With 150 million connected devices, LoRaWAN is expanding across cities seeking low-cost IoT networks and greater data sovereignty. The post LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/gta-grand-three-assumptions/",
-      "title": "GTA: Grand Three Assumptions",
-      "url": "https://www.eetimes.com/gta-grand-three-assumptions/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Moshe Zalcberg",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-28T02:00:00+00:00",
-      "summary": "GTA 6 broke sales records, but consoles running it rest on assumptions that failed: cheaper hardware, commodity memory, frozen platforms. The post GTA: Grand Three Assumptions appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/penguin-revives-retired-ddr4-for-ai-servers/",
-      "title": "Penguin Revives Retired DDR4 for AI Servers",
-      "url": "https://www.eetimes.com/penguin-revives-retired-ddr4-for-ai-servers/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Gary Hilson",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-27T19:17:00+00:00",
-      "summary": "Hyperscalers are already reclaiming older DRAM, but enterprises have been slower to reuse DDR4 to meet their memory expansion demands. The post Penguin Revives Retired DDR4 for AI Servers appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
-      "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
-      "url": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Ron Honig",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-27T14:22:45+00:00",
-      "summary": "The proposed MATCH Act exposes a strategic vulnerability extending beyond ASML to the technologies that determine manufacturing productivity and yield. The post Beyond Lithography: The Battle for Semiconductor Manufacturing Yield appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/nuvolta-technical-sharing-pcb-grounding-design-and-return-path/",
-      "title": "NuVolta Technical Sharing: PCB Grounding Design and Return Path",
-      "url": "https://www.eetimes.com/nuvolta-technical-sharing-pcb-grounding-design-and-return-path/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Luke, Engineer, NuVolta Technologies",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-27T14:00:00+00:00",
-      "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result can be [&#8230;] The post NuVolta Technical Sharing: PCB Grounding Design and Return Path appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/huawei-next-big-ai-move-hbm-workaround/",
-      "title": "Huawei’s Next Big AI Move: HBM Workaround",
-      "url": "https://www.eetimes.com/huawei-next-big-ai-move-hbm-workaround/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Majeed Ahmad",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-27T08:56:46+00:00",
-      "summary": "The Shenzhen-based tech firm will provide details about its custom HBM design at ISSCC 2027 in San Francisco early next year. The post Huawei’s Next Big AI Move: HBM Workaround appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/siemens-adds-soc-verification-and-software-debug-with-two-planned-deals/",
-      "title": "Siemens Adds SoC Verification and Software Debug with Two Planned Deals",
-      "url": "https://www.eetimes.com/siemens-adds-soc-verification-and-software-debug-with-two-planned-deals/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Pat Brans",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-26T18:00:00+00:00",
-      "summary": "The planned Breker and Lauterbach acquisitions would expand Siemens’s development tools, but an analyst expects integration benefits to take time. The post Siemens Adds SoC Verification and Software Debug with Two Planned Deals appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/bridging-the-research-to-manufacturing-gap-in-canadas-semiconductor-industry/",
-      "title": "Bridging the Research-to-Manufacturing Gap in Canada’s Semiconductor Industry",
-      "url": "https://www.eetimes.com/bridging-the-research-to-manufacturing-gap-in-canadas-semiconductor-industry/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Gary Hilson",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-26T14:00:00+00:00",
-      "summary": "Quantum computing, sovereign AI, ocean electronics, and advanced materials: six stories on how Canada is connecting its technology strengths—and confronting the challenge of scale. The post Bridging the Research-to-Manufacturing Gap in Canada’s Semiconductor Industry appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/peripherals/mechanical-keyboards/add-some-retro-charm-to-your-gaming-setup-with-this-great-deal-8bitdos-retro-mechanical-keyboard-is-now-just-usd69",
-      "title": "Add some retro charm to your gaming setup with this great deal",
-      "url": "https://www.tomshardware.com/peripherals/mechanical-keyboards/add-some-retro-charm-to-your-gaming-setup-with-this-great-deal-8bitdos-retro-mechanical-keyboard-is-now-just-usd69",
+      "id": "rss:https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january",
+      "title": "Intel teases next-gen Nova Lake CPUs as Intel Core Ultra Series 4",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Kunal Khullar",
+        "name": "Jake Roach",
         "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-30T12:59:35+00:00",
-      "summary": "8BitDo's Retro M Edition mechanical keyboard combines a classic white-and-gray design with modern features, including Bluetooth and 2.4GHz wireless connectivity, customizable switches, and a battery rated for up to 200 hours.",
+      "published_at": "2026-12-01T18:38:18+00:00",
+      "summary": "Intel teased its next-gen Nova Lake CPUs, branding them Core Ultra Series 4 and saying that they'll be \"arriving soon.\"",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design",
-      "title": "Samsung to reveal 500-plus-layer NAND with 1.5Tb per die in February",
-      "url": "https://www.tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design",
+      "id": "rss:https://www.tomshardware.com/laptops/gaming-laptops/this-sub-usd900-asus-v16-gaming-laptop-packs-an-rtx-5050-gpu-along-with-a-vibrant-16-inch-144hz-display-still-usd750-off-at-best-buy",
+      "title": "This sub-$900 Asus V16 gaming laptop packs an RTX 5050 GPU along with a vibrant 16-inch 144Hz display",
+      "url": "https://www.tomshardware.com/laptops/gaming-laptops/this-sub-usd900-asus-v16-gaming-laptop-packs-an-rtx-5050-gpu-along-with-a-vibrant-16-inch-144hz-display-still-usd750-off-at-best-buy",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Shane Downing",
+        "name": "Stewart Bendle",
         "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-30T12:30:00+00:00",
-      "summary": "Samsung will present a 500-plus-layer, 1.5Tb TLC 3D NAND die at ISSCC 2027 with 42 Gb/mm² density and 6.8 Gb/s per-pin I/O.",
+      "published_at": "2026-12-01T17:50:07+00:00",
+      "summary": "Grab a budget gaming laptop with an Nvidia RTX 5050 GPU for less than $900.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/desktops/gaming-pcs/grab-this-cyberpowerpc-9800x3d-gaming-rig-at-a-nearly-pre-ai-shortage-price-radeon-rx-9070-gre-powered-gaming-pc-is-just-usd1599",
-      "title": "Grab this CyberPowerPC 9800X3D gaming rig at a nearly pre-AI shortage price",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-this-cyberpowerpc-9800x3d-gaming-rig-at-a-nearly-pre-ai-shortage-price-radeon-rx-9070-gre-powered-gaming-pc-is-just-usd1599",
+      "id": "rss:https://www.tomshardware.com/pc-components/cpus/intel-upgrades-bundle-cpu-coolers-for-14th-gen-cpus-new-rh3-and-rm3-stock-coolers-surface-ahead-of-expected-raptor-lake-next-reveal-next-year",
+      "title": "Intel upgrades bundled CPU coolers for 14th-Gen CPUs",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-upgrades-bundle-cpu-coolers-for-14th-gen-cpus-new-rh3-and-rm3-stock-coolers-surface-ahead-of-expected-raptor-lake-next-reveal-next-year",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Zak Killian",
+        "name": "Jake Roach",
         "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-30T11:51:51+00:00",
-      "summary": "With 32GB of fast DDR5, a 2TB SSD, and one of the fastest gaming CPUs on the planet, this machine is an absolute steal at $1,599.",
+      "published_at": "2026-12-01T16:45:00+00:00",
+      "summary": "Intel is updating the bundled coolers it offers for select 14th-Gen Raptor Lake Refresh CPUs, perhaps ahead of the reportedly Raptor Lake Next reveal we could see next year.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/pc-components/upgrade-your-home-network-for-usd6-99-with-this-5-port-network-switch-the-cheapest-ever-gigabit-ethernet-unmanaged-switch-is-61-percent-off-ends-today",
-      "title": "Upgrade your home network for $6.99 with this 5-port network switch, the cheapest ever",
-      "url": "https://www.tomshardware.com/pc-components/upgrade-your-home-network-for-usd6-99-with-this-5-port-network-switch-the-cheapest-ever-gigabit-ethernet-unmanaged-switch-is-61-percent-off-ends-today",
+      "id": "rss:https://www.tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks",
+      "title": "Amazon launches Eero Enterprise hardware subscription service",
+      "url": "https://www.tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Mark Tyson",
+        "name": "Brandon Hill",
         "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-30T11:36:36+00:00",
-      "summary": "Wavlink's 5-Port Gigabit Ethernet Unmanaged Switch is only $6.99 on Amazon for Cyber Monday. That's less than $1.40 a port.",
+      "published_at": "2026-12-01T16:11:40+00:00",
+      "summary": "Eero Enterprise runs on a mix of existing Eero consumer Wi-Fi and new dedicated enterprise-grade switches.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/pc-components/ssds/rapid-4tb-gen5-ssd-plunges-27-percent-in-new-weekend-sale-now-16-cents-per-gb-sandisk-optimus-gx-pro-8100-just-usd689",
-      "title": "Rapid 4TB Gen5 SSD plunges 27% in new weekend sale, now 16 cents per GB",
-      "url": "https://www.tomshardware.com/pc-components/ssds/rapid-4tb-gen5-ssd-plunges-27-percent-in-new-weekend-sale-now-16-cents-per-gb-sandisk-optimus-gx-pro-8100-just-usd689",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Kunal Khullar",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-30T10:59:26+00:00",
-      "summary": "SanDisk's Optimus GX Pro 8100 delivers excellent all-around performance and impressive power efficiency, and you can now grab the 4TB model for $260 less than its usual list price.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/3d-printing/maker-designs-a-working-3d-printed-pocket-watch-packs-a-tunable-escapement-glow-in-the-dark-dial-and-clear-exhibition-windows",
-      "title": "Maker designs a working 3D-printed pocket watch",
-      "url": "https://www.tomshardware.com/3d-printing/maker-designs-a-working-3d-printed-pocket-watch-packs-a-tunable-escapement-glow-in-the-dark-dial-and-clear-exhibition-windows",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jhet Borja",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-30T10:30:00+00:00",
-      "summary": "Nerdy3D designs and builds his first 3D-printed pocket watch the size of an apple.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/live/news/best-cyber-monday-2026-3d-printer-deals",
-      "title": "Best Cyber Monday 2026 3D Printer deals live",
-      "url": "https://www.tomshardware.com/live/news/best-cyber-monday-2026-3d-printer-deals",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "The Editors of Tom&#039;s Hardware",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-30T10:07:23+00:00",
-      "summary": "The best Cyber Monday 3D printer deals still available.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/drones/russian-firm-deploys-brain-implanted-pigeons-as-remote-controlled-biodrones-with-cameras-pigeons-offer-hours-long-aerial-photography-services-without-drone-permits",
-      "title": "Russian firm deploys brain-implanted pigeons as remote-controlled biodrones with cameras",
-      "url": "https://www.tomshardware.com/tech-industry/drones/russian-firm-deploys-brain-implanted-pigeons-as-remote-controlled-biodrones-with-cameras-pigeons-offer-hours-long-aerial-photography-services-without-drone-permits",
+      "id": "rss:https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china",
+      "title": "Jensen Huang says he didn’t know Alice Huang was a spy, denies involvement in chip smuggling",
+      "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china",
       "platform": "rss",
       "source": {
         "type": "rss",
@@ -498,31 +447,14 @@
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-30T10:00:00+00:00",
-      "summary": "The biodrone pigeon is controlled via electrical stimulation to its brain, while a camera strapped to its chest takes photos.",
+      "published_at": "2026-12-01T15:42:36+00:00",
+      "summary": "The statement details some of Jensen Huang's personal history, the story of Nvidia, and the CEO's views on the use of American AI hardware across the world.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/live/news/best-cyber-monday-gaming-pc-deals-2026",
-      "title": "Best Cyber Monday Gaming PC Deals live",
-      "url": "https://www.tomshardware.com/live/news/best-cyber-monday-gaming-pc-deals-2026",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "The Editors of Tom&#039;s Hardware",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-30T09:06:43+00:00",
-      "summary": "The best Cyber Monday gaming PC deals on the final day of sales.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/laptops/gaming-laptops/this-rtx-5050-alienware-gaming-laptop-is-just-usd899-an-astonishing-price-in-the-current-market-usd800-off-this-1200p-15-inch-gaming-machine-with-16gb-ddr5",
-      "title": "This RTX 5050 Alienware gaming laptop is just $899, an astonishing price in the current market",
-      "url": "https://www.tomshardware.com/laptops/gaming-laptops/this-rtx-5050-alienware-gaming-laptop-is-just-usd899-an-astonishing-price-in-the-current-market-usd800-off-this-1200p-15-inch-gaming-machine-with-16gb-ddr5",
+      "id": "rss:https://www.tomshardware.com/desktops/gaming-pcs/grab-an-rtx-5070-gaming-pc-with-32gb-ddr5-for-usd1-899-99-right-now-saving-usd400-abs-pre-built-from-newegg-ships-with-a-20-core-intel-cpu-and-a-1tb-ssd",
+      "title": "Grab an RTX 5070 gaming PC with 32GB DDR5 for $1,899.99 right now, saving $400",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-an-rtx-5070-gaming-pc-with-32gb-ddr5-for-usd1-899-99-right-now-saving-usd400-abs-pre-built-from-newegg-ships-with-a-20-core-intel-cpu-and-a-1tb-ssd",
       "platform": "rss",
       "source": {
         "type": "rss",
@@ -532,65 +464,31 @@
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-30T08:14:55+00:00",
-      "summary": "This $899 Alienware gaming laptop is one of the cheapest laptops with current-gen Nvidia RTX GPUs on the market, with an RTX 5050 and 16GB DDR.",
+      "published_at": "2026-12-01T14:21:10+00:00",
+      "summary": "Secure this 1440p and 4K capable gaming PC from Newegg's ABS brand for just $1,899.99. This pre-built comes with a 20-core Intel CPU, an Nvidia GeForce RTX 5070, a 1TB SSD, and 32GB of DDR5 RAM.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/live/news/best-cyber-monday-gaming-laptop-deals-2026",
-      "title": "Best Cyber Monday Gaming laptop deals live",
-      "url": "https://www.tomshardware.com/live/news/best-cyber-monday-gaming-laptop-deals-2026",
+      "id": "rss:https://www.tomshardware.com/tech-industry/drones/enthusiast-creates-3d-printed-fpv-drone-for-sabotaging-flock-cameras-completely-normal-spray-painting-drone-hilariously-disguised-as-cosmetic-repair-vehicle-for-ai-powered-mass-surveillance-camera",
+      "title": "Enthusiast creates 3D-printed FPV drone for sabotaging Flock cameras",
+      "url": "https://www.tomshardware.com/tech-industry/drones/enthusiast-creates-3d-printed-fpv-drone-for-sabotaging-flock-cameras-completely-normal-spray-painting-drone-hilariously-disguised-as-cosmetic-repair-vehicle-for-ai-powered-mass-surveillance-camera",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.tomshardware.com/feeds/all",
-        "name": "The Editors of Tom&#039;s Hardware",
+        "name": "Mark Tyson",
         "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-30T08:06:35+00:00",
-      "summary": "Grab a gaming laptop deal this Cyber Monday.",
+      "published_at": "2026-12-01T13:22:16+00:00",
+      "summary": "All things drones enthusiast Hoarder Sam has demonstrated their DeFlock drone design. Heaven forbid this tech is used to sabotage surveillance cameras.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/live/news/best-cyber-monday-tech-deals-2026",
-      "title": "Best Cyber Monday 2026 tech deals live",
-      "url": "https://www.tomshardware.com/live/news/best-cyber-monday-tech-deals-2026",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "The Editors of Tom&#039;s Hardware",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-30T07:19:43+00:00",
-      "summary": "Cyber Monday is officially here, and so are the deals.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/get-a-corsair-desktop-pc-loaded-with-an-rtx-5090-a-ryzen-9-9800x3d-and-64-gb-of-ram-and-a-massive-4tb-ssd-for-usd2-100-off-fully-loaded-machine-around-the-graphics-card-is-exceedingly-discounted",
-      "title": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM and a massive 4TB SSD for $2,100 off",
-      "url": "https://www.tomshardware.com/pc-components/get-a-corsair-desktop-pc-loaded-with-an-rtx-5090-a-ryzen-9-9800x3d-and-64-gb-of-ram-and-a-massive-4tb-ssd-for-usd2-100-off-fully-loaded-machine-around-the-graphics-card-is-exceedingly-discounted",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Bruno Ferreira",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-30T01:00:00+00:00",
-      "summary": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM for $8,999.99 — fully loaded machine around the graphics card is exceedingly discounted",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/get-the-legendary-logitech-g502-hero-this-cyber-monday-at-57-percent-off-dont-miss-out-on-this-sleeper-deal-that-cuts-usd40-off-the-msrp-and-brings-the-price-down-to-just-usd29-99",
-      "title": "Get the legendary Logitech G502 Hero this Cyber Monday at 57% off",
-      "url": "https://www.tomshardware.com/pc-components/get-the-legendary-logitech-g502-hero-this-cyber-monday-at-57-percent-off-dont-miss-out-on-this-sleeper-deal-that-cuts-usd40-off-the-msrp-and-brings-the-price-down-to-just-usd29-99",
+      "id": "rss:https://www.tomshardware.com/video-games/valve-cancels-steams-february-2027-next-fest-as-it-faces-deluge-of-ai-generated-games-platform-promises-to-make-improvements-to-event-format",
+      "title": "Valve cancels Steam's February 2027 Next Fest as it faces deluge of AI-generated games",
+      "url": "https://www.tomshardware.com/video-games/valve-cancels-steams-february-2027-next-fest-as-it-faces-deluge-of-ai-generated-games-platform-promises-to-make-improvements-to-event-format",
       "platform": "rss",
       "source": {
         "type": "rss",
@@ -600,99 +498,48 @@
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-29T23:54:02+00:00",
-      "summary": "This legendary gaming mouse is currently at a massive discount for a limited time.",
+      "published_at": "2026-12-01T12:59:11+00:00",
+      "summary": "The popular gaming platform is making major changes as it teams face delays due to the massive number of games made with AI awaiting approval.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/pc-components/microsd-cards/best-nintendo-switch-2-microsd-express-card-deals-2026-2tb-1tb-512gb",
-      "title": "Best Cyber Monday Nintendo Switch 2 microSD Express card deals 2026",
-      "url": "https://www.tomshardware.com/pc-components/microsd-cards/best-nintendo-switch-2-microsd-express-card-deals-2026-2tb-1tb-512gb",
+      "id": "rss:https://www.tomshardware.com/tech-industry/policy/nvidia-announced-expanded-national-security-and-export-controls-compliance-programs-company-hiring-three-new-compliance-roles-reporting-to-ceo",
+      "title": "Nvidia announces expanded National Security and Export Controls Compliance programs",
+      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-announced-expanded-national-security-and-export-controls-compliance-programs-company-hiring-three-new-compliance-roles-reporting-to-ceo",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Stewart Bendle",
+        "name": "Jowi Morales",
         "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-29T23:13:30+00:00",
-      "summary": "Grab one of these brand-new microSD Express cards for the Nintendo Switch 2 during thisCyber Monday sales event. We're constantly updating this list with the best deals across all of the big retailers.",
+      "published_at": "2026-12-01T12:00:00+00:00",
+      "summary": "The company opened three new positions — Chief Compliance Officer, Chief Security Office, and Vice President of Global Intelligence/National Security (GINS) — to help the company stay out of trouble.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-rtx-amd-intel",
-      "title": "Best Cyber Monday gaming GPU deals 2026",
-      "url": "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-rtx-amd-intel",
+      "id": "rss:https://www.tomshardware.com/desktops/servers/ambitious-homelabber-dumps-five-online-storage-services-for-coffee-table-data-center-with-9tb-of-local-storage-ryzen-9-5900-desktop-hp-envy-laptop-and-google-pixel-smartphone-rig-replace-four-gdrives-and-icloud",
+      "title": "Ambitious homelabber builds 9TB data center inside coffee table, ditching cloud five subscriptions for local storage",
+      "url": "https://www.tomshardware.com/desktops/servers/ambitious-homelabber-dumps-five-online-storage-services-for-coffee-table-data-center-with-9tb-of-local-storage-ryzen-9-5900-desktop-hp-envy-laptop-and-google-pixel-smartphone-rig-replace-four-gdrives-and-icloud",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Stewart Bendle",
+        "name": "Mark Tyson",
         "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-29T22:51:12+00:00",
-      "summary": "Save money on GeForce, Radeon, and Arc graphics cards. We're constantly updating this list with the best Cyber Monday GPU deals across all sales at all retailers.",
+      "published_at": "2026-12-01T11:30:19+00:00",
+      "summary": "A crafty homelabber has shared some images and details of their new coffee table data center (CTDC) design.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts",
-      "title": "Best Cyber Monday gaming chair deals 2026",
-      "url": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Sarah Jacobsson Purewal",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-29T22:28:05+00:00",
-      "summary": "The best Cyber Monday deals on gaming chairs for every budget, style, and comfort level. Upgrade your gaming chair with something high-quality.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/desktops/gaming-pcs/top-spec-corsair-rtx-5090-gaming-desktop-drops-by-usd2-400-and-includes-free-msi-monitor-get-the-ultimate-gaming-pc-with-ryzen-9-9950x3d-64gb-ddr5-and-4tb-of-storage-for-less",
-      "title": "Top-spec Corsair RTX 5090 gaming desktop drops by $2,400 and includes free MSI monitor",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/top-spec-corsair-rtx-5090-gaming-desktop-drops-by-usd2-400-and-includes-free-msi-monitor-get-the-ultimate-gaming-pc-with-ryzen-9-9950x3d-64gb-ddr5-and-4tb-of-storage-for-less",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jake Roach",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-29T21:25:02+00:00",
-      "summary": "Corsair is sweetening the pot on its Millennium RTX 5090 desktop with $2,400 off and a free MSI monitor. The machine also includes a Ryzen 9 9950X3D, 4TB of storage, and 64GB of DDR5.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/laptops/deep-sale-on-dells-xps-13-drops-the-price-even-lower-to-just-usd499-99-save-usd50-and-get-twice-as-much-storage-at-best-buy",
-      "title": "Deep sale on Dell’s XPS 13 drops the price even lower to just $499.99",
-      "url": "https://www.tomshardware.com/laptops/deep-sale-on-dells-xps-13-drops-the-price-even-lower-to-just-usd499-99-save-usd50-and-get-twice-as-much-storage-at-best-buy",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jake Roach",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-29T20:03:40+00:00",
-      "summary": "The Dell XPS 13 has dropped even lower to just $499.99, and it now comes with twice the storage space at 512GB.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/desktops/gaming-pcs/hp-omen-35l-gaming-desktop-with-rtx-5080-and-64gb-of-ram-is-usd3-000-off-deep-46-percent-discount-makes-this-285k-based-system-one-of-the-best-5080-prebuilt-deals-at-usd3-499-99",
-      "title": "HP Omen 35L gaming desktop with RTX 5080 and 64GB of RAM is $3,000 off",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/hp-omen-35l-gaming-desktop-with-rtx-5080-and-64gb-of-ram-is-usd3-000-off-deep-46-percent-discount-makes-this-285k-based-system-one-of-the-best-5080-prebuilt-deals-at-usd3-499-99",
+      "id": "rss:https://www.tomshardware.com/peripherals/usb/best-usb-charger-power-bank-deals-2026",
+      "title": "Best USB charger and power bank deals 2026",
+      "url": "https://www.tomshardware.com/peripherals/usb/best-usb-charger-power-bank-deals-2026",
       "platform": "rss",
       "source": {
         "type": "rss",
@@ -702,48 +549,14 @@
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-29T19:17:58+00:00",
-      "summary": "Snag HP's Omen 35L Gaming Desktop for $3,000 on Black Friday/Cyber Monday, now just $3,499. You get a Core Ultra i9-285K, 64GB DDR5, an RTX 5080 16GB, and 2TB storage. It's an awesome price for a potent gaming system.",
+      "published_at": "2026-11-30T23:54:37+00:00",
+      "summary": "From single-port 15W chargers to 25K mAh 220W power banks, we found some of the best deals to keep your electronics charged and ready to go.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/pc-components/cpus/intels-flagship-core-i9-14900k-drops-to-all-time-low-price-of-usd359-99-deal-on-raptor-lake-refresh-cpu-beats-previous-best-by-usd40",
-      "title": "Intel's flagship Core i9-14900K drops to all-time low price of $359.99",
-      "url": "https://www.tomshardware.com/pc-components/cpus/intels-flagship-core-i9-14900k-drops-to-all-time-low-price-of-usd359-99-deal-on-raptor-lake-refresh-cpu-beats-previous-best-by-usd40",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jake Roach",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-29T19:00:00+00:00",
-      "summary": "The Intel Core i9-14900K is down to its lowest price ever for Cyber Monday at $359.99, beating its previous all-time low by around $40.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/save-usd300-when-you-get-the-msi-claw-a8-for-cyber-monday-this-8-inch-ryzen-z2-handheld-is-currently-23-percent-off-putting-its-price-down-to-usd999",
-      "title": "Save $300 when you get the MSI Claw A8 for Cyber Monday",
-      "url": "https://www.tomshardware.com/pc-components/save-usd300-when-you-get-the-msi-claw-a8-for-cyber-monday-this-8-inch-ryzen-z2-handheld-is-currently-23-percent-off-putting-its-price-down-to-usd999",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-29T17:09:23+00:00",
-      "summary": "Newegg is putting the MSI Claw A8 on sale for Cyber Monday, slashing $300 off its $1,299 MSRP and giving gamers a massive 23% discount.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/snag-a-quality-prebuilt-gaming-pc-with-an-rtx-5070-32gb-of-ram-and-ryzen-9-9700f-for-24-percent-off-build-would-set-you-back-usd550-more-if-you-did-it-yourself",
-      "title": "Snag a quality prebuilt gaming PC with an RTX 5070, 32GB of RAM, and Ryzen 9 9700F for 24% off",
-      "url": "https://www.tomshardware.com/pc-components/snag-a-quality-prebuilt-gaming-pc-with-an-rtx-5070-32gb-of-ram-and-ryzen-9-9700f-for-24-percent-off-build-would-set-you-back-usd550-more-if-you-did-it-yourself",
+      "id": "rss:https://www.tomshardware.com/pc-components/nab-an-acer-predator-orion-gaming-pc-loaded-with-an-rtx-5070-ti-an-intel-core-ultra-7-and-32-gb-of-ram-at-an-all-time-low-price-with-usd460-off-save-big-on-a-machine-capable-of-4k-ray-traced-graphics",
+      "title": "Nab an Acer Predator Orion gaming PC loaded with an RTX 5070 Ti, an Intel Core Ultra 7, and 32 GB of RAM for $460 off",
+      "url": "https://www.tomshardware.com/pc-components/nab-an-acer-predator-orion-gaming-pc-loaded-with-an-rtx-5070-ti-an-intel-core-ultra-7-and-32-gb-of-ram-at-an-all-time-low-price-with-usd460-off-save-big-on-a-machine-capable-of-4k-ray-traced-graphics",
       "platform": "rss",
       "source": {
         "type": "rss",
@@ -753,48 +566,31 @@
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-29T16:50:00+00:00",
-      "summary": "Nab a quality prebuilt desktop with a Ryzen 9 9700F, an RTX 5070, and 32 GB of RAM for only $1,749 — build would set you back $550 more if you'd done it yourself.",
+      "published_at": "2026-11-30T23:50:23+00:00",
+      "summary": "Nab an Acer Predator Orion gaming PC loaded with an RTX 5070 Ti, an Intel Core Ultra 7, and 32 GB of RAM for just $2,439.99 — save $460 on a machine capable of 4K raytraced graphics",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/peripherals/mechanical-keyboards/get-usd70-off-keychrons-wood-bezelled-k2-he-wireless-magnetic-keyboard-wallmarts-usd109-deal-bundles-a-matching-lightweight-m3-bluetooth-mouse",
-      "title": "Get $70 off Keychron's wood-bezelled K2 HE wireless magnetic keyboard",
-      "url": "https://www.tomshardware.com/peripherals/mechanical-keyboards/get-usd70-off-keychrons-wood-bezelled-k2-he-wireless-magnetic-keyboard-wallmarts-usd109-deal-bundles-a-matching-lightweight-m3-bluetooth-mouse",
+      "id": "rss:https://www.tomshardware.com/pc-components/ram/best-ram-memory-deals-ddr5-ddr4-2026-discount",
+      "title": "Best Cyber Monday RAM deals 2026",
+      "url": "https://www.tomshardware.com/pc-components/ram/best-ram-memory-deals-ddr5-ddr4-2026-discount",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Mark Tyson",
+        "name": "Zhiye Liu",
         "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-29T16:35:00+00:00",
-      "summary": "Keychron's stylish wood-accented K2 HE wireless magnetic keyboard is on offer in a great Black Friday deal at Walmart. It is reduced from $179 to $109 and a matching wireless mouse is bundled.",
+      "published_at": "2026-11-30T23:25:04+00:00",
+      "summary": "We're rounding up the best Cyber Monday RAM deals from retailers across the U.S. here.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences",
-      "title": "North Korea shows off 'Fountain of Wisdom' AI chatbot",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-29T16:22:19+00:00",
-      "summary": "The Hermit Kingdom calls it a \"development of our style generative AI model.\"",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/monitors/gaming-monitors/best-gaming-monitor-deals-oled-discount",
-      "title": "Best Cyber Monday gaming monitor deals 2026",
-      "url": "https://www.tomshardware.com/monitors/gaming-monitors/best-gaming-monitor-deals-oled-discount",
+      "id": "rss:https://www.tomshardware.com/pc-components/ssds/best-ssd-deals-discounts-2026-deal",
+      "title": "Best Cyber Monday SSD deals 2026",
+      "url": "https://www.tomshardware.com/pc-components/ssds/best-ssd-deals-discounts-2026-deal",
       "platform": "rss",
       "source": {
         "type": "rss",
@@ -804,31 +600,184 @@
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-29T16:04:14+00:00",
-      "summary": "Save big with one of these great Cyber Monday monitor deals. We’re hard at work updating this list with the best deals across all your favorite big tech retailers.",
+      "published_at": "2026-11-30T23:01:54+00:00",
+      "summary": "We've rounded up the best Cyber Monday SSD deals to help you expand your PC's storage without breaking the bank.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/tech-industry/led-embedded-credit-cards-light-up-when-you-tap-an-nfc-reader-samples-of-these-led-infused-bank-cards-will-be-shown-at-trustech-in-paris-this-week",
-      "title": "LED-embedded credit cards light up when you tap an NFC reader",
-      "url": "https://www.tomshardware.com/tech-industry/led-embedded-credit-cards-light-up-when-you-tap-an-nfc-reader-samples-of-these-led-infused-bank-cards-will-be-shown-at-trustech-in-paris-this-week",
+      "id": "rss:https://www.tomshardware.com/desktops/gaming-pcs/grab-an-all-amd-rx-9070-xt-gaming-pc-for-usd600-off-packs-a-ryzen-7-7800x3d-and-32-gb-of-ddr5-ram",
+      "title": "Grab an all-AMD RX 9070 XT gaming PC for $600 off",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-an-all-amd-rx-9070-xt-gaming-pc-for-usd600-off-packs-a-ryzen-7-7800x3d-and-32-gb-of-ddr5-ram",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jhet Borja",
+        "name": "Bruno Ferreira",
         "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-29T15:35:44+00:00",
-      "summary": "AUSTRIACARD is making payment cards with LEDs powered by NFC terminals using Infineon's SECORA Pay solutions.",
+      "published_at": "2026-11-30T22:26:26+00:00",
+      "summary": "The iBuypower RDY Element 9 Pro R08V2 is an all-AMD rig with a Ryzen 7 7800X3D processor, an RX 9070 XT graphics card, and 32 GB of RAM currently going for a mere $2,349 with promo code CYBERWEEK.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire",
-      "title": "Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’",
-      "url": "https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire",
+      "id": "rss:https://www.tomshardware.com/pc-components/hdds/best-hard-drive-hdd-deals-2026-wd-seagate-toshiba",
+      "title": "Best Cyber Monday hard drive deals 2026",
+      "url": "https://www.tomshardware.com/pc-components/hdds/best-hard-drive-hdd-deals-2026-wd-seagate-toshiba",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Paul Alcorn",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T21:54:54+00:00",
+      "summary": "These are the best Cyber Monday HDD deals, guaranteed to expand your PC's storage without emptying your wallet in 2026. We're constantly updating this list with the best deals across all retailers.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/desktops/gaming-pcs/asus-rog-g700-prebuilt-gaming-pc-with-an-rtx-5080-is-usd500-off-4k-powerhouse-includes-core-7-270k-2tb-of-storage-and-32-gb-of-ram-for-usd3-299-99",
+      "title": "Asus' ROG G700 prebuilt gaming PC with an RTX 5080 is $500 off",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/asus-rog-g700-prebuilt-gaming-pc-with-an-rtx-5080-is-usd500-off-4k-powerhouse-includes-core-7-270k-2tb-of-storage-and-32-gb-of-ram-for-usd3-299-99",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Bruno Ferreira",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T20:47:53+00:00",
+      "summary": "Save $500 on the Asus ROG G700 gaming PC with an RTX 5080, Core Ultra 7 270K Plus, 32GB of DDR5, and 2TB of storage.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/laptops/save-usd400-on-apple-macbook-air-13-with-m5-chip-high-end-config-offers-24-gb-of-unified-memory-and-1-tb-of-storage-for-usd1-399-99",
+      "title": "Save $400 on Apple Macbook Air 13 with M5 chip and 1TB of storage",
+      "url": "https://www.tomshardware.com/laptops/save-usd400-on-apple-macbook-air-13-with-m5-chip-high-end-config-offers-24-gb-of-unified-memory-and-1-tb-of-storage-for-usd1-399-99",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Bruno Ferreira",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T19:25:53+00:00",
+      "summary": "Grab a high-end MacBook Air 13 config with the M5 chip, 24 GB of unified memory, and 1 TB of storage for $400 off.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/desktops/mini-pcs/panther-lake-mini-pc-gets-usd260-discount-on-amazon-acemagic-desktop-packs-intels-arc-b390-igpu-in-x7-chip-32gb-ram-and-1tb-ssd-for-usd1-039-99",
+      "title": "AceMagic's Panther Lake mini PC gets $260 discount on Amazon",
+      "url": "https://www.tomshardware.com/desktops/mini-pcs/panther-lake-mini-pc-gets-usd260-discount-on-amazon-acemagic-desktop-packs-intels-arc-b390-igpu-in-x7-chip-32gb-ram-and-1tb-ssd-for-usd1-039-99",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Kunal Khullar",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T18:17:10+00:00",
+      "summary": "The Prime-exclusive Amazon deal brings the AceMagic F2A down from $1,299.99 to $1,039.99, saving you $260 on a compact desktop powered by Intel's latest Panther Lake silicon.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/pc-components/nab-a-fast-roomy-crucial-p510-pcie-5-0-with-2-tb-of-storage-for-usd45-off-just-what-you-need-for-a-collection-of-ever-larger-games",
+      "title": "Nab a fast, roomy Crucial P510 PCIe 5.0 with 2 TB of storage for $45 off",
+      "url": "https://www.tomshardware.com/pc-components/nab-a-fast-roomy-crucial-p510-pcie-5-0-with-2-tb-of-storage-for-usd45-off-just-what-you-need-for-a-collection-of-ever-larger-games",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Bruno Ferreira",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T17:06:44+00:00",
+      "summary": "Nab a fast, roomy Crucial P510 PCIe 5.0 with 2 TB of storage for $294.99, or $45 off — just what you need for a collection of ever-larger games.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/laptops/gaming-laptops/msi-crosshair-a16-hx-gaming-laptop-with-an-rtx-5070-gpu-and-a-ryzen-9-cpu-gets-usd400-off-at-amazon-comes-with-a-free-game",
+      "title": "MSI Crosshair A16 HX gaming laptop with an RTX 5070 GPU and a Ryzen 9 CPU is $400 off",
+      "url": "https://www.tomshardware.com/laptops/gaming-laptops/msi-crosshair-a16-hx-gaming-laptop-with-an-rtx-5070-gpu-and-a-ryzen-9-cpu-gets-usd400-off-at-amazon-comes-with-a-free-game",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Sayem Ahmed",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T16:45:00+00:00",
+      "summary": "Save over $400 on this AMD Ryzen 9-equipped gaming laptop from MSI as a part of their early Black Friday deals, which also comes with a free copy of Onimusha: The Way of the Sword.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/pc-components/crucials-2tb-pcie-4-0-ssd-is-the-least-expensive-2tb-gen4-ssd-available-right-now-expand-update-your-pc-storage-with-the-e100-for-only-usd249-during-cyber-monday-deals",
+      "title": "Crucial’s 2TB PCIe 4.0 SSD is the least expensive 2TB Gen4 SSD available right now",
+      "url": "https://www.tomshardware.com/pc-components/crucials-2tb-pcie-4-0-ssd-is-the-least-expensive-2tb-gen4-ssd-available-right-now-expand-update-your-pc-storage-with-the-e100-for-only-usd249-during-cyber-monday-deals",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Joe Shields",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T16:20:00+00:00",
+      "summary": "Crucial's 2TB E100 PCIe 4.0 M.2 SSD is only $249 for Cyber Monday 2026, making it the least expensive 2TB Gen4 drive around.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/software/vpn/the-best-vpn-deals-2026-online-privacy",
+      "title": "The best Cyber Monday VPN deals 2026, save up to 88%",
+      "url": "https://www.tomshardware.com/software/vpn/the-best-vpn-deals-2026-online-privacy",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Stewart Bendle",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T16:16:39+00:00",
+      "summary": "The best Cyber Monday VPN subscription deals to keep you safe online for less.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts-sale",
+      "title": "Best Cyber Monday gaming chair deals 2026",
+      "url": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts-sale",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Sarah Jacobsson Purewal",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T15:56:26+00:00",
+      "summary": "The best Cyber Monday deals on gaming chairs for every budget, style, and comfort level. Upgrade your gaming chair with something high-quality.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/video-games/playstation/this-128mb-playstation-2-memory-card-is-just-usd9-99-at-woot-great-for-retro-gamers-with-16x-the-capacity-of-the-sony-original-you-can-back-up-all-your-precious-old-cards",
+      "title": "This 128MB PlayStation 2 memory card is just $9.99 at Woot, great for retro gamers",
+      "url": "https://www.tomshardware.com/video-games/playstation/this-128mb-playstation-2-memory-card-is-just-usd9-99-at-woot-great-for-retro-gamers-with-16x-the-capacity-of-the-sony-original-you-can-back-up-all-your-precious-old-cards",
       "platform": "rss",
       "source": {
         "type": "rss",
@@ -838,42 +787,93 @@
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-29T14:18:57+00:00",
-      "summary": "A PC DIYer's indoor air quality monitor alarm alerted them of their melting GPU power cables.",
+      "published_at": "2026-11-30T15:46:58+00:00",
+      "summary": "We've spotted a great gift for the retro-tech lover in your life, with this PS2 High Speed 128MB Memory Card at Woot for just $9.99.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/desktops/gaming-pcs/its-your-last-chance-to-score-up-to-usd1-650-off-ibuypower-gaming-pcs-ahead-of-cyber-monday-beat-black-friday-week-prices-with-further-cuts-to-pre-built-rigs-with-top-spec-amd-and-nvidia-components",
-      "title": "It’s your last chance to score up to $1,650 off iBuyPower gaming PCs ahead of Cyber Monday",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/its-your-last-chance-to-score-up-to-usd1-650-off-ibuypower-gaming-pcs-ahead-of-cyber-monday-beat-black-friday-week-prices-with-further-cuts-to-pre-built-rigs-with-top-spec-amd-and-nvidia-components",
+      "id": "rss:https://www.tomshardware.com/networking/routers/best-wi-fi-router-deals-2026-wifi-7-6-6e-mesh",
+      "title": "Best Cyber Monday Wi-Fi router deals 2026",
+      "url": "https://www.tomshardware.com/networking/routers/best-wi-fi-router-deals-2026-wifi-7-6-6e-mesh",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Ben Stockton",
+        "name": "Brandon Hill",
         "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-29T14:12:20+00:00",
-      "summary": "It's your last chance to pick up an iBuyPower gaming PC with a big discount for Cyber Monday.",
+      "published_at": "2026-11-30T15:18:35+00:00",
+      "summary": "Save big with one of these excellent Wi-Fi router Cyber Monday deals. We're constantly updating this list with the best deals across all retailers.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use",
-      "title": "Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East",
-      "url": "https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use",
+      "id": "rss:https://www.tomshardware.com/laptops/gaming-laptops/best-gaming-laptop-deals-rtx-5090-5080-5060",
+      "title": "Best Cyber Monday gaming laptop PC deals 2026",
+      "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-gaming-laptop-deals-rtx-5090-5080-5060",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
+        "name": "Stewart Bendle",
         "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-29T13:40:00+00:00",
-      "summary": "A drone strike on a Kuwaiti port that killed six U.S. military service members reportedly used Starlink to enable the attack.",
+      "published_at": "2026-11-30T14:58:05+00:00",
+      "summary": "Here are the best Cyber Monday gaming laptop deals. We're constantly updating this list with the best deals still available across all of the major retailers.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/laptops/gaming-laptops/get-a-powerful-gaming-laptop-as-msi-stealth-16-ai-drops-15-percent-sleek-system-has-an-intel-core-ultra-9-and-nvidia-rtx-5070-ti",
+      "title": "Get a powerful gaming laptop, as MSI Stealth 16 AI+ drops 15%",
+      "url": "https://www.tomshardware.com/laptops/gaming-laptops/get-a-powerful-gaming-laptop-as-msi-stealth-16-ai-drops-15-percent-sleek-system-has-an-intel-core-ultra-9-and-nvidia-rtx-5070-ti",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Andrew E. Freedman",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T14:57:39+00:00",
+      "summary": "The MSI Stealth 16 AI+ is down 15% for Cyber Monday.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/laptops/macbooks/the-macbook-neo-is-still-usd599-thanks-to-usd100-discount-back-to-its-pre-price-hike-level-8gb-ram-and-256gb-ssd-available-in-all-colors",
+      "title": "The MacBook Neo is still $599 thanks to $100 discount, back to its pre-price-hike level",
+      "url": "https://www.tomshardware.com/laptops/macbooks/the-macbook-neo-is-still-usd599-thanks-to-usd100-discount-back-to-its-pre-price-hike-level-8gb-ram-and-256gb-ssd-available-in-all-colors",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Mark Tyson",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T14:26:24+00:00",
+      "summary": "Apple's MacBook Neo has returned to its original March 2026 MSRP of $599 for Cyber Monday. In November 2026, that's $100 off.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/desktops/gaming-pcs/best-cyber-monday-gaming-pc-deals-2026-prebuilts",
+      "title": "Best Cyber Monday Gaming PC Deals 2026",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/best-cyber-monday-gaming-pc-deals-2026-prebuilts",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Stewart Bendle",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-30T14:23:25+00:00",
+      "summary": "We've gathered the top Cyber Monday pre-built gaming desktop deals. We're constantly updating this list with the best discounts across all retailers.",
       "lang": "en"
     },
     {
@@ -927,7 +927,7 @@
       },
       "duration_sec": null,
       "views": 11,
-      "comments": 4,
+      "comments": 5,
       "published_at": "2026-11-28T23:42:21+00:00",
       "summary": "",
       "matched_keyword": "TSMC",
@@ -945,8 +945,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50611576"
       },
       "duration_sec": null,
-      "views": 2867,
-      "comments": 3836,
+      "views": 2869,
+      "comments": 3837,
       "published_at": "2026-11-23T14:00:18+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -972,20 +972,39 @@
       "lang": "en"
     },
     {
-      "id": "hn:50534631",
-      "title": "Nvidia stopped disclosing Singapore sales as revenues hit $104B",
-      "url": "https://www.ft.com/content/dbde7a30-548c-4f9d-a4be-7898a0c24dcf",
+      "id": "hn:50698903",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50534631",
-        "name": "louiereederson",
-        "hn_url": "https://news.ycombinator.com/item?id=50534631"
+        "id": "50698903",
+        "name": "rreyes1979",
+        "hn_url": "https://news.ycombinator.com/item?id=50698903"
       },
       "duration_sec": null,
-      "views": 671,
-      "comments": 300,
-      "published_at": "2026-11-17T17:12:06+00:00",
+      "views": 919,
+      "comments": 453,
+      "published_at": "2026-11-30T12:24:47+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50689389",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50689389",
+        "name": "DeepLogin",
+        "hn_url": "https://news.ycombinator.com/item?id=50689389"
+      },
+      "duration_sec": null,
+      "views": 374,
+      "comments": 105,
+      "published_at": "2026-11-29T16:24:27+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -1010,20 +1029,20 @@
       "lang": "en"
     },
     {
-      "id": "hn:50689389",
-      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "id": "hn:50690625",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50689389",
-        "name": "DeepLogin",
-        "hn_url": "https://news.ycombinator.com/item?id=50689389"
+        "id": "50690625",
+        "name": "ryanedennis",
+        "hn_url": "https://news.ycombinator.com/item?id=50690625"
       },
       "duration_sec": null,
-      "views": 346,
-      "comments": 94,
-      "published_at": "2026-11-29T16:24:27+00:00",
+      "views": 335,
+      "comments": 159,
+      "published_at": "2026-11-29T18:28:11+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -1048,25 +1067,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50690625",
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50690625",
-        "name": "ryanedennis",
-        "hn_url": "https://news.ycombinator.com/item?id=50690625"
-      },
-      "duration_sec": null,
-      "views": 302,
-      "comments": 139,
-      "published_at": "2026-11-29T18:28:11+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50626861",
       "title": "Who in Washington owns and trades Nvidia stock",
       "url": "https://www.kadoa.com/congress/insights/trump-nvidia",
@@ -1086,25 +1086,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50518567",
-      "title": "Nvidia was in trouble before the Jensen Huang mess",
-      "url": "https://www.wired.com/story/nvidia-was-already-in-trouble-before-the-jensen-huang-mess/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50518567",
-        "name": "Brajeshwar",
-        "hn_url": "https://news.ycombinator.com/item?id=50518567"
-      },
-      "duration_sec": null,
-      "views": 291,
-      "comments": 262,
-      "published_at": "2026-11-16T15:24:09+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50694304",
       "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
       "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
@@ -1116,8 +1097,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50694304"
       },
       "duration_sec": null,
-      "views": 234,
-      "comments": 195,
+      "views": 288,
+      "comments": 248,
       "published_at": "2026-11-30T00:53:27+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -1181,25 +1162,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50698903",
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50698903",
-        "name": "rreyes1979",
-        "hn_url": "https://news.ycombinator.com/item?id=50698903"
-      },
-      "duration_sec": null,
-      "views": 56,
-      "comments": 28,
-      "published_at": "2026-11-30T12:24:47+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50629620",
       "title": "Nvidia board's Huang reversal raises doubts about independence, critics say",
       "url": "https://www.reuters.com/legal/transactional/nvidia-boards-huang-reversal-raises-doubts-about-independence-critics-say-2026-11-24/",
@@ -1238,25 +1200,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50520867",
-      "title": "Nvidia board not considering reinstating Jensen Huang as chief executive",
-      "url": "https://www.ft.com/content/e5275763-d7e2-4857-8ac6-6b888111986a",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50520867",
-        "name": "doener",
-        "hn_url": "https://news.ycombinator.com/item?id=50520867"
-      },
-      "duration_sec": null,
-      "views": 39,
-      "comments": 21,
-      "published_at": "2026-11-16T18:17:18+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50621127",
       "title": "Short Nvidia Fund Halted After 91% Wipeout",
       "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-23-2026/card/short-nvidia-fund-halted-after-91-wipeout-myoKEHNFkGcseucDUC48",
@@ -1271,6 +1214,25 @@
       "views": 33,
       "comments": 7,
       "published_at": "2026-11-23T23:36:26+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50706892",
+      "title": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
+      "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50706892",
+        "name": "tartoran",
+        "hn_url": "https://news.ycombinator.com/item?id=50706892"
+      },
+      "duration_sec": null,
+      "views": 33,
+      "comments": 6,
+      "published_at": "2026-11-30T21:43:30+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -1333,20 +1295,20 @@
       "lang": "en"
     },
     {
-      "id": "hn:50521575",
-      "title": "U.S. tightens controls on remote access to AI technology amid Nvidia fallout",
-      "url": "https://www.npr.org/2026/11/16/nx-s1-6042883/nvidia-jensen-huang-commerce-department",
+      "id": "hn:50704706",
+      "title": "Trump Admits He Lied to Nvidia Board About Jensen Huang",
+      "url": "https://newrepublic.com/post/218391/donald-trump-jensen-huang-broke-law-nvidia-board",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50521575",
-        "name": "jethronethro",
-        "hn_url": "https://news.ycombinator.com/item?id=50521575"
+        "id": "50704706",
+        "name": "speckx",
+        "hn_url": "https://news.ycombinator.com/item?id=50704706"
       },
       "duration_sec": null,
-      "views": 31,
+      "views": 30,
       "comments": 3,
-      "published_at": "2026-11-16T19:09:05+00:00",
+      "published_at": "2026-11-30T19:24:25+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -1385,25 +1347,6 @@
       "views": 29,
       "comments": 2,
       "published_at": "2026-11-24T21:14:06+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50533023",
-      "title": "The Nvidia Bubble",
-      "url": "https://www.wheresyoured.at/the-nvidia-bubble/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50533023",
-        "name": "7777777phil",
-        "hn_url": "https://news.ycombinator.com/item?id=50533023"
-      },
-      "duration_sec": null,
-      "views": 27,
-      "comments": 12,
-      "published_at": "2026-11-17T15:47:41+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -1466,25 +1409,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50526156",
-      "title": "Nvidia rules out Jensen Huang comeback as campaign for his return grows",
-      "url": "https://www.reuters.com/legal/transactional/silicon-valley-leaders-back-call-jensen-huangs-return-nvidia-2026-11-16/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50526156",
-        "name": "A_D_E_P_T",
-        "hn_url": "https://news.ycombinator.com/item?id=50526156"
-      },
-      "duration_sec": null,
-      "views": 22,
-      "comments": 1,
-      "published_at": "2026-11-17T01:19:16+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50650099",
       "title": "Nvidia Replaces Enron On S&P 500 (2001)",
       "url": "https://www.gamedeveloper.com/game-platforms/nvidia-replaces-enron-on-s-p-500",
@@ -1542,6 +1466,139 @@
       "lang": "en"
     },
     {
+      "id": "hn:50580496",
+      "title": "Nvidia's accounting is a focus of US SEC investigation",
+      "url": "https://www.reuters.com/world/us-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-2026-11-20/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50580496",
+        "name": "Betelbuddy",
+        "hn_url": "https://news.ycombinator.com/item?id=50580496"
+      },
+      "duration_sec": null,
+      "views": 17,
+      "comments": 1,
+      "published_at": "2026-11-20T19:28:09+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50538235",
+      "title": "\"Trump was in bed with Jensen\": Critics balk at Huang wish to return to Nvidia",
+      "url": "https://arstechnica.com/tech-policy/2026/11/trump-was-in-bed-with-jensen-critics-balk-at-huangs-wish-to-return-to-nvidia/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50538235",
+        "name": "AdmiralAsshat",
+        "hn_url": "https://news.ycombinator.com/item?id=50538235"
+      },
+      "duration_sec": null,
+      "views": 17,
+      "comments": 0,
+      "published_at": "2026-11-17T21:10:40+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50538361",
+      "title": "Nvidia Announces Financial Results for Third Quarter and Fiscal 2027",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50538361",
+        "name": "dvaplima",
+        "hn_url": "https://news.ycombinator.com/item?id=50538361"
+      },
+      "duration_sec": null,
+      "views": 16,
+      "comments": 11,
+      "published_at": "2026-11-17T21:21:43+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50613898",
+      "title": "Hours before Huang's reinstatement, Trump called Nvidia's board to argue for it",
+      "url": "https://www.semafor.com/article/11/23/2026/jensen-huang-reinstated-as-nvidia-ceo",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50613898",
+        "name": "elffjs",
+        "hn_url": "https://news.ycombinator.com/item?id=50613898"
+      },
+      "duration_sec": null,
+      "views": 16,
+      "comments": 2,
+      "published_at": "2026-11-23T15:53:23+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50716693",
+      "title": "Read Nvidia CEO Jensen Huang Opening Statement",
+      "url": "https://thehill.com/homenews/house/6250733-nvidia-ceo-jensen-huang-opening-statement-read-here/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50716693",
+        "name": "xnx",
+        "hn_url": "https://news.ycombinator.com/item?id=50716693"
+      },
+      "duration_sec": null,
+      "views": 15,
+      "comments": 15,
+      "published_at": "2026-12-01T16:05:36+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50665906",
+      "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50665906",
+        "name": "dgellow",
+        "hn_url": "https://news.ycombinator.com/item?id=50665906"
+      },
+      "duration_sec": null,
+      "views": 15,
+      "comments": 5,
+      "published_at": "2026-11-27T12:02:12+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50660252",
+      "title": "Nvidia's 'great man theory' is flawed",
+      "url": "https://www.ft.com/content/6a01bdc9-f242-4272-b5e3-a147af5b125c",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50660252",
+        "name": "bookofjoe",
+        "hn_url": "https://news.ycombinator.com/item?id=50660252"
+      },
+      "duration_sec": null,
+      "views": 15,
+      "comments": 2,
+      "published_at": "2026-11-26T21:56:28+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
       "id": "hn:50546253",
       "title": "Dutch resist 'unacceptable' US bid to tighten semiconductor export controls",
       "url": "https://www.politico.eu/article/dutch-resist-unacceptable-us-bid-to-tighten-semiconductor-export-controls-asml/",
@@ -1556,25 +1613,6 @@
       "views": 39,
       "comments": 33,
       "published_at": "2026-11-18T13:46:35+00:00",
-      "summary": "",
-      "matched_keyword": "semiconductor",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50327058",
-      "title": "Seoul Viosys begins production of rare-earth-free white light emitter",
-      "url": "https://www.semiconductor-today.com/news_items/2026/oct/seoul-291026.shtml",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50327058",
-        "name": "gmays",
-        "hn_url": "https://news.ycombinator.com/item?id=50327058"
-      },
-      "duration_sec": null,
-      "views": 195,
-      "comments": 76,
-      "published_at": "2026-11-01T16:23:26+00:00",
       "summary": "",
       "matched_keyword": "semiconductor",
       "lang": "en"
