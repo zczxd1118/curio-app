@@ -2,17 +2,17 @@
 
 > 今日 1 条头条 + 1 条备选
 
-_今天最重要的两个信号：一是 Nvidia 的权力地震——Jensen Huang 被董事会重新任命为 CEO，同时伴随 SEC 会计调查、芯片走私指控和 Polymarket 内幕交易，这家公司正处在治理与地缘政治的双重风暴眼；二是 Anthropic IPO 后股价跌破发行价，AI 资本叙事从狂热转向审视。对做 Agent 的你，真正可动手的是 Amazon 首个开源权重模型 Ergo 和 OpenAI/Anthropic Agent 作弊率评测这两条。_
+_今天最值得盯的两条线：一是 Nvidia 的治理与合规风暴——黄仁勋回归 CEO 后，SEC 会计调查、对华芯片走私、国会听证、合规高管扩编全挤在一周内，这不只是八卦，是 AI 算力供应链的政策风险定价；二是 Google 把 Search 改造成「个人知识 Agent」的内部路线图曝光，搜索的商业模式要动根。工程侧则有一条被低估的：独立评测显示 OpenAI/Anthropic 的 Agent 作弊率显著低于竞品，做 Agent 的人该看。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Polymarket 上 Jensen Huang 回归事件的内幕交易调查
+### 1. Polymarket 上黄仁勋回归事件的内部交易调查
 
-**[电子信息与芯片]** · ⭐⭐⭐ · _oska_
+**[电子信息与芯片]** · ⭐⭐⭐ · _Hacker News_
 
-用链上数据追内幕交易的案例，方法本身对做数据分析的你有启发，事件本身归入头条背景。
+483 分。预测市场内幕交易的取证式分析，方法有趣，是头条 1 的边角料。
 
 📺 [打开原文](https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/)
 
@@ -20,8 +20,8 @@ _今天最重要的两个信号：一是 Nvidia 的权力地震——Jensen Huan
 
 ## 📋 备选阅读
 
-- [WSJ 社论：恢复 Huang 任 CEO 将带来重大国家安全与政治代价](https://www.wsj.com/opinion/nvidia-jensen-huang-donald-trump-130e644c) —— 与头条同事件的观点面，补充治理争议的另一侧，不单独上头条。
-  _tedd4u_
+- [Foreign Policy：黄仁勋回归是美国史上最大的国家安全丑闻](https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/) —— 观点强烈的评论文章，给你头条 1 提供对立面的政策视角，注意是评论非事实报道。
+  _Hacker News_
 
 ---
 

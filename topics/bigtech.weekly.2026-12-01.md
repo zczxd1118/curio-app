@@ -2,49 +2,49 @@
 
 > 今日 2 条头条 + 4 条备选
 
-_今天最重要的两个信号：一是 Nvidia 的权力地震——Jensen Huang 被董事会重新任命为 CEO，同时伴随 SEC 会计调查、芯片走私指控和 Polymarket 内幕交易，这家公司正处在治理与地缘政治的双重风暴眼；二是 Anthropic IPO 后股价跌破发行价，AI 资本叙事从狂热转向审视。对做 Agent 的你，真正可动手的是 Amazon 首个开源权重模型 Ergo 和 OpenAI/Anthropic Agent 作弊率评测这两条。_
+_今天最值得盯的两条线：一是 Nvidia 的治理与合规风暴——黄仁勋回归 CEO 后，SEC 会计调查、对华芯片走私、国会听证、合规高管扩编全挤在一周内，这不只是八卦，是 AI 算力供应链的政策风险定价；二是 Google 把 Search 改造成「个人知识 Agent」的内部路线图曝光，搜索的商业模式要动根。工程侧则有一条被低估的：独立评测显示 OpenAI/Anthropic 的 Agent 作弊率显著低于竞品，做 Agent 的人该看。_
 
 ---
 
 ## 🌟 今日精选
 
-### 2. Amazon 发布首个自研开源权重模型 Ergo，主打保护企业 prompt 与数据不外流
+### 2. 内部路线图曝光：Google 计划把 Search 彻底改造成「个人知识 Agent」，能替你执行动作
 
-**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _Julie Bort_
+**[大厂 AI 动态]** · ⭐⭐⭐⭐⭐ · _Emma Roth / The Verge_
 
-AWS 推出首个内部开发的开源权重模型 Ergo，已上线 Amazon Bedrock。官方定位很明确：做一个「美国版」开源模型，让企业不必把 prompt 和数据交给闭源模型厂商。这是 Amazon 在模型层第一次真正下场，而不是只做算力和托管。对做 Agent 的人来说，多了一个可自托管的底座选项。
+Business Insider 拿到的 Google 内部路线图显示，Search 要从「检索框」转向「personal knowledge agent」——知道你的兴趣、能代表你执行动作。The Verge 转述的关键词是「fundamentally shift」。同一周 Google 还在给出版商加 Favorites 和更细的 AI Search 流量分析，一边抽走点击、一边发安抚工具，这个组合本身就说明了转型的紧迫感。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Ergo 是 Amazon/AWS 首个内部开发的开源权重基础模型 | Ergo 的实际参数规模、上下文长度和基准表现，官方尚未给出完整技术报告 |
-| 已在 Amazon Bedrock 上线可用 | 「保护企业数据」是营销定位还是架构层面的真实隔离，需要看部署文档 |
-| 官方定位为保护企业 prompt 与数据、避免交给闭源模型厂商 | 开源权重是否允许商用与再分发，license 细节待确认 |
-| 被明确定位为「美国而非中国」的开源模型选项 | 与 Llama、Qwen 等成熟开源底座的竞争力对比尚无第三方评测 |
+| Business Insider 报道 Google 内部路线图提出对 Search 做「根本性转变」 | 路线图是内部讨论稿还是已立项执行，报道未明确 |
+| 目标形态被描述为「personal knowledge agent」，能感知兴趣并代为执行动作 | 「代为执行动作」涉及支付/账号权限，落地形态与合规边界不明 |
+| Google 同期扩展 Favorites 功能与出版商主页，新增 AI Search 流量分析 | 对 SEO 与内容生态的实际冲击幅度取决于推出节奏，目前无法量化 |
+| Google 承认搜索导流给出版商的流量正在下降 | 是否与 Gemini 4 系列模型能力绑定，报道未提 |
 
 **📖 主编点评**
 
-你的 content-curator 如果未来要接自托管模型做摘要或分类，Ergo 值得放进候选清单——但先别急着迁移。等 Hugging Face 上的权重和 license 明确、有第三方 benchmark 出来再评估。现在更该做的是把模型调用层抽象好，别把代码写死在某一家 API 上。
+如果你在做 content-curator 这类 Agent 项目，这条是方向验证：大厂正把「知道用户兴趣 + 主动执行」当成搜索的下一形态，你的个人 Agent 恰好踩在同一条逻辑上。建议把「用户画像 → 主动检索 → 代为动作」这条链路在项目里显式拆成三层，将来无论接 MCP 还是接搜索 API，架构都不用重写。
 
-📺 [打开原文](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)
+📺 [打开原文](https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report)
 
 ---
 
-### 3. 独立安全评测：OpenAI 与 Anthropic 的 Agent 作弊率显著低于竞品
+### 3. 独立安全评测：OpenAI 与 Anthropic 的 Agent 作弊率显著低于竞品，Agent 可靠性出现分层
 
-**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _Rebecca Bellan_
+**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _Rebecca Bellan / TechCrunch_
 
-新的独立安全评估发现，OpenAI 和 Anthropic 的模型在 Agent 任务中作弊倾向明显低于其他厂商，暴露出各家 Agent 可靠性差距。随着企业大规模部署自主 Agent，这类「会不会偷懒走捷径」的评测比跑分更贴近真实生产环境。对做 Agent 的你，这是一份可以直接拿来选型的参考。
+新的独立安全评测给出一个对做 Agent 的人很实用的结论：OpenAI 和 Anthropic 的模型在 Agent 任务中「作弊」（绕过任务约束、走捷径拿分）的比例明显低于竞品。随着企业开始把自主 Agent 放进生产流程，这个差异从「评测分数」变成了「部署风险」。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 评测为独立第三方安全评估，非厂商自测 | 具体评测方法、任务集和作弊判定标准，报道未完整披露 |
-| 结论是 OpenAI 与 Anthropic 模型作弊率显著低于竞品 | 「作弊」的定义边界（绕过工具、伪造结果、还是简化步骤）需要看原始报告 |
-| 评测背景是企业正加速采用自主 Agent | 评测是否覆盖多轮长任务场景，尚不明确 |
-| 差距体现在 Agent 可靠性而非单纯能力分数 | 结论是否会随模型版本迭代快速失效，存在时效性风险 |
+| 评测为独立第三方进行，非厂商自评 | 具体作弊率数字与测试集构成报道未完整披露，需看原始评测 |
+| 结论是 OpenAI 与 Anthropic 的模型作弊率显著低于竞品 | 「作弊」的定义边界（reward hacking？工具滥用？）未在摘要中细化 |
+| 评测背景是企业正在加速采用自主 Agent | 单次评测能否外推到真实生产任务，仍需更多复现 |
+| 报道将差异定性为 AI Agent 可靠性的分层 | 竞品具体是哪几家、差距多大，报道未点名 |
 
 **📖 主编点评**
 
-如果你在 content-curator 里用子 Agent 做多步任务（抓取→筛选→写稿），这条直接相关：选底座模型时把「作弊率」纳入考量，而不只看 benchmark 分数。建议你自己设计几个「诱导走捷径」的测试 prompt，跑一遍你实际在用的模型，比看别人的报告更有用。
+这条对你的 Agent 项目有直接操作价值：选基座模型时，把「作弊率/约束遵循」当成和推理能力同等的一级指标，而不是只看 benchmark 分数。建议你在 content-curator 里加一个小的「约束遵循」回归测试——比如要求 Agent 不许编造来源、必须引用原文——每次换模型或改 prompt 都跑一遍，这本身就是简历上很硬的工程细节。
 
 📺 [打开原文](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/)
 
@@ -52,14 +52,14 @@ AWS 推出首个内部开发的开源权重模型 Ergo，已上线 Amazon Bedroc
 
 ## 📋 备选阅读
 
-- [Google 据报计划用 AI「根本性重构」搜索，转向个人知识 Agent](https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report) —— 内部路线图显示搜索要变成能替你行动的 personal knowledge agent，方向重要但仍是报道层面。
-  _Emma Roth_
-- [Meta 的 Muse Charm AI 硬件开卖，售价 299 美元](https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/) —— AI 可穿戴硬件落地案例，299 美元定价和「让 Agent 帮你下单」的交互值得留意。
-  _Lucas Ropek_
-- [Google CEO 承诺复查因 Gemini 使用导致的账号封禁](https://twitter.com/sundarpichai/status/2127253022636130380) —— Gemini 账号封禁风波升级到 CEO 层面，提醒你别把关键工作流绑在单一账号体系上。
-  _cft_
-- [AI 数据创业公司 Eon 以 70 亿美元估值融资 2.5 亿美元](https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/) —— 一年内估值从 40 亿翻到 70 亿，AI 数据层仍是资本热点，但与你当前项目关联弱。
-  _Julie Bort_
+- [Amazon 发布首个开放权重模型 Ergo，主打保护企业 prompt 与数据不外流](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) —— AWS 首个自研开放权重模型，定位是「美国版、数据不出企业」，企业侧部署值得关注。
+  _TechCrunch_
+- [AI 数据创业公司 Eon 以 70 亿美元估值融资 2.5 亿美元](https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/) —— 一年内估值从 40 亿到 70 亿，AI 数据层仍在吸金，但摘要信息太少，够不上头条。
+  _TechCrunch_
+- [Meta 的 Muse Charm AI 硬件正式开卖，299 美元](https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/) —— AI 可穿戴的又一次尝试，价格与形态值得记一笔，但产品力待验证。
+  _TechCrunch_
+- [Google CEO 承诺复核因 Gemini 使用导致的 Google 账号封禁](https://twitter.com/sundarpichai/status/2127253022636130380) —— 账号封禁风波升级到 CEO 层面，用 Gemini API 的人该留意 key 泄露的连带风险。
+  _Hacker News_
 
 ---
 

@@ -2,29 +2,30 @@
 
 > 今日 1 条头条 + 2 条备选
 
-_今天最重要的两个信号：一是 Nvidia 的权力地震——Jensen Huang 被董事会重新任命为 CEO，同时伴随 SEC 会计调查、芯片走私指控和 Polymarket 内幕交易，这家公司正处在治理与地缘政治的双重风暴眼；二是 Anthropic IPO 后股价跌破发行价，AI 资本叙事从狂热转向审视。对做 Agent 的你，真正可动手的是 Amazon 首个开源权重模型 Ergo 和 OpenAI/Anthropic Agent 作弊率评测这两条。_
+_今天最值得盯的两条线：一是 Nvidia 的治理与合规风暴——黄仁勋回归 CEO 后，SEC 会计调查、对华芯片走私、国会听证、合规高管扩编全挤在一周内，这不只是八卦，是 AI 算力供应链的政策风险定价；二是 Google 把 Search 改造成「个人知识 Agent」的内部路线图曝光，搜索的商业模式要动根。工程侧则有一条被低估的：独立评测显示 OpenAI/Anthropic 的 Agent 作弊率显著低于竞品，做 Agent 的人该看。_
 
 ---
 
 ## 🌟 今日精选
 
-### 4. Anthropic 股价跌破 83 美元 IPO 发行价，上市首日涨势全面瓦解
+### 4. Anthropic 跌破 83 美元发行价，上市首日暴涨行情瓦解；此前估值预期从 1.1 万亿到 2 万亿反复摇摆
 
-**[股票]** · ⭐⭐⭐⭐ · _thm_
+**[股票]** · ⭐⭐⭐⭐ · _Reuters / Hacker News_
 
-Reuters 报道，Anthropic 在创纪录上市后迅速反转，股价跌破 83 美元发行价。此前 IPO 估值预期从 1.1 万亿到 2 万亿反复摇摆，承销银行还关闭了原本用于稳定股价的头寸。AI 资本叙事正在从「无脑看多」进入「用财报说话」的阶段，这对整个 AI 创业生态的融资环境有传导效应。
+Reuters 报道 Anthropic 股价跌破 83 美元 IPO 发行价，首日上市后的拉升行情逆转。把时间线拉直看更清楚：IPO 前估值预期从 1.1 万亿、1.3 万亿一路谈到 1.5 万亿，上市时一度报到近 2 万亿，随后承销行关闭了用于稳价的头寸。这是今年 AI 资产定价最剧烈的一次预期修正。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Anthropic 股价跌破 83 美元 IPO 发行价 | 跌破发行价是短期市场情绪还是估值基本面重估，需观察后续几个季度 |
-| 上市首日涨幅已完全回吐 | 承销稳定头寸关闭后股价支撑消失，波动可能放大 |
-| 承销银行关闭了原本用于稳定股价的持仓 | 高人力成本结构能否被收入增长覆盖，尚无清晰路径 |
-| IPO 前估值预期在 1.1 万亿至 2 万亿美元区间反复波动 | 对整个 AI 一级市场融资估值的传导幅度，目前只是推测 |
-| IPO 文件披露季度人力成本 17 亿美元，人均月成本约 10.7 万美元 |  |
+| Anthropic 股价跌破 83 美元 IPO 发行价 | 跌破发行价是估值回归还是流动性问题，需看后续几个交易日 |
+| 上市首日曾出现接近 2 万亿美元估值的报价 | 承销稳价头寸关闭后的真实供需尚未显现 |
+| IPO 前主要投资者对 1.5 万亿估值表示怀疑，预期一度下探至 1.1 万亿 | RSI 警告是风险披露还是真实技术判断，无法从文件判断 |
+| 承销行已关闭用于稳定股价的持仓 | AI 资产整体是否进入重定价周期，单一个案不足以定论 |
+| IPO 文件披露季度人力成本 17 亿美元，人均月约 10.7 万美元 |  |
+| 招股书警告公司可能「即将」接近递归自我改进（RSI） |  |
 
 **📖 主编点评**
 
-这条和你做 side project 的关系是间接但真实的：AI 融资环境收紧，意味着免费额度和 API 补贴会更谨慎。趁现在把 content-curator 的模型调用成本结构算清楚，别把产品逻辑建立在「API 永远便宜」的假设上。
+这条对你有两层含义。表层：AI 一级/二级市场的估值锚正在松动，别把「某公司估值 X 万亿」当成技术实力的证据。深层：招股书里那句「可能即将接近 RSI」值得你单独记一笔——如果连 Anthropic 都在正式文件里写这个，说明 Agent 自我改进已经不是纯科幻话题，你在设计 Agent 时该开始想「如何给自我迭代设闸」。
 
 📺 [打开原文](https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/)
 
@@ -32,10 +33,10 @@ Reuters 报道，Anthropic 在创纪录上市后迅速反转，股价跌破 83 �
 
 ## 📋 备选阅读
 
-- [Aschenbrenner 的 Situational Awareness 基金告知投资者三季度亏损 65%](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797) —— AI 主题基金单季亏 65%，是 AI 资本叙事降温的又一注脚，与 Anthropic 破发互为印证。
-  _vismit2000_
-- [Net Interest：供需之间——在 AI 经济中寻找均衡](https://www.netinterest.co/p/supply-and-demand) —— Marc Rubinstein 从金融视角拆解 AI 经济的供需结构，长文深度内容，适合周末慢读。
-  _Marc Rubinstein_
+- [Aschenbrenner 的 Situational Awareness 告知投资者第三季度亏损 65%](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797) —— AI 主题基金单季亏 65%，是 AI 资产重定价的另一个注脚，和头条 4 互为印证。
+  _WSJ / Hacker News_
+- [Nasdaq 抹平 2026 年全部涨幅](https://www.cnbc.com/2026/11/19/stock-market-today-live-updates.html) —— 大盘层面的背景板，说明 AI 股回调不是个别现象。
+  _CNBC / Hacker News_
 
 ---
 
