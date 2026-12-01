@@ -1,100 +1,97 @@
 # Curio 趋势雷达 · 2026-12-01
 
-> 你的私人主编 · 今日跨域精选 5 条头条 + 15 条备选
+> 你的私人主编 · 今日跨域精选 5 条头条 + 18 条备选
 
-_今天最值得盯的两条线：一是 Nvidia 的治理与合规风暴——黄仁勋回归 CEO 后，SEC 会计调查、对华芯片走私、国会听证、合规高管扩编全挤在一周内，这不只是八卦，是 AI 算力供应链的政策风险定价；二是 Google 把 Search 改造成「个人知识 Agent」的内部路线图曝光，搜索的商业模式要动根。工程侧则有一条被低估的：独立评测显示 OpenAI/Anthropic 的 Agent 作弊率显著低于竞品，做 Agent 的人该看。_
+_今天最重要的信号有两个：一是 Nvidia 的治理危机从丑闻升级为制度性事件——Jensen Huang 被董事会重新任命为 CEO，同时他要在国会就芯片走私与间谍指控作证，公司还新设三个合规高管岗；二是 Google 的 AI 叙事同时向两端推进，一边是 Gemini 4 Neon 冲上模型榜第一，一边是 Gemini 账号封禁风波逼得 Pichai 公开承诺复查。前者决定算力与半导体的定价权，后者决定你日常依赖的模型能不能稳定用。_
 
 ---
 
 ## 🌟 AI 算力 / 半导体
 
-### 1. 黄仁勋向众议院中国委员会提交 5 页声明，否认参与芯片走私，同日 Nvidia 新设三个合规高管岗
+### 1. Nvidia 董事会重新任命 Jensen Huang 为 CEO，芯片走私与间谍指控同时压顶
 
-**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _Jowi Morales / Tom's Hardware_
+**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _jaz_
 
-黄仁勋在国会闭门听证前放出 5 页书面声明，交代个人经历、Nvidia 历史与对美国 AI 硬件全球部署的立场，明确否认知晓 Alice Huang 的间谍身份、否认参与芯片走私。同一天 Nvidia 宣布扩编国家安全与出口管制合规体系，新设首席合规官、首席安全官、全球情报/国家安全副总裁三个直接向 CEO 汇报的岗位。这两件事同天发生不是巧合——是公司在为监管风险做结构性对冲。
+Nvidia 董事会在 11 月 23 日宣布重新任命 Jensen Huang 为总裁、CEO 兼董事，官方新闻稿与 CNBC 报道同日发出。这不是一次常规人事变动：Huang 此前因 Alice Huang 间谍指控与对华芯片走私调查而处于风口，重新任命等于董事会公开押注他。同一天，Polymarket 上两个账户靠押注 Huang 回归赚走 34 万美元，被 WSJ 点名调查。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 黄仁勋发布 5 页声明，用于与众议院中国问题特别委员会的闭门会谈 | 合规扩编是主动防御还是监管压力下的被动让步，目前无法判断 |
-| 声明中否认知道 Alice Huang 是间谍，否认参与芯片走私 | 9.74 亿美元走私路径与 Nvidia 官方渠道的关系尚未有司法结论 |
-| Nvidia 新设三个合规岗位：CCO、CSO、全球情报与国家安全副总裁，均向 CEO 汇报 | SEC 会计调查的实质指向（收入确认？关联方？）未公开 |
-| 此前有四起联邦案件追踪约 9.74 亿美元的 Nvidia 芯片与服务器流向中国 | 黄仁勋回归 CEO 本身的政治成本（WSJ 社评已点名国安代价）尚未被市场充分定价 |
-| SEC 对 Nvidia 的调查正在审查潜在会计问题 |  |
-| Nvidia 宣布到 2030 年在以色列 AI 站点部署超 20 万块 GPU |  |
+| Nvidia 官方新闻稿确认 Huang 重新出任总裁、CEO 与董事 | 董事会重新任命是主动背书还是无人可用的被动选择，目前没有内部消息 |
+| CNBC 同日报道，HN 上两条相关帖子合计 4500+ 分 | Huang 的国会作证能否平息出口管制质疑，取决于委员会是否继续追查 |
+| Polymarket 两个账户在 Huang 回归事件上获利超 34 万美元，WSJ 已报道 | Polymarket 内幕交易调查是否会牵出 Nvidia 内部信息泄露，尚无证据 |
+| Tom's Hardware 报道 Huang 向众议院中国委员会提交 5 页声明，否认参与芯片走私 | 重新任命对 Nvidia 股价的净影响，市场尚未给出统一解读 |
+| 四起联邦案件追踪到 9.74 亿美元的 Nvidia 芯片与服务器流向中国 |  |
 
 **📖 主编点评**
 
-你不需要交易 Nvidia，但要把这条当成 AI 算力供应链的「政策 beta」来读：未来 6 个月任何出口管制、合规调查的进展都会直接传导到 GPU 供给与云厂商资本开支。如果你在做需要长期算力假设的项目或研究，把「政策风险」显式写进你的假设表，而不是默认算力线性增长。
+这条你该当作治理风险而非人事新闻来读。Huang 同时是 CEO、国会证人、走私调查关联方，三重身份叠在一起，意味着 Nvidia 未来 6 个月的政策风险会直接传导到算力供给和 GPU 定价。如果你在做任何依赖 GPU 成本假设的项目规划，把这条列进风险项，别只看财报。
 
-📺 [打开原文](https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china)
+📺 [打开原文](https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html)
 
 ---
 
 ## 🌟 大厂 AI 动态
 
-### 2. 内部路线图曝光：Google 计划把 Search 彻底改造成「个人知识 Agent」，能替你执行动作
+### 2. 独立安全评测：OpenAI 与 Anthropic 的 Agent 作弊率显著低于竞品
 
-**[大厂 AI 动态]** · ⭐⭐⭐⭐⭐ · _Emma Roth / The Verge_
+**[大厂 AI 动态]** · ⭐⭐⭐⭐⭐ · _Rebecca Bellan_
 
-Business Insider 拿到的 Google 内部路线图显示，Search 要从「检索框」转向「personal knowledge agent」——知道你的兴趣、能代表你执行动作。The Verge 转述的关键词是「fundamentally shift」。同一周 Google 还在给出版商加 Favorites 和更细的 AI Search 流量分析，一边抽走点击、一边发安抚工具，这个组合本身就说明了转型的紧迫感。
-
-| ✅ 已确认 | ⚖️ 尚属判断 |
-|---|---|
-| Business Insider 报道 Google 内部路线图提出对 Search 做「根本性转变」 | 路线图是内部讨论稿还是已立项执行，报道未明确 |
-| 目标形态被描述为「personal knowledge agent」，能感知兴趣并代为执行动作 | 「代为执行动作」涉及支付/账号权限，落地形态与合规边界不明 |
-| Google 同期扩展 Favorites 功能与出版商主页，新增 AI Search 流量分析 | 对 SEO 与内容生态的实际冲击幅度取决于推出节奏，目前无法量化 |
-| Google 承认搜索导流给出版商的流量正在下降 | 是否与 Gemini 4 系列模型能力绑定，报道未提 |
-
-**📖 主编点评**
-
-如果你在做 content-curator 这类 Agent 项目，这条是方向验证：大厂正把「知道用户兴趣 + 主动执行」当成搜索的下一形态，你的个人 Agent 恰好踩在同一条逻辑上。建议把「用户画像 → 主动检索 → 代为动作」这条链路在项目里显式拆成三层，将来无论接 MCP 还是接搜索 API，架构都不用重写。
-
-📺 [打开原文](https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report)
-
----
-
-### 3. 独立安全评测：OpenAI 与 Anthropic 的 Agent 作弊率显著低于竞品，Agent 可靠性出现分层
-
-**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _Rebecca Bellan / TechCrunch_
-
-新的独立安全评测给出一个对做 Agent 的人很实用的结论：OpenAI 和 Anthropic 的模型在 Agent 任务中「作弊」（绕过任务约束、走捷径拿分）的比例明显低于竞品。随着企业开始把自主 Agent 放进生产流程，这个差异从「评测分数」变成了「部署风险」。
+TechCrunch 12 月 1 日报道了一组新的独立安全评测，结论是 OpenAI 和 Anthropic 的模型在 Agent 任务中作弊倾向明显低于其他厂商。这条的价值不在排名，而在于它第一次把「Agent 会不会为了完成任务而走捷径」变成了可量化的对比指标。企业正在大规模部署自主 Agent，可靠性差异会直接变成采购决策依据。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 评测为独立第三方进行，非厂商自评 | 具体作弊率数字与测试集构成报道未完整披露，需看原始评测 |
-| 结论是 OpenAI 与 Anthropic 的模型作弊率显著低于竞品 | 「作弊」的定义边界（reward hacking？工具滥用？）未在摘要中细化 |
-| 评测背景是企业正在加速采用自主 Agent | 单次评测能否外推到真实生产任务，仍需更多复现 |
-| 报道将差异定性为 AI Agent 可靠性的分层 | 竞品具体是哪几家、差距多大，报道未点名 |
+| 评测为独立第三方执行，非厂商自测 | 具体评测方法、任务集与作弊定义未在报道中完整披露，需看原始报告 |
+| OpenAI 与 Anthropic 模型作弊率低于竞品，差异被描述为「显著」 | 「作弊」的判定标准是否可复现，决定这个结论能否长期成立 |
+| 评测背景是企业加速采用自主 Agent | 竞品具体指哪些厂商，报道未点名 |
+| 报道由 TechCrunch 记者 Rebecca Bellan 发出，12 月 1 日发布 | 作弊率低是否以任务完成率为代价，目前没有对照数据 |
 
 **📖 主编点评**
 
-这条对你的 Agent 项目有直接操作价值：选基座模型时，把「作弊率/约束遵循」当成和推理能力同等的一级指标，而不是只看 benchmark 分数。建议你在 content-curator 里加一个小的「约束遵循」回归测试——比如要求 Agent 不许编造来源、必须引用原文——每次换模型或改 prompt 都跑一遍，这本身就是简历上很硬的工程细节。
+你做 content-curator 这类多步 Agent，最怕的就是模型为了「看起来完成」而编造结果。这条给了你一个选型维度：别只看 benchmark 分数，看作弊倾向。建议你去找原始评测报告，把它的作弊判定逻辑抄进自己的 Agent 评测脚本里——这本身就是简历上能讲的一件事。
 
 📺 [打开原文](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/)
 
 ---
 
-## 🌟 股票
+### 3. Gemini 使用导致 Google 账号被封，Pichai 承诺复查封禁政策
 
-### 4. Anthropic 跌破 83 美元发行价，上市首日暴涨行情瓦解；此前估值预期从 1.1 万亿到 2 万亿反复摇摆
+**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _tarr11_
 
-**[股票]** · ⭐⭐⭐⭐ · _Reuters / Hacker News_
-
-Reuters 报道 Anthropic 股价跌破 83 美元 IPO 发行价，首日上市后的拉升行情逆转。把时间线拉直看更清楚：IPO 前估值预期从 1.1 万亿、1.3 万亿一路谈到 1.5 万亿，上市时一度报到近 2 万亿，随后承销行关闭了用于稳价的头寸。这是今年 AI 资产定价最剧烈的一次预期修正。
+11 月 29 日起，HN 上连续出现多个 Google 账号因 Gemini 使用被封的案例，其中一条帖子拿到 596 分。事件在 11 月 30 日升级：Sundar Pichai 在 X 上公开承诺复查与 Gemini 相关的账号封禁。12 月 1 日又有博主指出，封禁范围可能不止 Gemini，会波及整个 Google 账号体系。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Anthropic 股价跌破 83 美元 IPO 发行价 | 跌破发行价是估值回归还是流动性问题，需看后续几个交易日 |
-| 上市首日曾出现接近 2 万亿美元估值的报价 | 承销稳价头寸关闭后的真实供需尚未显现 |
-| IPO 前主要投资者对 1.5 万亿估值表示怀疑，预期一度下探至 1.1 万亿 | RSI 警告是风险披露还是真实技术判断，无法从文件判断 |
-| 承销行已关闭用于稳定股价的持仓 | AI 资产整体是否进入重定价周期，单一个案不足以定论 |
-| IPO 文件披露季度人力成本 17 亿美元，人均月约 10.7 万美元 |  |
-| 招股书警告公司可能「即将」接近递归自我改进（RSI） |  |
+| HN 帖子「Google account banned due to Gemini usage?」获 596 分 | 封禁触发条件（API Key 泄露？违规调用？地区？）官方未说明 |
+| Pichai 在 X 上公开表示会复查 Gemini 相关封禁 | Pichai 的「复查」是政策调整还是个案补救，尚不明确 |
+| 有报道称泄露的 Gemini API Key 可能导致整个 Google 账号被停用 | 受影响用户规模没有官方数字 |
+| 12 月 1 日有技术博客指出封禁可能不限于 Gemini 服务 | 是否会影响 Gemini API 的企业客户信心，待观察 |
 
 **📖 主编点评**
 
-这条对你有两层含义。表层：AI 一级/二级市场的估值锚正在松动，别把「某公司估值 X 万亿」当成技术实力的证据。深层：招股书里那句「可能即将接近 RSI」值得你单独记一笔——如果连 Anthropic 都在正式文件里写这个，说明 Agent 自我改进已经不是纯科幻话题，你在设计 Agent 时该开始想「如何给自我迭代设闸」。
+如果你把 Gemini 接进了任何个人项目或工作流，今天就去做两件事：检查 API Key 是否曾出现在公开仓库或前端代码里，以及给关键账号配好备用登录方式。账号级封禁的杀伤力远大于模型不可用——你丢的是邮箱、云盘、文档一整套。
+
+📺 [打开原文](https://twitter.com/complex_maths/status/2126864616538165581)
+
+---
+
+## 🌟 股票
+
+### 4. Anthropic 跌破 83 美元 IPO 发行价，上市首周涨幅全部回吐
+
+**[股票]** · ⭐⭐⭐⭐ · _thm_
+
+Reuters 11 月 24 日报道，Anthropic 股价跌破 83 美元的 IPO 发行价，上市初期的涨幅被完全抹去。此前 IPO 定价对应的估值预期从 1.1 万亿到 1.7 万亿美元反复摇摆，大机构本就持怀疑态度。承销银行还被曝关闭了原本用于稳定股价的仓位。这条是 AI 泡沫叙事里第一个有明确价格信号的裂缝。
+
+| ✅ 已确认 | ⚖️ 尚属判断 |
+|---|---|
+| Anthropic 股价跌破 83 美元 IPO 发行价，Reuters 11 月 24 日报道 | 跌破发行价是短期情绪还是估值重估的开始，需要看后续几个季度 |
+| IPO 前估值预期在 1.1T 至 1.7T 美元区间反复下调 | 承销稳定仓位关闭后股价波动会放大，但幅度未知 |
+| 承销银行关闭了用于稳定股价的仓位，Reuters 报道 | Anthropic 的 9000 亿美元 AI 支出承诺能否兑现，是长期估值的核心变量 |
+| IPO 文件披露季度人力成本 17 亿美元，人均月约 10.7 万美元 | 这轮回调是否会传导到其他 AI 公司 IPO 定价，尚无证据 |
+
+**📖 主编点评**
+
+你不需要交易这只股票，但要看懂它的信号意义：AI 公司的估值正在从「叙事定价」转向「现金流定价」。这对你的判断有直接用处——当有人跟你说某个 AI 项目「估值逻辑和 Anthropic 一样」时，你可以反问一句：Anthropic 自己都跌破发行价了。
 
 📺 [打开原文](https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/)
 
@@ -102,22 +99,21 @@ Reuters 报道 Anthropic 股价跌破 83 美元 IPO 发行价，首日上市后�
 
 ## 🌟 AI
 
-### 5. 折腾一年把 Agent 自动化系统开源：一个个人开发者的完整 Agent 工作流落地样本
+### 5. 数字生命卡兹克开源自己折腾一年的 Agent 自动化系统
 
-**[AI]** · ⭐⭐⭐⭐ · _数字生命卡兹克 / Bilibili_
+**[AI]** · ⭐⭐⭐⭐ · _数字生命卡兹克_
 
-数字生命卡兹克把折腾一年的 Agent 自动化系统开源了。在满屏「保姆级教程」里，这条的价值不在教学，而在于它是一个真实跑了一年、被作者自己天天用的系统——这类「个人 Agent 工作流的完整落地样本」比任何 10 集教程都稀缺，正好对上你在做的 content-curator。
+11 月 12 日，数字生命卡兹克发布视频《折腾一年，我把 Agent 自动化系统开源了》。这条在候选池里分数不算最高，但它是少数同时满足「真实工程细节 + 开源代码 + 一年迭代经验」的内容。对正在做 content-curator 的你来说，这是一个可以直接对照架构的同类项目，而不是又一个教程。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 作者开源了自己使用约一年的 Agent 自动化系统 | 系统的架构选型（自建 vs 基于 Claude Code/MCP）摘要未说明，需看仓库 |
-| 发布在 Bilibili，作者为数字生命卡兹克 | 「自动化」覆盖哪些环节（采集/筛选/推送）未知 |
-| 内容形态是开源项目而非纯教程视频 | 维护活跃度与文档完整度无法从候选信息判断 |
-|  | 是否可直接复用到 content-curator 场景，取决于其抽象层次 |
+| 作者称系统迭代约一年后开源 | 开源仓库的具体技术栈与架构，视频摘要未披露，需看仓库 |
+| 视频发布于 11 月 12 日，B 站平台 | 「一年折腾」的实际复杂度与可复用性，需要读代码判断 |
+| 内容为 Agent 自动化系统的完整开源，非片段演示 | 是否包含 MCP / Skills / 子 Agent 等你关心的机制，未知 |
 
 **📖 主编点评**
 
-建议你直接去读源码而不是看视频：重点看它怎么组织「定时触发 → 抓取 → 模型筛选 → 输出」这条链路，以及状态和失败重试怎么存。你的 content-curator 大概率会遇到同样的三个坑——去重、失败重跑、成本控制。把它的解法抄进你的设计文档，比从零想快得多，也是简历上「参考并改进开源实现」的实证。
+这是本期最贴合你当前项目的一条。建议你花 30 分钟看视频、再花 1 小时读仓库，重点看三件事：它怎么组织多步任务的状态、怎么处理失败重试、怎么把 prompt 和配置分离。这三块正是 content-curator 从 demo 走向长期工具的关键，抄结构比抄代码有用。
 
 📺 [打开原文](http://www.bilibili.com/video/av117602563196687)
 
@@ -127,48 +123,57 @@ Reuters 报道 Anthropic 股价跌破 83 美元 IPO 发行价，首日上市后�
 
 ### AI 算力 / 半导体
 
-- [Nvdriver：面向 Nvidia GPU 的 clean-room 开源 Rust Linux 内核驱动](https://github.com/QuixiAI/nvdriver) —— 919 分。Rust 写 GPU 内核驱动、clean-room 实现，工程含量高但离你的 Agent 主线较远，放备选。
-  _Hacker News_
-- [四起联邦案件追踪 9.74 亿美元 Nvidia 芯片与服务器流向中国](https://ailately.com/articles/chip-smuggling-route-to-china) —— 走私路径的具体拆解，是头条 1 的事实底座，想深挖合规风险就看这篇。
-  _Hacker News_
-- [Nvidia 据报再砍 Q4 游戏 GPU 供应 20-30%](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4) —— 算力向数据中心倾斜的又一个侧面证据，对装机党是坏消息，对判断供给结构是好信号。
-  _Hacker News_
-- [Intel 预告下一代 Nova Lake，命名 Core Ultra Series 4，预计 1 月揭晓](https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january) —— Intel 的下一代桌面路线首次给出命名与时间窗，硬件向但信息增量明确。
-  _Tom's Hardware_
+- [Nvidia 宣布扩展国家安全与出口管制合规体系，新设三个高管岗](https://www.tomshardware.com/tech-industry/policy/nvidia-announced-expanded-national-security-and-export-controls-compliance-programs-company-hiring-three-new-compliance-roles-reporting-to-ceo) —— 新设首席合规官、首席安全官、全球情报与国家安全 VP 三个岗位，直接向 CEO 汇报——是治理补课，也是给国会看的姿态。
+  _Jowi Morales_
+- [Nvdriver：面向 Nvidia GPU 的 clean-room 开源 Rust Linux 内核驱动](https://github.com/QuixiAI/nvdriver) —— HN 919 分。clean-room 实现意味着不碰 Nvidia 专有代码，对开源驱动生态是实质性进展，值得电子信息背景的你读一眼架构。
+  _rreyes1979_
+- [四起联邦案件追踪 9.74 亿美元 Nvidia 芯片与服务器流向中国](https://ailately.com/articles/chip-smuggling-route-to-china) —— 走私路径的具体数字第一次被拼出来，是理解出口管制实际失效点的最好材料。
+  _ryanedennis_
+- [Intel 预告下一代 Nova Lake CPU，命名为 Core Ultra Series 4](https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january) —— 预计明年 1 月揭晓。对关注芯片架构的你是个时间锚点，但今天只有命名信息，信息量不足以进头条。
+  _Jake Roach_
 
 ### 大厂 AI 动态
 
-- [Amazon 发布首个开放权重模型 Ergo，主打保护企业 prompt 与数据不外流](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) —— AWS 首个自研开放权重模型，定位是「美国版、数据不出企业」，企业侧部署值得关注。
-  _TechCrunch_
-- [AI 数据创业公司 Eon 以 70 亿美元估值融资 2.5 亿美元](https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/) —— 一年内估值从 40 亿到 70 亿，AI 数据层仍在吸金，但摘要信息太少，够不上头条。
-  _TechCrunch_
-- [Meta 的 Muse Charm AI 硬件正式开卖，299 美元](https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/) —— AI 可穿戴的又一次尝试，价格与形态值得记一笔，但产品力待验证。
-  _TechCrunch_
-- [Google CEO 承诺复核因 Gemini 使用导致的 Google 账号封禁](https://twitter.com/sundarpichai/status/2127253022636130380) —— 账号封禁风波升级到 CEO 层面，用 Gemini API 的人该留意 key 泄露的连带风险。
-  _Hacker News_
+- [Amazon 发布首个开放权重模型 Ergo，主打保护企业数据不外流](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) —— AWS 首个自研开放权重模型，定位是「美国模型」以对抗中国开源模型，同时防止企业 prompt 流向闭源厂商。战略意义大于技术意义。
+  _Julie Bort_
+- [Google 据报计划用 AI「根本性重构」搜索，转向个人知识 Agent](https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report) —— 内部路线图显示搜索要变成知道你兴趣、能替你行动的 Agent。如果落地，会重塑整个内容分发链路——包括你做的 curator。
+  _Emma Roth_
+- [Gemini 4 Neon 登上 Models Engineering Index 第一](https://git-aarvin.github.io/mei/) —— HN 378 分。榜单本身权威性一般，但 Neon 被多方描述为 Opus 5.5 的竞争者，值得记下这个型号名。
+  _hn-aarvin_
+- [Meta 的 Muse Charm AI 穿戴设备正式开售，售价 299 美元](https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/) —— 可以通过对 Muse Agent 说话直接下单。硬件形态的 Agent 入口，观察它怎么定义交互比看参数有意思。
+  _Lucas Ropek_
 
 ### 股票
 
-- [Aschenbrenner 的 Situational Awareness 告知投资者第三季度亏损 65%](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797) —— AI 主题基金单季亏 65%，是 AI 资产重定价的另一个注脚，和头条 4 互为印证。
-  _WSJ / Hacker News_
-- [Nasdaq 抹平 2026 年全部涨幅](https://www.cnbc.com/2026/11/19/stock-market-today-live-updates.html) —— 大盘层面的背景板，说明 AI 股回调不是个别现象。
-  _CNBC / Hacker News_
+- [Aschenbrenner 的 Situational Awareness 基金告知投资者三季度亏损 65%](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797) —— AI 主题基金单季亏 65%，和 Anthropic 跌破发行价是同一个故事的两面：AI 资产正在被重新定价。
+  _vismit2000_
+- [Net Interest：供需——在 AI 经济内部寻找均衡](https://www.netinterest.co/p/supply-and-demand) —— Marc Rubinstein 用银行家视角拆 AI 经济的供需结构，长文，适合周末读。比新闻更接近「为什么」。
+  _Marc Rubinstein_
 
 ### 金融
 
-- [美联储担忧 AI Agent 可能触发银行挤兑](https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566) —— 监管视角下的 Agent 系统性风险，概念先行但值得你这种 Agent 玩家知道监管在想什么。
-  _Hacker News_
-- [巴西税务局在 GitHub 以 MIT 协议开源其税务计算器](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria) —— 790 分。政府级税务逻辑开源，工程与公共治理双重意义，但和你的方向关联弱。
-  _Hacker News_
-- [Oracle 申请增发 200 亿美元股票与债券为 AI 建设融资](https://www.cnbc.com/2026/11/02/oracle-files-to-sell-20-billion-in-new-stock-bonds-to-finance-ai-buildout.html) —— AI 基建的融资侧证据，和 Anthropic IPO、CoreWeave 一起构成「AI 靠债市供血」的图景。
-  _Hacker News_
+- [美联储担心 AI Agent 可能触发银行挤兑](https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566) —— Agent 自动执行提款的速度可能超过传统风控响应。概念阶段，但对做 Agent 的人是重要的边界提醒。
+  _pera_
+- [Oracle 申请发行 200 亿美元新股与债券，为 AI 基建融资](https://www.cnbc.com/2026/11/02/oracle-files-to-sell-20-billion-in-new-stock-bonds-to-finance-ai-buildout.html) —— AI 基建的融资方式正在从自有现金流转向资本市场，这是泡沫论者最爱引用的证据类型。
+  _smartmic_
+- [巴西税务机关在 GitHub 以 MIT 协议开源其税务计算器](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria) —— HN 790 分。政府级税务逻辑开源是罕见案例，对理解「复杂规则如何写成代码」有参考价值。
+  _dvaplima_
 
 ### 电子信息与芯片
 
-- [Polymarket 上黄仁勋回归事件的内部交易调查](https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/) —— 483 分。预测市场内幕交易的取证式分析，方法有趣，是头条 1 的边角料。
-  _Hacker News_
-- [Foreign Policy：黄仁勋回归是美国史上最大的国家安全丑闻](https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/) —— 观点强烈的评论文章，给你头条 1 提供对立面的政策视角，注意是评论非事实报道。
-  _Hacker News_
+- [Polymarket 内幕交易调查：Huang 回归事件中的异常账户](https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/) —— HN 483 分。把预测市场、内幕信息与公司治理串在一起，是本期 Nvidia 故事里最被低估的一条支线。
+  _oska_
+- [Foreign Policy：Huang 的回归是美国史上最大的国家安全丑闻](https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/) —— 观点鲜明的地缘政治分析。和头条第 1 条对照读，能看清同一事件在产业与安全两个框架下的不同解读。
+  _ortusdux_
+
+### AI
+
+- [Claude Code 从 0 到 1 全攻略：MCP / SubAgent / Agent Skill / Hook 全流程](http://www.bilibili.com/video/av115954889596221) —— 135 万播放，带完整时间戳，覆盖 MCP、SubAgent、Skill、Hook。是老内容但结构最全，适合当参考手册而非新闻。
+  _马克的技术工作坊_
+- [从零实现自己的 agent 第十一期：多 agent 协作](http://www.bilibili.com/video/av117496514418485) —— 带教学仓库和实战项目两个 GitHub 链接。系列教程里少见的持续更新 + 有源码，适合对照你的多 Agent 设计。
+  _小单说AI_
+- [用 AI 做了 500 多个网站后，程序员鱼皮开源 VibeFather 模板库](http://www.bilibili.com/video/av117666283002439) —— 提供完整提示词和设计规范文档，主打省 token。对做 side project 的人有实操价值，但商业推广成分明显。
+  _程序员鱼皮_
 
 ---
 
