@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-01T20:46:39.413475+00:00",
+  "fetched_at": "2026-12-03T01:55:46.022641+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -12,15 +12,32 @@
     "Net Interest（金融行业深度）": 20,
     "华尔街见闻 API": 0,
     "arXiv q-fin（量化金融论文）": 0,
-    "HN · Federal Reserve": 1,
+    "HN · Federal Reserve": 0,
     "HN · inflation": 0,
     "HN · Tesla": 1,
-    "HN · finance": 15,
+    "HN · finance": 19,
     "HN · fed": 12
   },
   "subtopics": [],
-  "total": 58,
+  "total": 62,
   "items": [
+    {
+      "id": "rss:https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+      "title": "AWS re:Invent, Structural Security, Containing Agents",
+      "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://stratechery.com/feed/",
+        "name": "Ben Thompson",
+        "feed_title": "Stratechery by Ben Thompson"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-02T11:00:00+00:00",
+      "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
+      "lang": "en"
+    },
     {
       "id": "rss:https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
       "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
@@ -175,20 +192,20 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://stratechery.com/2026/obituaries/",
-      "title": "Obituaries",
-      "url": "https://stratechery.com/2026/obituaries/",
+      "id": "rss:https://www.netinterest.co/p/bye-bye-buffett",
+      "title": "Bye Bye Buffett",
+      "url": "https://www.netinterest.co/p/bye-bye-buffett",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://stratechery.com/feed/",
-        "name": "Ben Thompson",
-        "feed_title": "Stratechery by Ben Thompson"
+        "id": "https://www.netinterest.co/feed",
+        "name": "Marc Rubinstein",
+        "feed_title": "Net Interest"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-16T11:02:49+00:00",
-      "summary": "The demise of Jensen Huang was the end of a great many things, including Nvidia's long-term prospects, the AI bubble, and the exceptional way in which the U.S. viewed itself in the world.",
+      "published_at": "2026-12-02T11:34:54+00:00",
+      "summary": "A Recap of Some of My Best Buffett Bits",
       "lang": "en"
     },
     {
@@ -515,42 +532,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.netinterest.co/p/stretch-marks",
-      "title": "Stretch Marks",
-      "url": "https://www.netinterest.co/p/stretch-marks",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.netinterest.co/feed",
-        "name": "Marc Rubinstein",
-        "feed_title": "Net Interest"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-07-03T16:38:39+00:00",
-      "summary": "A Case Study in Financial Engineering",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50690625",
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50690625",
-        "name": "ryanedennis",
-        "hn_url": "https://news.ycombinator.com/item?id=50690625"
-      },
-      "duration_sec": null,
-      "views": 335,
-      "comments": 159,
-      "published_at": "2026-11-29T18:28:11+00:00",
-      "summary": "",
-      "matched_keyword": "Federal Reserve",
-      "lang": "en"
-    },
-    {
       "id": "hn:50594937",
       "title": "Tesla launches FSD v15, targets its biggest weaknesses, from signs to potholes",
       "url": "https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view/",
@@ -567,25 +548,6 @@
       "published_at": "2026-11-22T00:14:05+00:00",
       "summary": "",
       "matched_keyword": "Tesla",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50342284",
-      "title": "Oracle files to sell $20B in new stock, bonds to finance AI buildout",
-      "url": "https://www.cnbc.com/2026/11/02/oracle-files-to-sell-20-billion-in-new-stock-bonds-to-finance-ai-buildout.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50342284",
-        "name": "smartmic",
-        "hn_url": "https://news.ycombinator.com/item?id=50342284"
-      },
-      "duration_sec": null,
-      "views": 200,
-      "comments": 176,
-      "published_at": "2026-11-02T19:27:37+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
       "lang": "en"
     },
     {
@@ -608,6 +570,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50715370",
+      "title": "AI is now the biggest threat to global finance",
+      "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50715370",
+        "name": "samizdis",
+        "hn_url": "https://news.ycombinator.com/item?id=50715370"
+      },
+      "duration_sec": null,
+      "views": 15,
+      "comments": 3,
+      "published_at": "2026-12-01T14:21:36+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
       "id": "hn:50562754",
       "title": "Anthropic’s Nasdaq debut",
       "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
@@ -620,7 +601,7 @@
       },
       "duration_sec": null,
       "views": 1148,
-      "comments": 2347,
+      "comments": 2344,
       "published_at": "2026-11-19T17:02:40+00:00",
       "summary": "",
       "matched_keyword": "finance",
@@ -641,25 +622,6 @@
       "views": 525,
       "comments": 234,
       "published_at": "2026-11-05T23:09:57+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50346153",
-      "title": "Intel stock collapse worsens as $3.5T chip rout spreads",
-      "url": "https://finance.yahoo.com/markets/article/the-intel-stock-collapse-is-getting-worse--and-the-37-trillion-chip-rout-is-spreading-212154947.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50346153",
-        "name": "entryleveljobsc",
-        "hn_url": "https://news.ycombinator.com/item?id=50346153"
-      },
-      "duration_sec": null,
-      "views": 237,
-      "comments": 227,
-      "published_at": "2026-11-03T00:08:53+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -734,7 +696,7 @@
       },
       "duration_sec": null,
       "views": 72,
-      "comments": 67,
+      "comments": 66,
       "published_at": "2026-11-29T00:57:07+00:00",
       "summary": "",
       "matched_keyword": "finance",
@@ -852,6 +814,120 @@
       "published_at": "2026-11-05T20:58:36+00:00",
       "summary": "",
       "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50722408",
+      "title": "Warren Buffett, the 'Oracle of Omaha,' Dies at 96",
+      "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50722408",
+        "name": "dcgudeman",
+        "hn_url": "https://news.ycombinator.com/item?id=50722408"
+      },
+      "duration_sec": null,
+      "views": 21,
+      "comments": 1,
+      "published_at": "2026-12-01T23:12:56+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50641373",
+      "title": "Wall Street Expects Anthropic's Committed $900B Debt to Be Junk",
+      "url": "https://www.wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50641373",
+        "name": "mgh2",
+        "hn_url": "https://news.ycombinator.com/item?id=50641373"
+      },
+      "duration_sec": null,
+      "views": 20,
+      "comments": 4,
+      "published_at": "2026-11-25T12:08:31+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50632962",
+      "title": "CEO Colette Kress was left in the dark about Jensen Huang's return",
+      "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-longtime-cfo-and-now-former-interim-ceo-colette-kress-was-left-in-the-dark-about-jensen-huangs-return-report-144057460.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50632962",
+        "name": "Betelbuddy",
+        "hn_url": "https://news.ycombinator.com/item?id=50632962"
+      },
+      "duration_sec": null,
+      "views": 17,
+      "comments": 6,
+      "published_at": "2026-11-24T19:09:20+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50456668",
+      "title": "Anthropic says a key AI safety alarm has been triggered, days before its IPO",
+      "url": "https://finance.yahoo.com/markets/article/anthropic-says-a-key-ai-safety-alarm-has-been-triggered-days-before-its-ipo-171519615.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50456668",
+        "name": "healsdata",
+        "hn_url": "https://news.ycombinator.com/item?id=50456668"
+      },
+      "duration_sec": null,
+      "views": 15,
+      "comments": 12,
+      "published_at": "2026-11-11T18:23:31+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50386483",
+      "title": "Major Investors Are Skeptical Anthropic IPO Can Achieve $1.5T Valuation",
+      "url": "https://www.wsj.com/finance/major-investors-are-skeptical-anthropic-ipo-can-achieve-1-5-trillion-valuation-ca965d8b",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50386483",
+        "name": "sandinmyjoints",
+        "hn_url": "https://news.ycombinator.com/item?id=50386483"
+      },
+      "duration_sec": null,
+      "views": 14,
+      "comments": 3,
+      "published_at": "2026-11-06T00:17:47+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50690625",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50690625",
+        "name": "ryanedennis",
+        "hn_url": "https://news.ycombinator.com/item?id=50690625"
+      },
+      "duration_sec": null,
+      "views": 336,
+      "comments": 159,
+      "published_at": "2026-11-29T18:28:11+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
       "lang": "en"
     },
     {

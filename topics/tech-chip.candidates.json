@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-12-01T20:46:44.862659+00:00",
+  "fetched_at": "2026-12-03T01:55:51.089320+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -11,12 +11,12 @@
     "SemiAnalysis（半导体深度）": 10,
     "EE Times": 10,
     "HN · TSMC": 3,
-    "HN · Nvidia": 32,
+    "HN · Nvidia": 31,
     "HN · semiconductor": 2,
     "HN · 电子信息与芯片": 0
   },
   "subtopics": [],
-  "total": 56,
+  "total": 55,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -189,9 +189,9 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/metasilicon-at-electronica-2026-cto-on-automotive-cis-ai-vision-global-shutter-roadmap/",
-      "title": "MetaSilicon at electronica 2026: CTO on Automotive CIS, AI Vision, Global-Shutter Roadmap",
-      "url": "https://www.eetimes.com/metasilicon-at-electronica-2026-cto-on-automotive-cis-ai-vision-global-shutter-roadmap/",
+      "id": "rss:https://www.eetimes.com/unikey-electronics-simplifying-online-electronic-component-purchasing/",
+      "title": "Unikey Electronics: Simplifying Online Electronic Component Purchasing",
+      "url": "https://www.eetimes.com/unikey-electronics-simplifying-online-electronic-component-purchasing/",
       "platform": "rss",
       "source": {
         "type": "rss",
@@ -201,161 +201,161 @@
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-01T18:56:13+00:00",
-      "summary": "MetaSilicon debuts at electronica 2026 with automotive CIS, edge-AI vision and global-shutter plans—watch CTO Zheng Jianhua outline the roadmap. The post MetaSilicon at electronica 2026: CTO on Automotive CIS, AI Vision, Global-Shutter Roadmap appeared first on EE Times.",
+      "published_at": "2026-12-02T21:10:51+00:00",
+      "summary": "Explore how Unikey streamlines component buying with BOM tools, API ordering, technical alternatives, EDA links, and AI agents. The post Unikey Electronics: Simplifying Online Electronic Component Purchasing appeared first on EE Times.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/sowing-the-seeds-of-farm-autonomy/",
-      "title": "Sowing the Seeds of Farm Autonomy",
-      "url": "https://www.eetimes.com/sowing-the-seeds-of-farm-autonomy/",
+      "id": "rss:https://www.eetimes.com/southchip-at-electronica-munich-automotive-cockpit-adas-powertrain-solutions/",
+      "title": "Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions",
+      "url": "https://www.eetimes.com/southchip-at-electronica-munich-automotive-cockpit-adas-powertrain-solutions/",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.eetimes.com/feed",
-        "name": "Anne-Françoise Pelé",
+        "name": "EE Times",
         "feed_title": "EE Times"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-01T16:10:16+00:00",
-      "summary": "Agriculture is a proving ground for autonomous systems. The post Sowing the Seeds of Farm Autonomy appeared first on EE Times.",
+      "published_at": "2026-12-02T20:58:04+00:00",
+      "summary": "Explore Southchip’s electronica 2026 automotive chips for cockpits, ADAS, and powertrains, from 240W USB to ASIL D PMICs and eFuses. The post Southchip at Electronica Munich: Automotive Cockpit, ADAS &amp; Powertrain Solutions appeared first on EE Times.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/direct-800v-to-6v-conversion-for-ai-compute-infrastructure/",
-      "title": "Direct 800V-to-6V Conversion for AI Compute Infrastructure",
-      "url": "https://www.eetimes.com/direct-800v-to-6v-conversion-for-ai-compute-infrastructure/",
+      "id": "rss:https://www.eetimes.com/how-flytronics-is-expanding-sourcing-options-for-electronics-manufacturers/",
+      "title": "How Flytronics Is Expanding Sourcing Options for Electronics Manufacturers",
+      "url": "https://www.eetimes.com/how-flytronics-is-expanding-sourcing-options-for-electronics-manufacturers/",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.eetimes.com/feed",
-        "name": "Marco Ruggeri, Director of Power System Architecture, Pietro Scalia, Head of Power System Marketing and Architecture, Gowri Sankaravarma Kuricheti, Principal System Engineer, Durga Rao N K, Senior Staff System Engineer, Renesas Electronics Corporation",
+        "name": "EE Times",
         "feed_title": "EE Times"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-01T15:00:00+00:00",
-      "summary": "AI&#8217;s rapid expansion is transforming the electrical architecture of data centers as demands from all components are driving rack power levels beyond what can be served by coventional server infrastrucutures. Read how a direct 800V to 6V conversion solution eliminates intermediate 48V and 12V stages from the xPU power chain, retains the benefits of high-voltage [&#8230;] The post Direct 800V-to-6V Conversion for AI Compute Infrastructure appeared first on EE Times.",
+      "published_at": "2026-12-02T20:46:00+00:00",
+      "summary": "See how Flytronics blends local teams, authorized lines, and digital sourcing to help electronics makers ease shortages and cost pressure. The post How Flytronics Is Expanding Sourcing Options for Electronics Manufacturers appeared first on EE Times.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/accelerating-llm-inference-for-physical-ai-with-speculative-decoding/",
-      "title": "Accelerating LLM Inference for Physical AI with Speculative Decoding",
-      "url": "https://www.eetimes.com/accelerating-llm-inference-for-physical-ai-with-speculative-decoding/",
+      "id": "rss:https://www.eetimes.com/beyond-distribution-explore-smart-core-clouds-booth-highlights-at-electronica-2026-munich/",
+      "title": "Beyond Distribution: Explore Smart-core Cloud’s Booth Highlights at electronica 2026, Munich",
+      "url": "https://www.eetimes.com/beyond-distribution-explore-smart-core-clouds-booth-highlights-at-electronica-2026-munich/",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.eetimes.com/feed",
-        "name": "Prasad Naik Software Engineer, Platform Architecture, SiMa.ai // Florian Voss Senior Machine Learning Engineer, SiMa.ai // David Olsen Senior Manager, Product Marketing, SiMa.ai",
+        "name": "EE Times",
         "feed_title": "EE Times"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-01T15:00:00+00:00",
-      "summary": "For Physical AI applications, responsive on-device intelligence is essential, yet traditional Large Language Model (LLM) inference can struggle to deliver fast responses within tight power and memory constraints. Accelerating LLM inference without increasing power consumption is critical for enabling more capable Physical AI systems. This paper explores how SiMa.ai has implemented speculative decoding on its [&#8230;] The post Accelerating LLM Inference for Physical AI with Speculative Decoding ...",
+      "published_at": "2026-12-02T20:31:36+00:00",
+      "summary": "Explore Smart-core Cloud at electronica 2026: 300+ authorized brands, labs, global sourcing, vision PCBA, and low-light imaging. The post Beyond Distribution: Explore Smart-core Cloud’s Booth Highlights at electronica 2026, Munich appeared first on EE Times.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/understanding-accuracy-and-resolution-for-magnetic-angle-sensors/",
-      "title": "Understanding Accuracy and Resolution for Magnetic Angle Sensors",
-      "url": "https://www.eetimes.com/understanding-accuracy-and-resolution-for-magnetic-angle-sensors/",
+      "id": "rss:https://www.eetimes.com/the-secret-sauce-why-amazon-is-paying-7-5b-for-decart/",
+      "title": "The Secret Sauce: Why Amazon Is Paying $7.5B for Decart",
+      "url": "https://www.eetimes.com/the-secret-sauce-why-amazon-is-paying-7-5b-for-decart/",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.eetimes.com/feed",
-        "name": "Monolithic Power Systems, Inc. (MPS)",
+        "name": "Moshe Zalcberg",
         "feed_title": "EE Times"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-01T14:00:00+00:00",
-      "summary": "Learn how magnetic angle sensor accuracy and resolution affect position measurement, and explore key factors for precise, reliable sensing applications. The post Understanding Accuracy and Resolution for Magnetic Angle Sensors appeared first on EE Times.",
+      "published_at": "2026-12-02T19:31:29+00:00",
+      "summary": "Amazon's $7.5 billion acquisition of Decart underscores the growing importance of software optimization as it prepares to sell Trainium chips beyond AWS. The post The Secret Sauce: Why Amazon Is Paying $7.5B for Decart appeared first on EE Times.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips/",
-      "title": "Before Quantum Computers Scale, Someone Has to Test the Chips",
-      "url": "https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips/",
+      "id": "rss:https://www.eetimes.com/analog-ic-company-sg-micro-global-strategy-innovation-and-the-road-ahead/",
+      "title": "Analog IC Company SG Micro: Global Strategy, Innovation, and the Road Ahead",
+      "url": "https://www.eetimes.com/analog-ic-company-sg-micro-global-strategy-innovation-and-the-road-ahead/",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.eetimes.com/feed",
-        "name": "Pat Brans",
+        "name": "EE Times",
         "feed_title": "EE Times"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-01T09:26:18+00:00",
-      "summary": "QuantaMap and OrangeQS are tackling complementary problems: measuring qubit performance and finding the physical defects that might explain it. The post Before Quantum Computers Scale, Someone Has to Test the Chips appeared first on EE Times.",
+      "published_at": "2026-12-02T16:35:17+00:00",
+      "summary": "SG Micro outlines its Europe push, BMS AFE tech, acquisitions, and 2026 growth bets in AI, data centers, and robotics. The post Analog IC Company SG Micro: Global Strategy, Innovation, and the Road Ahead appeared first on EE Times.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/canada-tackles-lab-to-fab-skills-gap/",
-      "title": "Canada Tackles Lab-to-Fab Skills Gap",
-      "url": "https://www.eetimes.com/canada-tackles-lab-to-fab-skills-gap/",
+      "id": "rss:https://www.eetimes.com/how-nordic-semiconductor-is-building-the-complete-wireless-iot-solution/",
+      "title": "How Nordic Semiconductor is Building the Complete Wireless IoT Solution",
+      "url": "https://www.eetimes.com/how-nordic-semiconductor-is-building-the-complete-wireless-iot-solution/",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.eetimes.com/feed",
-        "name": "Gary Hilson",
+        "name": "EE Times",
         "feed_title": "EE Times"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "summary": "Hands-on training, accessible prototyping and testing facilities, and a larger base of Canadian employers could keep homegrown chip talent from leaving. The post Canada Tackles Lab-to-Fab Skills Gap appeared first on EE Times.",
+      "published_at": "2026-12-02T14:53:12+00:00",
+      "summary": "Explore how Nordic combines silicon, software, cloud, security and edge AI into a chip-to-cloud wireless IoT platform. The post How Nordic Semiconductor is Building the Complete Wireless IoT Solution appeared first on EE Times.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth/",
-      "title": "Scaling Physical AI Requires More Memory Bandwidth",
-      "url": "https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth/",
+      "id": "rss:https://www.eetimes.com/biwin-enterprise-ssds-ai-performance-capacity-density-and-data-center-resilience/",
+      "title": "BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience",
+      "url": "https://www.eetimes.com/biwin-enterprise-ssds-ai-performance-capacity-density-and-data-center-resilience/",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.eetimes.com/feed",
-        "name": "Soham Mondal",
+        "name": "EE Times",
         "feed_title": "EE Times"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-30T19:44:05+00:00",
-      "summary": "Physical AI is memory-bound: Why AVs and robots need LPDDR6 and 1–2 TB/s. The post Scaling Physical AI Requires More Memory Bandwidth appeared first on EE Times.",
+      "published_at": "2026-12-02T14:19:20+00:00",
+      "summary": "Explore BIWIN’s enterprise SSD lineup for AI throughput, dense capacity, OCP management, and resilient data-center storage. Watch the interview. The post BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience appeared first on EE Times.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/ul-217-smoke-detector-module-with-nuisance-detection/",
-      "title": "UL-217 Smoke Detector Module with Nuisance Detection",
-      "url": "https://www.eetimes.com/ul-217-smoke-detector-module-with-nuisance-detection/",
+      "id": "rss:https://www.eetimes.com/can-ai-master-the-art-of-analog-design/",
+      "title": "Can AI Master the Art of Analog Design?",
+      "url": "https://www.eetimes.com/can-ai-master-the-art-of-analog-design/",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.eetimes.com/feed",
-        "name": "Analog Devices, Inc.",
+        "name": "Kexun Zhang, Head of Research, ChipAgents",
         "feed_title": "EE Times"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-30T15:00:00+00:00",
-      "summary": "Modern smoke alarms must detect multiple fire types quickly while avoiding false alarms caused by everyday activities such as cooking. This paper explains a practical photoelectric reference design that uses dual-wavelength optical sensing and a tested detection algorithm to distinguish smoke and fire conditions from nuisance events. Engineers will learn how optical backscatter, obscuration, and [&#8230;] The post UL-217 Smoke Detector Module with Nuisance Detection appeared first on EE Times.",
+      "published_at": "2026-12-02T14:00:00+00:00",
+      "summary": "Discover how physics-aware AI models accelerate analog circuit design, automate simulation and verification, and help engineers achieve faster design closure. The post Can AI Master the Art of Analog Design? appeared first on EE Times.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/heronic-uses-ai-to-bring-specialized-ai-hardware-within-reach-for-small-volumes/",
-      "title": "Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes",
-      "url": "https://www.eetimes.com/heronic-uses-ai-to-bring-specialized-ai-hardware-within-reach-for-small-volumes/",
+      "id": "rss:https://www.eetimes.com/how-adi-technology-powers-dexterous-manipulation-in-humanoid-robots/",
+      "title": "How ADI Technology Powers Dexterous Manipulation in Humanoid Robots",
+      "url": "https://www.eetimes.com/how-adi-technology-powers-dexterous-manipulation-in-humanoid-robots/",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.eetimes.com/feed",
-        "name": "Sally Ward-Foxton",
+        "name": "EE Times",
         "feed_title": "EE Times"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-30T13:05:00+00:00",
-      "summary": "AI is bringing custom chips closer to the user, Heronic CEO Alex Montgomerie-Corcoran told EE Times. The post Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes appeared first on EE Times.",
+      "published_at": "2026-12-02T13:56:36+00:00",
+      "summary": "See how ADI sensing, motor control, and edge intelligence enable humanoid robot hands to grasp and manipulate objects with precision. The post How ADI Technology Powers Dexterous Manipulation in Humanoid Robots appeared first on EE Times.",
       "lang": "en"
     },
     {
@@ -427,8 +427,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50611576"
       },
       "duration_sec": null,
-      "views": 2869,
-      "comments": 3837,
+      "views": 2871,
+      "comments": 3838,
       "published_at": "2026-11-23T14:00:18+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -465,8 +465,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50698903"
       },
       "duration_sec": null,
-      "views": 919,
-      "comments": 453,
+      "views": 945,
+      "comments": 468,
       "published_at": "2026-11-30T12:24:47+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -484,7 +484,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50689389"
       },
       "duration_sec": null,
-      "views": 374,
+      "views": 376,
       "comments": 105,
       "published_at": "2026-11-29T16:24:27+00:00",
       "summary": "",
@@ -522,9 +522,28 @@
         "hn_url": "https://news.ycombinator.com/item?id=50690625"
       },
       "duration_sec": null,
-      "views": 335,
+      "views": 336,
       "comments": 159,
       "published_at": "2026-11-29T18:28:11+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50730556",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50730556",
+        "name": "jonbaer",
+        "hn_url": "https://news.ycombinator.com/item?id=50730556"
+      },
+      "duration_sec": null,
+      "views": 313,
+      "comments": 924,
+      "published_at": "2026-12-02T15:41:51+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -579,9 +598,28 @@
         "hn_url": "https://news.ycombinator.com/item?id=50694304"
       },
       "duration_sec": null,
-      "views": 288,
-      "comments": 248,
+      "views": 290,
+      "comments": 249,
       "published_at": "2026-11-30T00:53:27+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50731700",
+      "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50731700",
+        "name": "blinding-streak",
+        "hn_url": "https://news.ycombinator.com/item?id=50731700"
+      },
+      "duration_sec": null,
+      "views": 136,
+      "comments": 116,
+      "published_at": "2026-12-02T16:47:26+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -625,25 +663,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50538942",
-      "title": "Nvidia Chair Harvey Jones says board doesn't intend to reinstate Huang as CEO",
-      "url": "https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50538942",
-        "name": "mfiguiere",
-        "hn_url": "https://news.ycombinator.com/item?id=50538942"
-      },
-      "duration_sec": null,
-      "views": 56,
-      "comments": 47,
-      "published_at": "2026-11-17T22:08:34+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50629620",
       "title": "Nvidia board's Huang reversal raises doubts about independence, critics say",
       "url": "https://www.reuters.com/legal/transactional/nvidia-boards-huang-reversal-raises-doubts-about-independence-critics-say-2026-11-24/",
@@ -682,6 +701,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50706892",
+      "title": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
+      "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50706892",
+        "name": "tartoran",
+        "hn_url": "https://news.ycombinator.com/item?id=50706892"
+      },
+      "duration_sec": null,
+      "views": 35,
+      "comments": 6,
+      "published_at": "2026-11-30T21:43:30+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
       "id": "hn:50621127",
       "title": "Short Nvidia Fund Halted After 91% Wipeout",
       "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-23-2026/card/short-nvidia-fund-halted-after-91-wipeout-myoKEHNFkGcseucDUC48",
@@ -696,25 +734,6 @@
       "views": 33,
       "comments": 7,
       "published_at": "2026-11-23T23:36:26+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50706892",
-      "title": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
-      "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50706892",
-        "name": "tartoran",
-        "hn_url": "https://news.ycombinator.com/item?id=50706892"
-      },
-      "duration_sec": null,
-      "views": 33,
-      "comments": 6,
-      "published_at": "2026-11-30T21:43:30+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -789,7 +808,7 @@
       },
       "duration_sec": null,
       "views": 30,
-      "comments": 3,
+      "comments": 4,
       "published_at": "2026-11-30T19:24:25+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -834,25 +853,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50539385",
-      "title": "Nvidia says it does not intend to reinstate Jensen Huang as CEO",
-      "url": "https://www.theverge.com/report/1035465/nvidia-says-it-will-not-reinstate-jensen-huang-as-ceo",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50539385",
-        "name": "granto",
-        "hn_url": "https://news.ycombinator.com/item?id=50539385"
-      },
-      "duration_sec": null,
-      "views": 27,
-      "comments": 8,
-      "published_at": "2026-11-17T22:51:01+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50570920",
       "title": "No spy. No temptress. The Nvidia love affair is called RICO",
       "url": "https://www.gregpalast.com/the-so-called-affair-between-the-nvidia-chief-and-the-chinese-spy/",
@@ -891,25 +891,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50650099",
-      "title": "Nvidia Replaces Enron On S&P 500 (2001)",
-      "url": "https://www.gamedeveloper.com/game-platforms/nvidia-replaces-enron-on-s-p-500",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50650099",
-        "name": "_DeadFred_",
-        "hn_url": "https://news.ycombinator.com/item?id=50650099"
-      },
-      "duration_sec": null,
-      "views": 22,
-      "comments": 0,
-      "published_at": "2026-11-26T01:13:36+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50626578",
       "title": "Investigation of Polymarket Insider Trading on the Reinstatement of Jensen Huang",
       "url": "https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/",
@@ -922,7 +903,7 @@
       },
       "duration_sec": null,
       "views": 483,
-      "comments": 277,
+      "comments": 278,
       "published_at": "2026-11-24T11:13:55+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -941,7 +922,7 @@
       },
       "duration_sec": null,
       "views": 351,
-      "comments": 266,
+      "comments": 267,
       "published_at": "2026-11-23T23:11:38+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",

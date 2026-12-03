@@ -2,17 +2,17 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-01T20:46:29.599724+00:00",
+  "fetched_at": "2026-12-03T01:55:39.108286+00:00",
   "platforms": [
     "hackernews",
     "rss"
   ],
   "source_stats": {
     "华尔街见闻 API": 0,
-    "HN · stock market": 13,
-    "HN · IPO": 25,
-    "HN · earnings": 1,
-    "HN · Federal Reserve": 1,
+    "HN · stock market": 14,
+    "HN · IPO": 26,
+    "HN · earnings": 0,
+    "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
     "Bilibili · A股": 0,
     "Net Interest": 20
@@ -32,7 +32,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50556287"
       },
       "duration_sec": null,
-      "views": 409,
+      "views": 410,
       "comments": 189,
       "published_at": "2026-11-19T05:09:11+00:00",
       "summary": "",
@@ -54,6 +54,25 @@
       "views": 293,
       "comments": 167,
       "published_at": "2026-11-24T11:51:05+00:00",
+      "summary": "",
+      "matched_keyword": "stock",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50733554",
+      "title": "US emergency oil stockpile plunges to lows not seen since 1982",
+      "url": "https://www.cnn.com/2026/12/02/economy/oil-reserves-trump-iran-war",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50733554",
+        "name": "everybodyknows",
+        "hn_url": "https://news.ycombinator.com/item?id=50733554"
+      },
+      "duration_sec": null,
+      "views": 52,
+      "comments": 21,
+      "published_at": "2026-12-02T18:38:42+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -127,8 +146,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50574383"
       },
       "duration_sec": null,
-      "views": 533,
-      "comments": 943,
+      "views": 534,
+      "comments": 944,
       "published_at": "2026-11-20T13:29:59+00:00",
       "summary": "",
       "matched_keyword": "stock",
@@ -299,27 +318,8 @@
       },
       "duration_sec": null,
       "views": 435,
-      "comments": 808,
+      "comments": 809,
       "published_at": "2026-11-24T13:23:47+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50344919",
-      "title": "The SEC Should Block Anthropic's IPO to Protect the Public",
-      "url": "https://www.techpolicy.press/the-sec-should-block-anthropics-ipo-to-protect-the-public/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50344919",
-        "name": "cdrnsf",
-        "hn_url": "https://news.ycombinator.com/item?id=50344919"
-      },
-      "duration_sec": null,
-      "views": 406,
-      "comments": 324,
-      "published_at": "2026-11-02T22:30:47+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
@@ -337,7 +337,7 @@
       },
       "duration_sec": null,
       "views": 322,
-      "comments": 633,
+      "comments": 632,
       "published_at": "2026-11-06T16:54:36+00:00",
       "summary": "",
       "matched_keyword": "IPO",
@@ -355,8 +355,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50678290"
       },
       "duration_sec": null,
-      "views": 209,
-      "comments": 75,
+      "views": 213,
+      "comments": 77,
       "published_at": "2026-11-28T14:54:24+00:00",
       "summary": "",
       "matched_keyword": "IPO",
@@ -434,25 +434,6 @@
       "views": 84,
       "comments": 102,
       "published_at": "2026-11-03T11:16:07+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50342424",
-      "title": "Anthropic reveals $900B AI spending commitments ahead of IPO",
-      "url": "https://www.ft.com/content/4d91dbab-6fe4-45ab-beee-d77e091cb37f",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50342424",
-        "name": "zomtorg",
-        "hn_url": "https://news.ycombinator.com/item?id=50342424"
-      },
-      "duration_sec": null,
-      "views": 74,
-      "comments": 44,
-      "published_at": "2026-11-02T19:36:37+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
@@ -591,20 +572,39 @@
       "lang": "en"
     },
     {
-      "id": "hn:50337454",
-      "title": "Jobless tech workers are being left out of San Francisco's AI boom",
-      "url": "https://www.bloomberg.com/news/features/2026-09-17/san-francisco-s-ai-wealth-boom-skirts-engineers-as-openai-anthropic-ipos-near",
+      "id": "hn:50553581",
+      "title": "Anthropic reportedly prices its IPO at $83 per share, valuing at $1.5T",
+      "url": "https://apnews.com/article/anthropic-ipo-pricing-70b660ddf900d90bbf484ecdf1fb441c",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50337454",
-        "name": "mancerayder",
-        "hn_url": "https://news.ycombinator.com/item?id=50337454"
+        "id": "50553581",
+        "name": "6thbit",
+        "hn_url": "https://news.ycombinator.com/item?id=50553581"
       },
       "duration_sec": null,
-      "views": 188,
-      "comments": 259,
-      "published_at": "2026-11-02T14:40:05+00:00",
+      "views": 17,
+      "comments": 27,
+      "published_at": "2026-11-18T23:00:26+00:00",
+      "summary": "",
+      "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50445463",
+      "title": "Anthropic Targets $1.4T Valuation in IPO",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-10/anthropic-targets-1-4-trillion-valuation-in-ipo-video",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50445463",
+        "name": "rndsignals",
+        "hn_url": "https://news.ycombinator.com/item?id=50445463"
+      },
+      "duration_sec": null,
+      "views": 16,
+      "comments": 2,
+      "published_at": "2026-11-10T19:56:11+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
@@ -648,41 +648,58 @@
       "lang": "en"
     },
     {
-      "id": "hn:50538942",
-      "title": "Nvidia Chair Harvey Jones says board doesn't intend to reinstate Huang as CEO",
-      "url": "https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html",
+      "id": "hn:50529644",
+      "title": "Who Is Anthropic Kidding?",
+      "url": "https://www.theatlantic.com/economy/2026/11/anthropic-ipo-ai-safety/689440/",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50538942",
-        "name": "mfiguiere",
-        "hn_url": "https://news.ycombinator.com/item?id=50538942"
+        "id": "50529644",
+        "name": "nothrowaways",
+        "hn_url": "https://news.ycombinator.com/item?id=50529644"
       },
       "duration_sec": null,
-      "views": 56,
-      "comments": 47,
-      "published_at": "2026-11-17T22:08:34+00:00",
+      "views": 20,
+      "comments": 9,
+      "published_at": "2026-11-17T10:25:11+00:00",
       "summary": "",
-      "matched_keyword": "earnings",
+      "matched_keyword": "IPO",
       "lang": "en"
     },
     {
-      "id": "hn:50690625",
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "id": "hn:50385642",
+      "title": "Michael Burry says Anthropic is 'betting its existence' on optimism",
+      "url": "https://www.businessinsider.com/michael-burry-anthropic-ipo-outlook-ant-big-short-2026-11",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50690625",
-        "name": "ryanedennis",
-        "hn_url": "https://news.ycombinator.com/item?id=50690625"
+        "id": "50385642",
+        "name": "mgh2",
+        "hn_url": "https://news.ycombinator.com/item?id=50385642"
       },
       "duration_sec": null,
-      "views": 335,
-      "comments": 159,
-      "published_at": "2026-11-29T18:28:11+00:00",
+      "views": 18,
+      "comments": 6,
+      "published_at": "2026-11-05T22:49:47+00:00",
       "summary": "",
-      "matched_keyword": "Federal Reserve",
+      "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.netinterest.co/p/bye-bye-buffett",
+      "title": "Bye Bye Buffett",
+      "url": "https://www.netinterest.co/p/bye-bye-buffett",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.netinterest.co/feed",
+        "name": "Marc Rubinstein",
+        "feed_title": "Net Interest"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-02T11:34:54+00:00",
+      "summary": "A Recap of Some of My Best Buffett Bits",
       "lang": "en"
     },
     {
@@ -1006,23 +1023,6 @@
       "views": null,
       "published_at": "2026-07-10T15:06:18+00:00",
       "summary": "How the National Stock Exchange of India built the world&#8217;s busiest equity derivatives market",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.netinterest.co/p/stretch-marks",
-      "title": "Stretch Marks",
-      "url": "https://www.netinterest.co/p/stretch-marks",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.netinterest.co/feed",
-        "name": "Marc Rubinstein",
-        "feed_title": "Net Interest"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-07-03T16:38:39+00:00",
-      "summary": "A Case Study in Financial Engineering",
       "lang": "en"
     }
   ]
