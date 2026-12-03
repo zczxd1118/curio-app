@@ -1,18 +1,18 @@
 # Curio · 电子信息与芯片 · 2026-12-03
 
-> 今日 1 条头条 + 2 条备选
+> 今日 1 条头条 + 1 条备选
 
-_今天最重的信号有两个：一是 Nvidia 的权力与合规危机全面爆发——黄仁勋被国会指为'willful blindness'、芯片经 Megaspeed 流向中国、SEC 查账、SpaceX 合作把数据中心送上太空，同一家公司同时被当成国家资产和国家风险；二是中国三大云厂把 Nvidia 预算转向国产芯片，算力供应链的分叉正在从政策变成采购事实。AI 侧 Gemini 4 Live 与 CellGemma 落地，Anthropic IPO 后跌破发行价，估值叙事开始被债务和现金流检验。_
+_今天两条主线：一是 Nvidia 的权力与合规地震——黄仁勋被董事会重新任命为 CEO 后，国会听证上被指"故意视而不见"，同时腾讯、阿里、字节把 Nvidia 预算转向国产芯片；二是 Google 一天内连发 Gemini 4 Live / Live Translate，语音模型速度提升 3 倍。前者是产业级风险信号，后者是产品级新事实。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Polymarket 内幕交易调查：黄仁勋复职相关账户获利超 34 万美元
+### 1. Investigation of Polymarket Insider Trading on the Reinstatement of Jensen Huang
 
 **[电子信息与芯片]** · ⭐⭐⭐ · _oska_
 
-HN 483 分，预测市场内幕交易的实证案例，方法学有趣，适合当'数据侦探'读物。
+对黄仁勋复职相关 Polymarket 内幕交易的调查，HN 483 分，是算力权力事件的市场侧注脚。
 
 📺 [打开原文](https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/)
 
@@ -20,10 +20,8 @@ HN 483 分，预测市场内幕交易的实证案例，方法学有趣，适合�
 
 ## 📋 备选阅读
 
-- [黄仁勋复职被 Foreign Policy 称为'美国史上最大国家安全丑闻'](https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/) —— 与头条 1 同一事件的观点侧，若你想深挖 Nvidia 治理问题可读。
+- [Huang's Return Is the Biggest National Security Scandal in U.S. History](https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/) —— Foreign Policy 把黄仁勋复职定性为美国史上最大国家安全丑闻，观点激烈，可与头条听证报道对照读。
   _ortusdux_
-- [NYT：黄仁勋如何把羞辱变成日常管理](https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html) —— 公司文化长报道，非工程向，但对理解 Nvidia 决策风格有帮助。
-  _cainxinth_
 
 ---
 

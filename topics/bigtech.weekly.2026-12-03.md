@@ -2,28 +2,28 @@
 
 > 今日 1 条头条 + 4 条备选
 
-_今天最重的信号有两个：一是 Nvidia 的权力与合规危机全面爆发——黄仁勋被国会指为'willful blindness'、芯片经 Megaspeed 流向中国、SEC 查账、SpaceX 合作把数据中心送上太空，同一家公司同时被当成国家资产和国家风险；二是中国三大云厂把 Nvidia 预算转向国产芯片，算力供应链的分叉正在从政策变成采购事实。AI 侧 Gemini 4 Live 与 CellGemma 落地，Anthropic IPO 后跌破发行价，估值叙事开始被债务和现金流检验。_
+_今天两条主线：一是 Nvidia 的权力与合规地震——黄仁勋被董事会重新任命为 CEO 后，国会听证上被指"故意视而不见"，同时腾讯、阿里、字节把 Nvidia 预算转向国产芯片；二是 Google 一天内连发 Gemini 4 Live / Live Translate，语音模型速度提升 3 倍。前者是产业级风险信号，后者是产品级新事实。_
 
 ---
 
 ## 🌟 今日精选
 
-### 3. Gemini 4 Live 发布：语音响应快 3 倍，能在你开口前先说话
+### 2. Google 发布 Gemini 4 Live 与 Live Translate，语音响应速度提升 3 倍
 
 **[大厂 AI 动态]** · ⭐⭐⭐⭐ · _Emma Roth_
 
-Google 推出 Gemini 4 Live，官方称响应速度是上一代的 3 倍，并支持'抢话'式交互——模型可以在用户停顿前主动接话。语音模型的竞争点已经从'听懂'转到'延迟'和'轮次控制'，这两项直接决定它能不能进实时 Agent 的回路。
+Google 推出 Gemini 4 Live，官方称响应速度是上一代的 3 倍，并同步上线 Gemini 4 Live Translate 实时翻译。The Verge 的措辞是"能在你开口前就说话"——指向更低的语音往返延迟。这是 Gemini 4 系列（Neon / Hydrogen / Carbon）之后第一次把重心放到实时语音交互层。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate | '快 3 倍'的基准（首 token 还是端到端）官方未细说 |
-| 官方称响应速度较上一代提升约 3 倍 | 主动抢话在真实对话中的误触发率没有公开数据 |
-| 新增可在用户开口前主动响应的交互模式 | 实时语音 + Agent 工具调用的组合稳定性仍待第三方评测 |
-| 同步上线实时翻译能力 | 对开发者开放的 API 配额与价格尚未明确 |
+| Gemini 4 Live 官方称响应速度比上一代快 3 倍 | "3 倍"是 Google 自测口径，缺少第三方延迟基准 |
+| 同步发布 Gemini 4 Live Translate 实时翻译功能 | Live Translate 支持多少语种、是否离线，官方细节尚未完整披露 |
+| 属于 Gemini 4 系列，此前已发布 Neon、Hydrogen、Carbon 等版本 | 实时语音对 Agent 工具链（语音输入→工具调用）的实际可用性待验证 |
+| The Verge 于 12 月 2 日报道，属当日首发 |  |
 
 **📖 主编点评**
 
-如果你在做语音入口的 Agent，延迟就是产品体验的全部。建议你拿 Gemini 4 Live 和现有方案做一次端到端延迟对比（录音→ASR→LLM→TTS 全链路），把数字记进你的项目 README——这类实测数据在简历上比'用过某模型'值钱得多。
+如果你在做 Agent 项目，语音这条链路值得重新评估：延迟降到这个量级后，"语音唤起 Agent 执行任务"从 demo 变成可用的交互形态。建议你花 20 分钟实测 Live Translate 的中英互译质量，判断能否接进你的 content-curator 做语音录入。
 
 📺 [打开原文](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch)
 
@@ -31,13 +31,13 @@ Google 推出 Gemini 4 Live，官方称响应速度是上一代的 3 倍，并�
 
 ## 📋 备选阅读
 
-- [Jeff Dean 新公司 Discovery Loop 拿下 12 亿美元种子轮](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/) —— 金额离谱到值得记，但产品未披露、无工程细节，等它放出技术博客再深读。
+- [Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/) —— Jeff Dean 新公司 Discovery Loop 拿下 12 亿美元种子轮，团队用 Agent 从零自建全部基础设施，值得关注。
   _Julie Bort_
-- [CellGemma：预测细胞反应以加速癌症研究](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) —— DeepMind 生物方向新模型，与你偏好不重合，但属'大厂真发布'，留作背景。
-  _carlesonielfa_
-- [Gemini 账号封禁风波：CEO 承诺复核](https://twitter.com/sundarpichai/status/2127253022636130380) —— API key 泄露可能导致整个 Google 账号被封，对重度玩家是实操风险，值得扫一眼。
-  _cft_
-- [Bernie Sanders 称 AI 为'国家紧急状态'](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/) —— 政治表态类，密度低，仅作为 AI 监管风向的背景音。
+- [CellGemma – Model built to help accelerate discovery of new cancer therapies](https://deepmind.google/models/gemma/cellgemma/) —— DeepMind 发布 CellGemma 预测细胞响应加速癌症研究，12 月 2 日新发，属模型发布动态。
+  _estebandalelr_
+- [Google Gemini routes personal Drive files and emails to human annotators](https://github.com/thisisme6598/gemini_files/) —— Gemini 把个人 Drive 文件与邮件路由给人工标注员的爆料，HN 740 分，隐私议题值得知道。
+  _gf74918_
+- [Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/) —— 桑德斯称 AI 为"国家紧急状态"并呼吁国会立法，与黄仁勋听证同日，是政策风向标。
   _Amanda Silberling_
 
 ---

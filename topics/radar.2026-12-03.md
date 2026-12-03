@@ -1,51 +1,50 @@
 # Curio 趋势雷达 · 2026-12-03
 
-> 你的私人主编 · 今日跨域精选 5 条头条 + 17 条备选
+> 你的私人主编 · 今日跨域精选 5 条头条 + 18 条备选
 
-_今天最重的信号有两个：一是 Nvidia 的权力与合规危机全面爆发——黄仁勋被国会指为'willful blindness'、芯片经 Megaspeed 流向中国、SEC 查账、SpaceX 合作把数据中心送上太空，同一家公司同时被当成国家资产和国家风险；二是中国三大云厂把 Nvidia 预算转向国产芯片，算力供应链的分叉正在从政策变成采购事实。AI 侧 Gemini 4 Live 与 CellGemma 落地，Anthropic IPO 后跌破发行价，估值叙事开始被债务和现金流检验。_
+_今天两条主线：一是 Nvidia 的权力与合规地震——黄仁勋被董事会重新任命为 CEO 后，国会听证上被指"故意视而不见"，同时腾讯、阿里、字节把 Nvidia 预算转向国产芯片；二是 Google 一天内连发 Gemini 4 Live / Live Translate，语音模型速度提升 3 倍。前者是产业级风险信号，后者是产品级新事实。_
 
 ---
 
 ## 🌟 AI 算力 / 半导体
 
-### 1. 黄仁勋 11 小时国会听证被指'蓄意视而不见'，承认芯片经 Megaspeed 流向中国
+### 1. 黄仁勋国会听证被指"故意视而不见"，承认芯片流向中国但称不知情
 
 **[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _blinding-streak_
 
-Nvidia CEO 黄仁勋在众议院特别委员会做了长达 11 小时的闭门与公开作证，议员用'willful blindness'形容他对 Megaspeed 转口、Alice Huang 身份等关键细节的'记不清'。他最终承认对芯片被转运有一定知情，但否认参与走私。这不是一次公关事故，而是 Nvidia 从'卖铲子'变成'地缘政治主体'后必须付的合规成本。
+Nvidia CEO 黄仁勋在众议院特别委员会作证 11 小时，议员用"willful blindness"（故意视而不见）形容他对 Megaspeed 转口与 Alice Huang 间谍案的回应。他承认知道部分芯片被转道中国，但对关键细节"记不清"。同期 Nvidia 宣布新设首席合规官、首席安全官、全球情报副总裁三个直接向 CEO 汇报的岗位。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 黄仁勋出席众议院 select committee 作证，历时约 11 小时，提交 5 页书面陈述 | '知情程度'的边界仍由国会与 SEC 各自定义，刑事风险尚未明朗 |
-| 议员公开指控其对 Megaspeed 转口与 Alice Huang 关系'蓄意视而不见' | Megaspeed 已被商务部列入出口禁令，但转口链条是否被真正切断没有公开证据 |
-| 黄仁勋承认对芯片被转运至中国'有一定知情'，但否认参与走私 | 新增三个合规高管岗是姿态还是实权，取决于是否独立于黄仁勋本人 |
-| Nvidia 同期宣布扩编合规体系，新设 CCO、CSO、全球情报/国家安全 VP 三个直接向 CEO 汇报的岗位 | SEC 的会计问题调查与出口调查是否合并，将决定这是合规事件还是财务事件 |
-| 联邦四起案件已追踪到约 9.74 亿美元 Nvidia 芯片与服务器流向中国 |  |
+| 黄仁勋出席众议院特别委员会听证，历时约 11 小时，发布 5 页书面陈述 | "故意视而不见"目前是议员措辞，尚无司法定性，是否触发正式调查未明 |
+| 他承认知晓部分芯片被转道中国，但否认参与走私、否认知道 Alice Huang 是间谍 | 合规岗位增设是危机公关还是实质治理改革，要看后续人事与授权 |
+| Nvidia 新设三个合规岗位：CCO、CSO、全球情报/国家安全 VP，均直接向 CEO 汇报 | 芯片转口规模 9.74 亿美元来自检方文件，是否覆盖全部灰色渠道存疑 |
+| 四起联邦案件已追踪到 9.74 亿美元 Nvidia 芯片与服务器流向中国 | 黄仁勋 CEO 职位刚被董事会恢复，治理稳定性本身仍是变量 |
+| 前 Nvidia 合作方 Megaspeed 已被美国商务部列入出口禁令 |  |
 
 **📖 主编点评**
 
-你如果关注 AI 基础设施，别只盯 GPU 出货数字——Nvidia 的估值现在同时被'需求'和'合规折价'两条线拉扯。做 content-curator 这类项目时，把'供应链/政策'作为一个独立信源维度加进去，比只追模型发布更能提前看到拐点。
+这条不是让你追 Nvidia 股价，而是提醒你：算力供应链的合规风险正在从"出口管制"升级到"高管个人责任"。如果你在做依赖海外 API 或算力的项目，应该开始把"供应商合规风险"写进架构假设里——比如预留国产芯片/国产模型的降级路径。
 
 📺 [打开原文](https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings)
 
 ---
 
-### 2. 腾讯、阿里、字节把 Nvidia 预算转向国产芯片，算力分叉从政策变成采购
+### 3. 腾讯、阿里、字节把 Nvidia 采购预算转向国产芯片
 
-**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _yogthos_
+**[AI 算力 / 半导体]** · ⭐⭐⭐⭐ · _yogthos_
 
-路透报道，在美方新一轮管制后，腾讯、阿里、字节已开始把原本给 Nvidia 的采购预算转向国产 AI 芯片。这条的分量不在'又一家转单'，而在于三家最大买家同时动手——意味着国产替代第一次有了真实的规模订单支撑，而不是样品和补贴。
+路透报道，在美国出口管制收紧后，腾讯、阿里、字节跳动正把原本给 Nvidia 的预算转向国产芯片。这是中国三家最大云/模型买家的采购结构性转移，不是单笔订单调整。对做模型训练与推理的人来说，这意味着国内可用的算力栈会更快向国产方案倾斜。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 路透 12 月 2 日报道三家中国云厂调整 Nvidia 采购预算 | 转单比例与时间表未披露，'预算转向'不等于'出货完成' |
-| 转向对象为国产 AI 芯片，发生在美方最新一轮出口管制之后 | 国产芯片在互联、软件栈（CUDA 生态）上的差距仍是实际瓶颈 |
-| 三家均为中国 AI 算力采购量最大的买家之一 | 是否会有第二批互联网公司跟进，取决于首批集群的训练稳定性 |
-| 同期 Nvidia 对华合规压力处于国会听证高峰 | 对 Nvidia 中国营收的实际冲击要等下一季财报才能量化 |
+| 路透 12 月 2 日报道，涉及腾讯、阿里、字节三家 | 转向的具体国产芯片型号、规模、时间表未披露 |
+| 转移原因是美国出口管制收紧 | 国产芯片在训练侧的实际替代能力仍受软件栈成熟度制约 |
+| 调整的是采购预算分配，非一次性订单 | 是否影响三家已规划的模型训练节奏，尚无官方说明 |
 
 **📖 主编点评**
 
-这条对你是'产业信号'而非'投资信号'：如果你以后做 AI 工程，国产算力栈的适配（推理框架、算子、显存优化）会变成一项稀缺技能。现在花两小时读一遍 vLLM/SGLang 在非 CUDA 后端的适配文档，比追概念股有用得多。
+这条对你做 AI 工程实践有直接含义：未来一年国内可用的推理/训练硬件会更多是国产方案，CUDA 之外的软件栈（如各家自研框架、算子库）会成为新的工程门槛。如果你要写部署/推理优化的内容，提前摸一遍国产芯片的适配文档，会比追 Nvidia 新闻更有差异化。
 
 📺 [打开原文](https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/)
 
@@ -53,22 +52,22 @@ Nvidia CEO 黄仁勋在众议院特别委员会做了长达 11 小时的闭门�
 
 ## 🌟 大厂 AI 动态
 
-### 3. Gemini 4 Live 发布：语音响应快 3 倍，能在你开口前先说话
+### 2. Google 发布 Gemini 4 Live 与 Live Translate，语音响应速度提升 3 倍
 
 **[大厂 AI 动态]** · ⭐⭐⭐⭐ · _Emma Roth_
 
-Google 推出 Gemini 4 Live，官方称响应速度是上一代的 3 倍，并支持'抢话'式交互——模型可以在用户停顿前主动接话。语音模型的竞争点已经从'听懂'转到'延迟'和'轮次控制'，这两项直接决定它能不能进实时 Agent 的回路。
+Google 推出 Gemini 4 Live，官方称响应速度是上一代的 3 倍，并同步上线 Gemini 4 Live Translate 实时翻译。The Verge 的措辞是"能在你开口前就说话"——指向更低的语音往返延迟。这是 Gemini 4 系列（Neon / Hydrogen / Carbon）之后第一次把重心放到实时语音交互层。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate | '快 3 倍'的基准（首 token 还是端到端）官方未细说 |
-| 官方称响应速度较上一代提升约 3 倍 | 主动抢话在真实对话中的误触发率没有公开数据 |
-| 新增可在用户开口前主动响应的交互模式 | 实时语音 + Agent 工具调用的组合稳定性仍待第三方评测 |
-| 同步上线实时翻译能力 | 对开发者开放的 API 配额与价格尚未明确 |
+| Gemini 4 Live 官方称响应速度比上一代快 3 倍 | "3 倍"是 Google 自测口径，缺少第三方延迟基准 |
+| 同步发布 Gemini 4 Live Translate 实时翻译功能 | Live Translate 支持多少语种、是否离线，官方细节尚未完整披露 |
+| 属于 Gemini 4 系列，此前已发布 Neon、Hydrogen、Carbon 等版本 | 实时语音对 Agent 工具链（语音输入→工具调用）的实际可用性待验证 |
+| The Verge 于 12 月 2 日报道，属当日首发 |  |
 
 **📖 主编点评**
 
-如果你在做语音入口的 Agent，延迟就是产品体验的全部。建议你拿 Gemini 4 Live 和现有方案做一次端到端延迟对比（录音→ASR→LLM→TTS 全链路），把数字记进你的项目 README——这类实测数据在简历上比'用过某模型'值钱得多。
+如果你在做 Agent 项目，语音这条链路值得重新评估：延迟降到这个量级后，"语音唤起 Agent 执行任务"从 demo 变成可用的交互形态。建议你花 20 分钟实测 Live Translate 的中英互译质量，判断能否接进你的 content-curator 做语音录入。
 
 📺 [打开原文](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch)
 
@@ -76,22 +75,22 @@ Google 推出 Gemini 4 Live，官方称响应速度是上一代的 3 倍，并�
 
 ## 🌟 股票
 
-### 4. Anthropic 跌破 83 美元发行价，1.5 万亿美元估值的上市叙事开始瓦解
+### 4. Anthropic 跌破 83 美元 IPO 发行价，上市首波涨势瓦解
 
 **[股票]** · ⭐⭐⭐⭐ · _thm_
 
-Anthropic 以每股 83 美元、约 1.5 万亿美元估值完成 IPO，但上市后迅速跌破发行价。同时 WSJ 报道其承诺支出高达 9000 亿美元、华尔街预期其债务将被评为垃圾级。AI 公司的估值逻辑正从'模型能力'切换到'现金流与债务'。
+Anthropic 以每股 83 美元定价、约 1.5 万亿美元估值上市后，股价跌破发行价，首日涨势逆转。此前买方对 1.5 万亿估值普遍存疑，Bloomberg 报道部分买家心理价位低至 1.1 万亿。承销行据报已平掉用于稳定股价的仓位。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Anthropic IPO 定价 83 美元/股，对应约 1.5 万亿美元估值 | 跌破发行价是短期情绪还是估值重定价，需看后续几个季度 |
-| 上市后股价跌破发行价，首日涨势逆转 | 9000 亿美元承诺支出的期限结构与收入覆盖比例未公开 |
-| WSJ 报道其承诺支出约 9000 亿美元，市场预期相关债务为垃圾级 | 承销商稳定股价的头寸已平仓，后续波动可能放大 |
-| IPO 后 Amazon 与 Google 合计持股接近 30% | 安全品牌（coalition 质疑'Anthropic Is Not a Safe AI Company'）对机构定价的影响尚难量化 |
+| IPO 定价 83 美元/股，对应约 1.5 万亿美元估值 | 跌破发行价是短期情绪还是估值重估的开始，需看后续几个季度 |
+| 上市后股价跌破发行价，首日涨势逆转 | 1.5 万亿估值对应的收入/利润假设是否成立，公开数据不足以判断 |
+| 承销行已关闭用于稳定股价的仓位（路透） | 对 AI 一级市场融资的传导效应尚不明朗 |
+| 上市前多家机构对 1.5 万亿估值表示怀疑，部分心理价位 1.1 万亿 |  |
 
 **📖 主编点评**
 
-这条给你一个判断框架：以后看任何 AI 公司，先问'它的承诺支出/收入比是多少'，再看模型榜单。你自己做 side project 也一样——先把成本和调用量算清楚，再谈功能，这个习惯会让你在面试里显得比同龄人成熟一档。
+这条值得你看，不是因为要炒股，而是它是"AI 泡沫叙事"的第一个可量化反例。你写 content-curator 或做行业判断时，Anthropic 的 IPO 定价与破发是一条硬数据——比任何"AI 是否泡沫"的抽象讨论都有说服力。
 
 📺 [打开原文](https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/)
 
@@ -99,22 +98,21 @@ Anthropic 以每股 83 美元、约 1.5 万亿美元估值完成 IPO，但上市
 
 ## 🌟 金融
 
-### 5. 巴菲特去世，享年 96 岁：一个用现金流而非叙事定价的时代结束
+### 5. 巴菲特去世，享年 96 岁
 
-**[金融]** · ⭐⭐⭐⭐ · _dcgudeman_
+**[金融]** · ⭐⭐⭐ · _dcgudeman_
 
-Warren Buffett 去世，享年 96 岁。放在今天这个 AI 估值狂飙、债务被当故事卖的时点，这条的象征意义格外重——他一生坚持的'用现金流给资产定价'，正好是当下最被冷落的方法。
+WSJ 报道，"奥马哈先知"沃伦·巴菲特去世，享年 96 岁。他执掌伯克希尔数十年，是价值投资最具代表性的符号。这条本身是讣闻，但对理解当下 AI 资本周期的情绪底色有意义——一个时代的投资范式符号退场。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Warren Buffett 去世，享年 96 岁 | Berkshire 后续资本配置策略是否调整尚不明朗 |
-| WSJ 等主流财经媒体确认消息 | 继任安排与持仓变动对市场的影响需观察数个季度 |
-| 其投资框架以长期现金流与护城河为核心 | '巴菲特方法是否失效'的争论会因 AI 叙事再起 |
-| 去世时点正值 AI 相关资产估值争议高峰 | 对普通投资者的实际启示取决于其持仓披露节奏 |
+| 巴菲特去世，享年 96 岁（WSJ 报道） | 伯克希尔后续交接与投资风格变化尚待观察 |
+| 长期执掌伯克希尔·哈撒韦 | 对市场情绪的短期影响难以量化 |
+| 被称为"奥马哈先知" |  |
 
 **📖 主编点评**
 
-别把这条当讣闻跳过。你正在做的项目、将来要投的时间，都可以套一遍他的问题：这东西的现金流（或对你简历的边际价值）在哪？如果答不上来，就说明你在为叙事付费。
+这条按你的偏好属于"可看可跳"，但 Net Interest 同期有篇《Bye Bye Buffett》复盘他的经典操作，如果你想理解价值投资框架在 AI 资本周期里为何显得格格不入，那篇比讣闻本身更值得读。
 
 📺 [打开原文](https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d)
 
@@ -122,54 +120,59 @@ Warren Buffett 去世，享年 96 岁。放在今天这个 AI 估值狂飙、债
 
 ## 📋 备选池
 
+### AI
+
+- [Claude Code 从 0 到 1 全攻略：MCP / SubAgent / Agent Skill / Hook / 图片 / 上下文处理/ 后台任务](http://www.bilibili.com/video/av115954889596221) —— 带完整时间戳的 Claude Code 全链路教程，覆盖 MCP、SubAgent、Skill、Hook，工程细节密度高，适合当工具书查。
+  _马克的技术工作坊_
+- [建议收藏 | 51万行源码真相，ClaudeCode架构深度解读，深度复盘四大约束架构与8大设计模式](http://www.bilibili.com/video/av116413847044339) —— 拆 Claude Code 51 万行源码讲上下文爆炸与成本控制，是你做 Agent 项目最该看的"为什么"类内容，但发布时间较早。
+  _赋范课堂_
+- [Claude(Code)桌面APP，保姆级全攻略，一期视频精通，顶级Agent软件长什么样？](http://www.bilibili.com/video/av117580048108571) —— Claude Desktop 把 Code/Design/Cowork 收进同一客户端后的实测，11 月新内容，贴近你日常工具链。
+  _技术爬爬虾_
+- [分享一下我对于 Codex 和 Claude 的一些看法](http://www.bilibili.com/video/av116822120602930) —— 深度用过两者后对桌面端设计、模型体验、工作流的真实对比，偏观点而非教程，契合你要的"访谈/对话"味道。
+  _oil欧呦_
+- [最新 AI 应用开发学习路线一条龙，10 分钟速通！](http://www.bilibili.com/video/av117703595532049) —— 11 月 30 日新发，AI 应用开发学习路线梳理，适合对照自己的技能缺口，但偏路线图非实操。
+  _程序员鱼皮_
+
 ### AI 算力 / 半导体
 
-- [Nvidia 与 SpaceX 合作，把数据中心送上太空](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) —— 12 月 2 日新消息，但细节极少、更像 PR，放备选观察后续是否有工程参数。
-  _jonbaer_
-- [nvdriver：面向 Nvidia GPU 的开源 Rust 内核驱动（clean-room）](https://github.com/QuixiAI/nvdriver) —— HN 945 分，工程含金量高，但与你当前 Agent 主线距离较远，值得收藏不必今天读。
+- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) —— 净室实现的开源 Rust Nvidia 内核驱动，HN 945 分，工程硬核，但离你的 Agent 主线较远。
   _rreyes1979_
-- [Nvidia 再砍 Q4 游戏 GPU 供应 20-30%](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4) —— 消费级显卡涨价信号，影响你买卡但不影响判断，标题级知晓即可。
-  _extasetoi12_
-- [SEC 对 Nvidia 的调查聚焦潜在会计问题](https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627) —— 与头条 1 同源但更偏财务，若后续与出口调查合并会升级，先记一笔。
-  _ftchd_
+- [Nvidia partners with SpaceX to launch datacenters into space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) —— Nvidia 联手 SpaceX 把数据中心送上太空，12 月 2 日新消息，话题性强但细节少。
+  _jonbaer_
+- [Vibe-coded AI project brings native Corsair iCUE Link RGB support to Fan Control](https://www.tomshardware.com/pc-components/case-fans/vibe-coded-ai-project-brings-native-corsair-icue-link-rgb-support-to-fan-control-no-background-apps-required-unifies-corsair-cooling-and-rgb-management) —— 用 vibe coding 做的硬件控制项目，含硬件分析与反复测试，是"AI 编程做真实工具"的小样本，契合你的偏好。
+  _Kunal Khullar_
 
 ### 大厂 AI 动态
 
-- [Jeff Dean 新公司 Discovery Loop 拿下 12 亿美元种子轮](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/) —— 金额离谱到值得记，但产品未披露、无工程细节，等它放出技术博客再深读。
+- [Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/) —— Jeff Dean 新公司 Discovery Loop 拿下 12 亿美元种子轮，团队用 Agent 从零自建全部基础设施，值得关注。
   _Julie Bort_
-- [CellGemma：预测细胞反应以加速癌症研究](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) —— DeepMind 生物方向新模型，与你偏好不重合，但属'大厂真发布'，留作背景。
-  _carlesonielfa_
-- [Gemini 账号封禁风波：CEO 承诺复核](https://twitter.com/sundarpichai/status/2127253022636130380) —— API key 泄露可能导致整个 Google 账号被封，对重度玩家是实操风险，值得扫一眼。
-  _cft_
-- [Bernie Sanders 称 AI 为'国家紧急状态'](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/) —— 政治表态类，密度低，仅作为 AI 监管风向的背景音。
+- [CellGemma – Model built to help accelerate discovery of new cancer therapies](https://deepmind.google/models/gemma/cellgemma/) —— DeepMind 发布 CellGemma 预测细胞响应加速癌症研究，12 月 2 日新发，属模型发布动态。
+  _estebandalelr_
+- [Google Gemini routes personal Drive files and emails to human annotators](https://github.com/thisisme6598/gemini_files/) —— Gemini 把个人 Drive 文件与邮件路由给人工标注员的爆料，HN 740 分，隐私议题值得知道。
+  _gf74918_
+- [Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/) —— 桑德斯称 AI 为"国家紧急状态"并呼吁国会立法，与黄仁勋听证同日，是政策风向标。
   _Amanda Silberling_
 
 ### 股票
 
-- [Aschenbrenner 的 Situational Awareness 三季度亏损 65%](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797) —— AI 主题基金大幅回撤，是头条 4 的注脚，说明叙事定价正在被清算。
-  _vismit2000_
-- [Net Interest：Bye Bye Buffett](https://www.netinterest.co/p/bye-bye-buffett) —— 与头条 5 呼应的深度长文，周末 2 小时阅读时段更合适。
-  _Marc Rubinstein_
-- [美国应急石油储备降至 1982 年以来最低](https://www.cnn.com/2026/12/02/economy/oil-reserves-trump-iran-war) —— 宏观风险信号，与 AI 无关但影响整体风险偏好，标题级知晓。
-  _everybodyknows_
+- [Wall Street Expects Anthropic's Committed $900B Debt to Be Junk](https://www.wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d) —— 华尔街预计 Anthropic 承诺的 9000 亿美元债务将被评为垃圾级，是 IPO 破发的信用面注脚。
+  _mgh2_
+- [Nasdaq erases all 2026 gains](https://www.cnbc.com/2026/11/19/stock-market-today-live-updates.html) —— 纳斯达克抹平 2026 全年涨幅，是理解 AI 资本周期转向的宏观背景，单看信息量偏薄。
+  _mv4_
 
 ### 金融
 
-- [美联储担忧 AI Agent 可能触发银行挤兑](https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566) —— Agent 与金融系统的交叉点，对你做 Agent 项目有'风险视角'价值，值得一读。
+- [Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797) —— Aschenbrenner 的基金三季度亏损 65%，是 AI 主题基金高杠杆风险的实例。
+  _vismit2000_
+- [The Fed Is Worried AI Agents Could Trigger a Bank Run](https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566) —— 美联储担心 AI Agent 可能触发挤兑，与你做 Agent 的视角形成有趣对照，属判断类议题。
   _pera_
-- [Visa、Mastercard、JPMorgan 客户数据被黑客泄露](https://www.wsj.com/finance/banking/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers-3b5a0f87) —— 支付链数据泄露，实操层面提醒你检查自己的卡与账号安全。
-  _mikhael_
-- [AI 已成全球金融最大威胁（FT 观点）](https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202) —— 观点文，密度一般，但与'Fed 担忧 Agent 挤兑'可对照读。
-  _samizdis_
 
 ### 电子信息与芯片
 
-- [Polymarket 内幕交易调查：黄仁勋复职相关账户获利超 34 万美元](https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/) —— HN 483 分，预测市场内幕交易的实证案例，方法学有趣，适合当'数据侦探'读物。
+- [Investigation of Polymarket Insider Trading on the Reinstatement of Jensen Huang](https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/) —— 对黄仁勋复职相关 Polymarket 内幕交易的调查，HN 483 分，是算力权力事件的市场侧注脚。
   _oska_
-- [黄仁勋复职被 Foreign Policy 称为'美国史上最大国家安全丑闻'](https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/) —— 与头条 1 同一事件的观点侧，若你想深挖 Nvidia 治理问题可读。
+- [Huang's Return Is the Biggest National Security Scandal in U.S. History](https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/) —— Foreign Policy 把黄仁勋复职定性为美国史上最大国家安全丑闻，观点激烈，可与头条听证报道对照读。
   _ortusdux_
-- [NYT：黄仁勋如何把羞辱变成日常管理](https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html) —— 公司文化长报道，非工程向，但对理解 Nvidia 决策风格有帮助。
-  _cainxinth_
 
 ---
 
