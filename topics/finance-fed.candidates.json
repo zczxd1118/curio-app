@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-03T01:55:46.022641+00:00",
+  "fetched_at": "2026-12-04T04:04:26.028982+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -12,18 +12,35 @@
     "Net Interest（金融行业深度）": 20,
     "华尔街见闻 API": 0,
     "arXiv q-fin（量化金融论文）": 0,
-    "HN · Federal Reserve": 0,
-    "HN · inflation": 0,
+    "HN · Federal Reserve": 1,
+    "HN · inflation": 1,
     "HN · Tesla": 1,
-    "HN · finance": 19,
+    "HN · finance": 14,
     "HN · fed": 12
   },
   "subtopics": [],
-  "total": 62,
+  "total": 58,
   "items": [
     {
+      "id": "rss:https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+      "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+      "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://stratechery.com/feed/",
+        "name": "Ben Thompson",
+        "feed_title": "Stratechery by Ben Thompson"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-03T11:00:00+00:00",
+      "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
-      "title": "AWS re:Invent, Structural Security, Containing Agents",
+      "title": "AWS re:Invent, Structural Security, Ergo",
       "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
       "platform": "rss",
       "source": {
@@ -172,23 +189,6 @@
       "views": null,
       "published_at": "2026-11-18T11:00:00+00:00",
       "summary": "Nvidia's earnings were boring, and also a statement as to why Jensen Huang probably isn't coming back; then, Microsoft and Anthropic ship dueling operating system updates.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://stratechery.com/2026/apple-permissions-update-the-new-app-paradigm-my-iphone-duo-review/",
-      "title": "Apple Permissions Update, The New App Paradigm, My iPhone Duo Review",
-      "url": "https://stratechery.com/2026/apple-permissions-update-the-new-app-paradigm-my-iphone-duo-review/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://stratechery.com/feed/",
-        "name": "Ben Thompson",
-        "feed_title": "Stratechery by Ben Thompson"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-17T11:00:00+00:00",
-      "summary": "Apple doesn't ruin the Mac, but they don't fix the agent problem, raising questions if they can think outside the app paradigm. Then, my iPhone Duo review.",
       "lang": "en"
     },
     {
@@ -532,6 +532,44 @@
       "lang": "en"
     },
     {
+      "id": "hn:50690625",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50690625",
+        "name": "ryanedennis",
+        "hn_url": "https://news.ycombinator.com/item?id=50690625"
+      },
+      "duration_sec": null,
+      "views": 337,
+      "comments": 159,
+      "published_at": "2026-11-29T18:28:11+00:00",
+      "summary": "",
+      "matched_keyword": "Federal Reserve",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50746592",
+      "title": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
+      "url": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50746592",
+        "name": "randycupertino",
+        "hn_url": "https://news.ycombinator.com/item?id=50746592"
+      },
+      "duration_sec": null,
+      "views": 131,
+      "comments": 164,
+      "published_at": "2026-12-03T14:52:13+00:00",
+      "summary": "",
+      "matched_keyword": "inflation",
+      "lang": "en"
+    },
+    {
       "id": "hn:50594937",
       "title": "Tesla launches FSD v15, targets its biggest weaknesses, from signs to potholes",
       "url": "https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view/",
@@ -570,20 +608,20 @@
       "lang": "en"
     },
     {
-      "id": "hn:50715370",
-      "title": "AI is now the biggest threat to global finance",
-      "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202",
+      "id": "hn:50754549",
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50715370",
-        "name": "samizdis",
-        "hn_url": "https://news.ycombinator.com/item?id=50715370"
+        "id": "50754549",
+        "name": "alwillis",
+        "hn_url": "https://news.ycombinator.com/item?id=50754549"
       },
       "duration_sec": null,
-      "views": 15,
-      "comments": 3,
-      "published_at": "2026-12-01T14:21:36+00:00",
+      "views": 92,
+      "comments": 110,
+      "published_at": "2026-12-04T00:23:05+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -620,7 +658,7 @@
       },
       "duration_sec": null,
       "views": 525,
-      "comments": 234,
+      "comments": 233,
       "published_at": "2026-11-05T23:09:57+00:00",
       "summary": "",
       "matched_keyword": "finance",
@@ -660,6 +698,25 @@
       "views": 198,
       "comments": 50,
       "published_at": "2026-11-19T23:32:11+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50749819",
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50749819",
+        "name": "cybermango",
+        "hn_url": "https://news.ycombinator.com/item?id=50749819"
+      },
+      "duration_sec": null,
+      "views": 109,
+      "comments": 93,
+      "published_at": "2026-12-03T17:59:50+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -779,25 +836,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50352405",
-      "title": "US Hedge Funds Just Sold Every AI Stock They Bought Since 2025",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-hedge-funds-just-sold-113114644.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50352405",
-        "name": "robin_reala",
-        "hn_url": "https://news.ycombinator.com/item?id=50352405"
-      },
-      "duration_sec": null,
-      "views": 39,
-      "comments": 1,
-      "published_at": "2026-11-03T14:27:03+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
       "id": "hn:50384382",
       "title": "Chip stocks get slaughtered as Wall Street in worst post-midterm day since 1896",
       "url": "https://finance.yahoo.com/markets/article/chip-stocks-get-slaughtered-as-wall-street-heads-for-its-worst-post-midterm-day-since-1896-163413900.html",
@@ -814,120 +852,6 @@
       "published_at": "2026-11-05T20:58:36+00:00",
       "summary": "",
       "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50722408",
-      "title": "Warren Buffett, the 'Oracle of Omaha,' Dies at 96",
-      "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50722408",
-        "name": "dcgudeman",
-        "hn_url": "https://news.ycombinator.com/item?id=50722408"
-      },
-      "duration_sec": null,
-      "views": 21,
-      "comments": 1,
-      "published_at": "2026-12-01T23:12:56+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50641373",
-      "title": "Wall Street Expects Anthropic's Committed $900B Debt to Be Junk",
-      "url": "https://www.wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50641373",
-        "name": "mgh2",
-        "hn_url": "https://news.ycombinator.com/item?id=50641373"
-      },
-      "duration_sec": null,
-      "views": 20,
-      "comments": 4,
-      "published_at": "2026-11-25T12:08:31+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50632962",
-      "title": "CEO Colette Kress was left in the dark about Jensen Huang's return",
-      "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-longtime-cfo-and-now-former-interim-ceo-colette-kress-was-left-in-the-dark-about-jensen-huangs-return-report-144057460.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50632962",
-        "name": "Betelbuddy",
-        "hn_url": "https://news.ycombinator.com/item?id=50632962"
-      },
-      "duration_sec": null,
-      "views": 17,
-      "comments": 6,
-      "published_at": "2026-11-24T19:09:20+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50456668",
-      "title": "Anthropic says a key AI safety alarm has been triggered, days before its IPO",
-      "url": "https://finance.yahoo.com/markets/article/anthropic-says-a-key-ai-safety-alarm-has-been-triggered-days-before-its-ipo-171519615.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50456668",
-        "name": "healsdata",
-        "hn_url": "https://news.ycombinator.com/item?id=50456668"
-      },
-      "duration_sec": null,
-      "views": 15,
-      "comments": 12,
-      "published_at": "2026-11-11T18:23:31+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50386483",
-      "title": "Major Investors Are Skeptical Anthropic IPO Can Achieve $1.5T Valuation",
-      "url": "https://www.wsj.com/finance/major-investors-are-skeptical-anthropic-ipo-can-achieve-1-5-trillion-valuation-ca965d8b",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50386483",
-        "name": "sandinmyjoints",
-        "hn_url": "https://news.ycombinator.com/item?id=50386483"
-      },
-      "duration_sec": null,
-      "views": 14,
-      "comments": 3,
-      "published_at": "2026-11-06T00:17:47+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50690625",
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50690625",
-        "name": "ryanedennis",
-        "hn_url": "https://news.ycombinator.com/item?id=50690625"
-      },
-      "duration_sec": null,
-      "views": 336,
-      "comments": 159,
-      "published_at": "2026-11-29T18:28:11+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
       "lang": "en"
     },
     {
@@ -1076,7 +1000,7 @@
       },
       "duration_sec": null,
       "views": 790,
-      "comments": 265,
+      "comments": 266,
       "published_at": "2026-11-17T15:22:57+00:00",
       "summary": "",
       "matched_keyword": "fed",

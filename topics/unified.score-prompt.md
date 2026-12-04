@@ -23,7 +23,7 @@
 
 ## 输入（变量替换）
 
-- 今日日期：`2026-12-03`
+- 今日日期：`2026-12-04`
 - 用户画像：
   ```yaml
   电子信息工程大四 + 搜狗实习生 + AI 产品 / Agent 重度玩家。
@@ -47,7 +47,7 @@
 
 ```json
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "intro": "今日大意（80-150 字，1 段，告诉读者今天最重要的 1-2 个信号是什么，给个判断）",
   "headlines": [
     {
@@ -129,13 +129,24 @@
 ```json
 [
   {
+    "id": "bvid:BV1ABu96JEAR",
+    "domain": "AI",
+    "title": "【保姆级教程】WorkBuddy彻底玩明白！只看这一期就够了！10节付费课内容全公开，完整工作流+实战技巧全揭秘，零基础一小时从入门到精通【附完整资料】",
+    "url": "http://www.bilibili.com/video/av117069685262348",
+    "source": "workbuddy应用实战",
+    "platform": "bilibili",
+    "points": 2579554,
+    "published_at": "2026-08-10T06:05:50+00:00",
+    "summary": "这可能是B站最全的WorkBuddy免费教程。咱们把付费课程做成了免费课程，感谢观众大老爷的两币奉上，有喜欢的也可以一键三连。 评论“蓝皮书”领取全套资料\n我花了整整一周，从安装到实战到管理思维，把WorkBuddy这个腾讯云AI桌面工作台拆成了10步，每一步都带实操。你不需要任何基础，跟着点就行。"
+  },
+  {
     "id": "bvid:BV1E7wtzaEdq",
     "domain": "AI",
     "title": "从 LLM 到 Agent Skill，一期视频带你打通底层逻辑！",
     "url": "http://www.bilibili.com/video/av116227955497963",
     "source": "马克的技术工作坊",
     "platform": "bilibili",
-    "points": 2319521,
+    "points": 2323853,
     "published_at": "2026-03-14T14:22:56+00:00",
     "summary": "AI 核心概念大串联：LLM, Token, Context, Context Window, Prompt, User Prompt, System Prompt, Tool, MCP, Agent, Agent Skill，一期视频带你打通 AI 底层逻辑！"
   },
@@ -146,7 +157,7 @@
     "url": "http://www.bilibili.com/video/av116447535765612",
     "source": "人工大黑",
     "platform": "bilibili",
-    "points": 2186244,
+    "points": 2189754,
     "published_at": "2026-04-22T09:02:25+00:00",
     "summary": "本期视频因为白菜要毕业了，up伤心过度导致了拖更（）"
   },
@@ -157,7 +168,7 @@
     "url": "http://www.bilibili.com/video/av116680671890321",
     "source": "AI大模型码农",
     "platform": "bilibili",
-    "points": 1652635,
+    "points": 1661252,
     "published_at": "2026-06-02T14:20:53+00:00",
     "summary": "视频配套仔料+大模型入门到进阶全套仔料\n已经整理打包好\n如果视频对你有用的话请一键三连【长按点赞】支持一下up哦"
   },
@@ -168,7 +179,7 @@
     "url": "http://www.bilibili.com/video/av116711944620974",
     "source": "尚硅谷",
     "platform": "bilibili",
-    "points": 1531699,
+    "points": 1533788,
     "published_at": "2026-06-09T02:00:00+00:00",
     "summary": "【配套资料】关注公众号：尚硅谷教育，回复“VibeCoding”免费获取\n【课程简介】从零开始，用自然语言指挥AI开发真实软件项目！"
   },
@@ -179,7 +190,7 @@
     "url": "http://www.bilibili.com/video/av116187623069851",
     "source": "AI-智能体搭建教程",
     "platform": "bilibili",
-    "points": 1515310,
+    "points": 1518472,
     "published_at": "2026-03-07T11:28:39+00:00",
     "summary": "【2026最新】B站最全最细的AI Agent智能体搭建教程，从入门到实战！手把手教你快速打造自己的专属智能体，一次性搞懂AI大模型智能体开发，学完薪资翻倍！"
   },
@@ -190,7 +201,7 @@
     "url": "http://www.bilibili.com/video/av115954889596221",
     "source": "马克的技术工作坊",
     "platform": "bilibili",
-    "points": 1351315,
+    "points": 1351633,
     "published_at": "2026-01-25T08:55:20+00:00",
     "summary": "时间戳如下，方便大家跳转观看：\n \n第一部分：环境搭建与基础交互\n- 01:09 安装 Claude Code\n- 01:43 登录与授权\n- 02:55 第一个实战问题\n- 03:12 三种模式详解 (默认/自动/规划)\n \n第二部分：复杂任务处理与终端控制\n- 06:00 执行终端命令 (Bash)\n- 06:49 使用规划模式 (Plan Mode)\n- 11:06 跳过所有权限检测 (da"
   },
@@ -201,7 +212,7 @@
     "url": "http://www.bilibili.com/video/av114410228025650",
     "source": "隔壁的程序员老王",
     "platform": "bilibili",
-    "points": 919787,
+    "points": 920144,
     "published_at": "2025-05-01T09:00:00+00:00",
     "summary": "up的科学星球：https://t.zsxq.com/ubYr8"
   },
@@ -212,20 +223,20 @@
     "url": "http://www.bilibili.com/video/av116578532200786",
     "source": "程序员鱼皮",
     "platform": "bilibili",
-    "points": 769684,
+    "points": 770389,
     "published_at": "2026-05-15T12:35:03+00:00",
     "summary": "一口气带你认识 Cursor、Claude Code、Codex、GitHub Copilot、Windsurf、Trae、Kiro、Qoder、CodeBuddy 等 32 个主流的 AI 编程工具的实测表现，帮你快速找到最适合自己的。\n编程学习教程+实战项目+简历模板：codefather.cn\n开源 AI 编程教程：github.com/liyupi/ai-guide\n视频涵盖 Cursor"
   },
   {
-    "id": "bvid:BV1WBG9zgECp",
+    "id": "bvid:BV1kr4h6fExw",
     "domain": "AI",
-    "title": "史上最强 AI 编程工具免费啦！Cursor 保姆级使用教程！新手友好！看到就是赚到！｜ 集成 MCP ！",
-    "url": "http://www.bilibili.com/video/av114426116120045",
-    "source": "AfterShip",
+    "title": "DeepSeek 新出的 Super Agent 是什么？真有用么？",
+    "url": "http://www.bilibili.com/video/av117564076202051",
+    "source": "程序员鱼皮",
     "platform": "bilibili",
-    "points": 676005,
-    "published_at": "2025-05-01T04:00:00+00:00",
-    "summary": "相信你已经在网上刷到过不少的 AI 工具，但如果你让我推荐最值得我们每个人学习的一款 AI 工具，那绝对就是史上最强的 AI 编程工具 —— Cursor。为此，我们录制了一个保姆级的 Cursor 新手教程，在这里免费分享给大家。即使你是一个对 AI 完全 0 基础的新手小白，看完这个视频后，你也可以彻底了解 Cursor 这个软件，并知道如何从 0 到 1 用 Cursor 做出入门级的 AI"
+    "points": 603825,
+    "published_at": "2026-11-05T13:35:56+00:00",
+    "summary": "DeepSeek Harness 团队最新开源的 Super-agent 是什么？和传统 Agent 有什么区别？它是怎么工作的？真的能提升 AI 工作的效率么？一期视频带你掌握 Super-agent 智能体，对 AI 小白、AI 编程爱好者、前端和后端程序员、AI 应用开发求职者都有帮助\n编程学习教程+实战项目+简历模板：codefather.cn\n免费 AI 编程教程：github.com/"
   },
   {
     "id": "bvid:BV1aDMezREUj",
@@ -234,7 +245,7 @@
     "url": "http://www.bilibili.com/video/av114691716154833",
     "source": "尚硅谷",
     "platform": "bilibili",
-    "points": 598463,
+    "points": 598565,
     "published_at": "2025-06-17T02:00:54+00:00",
     "summary": "【配套资料】关注公众号：尚硅谷教育，回复“大模型”免费获取\n【课程简介】从Cursor下载安装、账号配置（含 “无限续杯” 技巧）到三大核心功能拆解：智能Tab、指令交互 Chat、Ctrl+K 智能内联修改"
   },
@@ -245,7 +256,7 @@
     "url": "http://www.bilibili.com/video/av116879800665673",
     "source": "Git源宝",
     "platform": "bilibili",
-    "points": 499350,
+    "points": 500806,
     "published_at": "2026-07-08T03:10:00+00:00",
     "summary": "安装包+全部配套课程源码+学习资料\n\n领取方式：关注 + 私信【让我看看】！"
   },
@@ -256,7 +267,7 @@
     "url": "http://www.bilibili.com/video/av117580048108571",
     "source": "技术爬爬虾",
     "platform": "bilibili",
-    "points": 488514,
+    "points": 492841,
     "published_at": "2026-11-08T09:14:07+00:00",
     "summary": "最近Claude桌面端（Claude Desktop） 有了一大波功能更新。随着一步步的迭代，它已经把 Claude Code 的编程、Claude Design 的设计，以及 Claude Cowork 的办公等核心能力，全部收入了同一个桌面客户端，特别是Claude Code已经从原本黑乎乎的命令行工具，进化成了桌面客户端的完全体形态。再搭配上超强的Opus5.5 模型，已经能称得上是地表顶级"
   },
@@ -267,9 +278,20 @@
     "url": "http://www.bilibili.com/video/av116503638706867",
     "source": "iwenwiki",
     "platform": "bilibili",
-    "points": 441371,
+    "points": 441763,
     "published_at": "2026-05-02T06:51:59+00:00",
     "summary": "全B站最详细的Hermes Agent教程，从部署到玩转！零基础，小白也能轻松玩转Hermes Agent，真正的AI助手，恐怖如斯！"
+  },
+  {
+    "id": "bvid:BV1eK5DzHEWu",
+    "domain": "AI",
+    "title": "MCP实战指南，mcp视频教程，2小时学透mcp",
+    "url": "http://www.bilibili.com/video/av114380213586544",
+    "source": "尚硅谷",
+    "platform": "bilibili",
+    "points": 438086,
+    "published_at": "2025-04-23T02:00:20+00:00",
+    "summary": "【配套资料】关注公众号：尚硅谷教育，回复“大模型”免费获取\n【课程简介】对于程序员，MCP必知必学，Java+SpringAI / LangChain / LangChain4J+MCP，一旦掌握AI智能落地项目，会大大增加在就业市场的竞争力！"
   },
   {
     "id": "bvid:BV1AnQNYxEsy",
@@ -278,20 +300,20 @@
     "url": "http://www.bilibili.com/video/av114155298228756",
     "source": "技术爬爬虾",
     "platform": "bilibili",
-    "points": 429724,
+    "points": 429821,
     "published_at": "2025-03-13T13:18:09+00:00",
     "summary": "MCP是近期的AI领域的热点，特别是在海外社区获得热烈讨论，每天都有大量MCP工具诞生。本期视频我们从MCP的概念，技术原理，到多场景实战，一个视频看懂MCP的全部内容。\n\n\nMCP官方开源仓库：https://github.com/modelcontextprotocol/servers\nMCP合集网站：  https://smithery.ai/\nVscode下载：https://code.v"
   },
   {
-    "id": "bvid:BV1wCeY6QE2Z",
+    "id": "bvid:BV154426xEha",
     "domain": "AI",
-    "title": "我们做了一个星布谷地星球建造规划工具！【Vibe Coding】",
-    "url": "http://www.bilibili.com/video/av117300892016185",
-    "source": "鱼松吃点吗",
+    "title": "我的 AI 编程全流程：如何使用 AI 稳定交付一个高质量的产品",
+    "url": "http://www.bilibili.com/video/av117178586240848",
+    "source": "马克的技术工作坊",
     "platform": "bilibili",
-    "points": 381424,
-    "published_at": "2026-09-20T02:01:03+00:00",
-    "summary": "欢迎使用谷地工坊规划你的小星球~ 网站为petitmaker.com.cn\n特别鸣谢@SayonaraMJN  对本视频片头动画的技术协力！\n谷地工坊官方企鹅频道：pd76247629 欢迎加入交流星球设计、反馈网站BUG、许愿网站新功能~"
+    "points": 426908,
+    "published_at": "2026-08-29T11:38:24+00:00",
+    "summary": ""
   },
   {
     "id": "bvid:BV1VC7g6vE9f",
@@ -300,7 +322,7 @@
     "url": "http://www.bilibili.com/video/av116796937997854",
     "source": "隔壁的程序员老王",
     "platform": "bilibili",
-    "points": 378687,
+    "points": 380226,
     "published_at": "2026-06-25T09:00:00+00:00",
     "summary": "作者知识星球：https://t.zsxq.com/ubYr8\n作者的第一个VibeCoding：https://github.com/cradiator/memory_map_visualizer"
   },
@@ -311,20 +333,9 @@
     "url": "http://www.bilibili.com/video/av114933744272468",
     "source": "尚硅谷",
     "platform": "bilibili",
-    "points": 359406,
+    "points": 359458,
     "published_at": "2025-07-30T02:00:00+00:00",
     "summary": "【配套资料】关注公众号：尚硅谷教育，回复“大模型”免费获取\n【课程简介】从概念到安装，再到Claude Code的具体使用，开发效率原地起飞！"
-  },
-  {
-    "id": "bvid:BV1uronYREWR",
-    "domain": "AI",
-    "title": "MCP终极指南 - 从原理到实战，带你深入掌握MCP（基础篇）",
-    "url": "http://www.bilibili.com/video/av114339210073708",
-    "source": "马克的技术工作坊",
-    "platform": "bilibili",
-    "points": 337759,
-    "published_at": "2025-04-15T00:59:13+00:00",
-    "summary": "MCP终极指南 - 带你深入掌握MCP（基础篇）\n\n时间轴：\n01:05 MCP简要介绍\n02:47 安装 MCP Host（Cline）\n03:15 配置 Cline 用的 API Key\n06:01 第一个 MCP 问题\n06:31 概念解释：MCP Server 和 Tool\n09:13 配置 MCP Server\n14:19 使用 MCP Server\n15:24 MCP 交互流程详解\n1"
   },
   {
     "id": "bvid:BV1qJs16WEJj",
@@ -333,9 +344,20 @@
     "url": "http://www.bilibili.com/video/av117635899524333",
     "source": "vibe睦头人",
     "platform": "bilibili",
-    "points": 331694,
+    "points": 340984,
     "published_at": "2026-11-18T06:01:48+00:00",
     "summary": "ai生成，仅供娱乐，如有雷同，纯属巧合（（"
+  },
+  {
+    "id": "bvid:BV1uronYREWR",
+    "domain": "AI",
+    "title": "MCP终极指南 - 从原理到实战，带你深入掌握MCP（基础篇）",
+    "url": "http://www.bilibili.com/video/av114339210073708",
+    "source": "马克的技术工作坊",
+    "platform": "bilibili",
+    "points": 338434,
+    "published_at": "2025-04-15T00:59:13+00:00",
+    "summary": "MCP终极指南 - 带你深入掌握MCP（基础篇）\n\n时间轴：\n01:05 MCP简要介绍\n02:47 安装 MCP Host（Cline）\n03:15 配置 Cline 用的 API Key\n06:01 第一个 MCP 问题\n06:31 概念解释：MCP Server 和 Tool\n09:13 配置 MCP Server\n14:19 使用 MCP Server\n15:24 MCP 交互流程详解\n1"
   },
   {
     "id": "bvid:BV1BvR1BtEFD",
@@ -344,20 +366,20 @@
     "url": "http://www.bilibili.com/video/av116521405780262",
     "source": "大牙大-",
     "platform": "bilibili",
-    "points": 310547,
+    "points": 311311,
     "published_at": "2026-05-05T10:13:18+00:00",
     "summary": "🤔如果你最近也在想一件事：我一个完全不会代码的人，真的可以用 AI 为自己做出一个软件吗？\n🌟我的答案是：当然可以！\n\n📚我把自己这4个月Vibe Coding里最重要的经验，浓缩成了一次完整实操演示。\n不是只告诉你装什么工具，而是直接带你从0到1做出一个真正能运行的软件：怎么提第一次需求，怎么让AI稳定执行，怎么一步一步把项目推进下去。\n\n如果你刚开始对Vibe Coding感兴趣，那这条就是为"
   },
   {
-    "id": "bvid:BV1AHDuBoE2S",
+    "id": "bvid:BV1RdLm6PEFF",
     "domain": "AI",
-    "title": "锐评vibe coding工具“从夯到拉”",
-    "url": "http://www.bilibili.com/video/av116347090502349",
-    "source": "布鲁歇一歇",
+    "title": "ClaudeCode桌面版 = 中文汉化 + 免登录 + 接入DeekSeek + 安装自己的Skill",
+    "url": "http://www.bilibili.com/video/av116606717919919",
+    "source": "iwenwiki",
     "platform": "bilibili",
-    "points": 271258,
-    "published_at": "2026-04-04T15:19:25+00:00",
-    "summary": ""
+    "points": 296417,
+    "published_at": "2026-05-20T11:45:46+00:00",
+    "summary": "全B站最详细的 ClaudeCode 桌面版教程，从安装到免登录，中文汉化，接入DeepSeek，安装使用自己的Skill，ClaudeCode真正的AI编程工具，恐怖如斯！\nAgent Skills课程在这里：https://www.bilibili.com/video/BV1ugdgBQED4/?spm_id_from=333.1387.homepage.video_card.click&am"
   },
   {
     "id": "bvid:BV1uhVq69EVu",
@@ -366,20 +388,31 @@
     "url": "http://www.bilibili.com/video/av116678943839396",
     "source": "有点子is丫",
     "platform": "bilibili",
-    "points": 245784,
+    "points": 246501,
     "published_at": "2026-06-02T05:57:01+00:00",
     "summary": "【2026最新版】这绝对是B站讲的最好的Cursor全流程实战教程， 全程干货无废话，学完即就业！\n视频教程 附 所需源码 文档 软件"
   },
   {
-    "id": "bvid:BV1jGtEzNEAv",
+    "id": "bvid:BV1vF1Mz5EEz",
     "domain": "AI",
-    "title": "免费Claude Code，免费模型有满血版几成功力？ Claude Code高热度AI编程工具",
-    "url": "http://www.bilibili.com/video/av114975116889411",
-    "source": "技术爬爬虾",
+    "title": "vibe coding焚诀",
+    "url": "http://www.bilibili.com/video/av117693243989737",
+    "source": "程序员牛牛学长",
     "platform": "bilibili",
-    "points": 182859,
-    "published_at": "2025-08-05T08:05:56+00:00",
-    "summary": "Claude Code虽好，价格受不了。本期介绍几种免费方案。 Claude Code 是近期热度最高的AI编程工具。Pro用户每5小时只能用10-40条，如果想用的爽起码得开一个Max计划。\n\n本期视频我们介绍几种免费（低成本）用Claude Code的方法，分别是魔搭社区的Qwen3 Coder，Gemini 的免费 API，还有最新国产模型 GLM4.5。 我们来对比下这些平替方案能达到满血"
+    "points": 194891,
+    "published_at": "2026-12-02T10:55:00+00:00",
+    "summary": ""
+  },
+  {
+    "id": "bvid:BV13R5EzbE6E",
+    "domain": "AI",
+    "title": "火遍全网的MCP是什么？怎么用？如何自己开发一个MCP服务？一个视频带你入门！",
+    "url": "http://www.bilibili.com/video/av114358956854079",
+    "source": "玄离199",
+    "platform": "bilibili",
+    "points": 188418,
+    "published_at": "2025-04-18T12:48:54+00:00",
+    "summary": "MCPPPPPPPPPPPPPPPPPPPP"
   },
   {
     "id": "bvid:BV1oG3w6wEZB",
@@ -388,7 +421,7 @@
     "url": "http://www.bilibili.com/video/av116992023462138",
     "source": "学姐潇潇",
     "platform": "bilibili",
-    "points": 162955,
+    "points": 163406,
     "published_at": "2026-07-27T12:55:18+00:00",
     "summary": "因为我在刚开始的阶段，碰到了很多并不是零基础的教程，所以有了这期视频~"
   },
@@ -399,53 +432,9 @@
     "url": "http://www.bilibili.com/video/av114025056699722",
     "source": "技术爬爬虾",
     "platform": "bilibili",
-    "points": 162543,
+    "points": 162565,
     "published_at": "2025-02-18T13:13:51+00:00",
     "summary": "我试用了几十种AI编程辅助工具，找到了其中三个免费，并且效果最好的方案。 本期视频就来跟大家分享一下。视频中间会穿插很多AI编程工具的使用技巧，还有看待AI编程的一些个人思考。本期视频没有广告都是个人的经验干货，废话不多说我们直接开始。"
-  },
-  {
-    "id": "bvid:BV1Qcg6zgEhU",
-    "domain": "AI",
-    "title": "【AI Agent实战】从零开始教你搭建Agent智能体，小白也能学会的保姆级教程！让你少走99%弯路！",
-    "url": "http://www.bilibili.com/video/av114771105945944",
-    "source": "讲AI的小坛",
-    "platform": "bilibili",
-    "points": 130736,
-    "published_at": "2025-06-30T07:26:07+00:00",
-    "summary": "【AI Agent实战】从零开始的智能体搭建，小白也能学会的保姆级教程！让你少走99%弯路，最简单易懂的大模型教程"
-  },
-  {
-    "id": "bvid:BV1VL3F6pE9K",
-    "domain": "AI",
-    "title": "0基础入门智能体agent测试：AI测试基础+AI智能体(Agent)测试从零入门全攻略，2026最新版！",
-    "url": "http://www.bilibili.com/video/av116991151113881",
-    "source": "黑马测试",
-    "platform": "bilibili",
-    "points": 128525,
-    "published_at": "2026-07-27T09:19:37+00:00",
-    "summary": "还在卷传统软件测试？2026年必学的AI智能体(Agent)测试来了！本期视频专为0基础小白打造，从软件测试基础讲起...若要本视频配套资源笔记可加up主企微（请看置顶留言最后一句话）。"
-  },
-  {
-    "id": "bvid:BV1VQWb6eEeo",
-    "domain": "AI",
-    "title": "全网最详细的 AI 入门课：一期视频搞懂 58 个 AI 术语，从大模型到 Agent、MCP、Skill",
-    "url": "http://www.bilibili.com/video/av117587144940374",
-    "source": "亚里今天也要AI",
-    "platform": "bilibili",
-    "points": 127842,
-    "published_at": "2026-11-09T15:20:10+00:00",
-    "summary": "这可能是你看过的，最详细的 AI 入门课。\n一期视频，带你搞懂 AI 里最常见的 58 个概念和名词：从最基础的大模型、Token，到现在最火的 Agent、MCP、Skill，每一个都讲清楚它是什么、怎么工作，和其他概念有什么区别。\n五个部分循序渐进，最后用学到的词，一句一句读懂一页真的模型更新日志。\n\n00:00 开场\n00:27 课程路线：五个部分\n【第一部分 AI 和大模型是什么】\n00:"
-  },
-  {
-    "id": "bvid:BV1677s6UErR",
-    "domain": "AI",
-    "title": "分享一下我对于 Codex 和 Claude 的一些看法",
-    "url": "http://www.bilibili.com/video/av116822120602930",
-    "source": "oil欧呦",
-    "platform": "bilibili",
-    "points": 109385,
-    "published_at": "2026-06-27T12:42:40+00:00",
-    "summary": "深度用过 Codex 和 Claude 之后，分享我对桌面端产品设计、模型体验和日常工作流的真实感受。"
   },
   {
     "id": "bvid:BV1woHQ6kEtv",
@@ -454,31 +443,9 @@
     "url": "http://www.bilibili.com/video/av117404038466491",
     "source": "Max极客菌",
     "platform": "bilibili",
-    "points": 108719,
+    "points": 110714,
     "published_at": "2026-10-08T07:22:21+00:00",
     "summary": ""
-  },
-  {
-    "id": "bvid:BV1kGo6BdEsT",
-    "domain": "AI",
-    "title": "如何用Claude Skill 做高质量 PPT（附完整教程）",
-    "url": "http://www.bilibili.com/video/av116474832361424",
-    "source": "阿西_出海",
-    "platform": "bilibili",
-    "points": 105508,
-    "published_at": "2026-04-27T04:45:20+00:00",
-    "summary": "很多人问我上期爆了的那条视频里，那个 PPT 是怎么做的。\n其实我是用 Anthropic 最近出的 Claude Design 做的，这个功能一发出来就在全网传疯了，一条推文就冲上了 6000 多万曝光。\n本期视频我会带你手把手从 0 到 1 把这个Skill 装好，然后一起跑一个成品效果出来。"
-  },
-  {
-    "id": "bvid:BV1P3XTYPEJm",
-    "domain": "AI",
-    "title": "MCP是怎么对接大模型的？抓取AI提示词，拆解MCP的底层原理",
-    "url": "http://www.bilibili.com/video/av114177964246439",
-    "source": "技术爬爬虾",
-    "platform": "bilibili",
-    "points": 103483,
-    "published_at": "2025-03-17T13:21:11+00:00",
-    "summary": "MCP 简单来说是AI大模型的标准化工具箱。 可大模型是怎么知道工具箱里面有哪些工具，使用什么样的参数格式进行调用呢？ MCP与Function Call的关系是什么？ 是不是只有支持Function Call的模型才能使用MCP？ 在上期视频里，爬爬虾介绍了MCP的概念与基础使用，本期视频我们从大模型与提示词的角度再次探讨下MCP协议的底层原理。这次我使用Cloudflare AI Gatewa"
   },
   {
     "id": "bvid:BV1QuZAY2EW1",
@@ -487,31 +454,9 @@
     "url": "http://www.bilibili.com/video/av114246079809849",
     "source": "Geek4Fun",
     "platform": "bilibili",
-    "points": 94414,
+    "points": 94427,
     "published_at": "2025-03-29T14:02:03+00:00",
     "summary": "Hello 大家好，不需要懂任何编程知识，也不需要写一行代码，10 分钟让你彻底学会 AI 编程！手把手带你从:\n- 0基础到入门\n- 用户端的选择\n- 开发出一款非常有实用价值的应用\n- 借助 AI 来画设计图！\n- 接入 Deepseek 和把数据存在云服务器\n- 实用的 AI 进阶技巧"
-  },
-  {
-    "id": "bvid:BV19k1QzeEJ9",
-    "domain": "AI",
-    "title": "最新 AI 应用开发学习路线一条龙，10 分钟速通！",
-    "url": "http://www.bilibili.com/video/av117703595532049",
-    "source": "程序员鱼皮",
-    "platform": "bilibili",
-    "points": 82797,
-    "published_at": "2026-11-30T04:54:03+00:00",
-    "summary": "保姆级 AI 大模型应用开发学习路线，从零基础到拿 Offer 一条龙分享。适合想要自学编程、前端/后端/测试程序员、软件开发和计算机专业的朋友自学或转行，建议收藏。\n编程学习教程+实战项目+简历模板：codefather.cn\n免费 AI 编程教程：github.com/liyupi/ai-guide\n记得三连支持、关注鱼皮，让更多朋友学到知识哦~"
-  },
-  {
-    "id": "bvid:BV1U8d8BzEUK",
-    "domain": "AI",
-    "title": "建议收藏 | 51万行源码真相，ClaudeCode架构深度解读，深度复盘四大约束架构与8大设计模式，揭秘工业级Agent如何解决上下文爆炸与成本失控",
-    "url": "http://www.bilibili.com/video/av116413847044339",
-    "source": "赋范课堂",
-    "platform": "bilibili",
-    "points": 77161,
-    "published_at": "2026-04-16T10:20:18+00:00",
-    "summary": "ClaudeCode源码深度解读，揭秘Agent真正的秘密武器：拆解51万行工程源码，解析四大约束架构与8种设计模式，掌握工业级Agent从Demo到可靠产品的核心演进路径，助你重塑AI开发底层思维。"
   },
   {
     "id": "bvid:BV17Lap6VEUr",
@@ -520,7 +465,7 @@
     "url": "http://www.bilibili.com/video/av117353572468721",
     "source": "数据拾光屋",
     "platform": "bilibili",
-    "points": 77035,
+    "points": 78333,
     "published_at": "2026-10-02T09:25:00+00:00",
     "summary": "本套教程专门为零基础学员而制，全程干货无废话，喜欢的小伙伴记得点赞三连喔 ~"
   },
@@ -531,7 +476,7 @@
     "url": "http://www.bilibili.com/video/av117529699682124",
     "source": "keysking",
     "platform": "bilibili",
-    "points": 52519,
+    "points": 53022,
     "published_at": "2026-10-30T11:52:06+00:00",
     "summary": "一句话，让 AI 帮我们完成第一个 STM32C5 程序！🚀\n本期我们一起认识 AI Agent，学习如何描述开发需求，并借助开源的 STM32C5DevSkills，让 AI 完成工程创建、芯片配置、代码编写和编译烧录，让律动小板上的小灯闪烁起来！\n也特别感谢 @意法半导体中国   对本系列教程的支持～下期我们再亲手走一遍开发流程，把 Agent 替我们完成的工作，一步步搞明白！"
   },
@@ -542,20 +487,20 @@
     "url": "http://www.bilibili.com/video/av116415373778266",
     "source": "leookun",
     "platform": "bilibili",
-    "points": 50973,
+    "points": 50990,
     "published_at": "2026-04-16T17:16:48+00:00",
     "summary": "Cursor 助手已发布！下载使用文档：https://docs.leokun.cn\n\n我在本地实现了Cursor 的大部分官方服务(主要是bidi+runSSE的grpc)，然后以标准的 Openai API 或Anthropic接口直接发送给其他 API，全程流量都没有到 cursor官方，真正的 local first，支持思维链，支持局域网地址"
   },
   {
-    "id": "bvid:BV1TyfuBnEEY",
+    "id": "bvid:BV1uVSUBkEfZ",
     "domain": "AI",
-    "title": "ClaudeCode接入第三方中转API使用官方模型配置教程；省下一半费用还能用官方模型",
-    "url": "http://www.bilibili.com/video/av116102092822203",
-    "source": "掌舵者AI实验室",
+    "title": "Microsoft Copilot完整教程(上) 从入门到Agent 一站式掌握AI办公",
+    "url": "http://www.bilibili.com/video/av116351721084069",
+    "source": "星小脉",
     "platform": "bilibili",
-    "points": 50515,
-    "published_at": "2026-02-20T08:52:21+00:00",
-    "summary": "很多小伙伴问怎么用中转API调用Claude官方模型， 本期视频手把手教你配置。"
+    "points": 50785,
+    "published_at": "2026-04-05T11:00:20+00:00",
+    "summary": "2026年最全面的Microsoft Copilot教程上半部分。从Copilot首页入门到Agent深度解析，涵盖搜索、资料库、AI视频生成、Copilot Pages、PowerPoint智能幻灯片等全部功能。由培训了6万人的AI顾问Cherie Brock与Sabrina Ramonov联合讲解。"
   },
   {
     "id": "bvid:BV1thQPYfEYC",
@@ -564,7 +509,7 @@
     "url": "http://www.bilibili.com/video/av114155835103525",
     "source": "Next蔡蔡",
     "platform": "bilibili",
-    "points": 44866,
+    "points": 44868,
     "published_at": "2025-03-13T15:31:17+00:00",
     "summary": "自动3D建模这个例子，是不是让大家一下子就看懂MCP的用途了。\n.\n后面会实测更多Cursor+MCP的更多玩法，欢迎继续围观\n.\n欢迎加入我的知识星球，有问必答：https://t.zsxq.com/fD4Fb\n.\nblender mcp项目：https://github.com/ahujasid/blender-mcp/tree/main"
   },
@@ -575,31 +520,20 @@
     "url": "http://www.bilibili.com/video/av116535968466799",
     "source": "菜鸡的老黎",
     "platform": "bilibili",
-    "points": 43651,
+    "points": 43757,
     "published_at": "2026-05-07T23:56:28+00:00",
     "summary": "claude code 桌面端安装并且配置第三方api使用教程，想体验的尽早吧，因为这公司可能不知道哪天抽风就会禁用了！#claude #ai #人工智能 #agent"
   },
   {
-    "id": "bvid:BV1vF1Mz5EEz",
+    "id": "bvid:BV1BygA6KEAi",
     "domain": "AI",
-    "title": "vibe coding焚诀",
-    "url": "http://www.bilibili.com/video/av117693243989737",
-    "source": "程序员牛牛学长",
+    "title": "DeepSeek Harness + ComfyUI：Agent开始自己跑AI工作流了！",
+    "url": "http://www.bilibili.com/video/av117093508910174",
+    "source": "啦啦啦的小黄瓜",
     "platform": "bilibili",
-    "points": 42449,
-    "published_at": "2026-12-02T10:55:00+00:00",
-    "summary": ""
-  },
-  {
-    "id": "bvid:BV1T3jwzrEq2",
-    "domain": "AI",
-    "title": "用Cursor 1小时开发了个记账App，这是我踩过的所有坑",
-    "url": "http://www.bilibili.com/video/av114407879218778",
-    "source": "废才俱乐部Club",
-    "platform": "bilibili",
-    "points": 42439,
-    "published_at": "2025-04-27T03:56:08+00:00",
-    "summary": "我用了两个礼拜摸索和学习了 AI 编程，并且用了一个多小时开发了一款记账 App。虽然产品很简单，但是中间的开发过程，经验、思考以及我踩过的坑值得分享给你们。\n\n以下是速览：\n小白可以成为独立开发者，AI 编程让产品开发的门槛降低\n独立开发者需要 Know-how，并不是什么都可以完全交给 AI\nAI不能 “一健” 生成完整的产品，需要人机协作，耐心的慢慢打磨\n提示词框架/Cursor Rule "
+    "points": 42648,
+    "published_at": "2026-08-14T11:01:16+00:00",
+    "summary": "小助理联系方式：zhuli240614\nComfyUI节点详解网址：uinodes.com，网站使用教程：\n[ComfyUI]全网最详细节点测试以及参数详解，近千节点持续更新，纯干货教程总结梳理。\n\nMiniMax Music3模型以及工作流：https://pan.quark.cn/s/f19f1109a481\n所有模型以及工作流分享：https://pan.quark.cn/s/ef8c640"
   },
   {
     "id": "bvid:BV1XiD5BQEAj",
@@ -608,20 +542,20 @@
     "url": "http://www.bilibili.com/video/av116350093694897",
     "source": "下班学AI",
     "platform": "bilibili",
-    "points": 41746,
+    "points": 41764,
     "published_at": "2026-04-05T04:02:16+00:00",
     "summary": "【别再看电脑了！】一行命令，让Claude Code实现远程调用🔥\n还在守着电脑终端敲Prompt？太Low了！今天手把手教你用 cc-connect 把Claude Code接入即时通讯工具，实现远程开发。\n👉 本期视频你将学到：\n1️⃣ 一行命令极速部署，无需复杂后端\n2️⃣ 手机端直接操控：发语音、发文字，AI帮你写代码、修Bug\n3️⃣ 远程开发实战：躺在沙发上用手机调优项目\n从此手机就是"
   },
   {
-    "id": "bvid:BV1sQaL6vEkb",
+    "id": "bvid:BV1NCk1zfEYx",
     "domain": "AI",
-    "title": "小白向，ai入门第一课：agent的部署和使用！",
-    "url": "http://www.bilibili.com/video/av117349378166797",
-    "source": "沈三殊",
+    "title": "这 3 年 AI 是怎么进化的？一口气看完！",
+    "url": "http://www.bilibili.com/video/av117723006768526",
+    "source": "程序员鱼皮",
     "platform": "bilibili",
-    "points": 35864,
-    "published_at": "2026-09-28T15:30:36+00:00",
-    "summary": "详细的agent部署介绍：https://pan.quark.cn/s/3846914c6da7\n欢迎来到ai的世界！！\n有疑问欢迎私信。"
+    "points": 41657,
+    "published_at": "2026-12-03T15:13:07+00:00",
+    "summary": "从只会聊天的 ChatBot 到能自主干活的 Super Agent，一口气看懂 AI Agent 这 3 年是怎么进化的。ReAct、MCP、Skills、Loop、Subagent、Agent Teams、Harness、Personal Agent 全概念讲解，傻子可懂，对 AI 爱好者、AI 编程学习者、程序员都有帮助。\n编程学习教程+实战项目+简历模板：codefather.cn\n免费 "
   },
   {
     "id": "bvid:BV13Asb6cE17",
@@ -630,9 +564,20 @@
     "url": "http://www.bilibili.com/video/av117642291582518",
     "source": "大模型分享员",
     "platform": "bilibili",
-    "points": 34378,
+    "points": 36630,
     "published_at": "2026-11-19T09:13:50+00:00",
     "summary": "这个合集用大白话讲清 Claude Code，先说清楚它到底是什么、能帮你做什么，再带你装好并配好环境；接着讲权限与控制模式、内置命令的用法，让它按你的规矩干活；然后一步步接上 MCP 用外部工具、写 Skill 复用常用能力、配 Hooks 做自动化、拆子智能体分工，最后用 SDD 规范把需求到代码的流程固定下来。全程按真实操作演示，每集都能跟着做，遇到坑也能提前避开，建议先收藏慢慢看。"
+  },
+  {
+    "id": "bvid:BV1sQaL6vEkb",
+    "domain": "AI",
+    "title": "小白向，ai入门第一课：agent的部署和使用！",
+    "url": "http://www.bilibili.com/video/av117349378166797",
+    "source": "沈三殊",
+    "platform": "bilibili",
+    "points": 35972,
+    "published_at": "2026-09-28T15:30:36+00:00",
+    "summary": "详细的agent部署介绍：https://pan.quark.cn/s/3846914c6da7\n欢迎来到ai的世界！！\n有疑问欢迎私信。"
   },
   {
     "id": "bvid:BV1qbWR6LEUm",
@@ -641,20 +586,9 @@
     "url": "http://www.bilibili.com/video/av117603200795527",
     "source": "AI译片君",
     "platform": "bilibili",
-    "points": 32964,
+    "points": 33070,
     "published_at": "2026-11-12T11:26:42+00:00",
     "summary": "原视频：We Had One Rule...NEVER Restart This Server\n原作者：BugX\n发布日期：2026-11-08\n视频链接：https://www.youtube.com/watch?v=qsSSpg0KGsg\n\n一个神秘服务器Legacy01，无档案记录，却默默运行了2561天。员工间流传一条铁律：绝对不能重启。新员工接手清理旧设施，查不到任何用途文档，资深工程师"
-  },
-  {
-    "id": "bvid:BV1TZEx6NEY5",
-    "domain": "AI",
-    "title": "（补档）只是小南梁在vibe coding",
-    "url": "http://www.bilibili.com/video/av116708136261353",
-    "source": "Zirielle",
-    "platform": "bilibili",
-    "points": 32713,
-    "published_at": "2026-06-07T09:41:01+00:00",
-    "summary": "仅为日常记录，无任何不良暗示，请勿过度解读"
   },
   {
     "id": "bvid:BV1NpubzYE8c",
@@ -663,20 +597,86 @@
     "url": "http://www.bilibili.com/video/av114863061864380",
     "source": "AI随风随风",
     "platform": "bilibili",
-    "points": 30031,
+    "points": 30034,
     "published_at": "2025-07-16T13:10:54+00:00",
     "summary": "Cursor用不了？三款AI编程工具完美代替Cursor\naugmentCode\nTrae\nKiro"
   },
   {
-    "id": "bvid:BV11K9gBqEnW",
+    "id": "bvid:BV1g6fdYcEes",
     "domain": "AI",
-    "title": "【杀戮尖塔2】AI MOD 配置教程第一期来辣！手把手教你怎么改提示词！以及如何设计自己的爬塔玩法",
-    "url": "http://www.bilibili.com/video/av116341654755924",
-    "source": "分歧点WhatIf",
+    "title": "Cursor从小白到专家-第19课：如何用Cursor开发安卓APP？",
+    "url": "http://www.bilibili.com/video/av113888322524233",
+    "source": "Next蔡蔡",
     "platform": "bilibili",
-    "points": 29386,
-    "published_at": "2026-04-03T16:14:43+00:00",
-    "summary": "每个参数都是干什么的，如何修改提示词的教程。\n不知道这是什么？请看合集内的视频~\n我做了一个 AI 的杀戮尖塔2MOD！\n可以和怪物对话，策反怪物，带着怪物爬塔（重写了几乎每一个怪物在友方时候的行为），还能给怪物打防御，带个沙虫全吃了！\n可以和上古之民对话，聊嗨了会给你 1～2 个额外赐福，还能帮你指示为未来\n可以让偷窃草蜢偷队友的 key 卡，想无限？偷了！\n可以和商人讨价还价，甚至白嫖\n多人的"
+    "points": 29100,
+    "published_at": "2025-01-25T09:40:12+00:00",
+    "summary": "今天第19课分享如何用Cursor开发安卓APP。\n.\n开发安卓APP和开发iOS APP在整体流程上其实差不多，区别主要在于技术栈、开发工具，以及上架应用商店所需材料的不同，所以这期视频更多放在两者的差别上，共同点没有赘述太多。"
+  },
+  {
+    "id": "bvid:BV1WS5B6WECp",
+    "domain": "AI",
+    "title": "10分钟完成Ubuntu安装Claude Code并免费使用DeepSeekV4模型",
+    "url": "http://www.bilibili.com/video/av116579891153749",
+    "source": "不倒翁lhj",
+    "platform": "bilibili",
+    "points": 27680,
+    "published_at": "2026-05-15T18:01:19+00:00",
+    "summary": "10分钟完成Ubuntu安装Claude Code并免费使用DeepSeekV4模型\n代金券领取链接：https://cloud.siliconflow.cn/i/hkV35uvp\nnodejs下载链接：Node.js — Download Node.js®\ncc-switch下载链接：github.com/farion1231/cc-switch/releases\n安装包和笔记下载链接：http"
+  },
+  {
+    "id": "bvid:BV1spTy6DEb4",
+    "domain": "AI",
+    "title": "Claude code接管科研全流程：cc-kaiti 带你从 0 走到开题报告和答辩 PPT",
+    "url": "http://www.bilibili.com/video/av116866278233889",
+    "source": "做科研的大师兄",
+    "platform": "bilibili",
+    "points": 26825,
+    "published_at": "2026-07-05T07:53:28+00:00",
+    "summary": "十二年科研经验加持的课题开题Skill，从零开始到拿到一份完整的开题报告及开题PPT，仅需一天！\n\n本次视频分享的cc-kaiti这个skill文件及配套的资料包，在后台私我“cc开题”获取~"
+  },
+  {
+    "id": "bvid:BV1VqHM6iEXn",
+    "domain": "AI",
+    "title": "从零实现自己的agent第十一期：多agent协作",
+    "url": "http://www.bilibili.com/video/av117496514418485",
+    "source": "小单说AI",
+    "platform": "bilibili",
+    "points": 22905,
+    "published_at": "2026-10-25T02:00:00+00:00",
+    "summary": "源码地址放这里了：\n📦 教学仓库：https:// github.com/TheSyart/claude-agent-examples\n⚔️ 实战项目：https://github.com/TheSyart/emperor-agent\n我会持续更新 Agent 教学与实战内容。\n觉得有用的话，帮忙点个 Star ⭐\n谢谢大家支持。"
+  },
+  {
+    "id": "bvid:BV1wMsF6NEX9",
+    "domain": "AI",
+    "title": "【吴恩达】全159集（完整版）耗时一个月整理的Vibe Coding课程，从入门到进阶，详细讲解，通俗易懂，适合所有零基础新人小白学习，学完即可就业！！！",
+    "url": "http://www.bilibili.com/video/av117624105147913",
+    "source": "吴恩达Agentic",
+    "platform": "bilibili",
+    "points": 21458,
+    "published_at": "2026-11-16T03:57:37+00:00",
+    "summary": "视频来源：DeepLearning.AI\n本课程我们将学习到：\n解决 AI 写代码无规范、项目混乱、新旧代码无法兼容、迭代失控等痛点，完整演示一套标准化 AI 软件开发流水线：从环境初始化、项目章程、功能规范编写，到 AI 自动编码、自动化校验、多轮需求迭代、MVP 交付，最后讲解遗留项目改造、自定义工作流、可替换编码 Agent 底层设计，全程带完整项目实操。"
+  },
+  {
+    "id": "bvid:BV1Vd8i6iEjd",
+    "domain": "AI",
+    "title": "AI办公实战课，AI助力工作学习效率提升N倍--从提示词、写作到数据分析与 AI 绘画，一课打通",
+    "url": "http://www.bilibili.com/video/av117132901815801",
+    "source": "1620谷爱凌",
+    "platform": "bilibili",
+    "points": 20458,
+    "published_at": "2026-08-21T10:04:22+00:00",
+    "summary": "AI办公实战课，AI助力工作学习效率提升N倍--从提示词、写作到数据分析与 AI 绘画，一课打通"
+  },
+  {
+    "id": "bvid:BV1f11xziErx",
+    "domain": "AI",
+    "title": "11月最新Claude防封号最安全的!环境配置、账号注册、订阅会员保姆级教程，新手看完直接上手，让你少走99%弯路！",
+    "url": "http://www.bilibili.com/video/av117687757837790",
+    "source": "大模型开发_AI",
+    "platform": "bilibili",
+    "points": 18114,
+    "published_at": "2026-11-27T09:48:58+00:00",
+    "summary": "11月最新Claude防封号最安全的!环境配置、账号注册、订阅会员保姆级教程，新手看完直接上手，让你少走99%弯路！！"
   },
   {
     "id": "hn:50611576",
@@ -707,19 +707,8 @@
     "url": "https://github.com/QuixiAI/nvdriver",
     "source": "rreyes1979",
     "platform": "hackernews",
-    "points": 945,
+    "points": 950,
     "published_at": "2026-11-30T12:24:47+00:00",
-    "summary": ""
-  },
-  {
-    "id": "hn:50689389",
-    "domain": "AI 算力 / 半导体",
-    "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-    "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-    "source": "DeepLogin",
-    "platform": "hackernews",
-    "points": 376,
-    "published_at": "2026-11-29T16:24:27+00:00",
     "summary": ""
   },
   {
@@ -729,19 +718,19 @@
     "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
     "source": "jonbaer",
     "platform": "hackernews",
-    "points": 313,
+    "points": 556,
     "published_at": "2026-12-02T15:41:51+00:00",
     "summary": ""
   },
   {
-    "id": "hn:50690625",
+    "id": "hn:50689389",
     "domain": "AI 算力 / 半导体",
-    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-    "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-    "source": "ryanedennis",
+    "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+    "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+    "source": "DeepLogin",
     "platform": "hackernews",
-    "points": 336,
-    "published_at": "2026-11-29T18:28:11+00:00",
+    "points": 378,
+    "published_at": "2026-11-29T16:24:27+00:00",
     "summary": ""
   },
   {
@@ -753,6 +742,17 @@
     "platform": "hackernews",
     "points": 358,
     "published_at": "2026-11-25T04:31:48+00:00",
+    "summary": ""
+  },
+  {
+    "id": "hn:50690625",
+    "domain": "AI 算力 / 半导体",
+    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+    "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+    "source": "ryanedennis",
+    "platform": "hackernews",
+    "points": 337,
+    "published_at": "2026-11-29T18:28:11+00:00",
     "summary": ""
   },
   {
@@ -795,8 +795,19 @@
     "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
     "source": "blinding-streak",
     "platform": "hackernews",
-    "points": 136,
+    "points": 154,
     "published_at": "2026-12-02T16:47:26+00:00",
+    "summary": ""
+  },
+  {
+    "id": "hn:50754174",
+    "domain": "AI 算力 / 半导体",
+    "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
+    "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
+    "source": "JumpCrisscross",
+    "platform": "hackernews",
+    "points": 55,
+    "published_at": "2026-12-03T23:44:49+00:00",
     "summary": ""
   },
   {
@@ -817,19 +828,19 @@
     "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
     "source": "yogthos",
     "platform": "hackernews",
-    "points": 21,
+    "points": 22,
     "published_at": "2026-12-02T19:02:59+00:00",
     "summary": ""
   },
   {
-    "id": "hn:50716693",
+    "id": "hn:50732201",
     "domain": "AI 算力 / 半导体",
-    "title": "Read Nvidia CEO Jensen Huang Opening Statement",
-    "url": "https://thehill.com/homenews/house/6250733-nvidia-ceo-jensen-huang-opening-statement-read-here/",
-    "source": "xnx",
+    "title": "Nvidia CEO Jensen Huang Drops Bombshell About His Ballroom Donation",
+    "url": "https://newrepublic.com/post/218508/nvidia-ceo-jensen-huang-ballroom-donation-timing-trump",
+    "source": "m348e912",
     "platform": "hackernews",
-    "points": 18,
-    "published_at": "2026-12-01T16:05:36+00:00",
+    "points": 16,
+    "published_at": "2026-12-02T17:17:44+00:00",
     "summary": ""
   },
   {
@@ -850,9 +861,64 @@
     "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
     "source": "tartoran",
     "platform": "hackernews",
-    "points": 35,
+    "points": 36,
     "published_at": "2026-11-30T21:43:30+00:00",
     "summary": ""
+  },
+  {
+    "id": "rss:https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
+    "domain": "AI 算力 / 半导体",
+    "title": "Let’s Get Physical (AI) with Humanoid Robotics",
+    "url": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
+    "source": "Nitin Dahad",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T21:16:52+00:00",
+    "summary": "Physical AI is moving from factory automation to autonomous robots as edge AI, sensors, and automotive tech converge. The post Let’s Get Physical (AI) with Humanoid Robotics appeared first on EE Times"
+  },
+  {
+    "id": "rss:https://www.eetimes.com/hands-free-car-access-with-24-ghz-radar/",
+    "domain": "AI 算力 / 半导体",
+    "title": "Hands-free Car Access with 24 GHz Radar",
+    "url": "https://www.eetimes.com/hands-free-car-access-with-24-ghz-radar/",
+    "source": "Daniel Englisch and Dr. Thomas Wirschem, Radar Product Group, Infineon Technologies AG, Joseph Esmieu and Hervé Richard, Vehicle Access Sensors Product Group, Schaeffler AG",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T14:00:00+00:00",
+    "summary": "Explore how Schaeffler and Infineon make hands-free vehicle access work in everyday conditions using reliable, low-power 24 GHz radar technology. The post Hands-free Car Access with 24 GHz Radar appea"
+  },
+  {
+    "id": "rss:https://www.eetimes.com/jingbei-tongyu-integrated-supply-chain-for-the-global-electronics-industry/",
+    "domain": "AI 算力 / 半导体",
+    "title": "Jingbei Tongyu: Integrated Supply Chain for the Global Electronics Industry",
+    "url": "https://www.eetimes.com/jingbei-tongyu-integrated-supply-chain-for-the-global-electronics-industry/",
+    "source": "EE Times",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T13:51:37+00:00",
+    "summary": "Explore how Jingbei Tongyu’s distribution and manufacturing model tackles electronics supply risks with stock, sourcing, and custom connectors. The post Jingbei Tongyu: Integrated Supply Chain for the"
+  },
+  {
+    "id": "rss:https://www.eetimes.com/waldom-electronics-expands-its-distributor-to-distributor-model/",
+    "domain": "AI 算力 / 半导体",
+    "title": "Waldom Electronics Expands Its Distributor-to-Distributor Model",
+    "url": "https://www.eetimes.com/waldom-electronics-expands-its-distributor-to-distributor-model/",
+    "source": "Yashasvini Razdan",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T11:37:16+00:00",
+    "summary": "Waldom expands its distributor-to-distributor model, using shared inventory to help distributors fill orders without holding stock. The post Waldom Electronics Expands Its Distributor-to-Distributor M"
+  },
+  {
+    "id": "rss:https://www.eetimes.com/quantum-goes-looking-for-customers-in-cannes/",
+    "domain": "AI 算力 / 半导体",
+    "title": "Quantum Goes Looking for Customers in Cannes",
+    "url": "https://www.eetimes.com/quantum-goes-looking-for-customers-in-cannes/",
+    "source": "Pat Brans",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T09:02:11+00:00",
+    "summary": "Two articles explore topics discussed at the Cannes festival: Valuing quantum businesses and finding benefits before quantum hardware is ready. The post Quantum Goes Looking for Customers in Cannes ap"
   },
   {
     "id": "rss:https://www.eetimes.com/unikey-electronics-simplifying-online-electronic-component-purchasing/",
@@ -910,59 +976,158 @@
     "summary": "Amazon's $7.5 billion acquisition of Decart underscores the growing importance of software optimization as it prepares to sell Trainium chips beyond AWS. The post The Secret Sauce: Why Amazon Is Payin"
   },
   {
-    "id": "rss:https://www.eetimes.com/analog-ic-company-sg-micro-global-strategy-innovation-and-the-road-ahead/",
+    "id": "rss:https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
     "domain": "AI 算力 / 半导体",
-    "title": "Analog IC Company SG Micro: Global Strategy, Innovation, and the Road Ahead",
-    "url": "https://www.eetimes.com/analog-ic-company-sg-micro-global-strategy-innovation-and-the-road-ahead/",
-    "source": "EE Times",
+    "title": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks",
+    "url": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
+    "source": "Anton Shilov",
     "platform": "rss",
     "points": null,
-    "published_at": "2026-12-02T16:35:17+00:00",
-    "summary": "SG Micro outlines its Europe push, BMS AFE tech, acquisitions, and 2026 growth bets in AI, data centers, and robotics. The post Analog IC Company SG Micro: Global Strategy, Innovation, and the Road Ah"
+    "published_at": "2026-12-03T21:00:00+00:00",
+    "summary": "Democrat Gregory Meeks questions how the U.S. government circumvented the law to get fees from AI accelerators sold to China as Nvidia donated $25 billion to Trump's White House ballroom project, part"
   },
   {
-    "id": "rss:https://www.eetimes.com/how-nordic-semiconductor-is-building-the-complete-wireless-iot-solution/",
+    "id": "rss:https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027",
     "domain": "AI 算力 / 半导体",
-    "title": "How Nordic Semiconductor is Building the Complete Wireless IoT Solution",
-    "url": "https://www.eetimes.com/how-nordic-semiconductor-is-building-the-complete-wireless-iot-solution/",
-    "source": "EE Times",
+    "title": "Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027",
+    "source": "Bruno Ferreira",
     "platform": "rss",
     "points": null,
-    "published_at": "2026-12-02T14:53:12+00:00",
-    "summary": "Explore how Nordic combines silicon, software, cloud, security and edge AI into a chip-to-cloud wireless IoT platform. The post How Nordic Semiconductor is Building the Complete Wireless IoT Solution "
+    "published_at": "2026-12-03T19:19:11+00:00",
+    "summary": "Cloudflare moves up second half of shift to post-quantum encryption — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027"
   },
   {
-    "id": "rss:https://www.eetimes.com/biwin-enterprise-ssds-ai-performance-capacity-density-and-data-center-resilience/",
+    "id": "rss:https://www.tomshardware.com/pc-components/save-usd90-on-this-3-item-gaming-combo-with-ryzen-7-5800x3d-32gb-ram-and-asus-tuf-gaming-motherboard-from-newegg-only-usd578-buys-your-way-into-a-capable-am4-based-rig",
     "domain": "AI 算力 / 半导体",
-    "title": "BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience",
-    "url": "https://www.eetimes.com/biwin-enterprise-ssds-ai-performance-capacity-density-and-data-center-resilience/",
-    "source": "EE Times",
+    "title": "Save $90 on this 3-item gaming combo with Ryzen 7 5800X3D, 32GB RAM, and Asus TUF Gaming motherboard from Newegg",
+    "url": "https://www.tomshardware.com/pc-components/save-usd90-on-this-3-item-gaming-combo-with-ryzen-7-5800x3d-32gb-ram-and-asus-tuf-gaming-motherboard-from-newegg-only-usd578-buys-your-way-into-a-capable-am4-based-rig",
+    "source": "Joe Shields",
     "platform": "rss",
     "points": null,
-    "published_at": "2026-12-02T14:19:20+00:00",
-    "summary": "Explore BIWIN’s enterprise SSD lineup for AI throughput, dense capacity, OCP management, and resilient data-center storage. Watch the interview. The post BIWIN Enterprise SSDs: AI Performance, Capacit"
+    "published_at": "2026-12-03T15:16:15+00:00",
+    "summary": "This AM4-based combo is still plenty potent and a lot easier on the wallet. Save $90 on this potent AM4-based combo with a Ryzen 7 5800X3D, 32GB of Geil RAM, and an Asus motherboard for only $578."
   },
   {
-    "id": "rss:https://www.eetimes.com/can-ai-master-the-art-of-analog-design/",
+    "id": "rss:https://www.tomshardware.com/video-games/gamestops-14-000-item-ebay-auction-of-gaming-memorabilia-reaches-usd100-million-game-informer-vault-collection-built-over-three-decades-by-former-magazine-staff-sparking-anger-from-ex-editors-who-wanted-it-donated-instead",
     "domain": "AI 算力 / 半导体",
-    "title": "Can AI Master the Art of Analog Design?",
-    "url": "https://www.eetimes.com/can-ai-master-the-art-of-analog-design/",
-    "source": "Kexun Zhang, Head of Research, ChipAgents",
+    "title": "GameStop’s 14,000-item eBay auction of gaming memorabilia reaches $100 million",
+    "url": "https://www.tomshardware.com/video-games/gamestops-14-000-item-ebay-auction-of-gaming-memorabilia-reaches-usd100-million-game-informer-vault-collection-built-over-three-decades-by-former-magazine-staff-sparking-anger-from-ex-editors-who-wanted-it-donated-instead",
+    "source": "Ben Stockton",
     "platform": "rss",
     "points": null,
-    "published_at": "2026-12-02T14:00:00+00:00",
-    "summary": "Discover how physics-aware AI models accelerate analog circuit design, automate simulation and verification, and help engineers achieve faster design closure. The post Can AI Master the Art of Analog "
+    "published_at": "2026-12-03T15:06:57+00:00",
+    "summary": "GameStop is auctioning off the Game Informer Vault, an archive of 14,000 items from video gaming history and culture built by previous staff from the magazine it used to own."
   },
   {
-    "id": "rss:https://www.eetimes.com/how-adi-technology-powers-dexterous-manipulation-in-humanoid-robots/",
+    "id": "rss:https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software",
     "domain": "AI 算力 / 半导体",
-    "title": "How ADI Technology Powers Dexterous Manipulation in Humanoid Robots",
-    "url": "https://www.eetimes.com/how-adi-technology-powers-dexterous-manipulation-in-humanoid-robots/",
-    "source": "EE Times",
+    "title": "Windows 11 lockouts being caused by legacy optical disc driver, says Microsoft",
+    "url": "https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software",
+    "source": "Mark Tyson",
     "platform": "rss",
     "points": null,
-    "published_at": "2026-12-02T13:56:36+00:00",
-    "summary": "See how ADI sensing, motor control, and edge intelligence enable humanoid robot hands to grasp and manipulate objects with precision. The post How ADI Technology Powers Dexterous Manipulation in Human"
+    "published_at": "2026-12-03T15:00:25+00:00",
+    "summary": "Microsoft has updated its Release Health pages to inform users that updates delivered to Windows 11 since October can clash with older software that uses a CD/DVD burning driver from Sonic Solutions."
+  },
+  {
+    "id": "rss:https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
+    "domain": "AI 算力 / 半导体",
+    "title": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims",
+    "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
+    "source": "Anton Shilov",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T14:30:00+00:00",
+    "summary": "The House Select Committee on China accuses Nvidia of systematic negligence of U.S. national security concerns."
+  },
+  {
+    "id": "rss:https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income",
+    "domain": "AI 算力 / 半导体",
+    "title": "Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income",
+    "source": "Mark Tyson",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T13:52:34+00:00",
+    "summary": "A British Columbia homeowner was thrown in jail for a day as a dozen Canadian Mounties uncovered a North Korean laptop farm at their property."
+  },
+  {
+    "id": "rss:https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms",
+    "domain": "AI 算力 / 半导体",
+    "title": "Anthropic paper leaves RSA encryption intact as global cybersecurity panic intensifies",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms",
+    "source": "Bruno Ferreira",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T13:00:00+00:00",
+    "summary": "Cries of encryption-devouring AI wolves that turned out to be sheep — a retrospective on the Anthropic paper that was rumored to break RSA"
+  },
+  {
+    "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+    "domain": "AI 算力 / 半导体",
+    "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+    "source": "Jon Martindale",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T12:30:00+00:00",
+    "summary": "Nvidia made a number of open-model announcements at GTC Washington, including launching its own high-end Nemotron 4 and a new Nemotron 3.5 decision model. This comes in the wake of America shutting do"
+  },
+  {
+    "id": "rss:https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month",
+    "domain": "AI 算力 / 半导体",
+    "title": "China tested kinetic space weapon that can fire missiles or projectiles at other satellites, report claims",
+    "url": "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month",
+    "source": "Mark Tyson",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T12:00:00+00:00",
+    "summary": "China recently tested a kinetic weapon system in space, according to insiders talking to news media."
+  },
+  {
+    "id": "rss:https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
+    "domain": "AI 算力 / 半导体",
+    "title": "Epic Games brings Fortnite to Linux with EAC v2, but Steam Deck and Steam Machine miss out",
+    "url": "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
+    "source": "Jowi Morales",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T11:30:00+00:00",
+    "summary": "Epic Games has successfully tested EAC for Linux v2 and Fortnite on Bazzite, CachyOS, Fedora, Omarchy, and Ubuntu."
+  },
+  {
+    "id": "rss:https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd",
+    "domain": "AI 算力 / 半导体",
+    "title": "Save $730 on a 4K-ready RTX 5070 Ti gaming PC right now, only $2,479",
+    "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd",
+    "source": "Ben Stockton",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T10:54:09+00:00",
+    "summary": "Pick up this impressive CyberPowerPC 4K gaming PC with an RTX 5070 Ti for just $2,479.99."
+  },
+  {
+    "id": "rss:https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust",
+    "domain": "AI 算力 / 半导体",
+    "title": "New open-source Linux Nvidia GPU driver unlocks hidden performance and features",
+    "url": "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust",
+    "source": "Bruno Ferreira",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T10:30:00+00:00",
+    "summary": "New open-source Linux Nvidia driver unlocks hidden performance and features, including a 26% VRAM bandwidth boost on Tesla V100 cards, inter-card comms, and full telemetry"
+  },
+  {
+    "id": "rss:https://www.tomshardware.com/video-games/pc-gaming/directstorage-1-4-brings-zstd-compression-and-up-to-50-percent-smaller-textures-to-pc-games-developers-must-rebuild-titles-and-some-gpus-still-fall-back-to-cpu-decompression",
+    "domain": "AI 算力 / 半导体",
+    "title": "DirectStorage 1.4 brings Zstd compression and up to 50% smaller textures to PC games",
+    "url": "https://www.tomshardware.com/video-games/pc-gaming/directstorage-1-4-brings-zstd-compression-and-up-to-50-percent-smaller-textures-to-pc-games-developers-must-rebuild-titles-and-some-gpus-still-fall-back-to-cpu-decompression",
+    "source": "Shane Downing",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T10:00:00+00:00",
+    "summary": "Microsoft’s DirectStorage 1.4 and GACL 1.2 bring Zstd compression and texture conditioning for smaller Windows game assets."
   },
   {
     "id": "rss:https://www.tomshardware.com/pc-components/ssds/highpoint-rocket-7602l-gen5-ssd-aic-review",
@@ -1064,171 +1229,6 @@
     "summary": "Pick up Razer's Wolverine V3 Pro wireless hall-effect controller for just $87 at Woot"
   },
   {
-    "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/georgia-city-manager-had-chatgpt-write-a-data-center-ordinance-the-council-later-rescinded-reword-this-without-sound-ing-like-we-broke-the-law-manager-reportedly-prompted-after-skipping-public-hearing",
-    "domain": "AI 算力 / 半导体",
-    "title": "Georgia city manager used ChatGPT to draft a data center ordinance with a zoning district the city reportedly doesn't have",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/georgia-city-manager-had-chatgpt-write-a-data-center-ordinance-the-council-later-rescinded-reword-this-without-sound-ing-like-we-broke-the-law-manager-reportedly-prompted-after-skipping-public-hearing",
-    "source": "Shane Downing",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-02T11:00:00+00:00",
-    "summary": "Kingsland, Georgia, city manager Lee Spell used ChatGPT to write ordinances, including a data center law the council later rescinded."
-  },
-  {
-    "id": "rss:https://www.tomshardware.com/peripherals/printers/qr-code-stickers-on-some-xerox-uk-printers-reroute-to-adult-website-firm-allegedly-let-domain-registry-expire-new-owner-buys-url-to-siphon-to-nsfw-site",
-    "domain": "AI 算力 / 半导体",
-    "title": "QR code stickers on some Xerox UK printers reroute to adult website",
-    "url": "https://www.tomshardware.com/peripherals/printers/qr-code-stickers-on-some-xerox-uk-printers-reroute-to-adult-website-firm-allegedly-let-domain-registry-expire-new-owner-buys-url-to-siphon-to-nsfw-site",
-    "source": "Jowi Morales",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-02T10:30:00+00:00",
-    "summary": "An anonymous owner bought a domain previously owned by a Xerox entity and turned it into an adult website."
-  },
-  {
-    "id": "rss:https://www.tomshardware.com/video-games/pc-gaming/developer-recreates-counter-strike-1-6-in-autocad-24mb-plug-in-lets-gamers-enjoy-dust-2-in-its-full-vector-glory",
-    "domain": "AI 算力 / 半导体",
-    "title": "Play Counter-Strike 1.6 inside AutoCAD with a 24MB plug-in",
-    "url": "https://www.tomshardware.com/video-games/pc-gaming/developer-recreates-counter-strike-1-6-in-autocad-24mb-plug-in-lets-gamers-enjoy-dust-2-in-its-full-vector-glory",
-    "source": "Jowi Morales",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-02T10:00:00+00:00",
-    "summary": "This AutoCAD plug-in loads the Counter-Strike 1.6 Dust 2 map and lets you play against bots directly on the engineering and design app."
-  },
-  {
-    "id": "rss:https://www.tomshardware.com/pc-components/motherboards/msi-teases-new-z990-motherboard-ahead-of-intel-nova-lake-cpu-reveal-confirming-lga-1954-branding-motherboard-showcases-2l-ilm-double-cpu-retention-arm-design",
-    "domain": "AI 算力 / 半导体",
-    "title": "MSI teases new Z990 motherboard ahead of Intel Nova Lake CPU reveal, confirming LGA 1954 branding",
-    "url": "https://www.tomshardware.com/pc-components/motherboards/msi-teases-new-z990-motherboard-ahead-of-intel-nova-lake-cpu-reveal-confirming-lga-1954-branding-motherboard-showcases-2l-ilm-double-cpu-retention-arm-design",
-    "source": "Jhet Borja",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-01T21:30:00+00:00",
-    "summary": "MSI teased its MAG Z990 TOMAHAWK WIFI7, with a bonus teaser within the video of a TOMAHAWK TI in white."
-  },
-  {
-    "id": "rss:https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu",
-    "domain": "AI 算力 / 半导体",
-    "title": "AMD launches new Ryzen 8000 APUs for the AM5 socket",
-    "url": "https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu",
-    "source": "Jake Roach",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-01T21:00:00+00:00",
-    "summary": "AMD is expanding its Ryzen 8000 lineup with several new APU models that add an NPU to socketed, desktop processors."
-  },
-  {
-    "id": "rss:https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january",
-    "domain": "AI 算力 / 半导体",
-    "title": "Intel teases next-gen Nova Lake CPUs as Intel Core Ultra Series 4",
-    "url": "https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january",
-    "source": "Jake Roach",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-01T18:38:18+00:00",
-    "summary": "Intel teased its next-gen Nova Lake CPUs, branding them Core Ultra Series 4 and saying that they'll be \"arriving soon.\""
-  },
-  {
-    "id": "rss:https://www.tomshardware.com/laptops/gaming-laptops/this-sub-usd900-asus-v16-gaming-laptop-packs-an-rtx-5050-gpu-along-with-a-vibrant-16-inch-144hz-display-still-usd750-off-at-best-buy",
-    "domain": "AI 算力 / 半导体",
-    "title": "This sub-$900 Asus V16 gaming laptop packs an RTX 5050 GPU along with a vibrant 16-inch 144Hz display",
-    "url": "https://www.tomshardware.com/laptops/gaming-laptops/this-sub-usd900-asus-v16-gaming-laptop-packs-an-rtx-5050-gpu-along-with-a-vibrant-16-inch-144hz-display-still-usd750-off-at-best-buy",
-    "source": "Stewart Bendle",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-01T17:50:07+00:00",
-    "summary": "Grab a budget gaming laptop with an Nvidia RTX 5050 GPU for less than $900."
-  },
-  {
-    "id": "rss:https://www.tomshardware.com/pc-components/cpus/intel-upgrades-bundle-cpu-coolers-for-14th-gen-cpus-new-rh3-and-rm3-stock-coolers-surface-ahead-of-expected-raptor-lake-next-reveal-next-year",
-    "domain": "AI 算力 / 半导体",
-    "title": "Intel upgrades bundled CPU coolers for 14th-Gen CPUs",
-    "url": "https://www.tomshardware.com/pc-components/cpus/intel-upgrades-bundle-cpu-coolers-for-14th-gen-cpus-new-rh3-and-rm3-stock-coolers-surface-ahead-of-expected-raptor-lake-next-reveal-next-year",
-    "source": "Jake Roach",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-01T16:45:00+00:00",
-    "summary": "Intel is updating the bundled coolers it offers for select 14th-Gen Raptor Lake Refresh CPUs, perhaps ahead of the reportedly Raptor Lake Next reveal we could see next year."
-  },
-  {
-    "id": "rss:https://www.tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks",
-    "domain": "AI 算力 / 半导体",
-    "title": "Amazon launches Eero Enterprise hardware subscription service",
-    "url": "https://www.tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks",
-    "source": "Brandon Hill",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-01T16:11:40+00:00",
-    "summary": "Eero Enterprise runs on a mix of existing Eero consumer Wi-Fi and new dedicated enterprise-grade switches."
-  },
-  {
-    "id": "rss:https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china",
-    "domain": "AI 算力 / 半导体",
-    "title": "Jensen Huang says he didn’t know Alice Huang was a spy, denies involvement in chip smuggling",
-    "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china",
-    "source": "Jowi Morales",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-01T15:42:36+00:00",
-    "summary": "The statement details some of Jensen Huang's personal history, the story of Nvidia, and the CEO's views on the use of American AI hardware across the world."
-  },
-  {
-    "id": "rss:https://www.tomshardware.com/desktops/gaming-pcs/grab-an-rtx-5070-gaming-pc-with-32gb-ddr5-for-usd1-899-99-right-now-saving-usd400-abs-pre-built-from-newegg-ships-with-a-20-core-intel-cpu-and-a-1tb-ssd",
-    "domain": "AI 算力 / 半导体",
-    "title": "Grab an RTX 5070 gaming PC with 32GB DDR5 for $1,899.99 right now, saving $400",
-    "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-an-rtx-5070-gaming-pc-with-32gb-ddr5-for-usd1-899-99-right-now-saving-usd400-abs-pre-built-from-newegg-ships-with-a-20-core-intel-cpu-and-a-1tb-ssd",
-    "source": "Ben Stockton",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-01T14:21:10+00:00",
-    "summary": "Secure this 1440p and 4K capable gaming PC from Newegg's ABS brand for just $1,899.99. This pre-built comes with a 20-core Intel CPU, an Nvidia GeForce RTX 5070, a 1TB SSD, and 32GB of DDR5 RAM."
-  },
-  {
-    "id": "rss:https://www.tomshardware.com/tech-industry/drones/enthusiast-creates-3d-printed-fpv-drone-for-sabotaging-flock-cameras-completely-normal-spray-painting-drone-hilariously-disguised-as-cosmetic-repair-vehicle-for-ai-powered-mass-surveillance-camera",
-    "domain": "AI 算力 / 半导体",
-    "title": "Enthusiast creates 3D-printed FPV drone for sabotaging Flock cameras",
-    "url": "https://www.tomshardware.com/tech-industry/drones/enthusiast-creates-3d-printed-fpv-drone-for-sabotaging-flock-cameras-completely-normal-spray-painting-drone-hilariously-disguised-as-cosmetic-repair-vehicle-for-ai-powered-mass-surveillance-camera",
-    "source": "Mark Tyson",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-01T13:22:16+00:00",
-    "summary": "All things drones enthusiast Hoarder Sam has demonstrated their DeFlock drone design. Heaven forbid this tech is used to sabotage surveillance cameras."
-  },
-  {
-    "id": "rss:https://www.tomshardware.com/video-games/valve-cancels-steams-february-2027-next-fest-as-it-faces-deluge-of-ai-generated-games-platform-promises-to-make-improvements-to-event-format",
-    "domain": "AI 算力 / 半导体",
-    "title": "Valve cancels Steam's February 2027 Next Fest as it faces deluge of AI-generated games",
-    "url": "https://www.tomshardware.com/video-games/valve-cancels-steams-february-2027-next-fest-as-it-faces-deluge-of-ai-generated-games-platform-promises-to-make-improvements-to-event-format",
-    "source": "Jowi Morales",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-01T12:59:11+00:00",
-    "summary": "The popular gaming platform is making major changes as it teams face delays due to the massive number of games made with AI awaiting approval."
-  },
-  {
-    "id": "rss:https://www.tomshardware.com/tech-industry/policy/nvidia-announced-expanded-national-security-and-export-controls-compliance-programs-company-hiring-three-new-compliance-roles-reporting-to-ceo",
-    "domain": "AI 算力 / 半导体",
-    "title": "Nvidia announces expanded National Security and Export Controls Compliance programs",
-    "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-announced-expanded-national-security-and-export-controls-compliance-programs-company-hiring-three-new-compliance-roles-reporting-to-ceo",
-    "source": "Jowi Morales",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-01T12:00:00+00:00",
-    "summary": "The company opened three new positions — Chief Compliance Officer, Chief Security Office, and Vice President of Global Intelligence/National Security (GINS) — to help the company stay out of trouble."
-  },
-  {
-    "id": "rss:https://www.tomshardware.com/desktops/servers/ambitious-homelabber-dumps-five-online-storage-services-for-coffee-table-data-center-with-9tb-of-local-storage-ryzen-9-5900-desktop-hp-envy-laptop-and-google-pixel-smartphone-rig-replace-four-gdrives-and-icloud",
-    "domain": "AI 算力 / 半导体",
-    "title": "Ambitious homelabber builds 9TB data center inside coffee table, ditching cloud five subscriptions for local storage",
-    "url": "https://www.tomshardware.com/desktops/servers/ambitious-homelabber-dumps-five-online-storage-services-for-coffee-table-data-center-with-9tb-of-local-storage-ryzen-9-5900-desktop-hp-envy-laptop-and-google-pixel-smartphone-rig-replace-four-gdrives-and-icloud",
-    "source": "Mark Tyson",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-01T11:30:19+00:00",
-    "summary": "A crafty homelabber has shared some images and details of their new coffee table data center (CTDC) design."
-  },
-  {
     "id": "hn:50552424",
     "domain": "大厂 AI 动态",
     "title": "Gemini 4 Neon",
@@ -1284,6 +1284,17 @@
     "summary": ""
   },
   {
+    "id": "hn:50726701",
+    "domain": "大厂 AI 动态",
+    "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+    "url": "https://deepmind.google/models/gemma/cellgemma/",
+    "source": "estebandalelr",
+    "platform": "hackernews",
+    "points": 576,
+    "published_at": "2026-12-02T08:41:23+00:00",
+    "summary": ""
+  },
+  {
     "id": "hn:50687973",
     "domain": "大厂 AI 动态",
     "title": "Google account banned due to Gemini usage?",
@@ -1295,24 +1306,13 @@
     "summary": ""
   },
   {
-    "id": "hn:50726701",
-    "domain": "大厂 AI 动态",
-    "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-    "url": "https://deepmind.google/models/gemma/cellgemma/",
-    "source": "estebandalelr",
-    "platform": "hackernews",
-    "points": 565,
-    "published_at": "2026-12-02T08:41:23+00:00",
-    "summary": ""
-  },
-  {
     "id": "hn:50699217",
     "domain": "大厂 AI 动态",
     "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
     "url": "https://weights-as-code.pages.dev/",
     "source": "umjunsik132",
     "platform": "hackernews",
-    "points": 533,
+    "points": 534,
     "published_at": "2026-11-30T13:00:19+00:00",
     "summary": ""
   },
@@ -1372,17 +1372,6 @@
     "summary": ""
   },
   {
-    "id": "hn:50717614",
-    "domain": "大厂 AI 动态",
-    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-    "source": "carlesonielfa",
-    "platform": "hackernews",
-    "points": 303,
-    "published_at": "2026-12-01T17:06:27+00:00",
-    "summary": ""
-  },
-  {
     "id": "hn:50568130",
     "domain": "大厂 AI 动态",
     "title": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
@@ -1391,6 +1380,17 @@
     "platform": "hackernews",
     "points": 378,
     "published_at": "2026-11-19T23:35:35+00:00",
+    "summary": ""
+  },
+  {
+    "id": "hn:50717614",
+    "domain": "大厂 AI 动态",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "source": "carlesonielfa",
+    "platform": "hackernews",
+    "points": 304,
+    "published_at": "2026-12-01T17:06:27+00:00",
     "summary": ""
   },
   {
@@ -1411,30 +1411,8 @@
     "url": "https://bel.belfortlabs.com/",
     "source": "solyin",
     "platform": "hackernews",
-    "points": 261,
+    "points": 263,
     "published_at": "2026-11-30T22:27:19+00:00",
-    "summary": ""
-  },
-  {
-    "id": "hn:50550415",
-    "domain": "大厂 AI 动态",
-    "title": "Genie 4 is now available",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
-    "source": "leumon",
-    "platform": "hackernews",
-    "points": 294,
-    "published_at": "2026-11-18T18:49:51+00:00",
-    "summary": ""
-  },
-  {
-    "id": "hn:50541790",
-    "domain": "大厂 AI 动态",
-    "title": "Why is Gemini 4 Carbon taking so long?",
-    "url": "https://kernel.dev/blog/why-is-gemini-4-carbon-taking-so-long/",
-    "source": "deenadz",
-    "platform": "hackernews",
-    "points": 288,
-    "published_at": "2026-11-18T04:14:04+00:00",
     "summary": ""
   },
   {
@@ -1460,6 +1438,28 @@
     "summary": ""
   },
   {
+    "id": "hn:50550415",
+    "domain": "大厂 AI 动态",
+    "title": "Genie 4 is now available",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+    "source": "leumon",
+    "platform": "hackernews",
+    "points": 294,
+    "published_at": "2026-11-18T18:49:51+00:00",
+    "summary": ""
+  },
+  {
+    "id": "hn:50541790",
+    "domain": "大厂 AI 动态",
+    "title": "Why is Gemini 4 Carbon taking so long?",
+    "url": "https://kernel.dev/blog/why-is-gemini-4-carbon-taking-so-long/",
+    "source": "deenadz",
+    "platform": "hackernews",
+    "points": 288,
+    "published_at": "2026-11-18T04:14:04+00:00",
+    "summary": ""
+  },
+  {
     "id": "hn:50554374",
     "domain": "大厂 AI 动态",
     "title": "Gemini 4 Neon looks like an Opus 5.5 competitor",
@@ -1482,25 +1482,25 @@
     "summary": ""
   },
   {
-    "id": "hn:50732125",
-    "domain": "大厂 AI 动态",
-    "title": "Gemini 4 Live and Gemini 4 Live Translate",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-    "source": "meetpateltech",
-    "platform": "hackernews",
-    "points": 123,
-    "published_at": "2026-12-02T17:13:01+00:00",
-    "summary": ""
-  },
-  {
     "id": "hn:50731215",
     "domain": "大厂 AI 动态",
     "title": "Finding faster quantum algorithms with agents and formal verification",
     "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
     "source": "rbanffy",
     "platform": "hackernews",
-    "points": 103,
+    "points": 139,
     "published_at": "2026-12-02T16:20:23+00:00",
+    "summary": ""
+  },
+  {
+    "id": "hn:50732125",
+    "domain": "大厂 AI 动态",
+    "title": "Gemini 4 Live and Gemini 4 Live Translate",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "source": "meetpateltech",
+    "platform": "hackernews",
+    "points": 132,
+    "published_at": "2026-12-02T17:13:01+00:00",
     "summary": ""
   },
   {
@@ -1543,41 +1543,8 @@
     "url": "https://twitter.com/sundarpichai/status/2127253022636130380",
     "source": "cft",
     "platform": "hackernews",
-    "points": 59,
+    "points": 60,
     "published_at": "2026-11-30T05:12:15+00:00",
-    "summary": ""
-  },
-  {
-    "id": "hn:50718441",
-    "domain": "大厂 AI 动态",
-    "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
-    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
-    "source": "moyer",
-    "platform": "hackernews",
-    "points": 26,
-    "published_at": "2026-12-01T17:55:18+00:00",
-    "summary": ""
-  },
-  {
-    "id": "hn:50691211",
-    "domain": "大厂 AI 动态",
-    "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
-    "url": "https://twitter.com/edandersen/status/2127012038471987306",
-    "source": "nomilk",
-    "platform": "hackernews",
-    "points": 51,
-    "published_at": "2026-11-29T19:27:42+00:00",
-    "summary": ""
-  },
-  {
-    "id": "hn:50693631",
-    "domain": "大厂 AI 动态",
-    "title": "Porting Old Llamasoft Games to iOS",
-    "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
-    "source": "ingve",
-    "platform": "hackernews",
-    "points": 48,
-    "published_at": "2026-11-29T23:37:49+00:00",
     "summary": ""
   },
   {
@@ -1592,191 +1559,224 @@
     "summary": ""
   },
   {
-    "id": "hn:50684551",
+    "id": "rss:https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
     "domain": "大厂 AI 动态",
-    "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
-    "url": "https://github.com/webbrain-one/webbrain",
-    "source": "webbrain-one",
-    "platform": "hackernews",
-    "points": 32,
-    "published_at": "2026-11-29T02:52:45+00:00",
-    "summary": ""
-  },
-  {
-    "id": "rss:https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-    "domain": "大厂 AI 动态",
-    "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-    "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-    "source": "Jay Peters",
+    "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+    "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+    "source": "Andrew J. Hawkins",
     "platform": "rss",
     "points": null,
-    "published_at": "2026-12-02T23:27:44+00:00",
-    "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the "
+    "published_at": "2026-12-04T00:06:25+00:00",
+    "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring"
   },
   {
-    "id": "rss:https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+    "id": "rss:https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
     "domain": "大厂 AI 动态",
-    "title": "The iPhone Duo might have more hinge issues",
-    "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
-    "source": "Jay Peters",
+    "title": "Silicon Valley, is this your king?",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "source": "Elizabeth Lopatto",
     "platform": "rss",
     "points": null,
-    "published_at": "2026-12-02T23:04:30+00:00",
-    "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affect"
+    "published_at": "2026-12-03T23:15:00+00:00",
+    "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously compete"
   },
   {
-    "id": "rss:https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+    "id": "rss:https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
     "domain": "大厂 AI 动态",
-    "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
-    "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
-    "source": "Jay Peters",
+    "title": "Rumors of the encryption AI apocalypse keep coming",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "source": "Yael Grauer",
     "platform": "rss",
     "points": null,
-    "published_at": "2026-12-02T22:02:39+00:00",
-    "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being "
+    "published_at": "2026-12-03T22:59:14+00:00",
+    "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanc"
   },
   {
-    "id": "rss:https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
+    "id": "rss:https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
     "domain": "大厂 AI 动态",
-    "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
-    "url": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
-    "source": "Sheena Vasani",
+    "title": "9 big moments from Jensen Huang’s hearing",
+    "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+    "source": "Stevie Bonifield",
     "platform": "rss",
     "points": null,
-    "published_at": "2026-12-02T21:00:00+00:00",
-    "summary": "Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, wate"
+    "published_at": "2026-12-03T21:47:18+00:00",
+    "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questione"
   },
   {
-    "id": "rss:https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "id": "rss:https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
     "domain": "大厂 AI 动态",
-    "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-    "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-    "source": "Emma Roth",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-02T19:01:43+00:00",
-    "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling"
-  },
-  {
-    "id": "rss:https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
-    "domain": "大厂 AI 动态",
-    "title": "Xbox is cracking down on achievement stacking",
-    "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
-    "source": "Jay Peters",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-02T19:00:00+00:00",
-    "summary": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions "
-  },
-  {
-    "id": "rss:https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
-    "domain": "大厂 AI 动态",
-    "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
-    "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
-    "source": "Brad Bourque",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-02T18:52:33+00:00",
-    "summary": "The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retai"
-  },
-  {
-    "id": "rss:https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
-    "domain": "大厂 AI 动态",
-    "title": "Jensen Huang&#8217;s 11-hour crash course on how to lose friends and alienate Congress",
-    "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+    "title": "Congress to Jensen: Seriously?",
+    "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
     "source": "Lauren Feiner",
     "platform": "rss",
     "points": null,
-    "published_at": "2026-12-02T18:23:07+00:00",
-    "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his "
+    "published_at": "2026-12-03T21:36:56+00:00",
+    "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the m"
   },
   {
-    "id": "rss:https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
+    "id": "rss:https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
     "domain": "大厂 AI 动态",
-    "title": "Want to do your own peptide research? There’s a data problem",
-    "url": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
-    "source": "Victoria Song",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-02T18:00:00+00:00",
-    "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in for "
-  },
-  {
-    "id": "rss:https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
-    "domain": "大厂 AI 动态",
-    "title": "Twitch’s CEO is stepping down",
-    "url": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
+    "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+    "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
     "source": "Jay Peters",
     "platform": "rss",
     "points": null,
-    "published_at": "2026-12-02T17:47:21+00:00",
-    "summary": "Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, but Clancy says he'll remain CEO until a new one takes over a"
+    "published_at": "2026-12-03T21:33:10+00:00",
+    "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he woul"
   },
   {
-    "id": "rss:https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+    "id": "rss:https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
     "domain": "大厂 AI 动态",
-    "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-    "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+    "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+    "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+    "source": "Brad Bourque",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T21:28:07+00:00",
+    "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from"
+  },
+  {
+    "id": "rss:https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "domain": "大厂 AI 动态",
+    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "source": "Justine Calma",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T20:22:46+00:00",
+    "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleg"
+  },
+  {
+    "id": "rss:https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+    "domain": "大厂 AI 动态",
+    "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+    "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+    "source": "Cameron Faulkner",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T20:13:23+00:00",
+    "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are h"
+  },
+  {
+    "id": "rss:https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+    "domain": "大厂 AI 动态",
+    "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+    "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+    "source": "Brad Bourque",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T18:42:42+00:00",
+    "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox"
+  },
+  {
+    "id": "rss:https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+    "domain": "大厂 AI 动态",
+    "title": "T. Rowe Price raises $880M for late-stage startups",
+    "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+    "source": "Connie Loizos",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-04T00:38:56+00:00",
+    "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public."
+  },
+  {
+    "id": "rss:https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "domain": "大厂 AI 动态",
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "source": "Rebecca Bellan",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-04T00:35:52+00:00",
+    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
+  },
+  {
+    "id": "rss:https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "domain": "大厂 AI 动态",
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "source": "Tim Fernholz",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-04T00:14:12+00:00",
+    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
+  },
+  {
+    "id": "rss:https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+    "domain": "大厂 AI 动态",
+    "title": "Inference startup Baseten raises $3B at $30B valuation",
+    "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
     "source": "Julie Bort",
     "platform": "rss",
     "points": null,
-    "published_at": "2026-12-03T01:44:59+00:00",
-    "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm."
+    "published_at": "2026-12-03T23:49:46+00:00",
+    "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation."
   },
   {
-    "id": "rss:https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+    "id": "rss:https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
     "domain": "大厂 AI 动态",
-    "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
-    "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+    "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+    "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
     "source": "Lucas Ropek",
     "platform": "rss",
     "points": null,
-    "published_at": "2026-12-02T22:44:41+00:00",
-    "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to "
+    "published_at": "2026-12-03T22:46:02+00:00",
+    "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration."
   },
   {
-    "id": "rss:https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+    "id": "rss:https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
     "domain": "大厂 AI 动态",
-    "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-    "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "source": "Jagmeet Singh",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T22:22:38+00:00",
+    "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
+  },
+  {
+    "id": "rss:https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+    "domain": "大厂 AI 动态",
+    "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+    "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+    "source": "Zack Whittaker",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T22:10:01+00:00",
+    "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising comp"
+  },
+  {
+    "id": "rss:https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+    "domain": "大厂 AI 动态",
+    "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+    "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+    "source": "Tim De Chant",
+    "platform": "rss",
+    "points": null,
+    "published_at": "2026-12-03T21:58:21+00:00",
+    "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said."
+  },
+  {
+    "id": "rss:https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+    "domain": "大厂 AI 动态",
+    "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+    "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
     "source": "Julie Bort",
     "platform": "rss",
     "points": null,
-    "published_at": "2026-12-02T21:42:03+00:00",
-    "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents."
+    "published_at": "2026-12-03T21:43:28+00:00",
+    "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion."
   },
   {
-    "id": "rss:https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+    "id": "rss:https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
     "domain": "大厂 AI 动态",
-    "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
-    "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
-    "source": "Kirsten Korosec",
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "source": "Tim Fernholz",
     "platform": "rss",
     "points": null,
-    "published_at": "2026-12-02T21:41:32+00:00",
-    "summary": "Teens can now hail Waymo robotaxis in eight cities total."
-  },
-  {
-    "id": "rss:https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
-    "domain": "大厂 AI 动态",
-    "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
-    "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
-    "source": "Sarah Perez",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-02T20:53:33+00:00",
-    "summary": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates."
-  },
-  {
-    "id": "rss:https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-    "domain": "大厂 AI 动态",
-    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-    "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-    "source": "Amanda Silberling",
-    "platform": "rss",
-    "points": null,
-    "published_at": "2026-12-02T20:46:53+00:00",
-    "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+    "published_at": "2026-12-03T19:59:55+00:00",
+    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
   },
   {
     "id": "hn:50465829",
@@ -1787,17 +1787,6 @@
     "platform": "hackernews",
     "points": 1009,
     "published_at": "2026-11-12T11:46:41+00:00",
-    "summary": ""
-  },
-  {
-    "id": "hn:50556287",
-    "domain": "股票",
-    "title": "Ruby2ßhell: Pre-authentication RCE on stock Rails",
-    "url": "https://verialabs.com/ruby2shell/",
-    "source": "jdns",
-    "platform": "hackernews",
-    "points": 410,
-    "published_at": "2026-11-19T05:09:11+00:00",
     "summary": ""
   },
   {
@@ -1818,7 +1807,7 @@
     "url": "https://github.com/nfzerox/iOSOniPodNano",
     "source": "msephton",
     "platform": "hackernews",
-    "points": 213,
+    "points": 218,
     "published_at": "2026-11-28T14:54:24+00:00",
     "summary": ""
   },
@@ -1834,14 +1823,14 @@
     "summary": ""
   },
   {
-    "id": "hn:50548485",
+    "id": "hn:50733554",
     "domain": "股票",
-    "title": "\"Anthropic Is Not a Safe AI Company\" – Coalition Challenges Anthropic Safety",
-    "url": "https://www.businesswire.com/news/home/20261118974464/en/Anthropic-is-Not-a-Safe-AI-Company---Broad-Coalition-of-Scientists-Legal-Scholars-and-Tech-Leaders-Challenge-Anthropics-Safety-Branding-Ahead-of-IPO",
-    "source": "sshah03",
+    "title": "US emergency oil stockpile plunges to lows not seen since 1982",
+    "url": "https://www.cnn.com/2026/12/02/economy/oil-reserves-trump-iran-war",
+    "source": "everybodyknows",
     "platform": "hackernews",
-    "points": 149,
-    "published_at": "2026-11-18T16:41:22+00:00",
+    "points": 63,
+    "published_at": "2026-12-02T18:38:42+00:00",
     "summary": ""
   },
   {
@@ -1856,14 +1845,14 @@
     "summary": ""
   },
   {
-    "id": "hn:50733554",
+    "id": "hn:50548485",
     "domain": "股票",
-    "title": "US emergency oil stockpile plunges to lows not seen since 1982",
-    "url": "https://www.cnn.com/2026/12/02/economy/oil-reserves-trump-iran-war",
-    "source": "everybodyknows",
+    "title": "\"Anthropic Is Not a Safe AI Company\" – Coalition Challenges Anthropic Safety",
+    "url": "https://www.businesswire.com/news/home/20261118974464/en/Anthropic-is-Not-a-Safe-AI-Company---Broad-Coalition-of-Scientists-Legal-Scholars-and-Tech-Leaders-Challenge-Anthropics-Safety-Branding-Ahead-of-IPO",
+    "source": "sshah03",
     "platform": "hackernews",
-    "points": 52,
-    "published_at": "2026-12-02T18:38:42+00:00",
+    "points": 149,
+    "published_at": "2026-11-18T16:41:22+00:00",
     "summary": ""
   },
   {
@@ -1900,17 +1889,6 @@
     "summary": ""
   },
   {
-    "id": "hn:50350560",
-    "domain": "股票",
-    "title": "Anthropic IPO filing: $1.7B quarterly payroll, about $107K per employee monthly",
-    "url": "https://www.techspot.com/news/114428-anthropic-ipo-filing-reveals-17-billion-quarterly-personnel.html",
-    "source": "entryleveljobsc",
-    "platform": "hackernews",
-    "points": 84,
-    "published_at": "2026-11-03T11:16:07+00:00",
-    "summary": ""
-  },
-  {
     "id": "hn:50617640",
     "domain": "股票",
     "title": "Two \"suspicious clusters\" on Polymarket Made Over $340k on Huang Comeback",
@@ -1922,14 +1900,14 @@
     "summary": ""
   },
   {
-    "id": "hn:50547901",
+    "id": "hn:50564282",
     "domain": "股票",
-    "title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
-    "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
-    "source": "sshah03",
+    "title": "No Bailout for the AI Bubble, Anthropic IPO Protesters Say",
+    "url": "https://www.techpolicy.press/no-bailout-for-the-ai-bubble-anthropic-ipo-protesters-say/",
+    "source": "cdrnsf",
     "platform": "hackernews",
-    "points": 53,
-    "published_at": "2026-11-18T15:59:04+00:00",
+    "points": 51,
+    "published_at": "2026-11-19T18:42:13+00:00",
     "summary": ""
   },
   {
@@ -1941,17 +1919,6 @@
     "platform": "hackernews",
     "points": 60,
     "published_at": "2026-11-10T12:49:32+00:00",
-    "summary": ""
-  },
-  {
-    "id": "hn:50562528",
-    "domain": "股票",
-    "title": "Anthropic (ANT) stock lists at nearly $2T valuation",
-    "url": "https://news.ycombinator.com/item?id=50562528",
-    "source": "_hmj",
-    "platform": "hackernews",
-    "points": 39,
-    "published_at": "2026-11-19T16:47:32+00:00",
     "summary": ""
   },
   {
@@ -1977,14 +1944,14 @@
     "summary": ""
   },
   {
-    "id": "hn:50549623",
+    "id": "hn:50547901",
     "domain": "股票",
-    "title": "Just say no to Anthropic's IPO",
-    "url": "https://garymarcus.substack.com/p/just-say-no-to-anthropics-ipo",
-    "source": "Betelbuddy",
+    "title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
+    "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
+    "source": "sshah03",
     "platform": "hackernews",
-    "points": 25,
-    "published_at": "2026-11-18T17:54:16+00:00",
+    "points": 53,
+    "published_at": "2026-11-18T15:59:04+00:00",
     "summary": ""
   },
   {
@@ -1999,28 +1966,6 @@
     "summary": ""
   },
   {
-    "id": "hn:50553581",
-    "domain": "股票",
-    "title": "Anthropic reportedly prices its IPO at $83 per share, valuing at $1.5T",
-    "url": "https://apnews.com/article/anthropic-ipo-pricing-70b660ddf900d90bbf484ecdf1fb441c",
-    "source": "6thbit",
-    "platform": "hackernews",
-    "points": 17,
-    "published_at": "2026-11-18T23:00:26+00:00",
-    "summary": ""
-  },
-  {
-    "id": "hn:50351712",
-    "domain": "股票",
-    "title": "Anthropic's IPO Filing Warns It May Be 'Imminently' Close to RSI",
-    "url": "https://epyhia.com/anthropic-s-ipo-filing-warns-it-may-be-imminently-close-to-recursive",
-    "source": "arbuge",
-    "platform": "hackernews",
-    "points": 35,
-    "published_at": "2026-11-03T13:26:43+00:00",
-    "summary": ""
-  },
-  {
     "id": "hn:50484110",
     "domain": "股票",
     "title": "Amodei Says AI Will Cure Cancer in a Decade. Doctors Are Skeptical",
@@ -2029,6 +1974,17 @@
     "platform": "hackernews",
     "points": 34,
     "published_at": "2026-11-13T14:34:13+00:00",
+    "summary": ""
+  },
+  {
+    "id": "hn:50549623",
+    "domain": "股票",
+    "title": "Just say no to Anthropic's IPO",
+    "url": "https://garymarcus.substack.com/p/just-say-no-to-anthropics-ipo",
+    "source": "Betelbuddy",
+    "platform": "hackernews",
+    "points": 25,
+    "published_at": "2026-11-18T17:54:16+00:00",
     "summary": ""
   },
   {
@@ -2073,6 +2029,17 @@
     "platform": "hackernews",
     "points": 18,
     "published_at": "2026-11-05T22:49:47+00:00",
+    "summary": ""
+  },
+  {
+    "id": "hn:50553581",
+    "domain": "股票",
+    "title": "Anthropic reportedly prices its IPO at $83 per share, valuing at $1.5T",
+    "url": "https://apnews.com/article/anthropic-ipo-pricing-70b660ddf900d90bbf484ecdf1fb441c",
+    "source": "6thbit",
+    "platform": "hackernews",
+    "points": 17,
+    "published_at": "2026-11-18T23:00:26+00:00",
     "summary": ""
   },
   {
@@ -2285,6 +2252,17 @@
     "summary": "How the National Stock Exchange of India built the world&#8217;s busiest equity derivatives market"
   },
   {
+    "id": "hn:50562754",
+    "domain": "金融",
+    "title": "Anthropic’s Nasdaq debut",
+    "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
+    "source": "wslh",
+    "platform": "hackernews",
+    "points": 1148,
+    "published_at": "2026-11-19T17:02:40+00:00",
+    "summary": ""
+  },
+  {
     "id": "hn:50532613",
     "domain": "金融",
     "title": "Brazil's tax authority open-sources its tax calculator on GitHub under MIT",
@@ -2304,6 +2282,17 @@
     "platform": "hackernews",
     "points": 525,
     "published_at": "2026-11-05T23:09:57+00:00",
+    "summary": ""
+  },
+  {
+    "id": "hn:50746592",
+    "domain": "金融",
+    "title": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
+    "url": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
+    "source": "randycupertino",
+    "platform": "hackernews",
+    "points": 131,
+    "published_at": "2026-12-03T14:52:13+00:00",
     "summary": ""
   },
   {
@@ -2329,6 +2318,28 @@
     "summary": ""
   },
   {
+    "id": "hn:50749819",
+    "domain": "金融",
+    "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+    "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+    "source": "cybermango",
+    "platform": "hackernews",
+    "points": 109,
+    "published_at": "2026-12-03T17:59:50+00:00",
+    "summary": ""
+  },
+  {
+    "id": "hn:50754549",
+    "domain": "金融",
+    "title": "Personal Finance in Claude",
+    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+    "source": "alwillis",
+    "platform": "hackernews",
+    "points": 92,
+    "published_at": "2026-12-04T00:23:05+00:00",
+    "summary": ""
+  },
+  {
     "id": "hn:50525658",
     "domain": "金融",
     "title": "Pentagon fails ninth straight audit despite progress in organizing finances",
@@ -2348,28 +2359,6 @@
     "platform": "hackernews",
     "points": 127,
     "published_at": "2026-11-22T19:10:38+00:00",
-    "summary": ""
-  },
-  {
-    "id": "hn:50722408",
-    "domain": "金融",
-    "title": "Warren Buffett, the 'Oracle of Omaha,' Dies at 96",
-    "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
-    "source": "dcgudeman",
-    "platform": "hackernews",
-    "points": 21,
-    "published_at": "2026-12-01T23:12:56+00:00",
-    "summary": ""
-  },
-  {
-    "id": "hn:50715370",
-    "domain": "金融",
-    "title": "AI is now the biggest threat to global finance",
-    "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202",
-    "source": "samizdis",
-    "platform": "hackernews",
-    "points": 15,
-    "published_at": "2026-12-01T14:21:36+00:00",
     "summary": ""
   },
   {
@@ -2417,39 +2406,6 @@
     "summary": ""
   },
   {
-    "id": "hn:50641373",
-    "domain": "金融",
-    "title": "Wall Street Expects Anthropic's Committed $900B Debt to Be Junk",
-    "url": "https://www.wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d",
-    "source": "mgh2",
-    "platform": "hackernews",
-    "points": 20,
-    "published_at": "2026-11-25T12:08:31+00:00",
-    "summary": ""
-  },
-  {
-    "id": "hn:50637507",
-    "domain": "金融",
-    "title": "Bosses who pushed AI at work are now drowning in \"workslop\"",
-    "url": "https://www.businessinsider.com/ai-generated-workslop-leads-to-policies-firings-boss-fed-up-2026-11",
-    "source": "madihaa",
-    "platform": "hackernews",
-    "points": 18,
-    "published_at": "2026-11-25T02:08:48+00:00",
-    "summary": ""
-  },
-  {
-    "id": "hn:50543108",
-    "domain": "金融",
-    "title": "Firefox opens hotline for users sick of Microsoft shoving Edge down their throat",
-    "url": "https://www.neowin.net/news/firefox-opens-hotline-for-windows-users-fed-up-with-microsoft-shoving-edge-down-their-throat/",
-    "source": "bundie",
-    "platform": "hackernews",
-    "points": 37,
-    "published_at": "2026-11-18T07:51:58+00:00",
-    "summary": ""
-  },
-  {
     "id": "hn:50594937",
     "domain": "金融",
     "title": "Tesla launches FSD v15, targets its biggest weaknesses, from signs to potholes",
@@ -2483,25 +2439,14 @@
     "summary": ""
   },
   {
-    "id": "hn:50352405",
+    "id": "hn:50637507",
     "domain": "金融",
-    "title": "US Hedge Funds Just Sold Every AI Stock They Bought Since 2025",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/us-hedge-funds-just-sold-113114644.html",
-    "source": "robin_reala",
+    "title": "Bosses who pushed AI at work are now drowning in \"workslop\"",
+    "url": "https://www.businessinsider.com/ai-generated-workslop-leads-to-policies-firings-boss-fed-up-2026-11",
+    "source": "madihaa",
     "platform": "hackernews",
-    "points": 39,
-    "published_at": "2026-11-03T14:27:03+00:00",
-    "summary": ""
-  },
-  {
-    "id": "hn:50632962",
-    "domain": "金融",
-    "title": "CEO Colette Kress was left in the dark about Jensen Huang's return",
-    "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-longtime-cfo-and-now-former-interim-ceo-colette-kress-was-left-in-the-dark-about-jensen-huangs-return-report-144057460.html",
-    "source": "Betelbuddy",
-    "platform": "hackernews",
-    "points": 17,
-    "published_at": "2026-11-24T19:09:20+00:00",
+    "points": 18,
+    "published_at": "2026-11-25T02:08:48+00:00",
     "summary": ""
   },
   {
@@ -2513,6 +2458,17 @@
     "platform": "hackernews",
     "points": 37,
     "published_at": "2026-11-04T21:49:40+00:00",
+    "summary": ""
+  },
+  {
+    "id": "hn:50543108",
+    "domain": "金融",
+    "title": "Firefox opens hotline for users sick of Microsoft shoving Edge down their throat",
+    "url": "https://www.neowin.net/news/firefox-opens-hotline-for-windows-users-fed-up-with-microsoft-shoving-edge-down-their-throat/",
+    "source": "bundie",
+    "platform": "hackernews",
+    "points": 37,
+    "published_at": "2026-11-18T07:51:58+00:00",
     "summary": ""
   },
   {
@@ -2557,28 +2513,6 @@
     "platform": "hackernews",
     "points": 20,
     "published_at": "2026-11-13T03:13:21+00:00",
-    "summary": ""
-  },
-  {
-    "id": "hn:50456668",
-    "domain": "金融",
-    "title": "Anthropic says a key AI safety alarm has been triggered, days before its IPO",
-    "url": "https://finance.yahoo.com/markets/article/anthropic-says-a-key-ai-safety-alarm-has-been-triggered-days-before-its-ipo-171519615.html",
-    "source": "healsdata",
-    "platform": "hackernews",
-    "points": 15,
-    "published_at": "2026-11-11T18:23:31+00:00",
-    "summary": ""
-  },
-  {
-    "id": "hn:50386483",
-    "domain": "金融",
-    "title": "Major Investors Are Skeptical Anthropic IPO Can Achieve $1.5T Valuation",
-    "url": "https://www.wsj.com/finance/major-investors-are-skeptical-anthropic-ipo-can-achieve-1-5-trillion-valuation-ca965d8b",
-    "source": "sandinmyjoints",
-    "platform": "hackernews",
-    "points": 14,
-    "published_at": "2026-11-06T00:17:47+00:00",
     "summary": ""
   },
   {

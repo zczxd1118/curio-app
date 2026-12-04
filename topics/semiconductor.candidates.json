@@ -2,7 +2,7 @@
   "domain": "AI 算力 / 半导体",
   "domain_id": "semiconductor",
   "topic_id": "default",
-  "fetched_at": "2026-12-03T01:55:16.240372+00:00",
+  "fetched_at": "2026-12-04T04:03:57.693930+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -13,9 +13,9 @@
     "AnandTech": 0,
     "Tom's Hardware": 30,
     "HN · TSMC": 3,
-    "HN · Nvidia": 34,
+    "HN · Nvidia": 35,
     "HN · semiconductor": 2,
-    "HN · ASML / EUV": 0,
+    "HN · ASML / EUV": 1,
     "HN · AI chip 厂商": 0,
     "HN · 数据中心 / 算力": 0
   },
@@ -24,7 +24,7 @@
       "name": "default"
     }
   ],
-  "total": 88,
+  "total": 90,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -197,6 +197,91 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
+      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
+      "url": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Nitin Dahad",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-03T21:16:52+00:00",
+      "summary": "Physical AI is moving from factory automation to autonomous robots as edge AI, sensors, and automotive tech converge. The post Let’s Get Physical (AI) with Humanoid Robotics appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/hands-free-car-access-with-24-ghz-radar/",
+      "title": "Hands-free Car Access with 24 GHz Radar",
+      "url": "https://www.eetimes.com/hands-free-car-access-with-24-ghz-radar/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Daniel Englisch and Dr. Thomas Wirschem, Radar Product Group, Infineon Technologies AG, Joseph Esmieu and Hervé Richard, Vehicle Access Sensors Product Group, Schaeffler AG",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "summary": "Explore how Schaeffler and Infineon make hands-free vehicle access work in everyday conditions using reliable, low-power 24 GHz radar technology. The post Hands-free Car Access with 24 GHz Radar appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/jingbei-tongyu-integrated-supply-chain-for-the-global-electronics-industry/",
+      "title": "Jingbei Tongyu: Integrated Supply Chain for the Global Electronics Industry",
+      "url": "https://www.eetimes.com/jingbei-tongyu-integrated-supply-chain-for-the-global-electronics-industry/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "EE Times",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-03T13:51:37+00:00",
+      "summary": "Explore how Jingbei Tongyu’s distribution and manufacturing model tackles electronics supply risks with stock, sourcing, and custom connectors. The post Jingbei Tongyu: Integrated Supply Chain for the Global Electronics Industry appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/waldom-electronics-expands-its-distributor-to-distributor-model/",
+      "title": "Waldom Electronics Expands Its Distributor-to-Distributor Model",
+      "url": "https://www.eetimes.com/waldom-electronics-expands-its-distributor-to-distributor-model/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Yashasvini Razdan",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-03T11:37:16+00:00",
+      "summary": "Waldom expands its distributor-to-distributor model, using shared inventory to help distributors fill orders without holding stock. The post Waldom Electronics Expands Its Distributor-to-Distributor Model appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/quantum-goes-looking-for-customers-in-cannes/",
+      "title": "Quantum Goes Looking for Customers in Cannes",
+      "url": "https://www.eetimes.com/quantum-goes-looking-for-customers-in-cannes/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Pat Brans",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-03T09:02:11+00:00",
+      "summary": "Two articles explore topics discussed at the Cannes festival: Valuing quantum businesses and finding benefits before quantum hardware is ready. The post Quantum Goes Looking for Customers in Cannes appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/unikey-electronics-simplifying-online-electronic-component-purchasing/",
       "title": "Unikey Electronics: Simplifying Online Electronic Component Purchasing",
       "url": "https://www.eetimes.com/unikey-electronics-simplifying-online-electronic-component-purchasing/",
@@ -282,88 +367,241 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/analog-ic-company-sg-micro-global-strategy-innovation-and-the-road-ahead/",
-      "title": "Analog IC Company SG Micro: Global Strategy, Innovation, and the Road Ahead",
-      "url": "https://www.eetimes.com/analog-ic-company-sg-micro-global-strategy-innovation-and-the-road-ahead/",
+      "id": "rss:https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
+      "title": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks",
+      "url": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "EE Times",
-        "feed_title": "EE Times"
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Anton Shilov",
+        "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-02T16:35:17+00:00",
-      "summary": "SG Micro outlines its Europe push, BMS AFE tech, acquisitions, and 2026 growth bets in AI, data centers, and robotics. The post Analog IC Company SG Micro: Global Strategy, Innovation, and the Road Ahead appeared first on EE Times.",
+      "published_at": "2026-12-03T21:00:00+00:00",
+      "summary": "Democrat Gregory Meeks questions how the U.S. government circumvented the law to get fees from AI accelerators sold to China as Nvidia donated $25 billion to Trump's White House ballroom project, participated in development of new export rules.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/how-nordic-semiconductor-is-building-the-complete-wireless-iot-solution/",
-      "title": "How Nordic Semiconductor is Building the Complete Wireless IoT Solution",
-      "url": "https://www.eetimes.com/how-nordic-semiconductor-is-building-the-complete-wireless-iot-solution/",
+      "id": "rss:https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027",
+      "title": "Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "EE Times",
-        "feed_title": "EE Times"
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Bruno Ferreira",
+        "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-02T14:53:12+00:00",
-      "summary": "Explore how Nordic combines silicon, software, cloud, security and edge AI into a chip-to-cloud wireless IoT platform. The post How Nordic Semiconductor is Building the Complete Wireless IoT Solution appeared first on EE Times.",
+      "published_at": "2026-12-03T19:19:11+00:00",
+      "summary": "Cloudflare moves up second half of shift to post-quantum encryption — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/biwin-enterprise-ssds-ai-performance-capacity-density-and-data-center-resilience/",
-      "title": "BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience",
-      "url": "https://www.eetimes.com/biwin-enterprise-ssds-ai-performance-capacity-density-and-data-center-resilience/",
+      "id": "rss:https://www.tomshardware.com/pc-components/save-usd90-on-this-3-item-gaming-combo-with-ryzen-7-5800x3d-32gb-ram-and-asus-tuf-gaming-motherboard-from-newegg-only-usd578-buys-your-way-into-a-capable-am4-based-rig",
+      "title": "Save $90 on this 3-item gaming combo with Ryzen 7 5800X3D, 32GB RAM, and Asus TUF Gaming motherboard from Newegg",
+      "url": "https://www.tomshardware.com/pc-components/save-usd90-on-this-3-item-gaming-combo-with-ryzen-7-5800x3d-32gb-ram-and-asus-tuf-gaming-motherboard-from-newegg-only-usd578-buys-your-way-into-a-capable-am4-based-rig",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "EE Times",
-        "feed_title": "EE Times"
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Joe Shields",
+        "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-02T14:19:20+00:00",
-      "summary": "Explore BIWIN’s enterprise SSD lineup for AI throughput, dense capacity, OCP management, and resilient data-center storage. Watch the interview. The post BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience appeared first on EE Times.",
+      "published_at": "2026-12-03T15:16:15+00:00",
+      "summary": "This AM4-based combo is still plenty potent and a lot easier on the wallet. Save $90 on this potent AM4-based combo with a Ryzen 7 5800X3D, 32GB of Geil RAM, and an Asus motherboard for only $578.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/can-ai-master-the-art-of-analog-design/",
-      "title": "Can AI Master the Art of Analog Design?",
-      "url": "https://www.eetimes.com/can-ai-master-the-art-of-analog-design/",
+      "id": "rss:https://www.tomshardware.com/video-games/gamestops-14-000-item-ebay-auction-of-gaming-memorabilia-reaches-usd100-million-game-informer-vault-collection-built-over-three-decades-by-former-magazine-staff-sparking-anger-from-ex-editors-who-wanted-it-donated-instead",
+      "title": "GameStop’s 14,000-item eBay auction of gaming memorabilia reaches $100 million",
+      "url": "https://www.tomshardware.com/video-games/gamestops-14-000-item-ebay-auction-of-gaming-memorabilia-reaches-usd100-million-game-informer-vault-collection-built-over-three-decades-by-former-magazine-staff-sparking-anger-from-ex-editors-who-wanted-it-donated-instead",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Kexun Zhang, Head of Research, ChipAgents",
-        "feed_title": "EE Times"
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Ben Stockton",
+        "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-02T14:00:00+00:00",
-      "summary": "Discover how physics-aware AI models accelerate analog circuit design, automate simulation and verification, and help engineers achieve faster design closure. The post Can AI Master the Art of Analog Design? appeared first on EE Times.",
+      "published_at": "2026-12-03T15:06:57+00:00",
+      "summary": "GameStop is auctioning off the Game Informer Vault, an archive of 14,000 items from video gaming history and culture built by previous staff from the magazine it used to own.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/how-adi-technology-powers-dexterous-manipulation-in-humanoid-robots/",
-      "title": "How ADI Technology Powers Dexterous Manipulation in Humanoid Robots",
-      "url": "https://www.eetimes.com/how-adi-technology-powers-dexterous-manipulation-in-humanoid-robots/",
+      "id": "rss:https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software",
+      "title": "Windows 11 lockouts being caused by legacy optical disc driver, says Microsoft",
+      "url": "https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "EE Times",
-        "feed_title": "EE Times"
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Mark Tyson",
+        "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-02T13:56:36+00:00",
-      "summary": "See how ADI sensing, motor control, and edge intelligence enable humanoid robot hands to grasp and manipulate objects with precision. The post How ADI Technology Powers Dexterous Manipulation in Humanoid Robots appeared first on EE Times.",
+      "published_at": "2026-12-03T15:00:25+00:00",
+      "summary": "Microsoft has updated its Release Health pages to inform users that updates delivered to Windows 11 since October can clash with older software that uses a CD/DVD burning driver from Sonic Solutions.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
+      "title": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims",
+      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Anton Shilov",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-03T14:30:00+00:00",
+      "summary": "The House Select Committee on China accuses Nvidia of systematic negligence of U.S. national security concerns.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income",
+      "title": "Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Mark Tyson",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-03T13:52:34+00:00",
+      "summary": "A British Columbia homeowner was thrown in jail for a day as a dozen Canadian Mounties uncovered a North Korean laptop farm at their property.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms",
+      "title": "Anthropic paper leaves RSA encryption intact as global cybersecurity panic intensifies",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Bruno Ferreira",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-03T13:00:00+00:00",
+      "summary": "Cries of encryption-devouring AI wolves that turned out to be sheep — a retrospective on the Anthropic paper that was rumored to break RSA",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+      "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Jon Martindale",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-03T12:30:00+00:00",
+      "summary": "Nvidia made a number of open-model announcements at GTC Washington, including launching its own high-end Nemotron 4 and a new Nemotron 3.5 decision model. This comes in the wake of America shutting down routes to smuggle GPUs to China, and a subsequent fall in the rental prices of cloud-based GPUs in Asia.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month",
+      "title": "China tested kinetic space weapon that can fire missiles or projectiles at other satellites, report claims",
+      "url": "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Mark Tyson",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "summary": "China recently tested a kinetic weapon system in space, according to insiders talking to news media.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
+      "title": "Epic Games brings Fortnite to Linux with EAC v2, but Steam Deck and Steam Machine miss out",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Jowi Morales",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-03T11:30:00+00:00",
+      "summary": "Epic Games has successfully tested EAC for Linux v2 and Fortnite on Bazzite, CachyOS, Fedora, Omarchy, and Ubuntu.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd",
+      "title": "Save $730 on a 4K-ready RTX 5070 Ti gaming PC right now, only $2,479",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Ben Stockton",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-03T10:54:09+00:00",
+      "summary": "Pick up this impressive CyberPowerPC 4K gaming PC with an RTX 5070 Ti for just $2,479.99.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust",
+      "title": "New open-source Linux Nvidia GPU driver unlocks hidden performance and features",
+      "url": "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Bruno Ferreira",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-03T10:30:00+00:00",
+      "summary": "New open-source Linux Nvidia driver unlocks hidden performance and features, including a 26% VRAM bandwidth boost on Tesla V100 cards, inter-card comms, and full telemetry",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/video-games/pc-gaming/directstorage-1-4-brings-zstd-compression-and-up-to-50-percent-smaller-textures-to-pc-games-developers-must-rebuild-titles-and-some-gpus-still-fall-back-to-cpu-decompression",
+      "title": "DirectStorage 1.4 brings Zstd compression and up to 50% smaller textures to PC games",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/directstorage-1-4-brings-zstd-compression-and-up-to-50-percent-smaller-textures-to-pc-games-developers-must-rebuild-titles-and-some-gpus-still-fall-back-to-cpu-decompression",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Shane Downing",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-03T10:00:00+00:00",
+      "summary": "Microsoft’s DirectStorage 1.4 and GACL 1.2 bring Zstd compression and texture conditioning for smaller Windows game assets.",
       "lang": "en"
     },
     {
@@ -639,244 +877,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/pc-components/cpus/intel-upgrades-bundle-cpu-coolers-for-14th-gen-cpus-new-rh3-and-rm3-stock-coolers-surface-ahead-of-expected-raptor-lake-next-reveal-next-year",
-      "title": "Intel upgrades bundled CPU coolers for 14th-Gen CPUs",
-      "url": "https://www.tomshardware.com/pc-components/cpus/intel-upgrades-bundle-cpu-coolers-for-14th-gen-cpus-new-rh3-and-rm3-stock-coolers-surface-ahead-of-expected-raptor-lake-next-reveal-next-year",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jake Roach",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-01T16:45:00+00:00",
-      "summary": "Intel is updating the bundled coolers it offers for select 14th-Gen Raptor Lake Refresh CPUs, perhaps ahead of the reportedly Raptor Lake Next reveal we could see next year.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks",
-      "title": "Amazon launches Eero Enterprise hardware subscription service",
-      "url": "https://www.tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Brandon Hill",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-01T16:11:40+00:00",
-      "summary": "Eero Enterprise runs on a mix of existing Eero consumer Wi-Fi and new dedicated enterprise-grade switches.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china",
-      "title": "Jensen Huang says he didn’t know Alice Huang was a spy, denies involvement in chip smuggling",
-      "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-01T15:42:36+00:00",
-      "summary": "The statement details some of Jensen Huang's personal history, the story of Nvidia, and the CEO's views on the use of American AI hardware across the world.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/desktops/gaming-pcs/grab-an-rtx-5070-gaming-pc-with-32gb-ddr5-for-usd1-899-99-right-now-saving-usd400-abs-pre-built-from-newegg-ships-with-a-20-core-intel-cpu-and-a-1tb-ssd",
-      "title": "Grab an RTX 5070 gaming PC with 32GB DDR5 for $1,899.99 right now, saving $400",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-an-rtx-5070-gaming-pc-with-32gb-ddr5-for-usd1-899-99-right-now-saving-usd400-abs-pre-built-from-newegg-ships-with-a-20-core-intel-cpu-and-a-1tb-ssd",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Ben Stockton",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-01T14:21:10+00:00",
-      "summary": "Secure this 1440p and 4K capable gaming PC from Newegg's ABS brand for just $1,899.99. This pre-built comes with a 20-core Intel CPU, an Nvidia GeForce RTX 5070, a 1TB SSD, and 32GB of DDR5 RAM.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/drones/enthusiast-creates-3d-printed-fpv-drone-for-sabotaging-flock-cameras-completely-normal-spray-painting-drone-hilariously-disguised-as-cosmetic-repair-vehicle-for-ai-powered-mass-surveillance-camera",
-      "title": "Enthusiast creates 3D-printed FPV drone for sabotaging Flock cameras",
-      "url": "https://www.tomshardware.com/tech-industry/drones/enthusiast-creates-3d-printed-fpv-drone-for-sabotaging-flock-cameras-completely-normal-spray-painting-drone-hilariously-disguised-as-cosmetic-repair-vehicle-for-ai-powered-mass-surveillance-camera",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Mark Tyson",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-01T13:22:16+00:00",
-      "summary": "All things drones enthusiast Hoarder Sam has demonstrated their DeFlock drone design. Heaven forbid this tech is used to sabotage surveillance cameras.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/video-games/valve-cancels-steams-february-2027-next-fest-as-it-faces-deluge-of-ai-generated-games-platform-promises-to-make-improvements-to-event-format",
-      "title": "Valve cancels Steam's February 2027 Next Fest as it faces deluge of AI-generated games",
-      "url": "https://www.tomshardware.com/video-games/valve-cancels-steams-february-2027-next-fest-as-it-faces-deluge-of-ai-generated-games-platform-promises-to-make-improvements-to-event-format",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-01T12:59:11+00:00",
-      "summary": "The popular gaming platform is making major changes as it teams face delays due to the massive number of games made with AI awaiting approval.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/policy/nvidia-announced-expanded-national-security-and-export-controls-compliance-programs-company-hiring-three-new-compliance-roles-reporting-to-ceo",
-      "title": "Nvidia announces expanded National Security and Export Controls Compliance programs",
-      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-announced-expanded-national-security-and-export-controls-compliance-programs-company-hiring-three-new-compliance-roles-reporting-to-ceo",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-01T12:00:00+00:00",
-      "summary": "The company opened three new positions — Chief Compliance Officer, Chief Security Office, and Vice President of Global Intelligence/National Security (GINS) — to help the company stay out of trouble.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/desktops/servers/ambitious-homelabber-dumps-five-online-storage-services-for-coffee-table-data-center-with-9tb-of-local-storage-ryzen-9-5900-desktop-hp-envy-laptop-and-google-pixel-smartphone-rig-replace-four-gdrives-and-icloud",
-      "title": "Ambitious homelabber builds 9TB data center inside coffee table, ditching cloud five subscriptions for local storage",
-      "url": "https://www.tomshardware.com/desktops/servers/ambitious-homelabber-dumps-five-online-storage-services-for-coffee-table-data-center-with-9tb-of-local-storage-ryzen-9-5900-desktop-hp-envy-laptop-and-google-pixel-smartphone-rig-replace-four-gdrives-and-icloud",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Mark Tyson",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-01T11:30:19+00:00",
-      "summary": "A crafty homelabber has shared some images and details of their new coffee table data center (CTDC) design.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/peripherals/usb/best-usb-charger-power-bank-deals-2026",
-      "title": "Best USB charger and power bank deals 2026",
-      "url": "https://www.tomshardware.com/peripherals/usb/best-usb-charger-power-bank-deals-2026",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Joe Shields",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-30T23:54:37+00:00",
-      "summary": "From single-port 15W chargers to 25K mAh 220W power banks, we found some of the best deals to keep your electronics charged and ready to go.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/nab-an-acer-predator-orion-gaming-pc-loaded-with-an-rtx-5070-ti-an-intel-core-ultra-7-and-32-gb-of-ram-at-an-all-time-low-price-with-usd460-off-save-big-on-a-machine-capable-of-4k-ray-traced-graphics",
-      "title": "Nab an Acer Predator Orion gaming PC loaded with an RTX 5070 Ti, an Intel Core Ultra 7, and 32 GB of RAM for $460 off",
-      "url": "https://www.tomshardware.com/pc-components/nab-an-acer-predator-orion-gaming-pc-loaded-with-an-rtx-5070-ti-an-intel-core-ultra-7-and-32-gb-of-ram-at-an-all-time-low-price-with-usd460-off-save-big-on-a-machine-capable-of-4k-ray-traced-graphics",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Bruno Ferreira",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-30T23:50:23+00:00",
-      "summary": "Nab an Acer Predator Orion gaming PC loaded with an RTX 5070 Ti, an Intel Core Ultra 7, and 32 GB of RAM for just $2,439.99 — save $460 on a machine capable of 4K raytraced graphics",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/ram/best-ram-memory-deals-ddr5-ddr4-2026-discount",
-      "title": "Best Cyber Monday RAM deals 2026",
-      "url": "https://www.tomshardware.com/pc-components/ram/best-ram-memory-deals-ddr5-ddr4-2026-discount",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Zhiye Liu",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-30T23:25:04+00:00",
-      "summary": "We're rounding up the best Cyber Monday RAM deals from retailers across the U.S. here.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/ssds/best-ssd-deals-discounts-2026-deal",
-      "title": "Best Cyber Monday SSD deals 2026",
-      "url": "https://www.tomshardware.com/pc-components/ssds/best-ssd-deals-discounts-2026-deal",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Stewart Bendle",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-30T23:01:54+00:00",
-      "summary": "We've rounded up the best Cyber Monday SSD deals to help you expand your PC's storage without breaking the bank.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/desktops/gaming-pcs/grab-an-all-amd-rx-9070-xt-gaming-pc-for-usd600-off-packs-a-ryzen-7-7800x3d-and-32-gb-of-ddr5-ram",
-      "title": "Grab an all-AMD RX 9070 XT gaming PC for $600 off",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-an-all-amd-rx-9070-xt-gaming-pc-for-usd600-off-packs-a-ryzen-7-7800x3d-and-32-gb-of-ddr5-ram",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Bruno Ferreira",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-30T22:26:26+00:00",
-      "summary": "The iBuypower RDY Element 9 Pro R08V2 is an all-AMD rig with a Ryzen 7 7800X3D processor, an RX 9070 XT graphics card, and 32 GB of RAM currently going for a mere $2,349 with promo code CYBERWEEK.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/hdds/best-hard-drive-hdd-deals-2026-wd-seagate-toshiba",
-      "title": "Best Cyber Monday hard drive deals 2026",
-      "url": "https://www.tomshardware.com/pc-components/hdds/best-hard-drive-hdd-deals-2026-wd-seagate-toshiba",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Paul Alcorn",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-30T21:54:54+00:00",
-      "summary": "These are the best Cyber Monday HDD deals, guaranteed to expand your PC's storage without emptying your wallet in 2026. We're constantly updating this list with the best deals across all retailers.",
-      "lang": "en"
-    },
-    {
       "id": "hn:50479721",
       "title": "TSMC Hacked",
       "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm",
@@ -983,9 +983,28 @@
         "hn_url": "https://news.ycombinator.com/item?id=50698903"
       },
       "duration_sec": null,
-      "views": 945,
-      "comments": 468,
+      "views": 950,
+      "comments": 471,
       "published_at": "2026-11-30T12:24:47+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50730556",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50730556",
+        "name": "jonbaer",
+        "hn_url": "https://news.ycombinator.com/item?id=50730556"
+      },
+      "duration_sec": null,
+      "views": 556,
+      "comments": 1645,
+      "published_at": "2026-12-02T15:41:51+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -1002,7 +1021,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50689389"
       },
       "duration_sec": null,
-      "views": 376,
+      "views": 378,
       "comments": 105,
       "published_at": "2026-11-29T16:24:27+00:00",
       "summary": "",
@@ -1040,28 +1059,9 @@
         "hn_url": "https://news.ycombinator.com/item?id=50690625"
       },
       "duration_sec": null,
-      "views": 336,
+      "views": 337,
       "comments": 159,
       "published_at": "2026-11-29T18:28:11+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50730556",
-      "title": "Nvidia partners with SpaceX to launch datacenters into space",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50730556",
-        "name": "jonbaer",
-        "hn_url": "https://news.ycombinator.com/item?id=50730556"
-      },
-      "duration_sec": null,
-      "views": 313,
-      "comments": 924,
-      "published_at": "2026-12-02T15:41:51+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -1135,8 +1135,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50731700"
       },
       "duration_sec": null,
-      "views": 136,
-      "comments": 116,
+      "views": 154,
+      "comments": 132,
       "published_at": "2026-12-02T16:47:26+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -1176,6 +1176,25 @@
       "views": 69,
       "comments": 55,
       "published_at": "2026-11-23T20:13:18+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50754174",
+      "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
+      "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50754174",
+        "name": "JumpCrisscross",
+        "hn_url": "https://news.ycombinator.com/item?id=50754174"
+      },
+      "duration_sec": null,
+      "views": 55,
+      "comments": 1,
+      "published_at": "2026-12-03T23:44:49+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -1230,8 +1249,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50706892"
       },
       "duration_sec": null,
-      "views": 35,
-      "comments": 6,
+      "views": 36,
+      "comments": 5,
       "published_at": "2026-11-30T21:43:30+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -1295,25 +1314,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50557420",
-      "title": "Wife of Senior Nvidia Executive Caught Up in Alleged AI Chip Smuggling Scandal",
-      "url": "https://www.gadgetreview.com/wife-of-senior-nvidia-executive-caught-up-in-alleged-ai-chip-smuggling-scandal",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50557420",
-        "name": "mgh2",
-        "hn_url": "https://news.ycombinator.com/item?id=50557420"
-      },
-      "duration_sec": null,
-      "views": 32,
-      "comments": 0,
-      "published_at": "2026-11-19T08:23:41+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50704706",
       "title": "Trump Admits He Lied to Nvidia Board About Jensen Huang",
       "url": "https://newrepublic.com/post/218391/donald-trump-jensen-huang-broke-law-nvidia-board",
@@ -1326,7 +1326,7 @@
       },
       "duration_sec": null,
       "views": 30,
-      "comments": 4,
+      "comments": 5,
       "published_at": "2026-11-30T19:24:25+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -1409,6 +1409,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50734049",
+      "title": "Tencent, Alibaba, ByteDance shift Nvidia budget to domestic chips after US curbs",
+      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50734049",
+        "name": "yogthos",
+        "hn_url": "https://news.ycombinator.com/item?id=50734049"
+      },
+      "duration_sec": null,
+      "views": 22,
+      "comments": 5,
+      "published_at": "2026-12-02T19:02:59+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
       "id": "hn:50650099",
       "title": "Nvidia Replaces Enron On S&P 500 (2001)",
       "url": "https://www.gamedeveloper.com/game-platforms/nvidia-replaces-enron-on-s-p-500",
@@ -1442,25 +1461,6 @@
       "views": 21,
       "comments": 3,
       "published_at": "2026-11-24T02:56:44+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50734049",
-      "title": "Tencent, Alibaba, ByteDance shift Nvidia budget to domestic chips after US curbs",
-      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50734049",
-        "name": "yogthos",
-        "hn_url": "https://news.ycombinator.com/item?id=50734049"
-      },
-      "duration_sec": null,
-      "views": 21,
-      "comments": 2,
-      "published_at": "2026-12-02T19:02:59+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -1518,6 +1518,25 @@
       "views": 17,
       "comments": 1,
       "published_at": "2026-11-20T19:28:09+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50732201",
+      "title": "Nvidia CEO Jensen Huang Drops Bombshell About His Ballroom Donation",
+      "url": "https://newrepublic.com/post/218508/nvidia-ceo-jensen-huang-ballroom-donation-timing-trump",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50732201",
+        "name": "m348e912",
+        "hn_url": "https://news.ycombinator.com/item?id=50732201"
+      },
+      "duration_sec": null,
+      "views": 16,
+      "comments": 4,
+      "published_at": "2026-12-02T17:17:44+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -1596,6 +1615,25 @@
       "published_at": "2026-11-18T13:46:35+00:00",
       "summary": "",
       "matched_keyword": "semiconductor",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50517803",
+      "title": "Show HN: Coral – Open-source gateway where agents write their own tools",
+      "url": "https://github.com/withcoral/coral",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50517803",
+        "name": "jcs",
+        "hn_url": "https://news.ycombinator.com/item?id=50517803"
+      },
+      "duration_sec": null,
+      "views": 52,
+      "comments": 24,
+      "published_at": "2026-11-16T14:14:51+00:00",
+      "summary": "",
+      "matched_keyword": "ASML OR EUV",
       "lang": "en"
     }
   ]

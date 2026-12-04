@@ -2,43 +2,24 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-03T01:55:39.108286+00:00",
+  "fetched_at": "2026-12-04T04:04:17.123968+00:00",
   "platforms": [
     "hackernews",
     "rss"
   ],
   "source_stats": {
     "华尔街见闻 API": 0,
-    "HN · stock market": 14,
-    "HN · IPO": 26,
+    "HN · stock market": 12,
+    "HN · IPO": 24,
     "HN · earnings": 0,
-    "HN · Federal Reserve": 0,
+    "HN · Federal Reserve": 1,
     "Bilibili · 股票分析": 0,
     "Bilibili · A股": 0,
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 55,
+  "total": 52,
   "items": [
-    {
-      "id": "hn:50556287",
-      "title": "Ruby2ßhell: Pre-authentication RCE on stock Rails",
-      "url": "https://verialabs.com/ruby2shell/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50556287",
-        "name": "jdns",
-        "hn_url": "https://news.ycombinator.com/item?id=50556287"
-      },
-      "duration_sec": null,
-      "views": 410,
-      "comments": 189,
-      "published_at": "2026-11-19T05:09:11+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
     {
       "id": "hn:50626861",
       "title": "Who in Washington owns and trades Nvidia stock",
@@ -70,8 +51,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50733554"
       },
       "duration_sec": null,
-      "views": 52,
-      "comments": 21,
+      "views": 63,
+      "comments": 25,
       "published_at": "2026-12-02T18:38:42+00:00",
       "summary": "",
       "matched_keyword": "stock",
@@ -92,25 +73,6 @@
       "views": 52,
       "comments": 15,
       "published_at": "2026-11-24T22:27:19+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50562528",
-      "title": "Anthropic (ANT) stock lists at nearly $2T valuation",
-      "url": "https://news.ycombinator.com/item?id=50562528",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50562528",
-        "name": "_hmj",
-        "hn_url": "https://news.ycombinator.com/item?id=50562528"
-      },
-      "duration_sec": null,
-      "views": 39,
-      "comments": 14,
-      "published_at": "2026-11-19T16:47:32+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -355,8 +317,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50678290"
       },
       "duration_sec": null,
-      "views": 213,
-      "comments": 77,
+      "views": 218,
+      "comments": 78,
       "published_at": "2026-11-28T14:54:24+00:00",
       "summary": "",
       "matched_keyword": "IPO",
@@ -420,25 +382,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50350560",
-      "title": "Anthropic IPO filing: $1.7B quarterly payroll, about $107K per employee monthly",
-      "url": "https://www.techspot.com/news/114428-anthropic-ipo-filing-reveals-17-billion-quarterly-personnel.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50350560",
-        "name": "entryleveljobsc",
-        "hn_url": "https://news.ycombinator.com/item?id=50350560"
-      },
-      "duration_sec": null,
-      "views": 84,
-      "comments": 102,
-      "published_at": "2026-11-03T11:16:07+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
       "id": "hn:50439616",
       "title": "Anthropic to Seek $1.3T Valuation in IPO",
       "url": "https://www.wsj.com/finance/stocks/anthropic-to-seek-1-3-trillion-valuation-in-ipo-8337b669",
@@ -491,25 +434,6 @@
       "views": 51,
       "comments": 36,
       "published_at": "2026-11-19T18:42:13+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50351712",
-      "title": "Anthropic's IPO Filing Warns It May Be 'Imminently' Close to RSI",
-      "url": "https://epyhia.com/anthropic-s-ipo-filing-warns-it-may-be-imminently-close-to-recursive",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50351712",
-        "name": "arbuge",
-        "hn_url": "https://news.ycombinator.com/item?id=50351712"
-      },
-      "duration_sec": null,
-      "views": 35,
-      "comments": 82,
-      "published_at": "2026-11-03T13:26:43+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
@@ -683,6 +607,25 @@
       "published_at": "2026-11-05T22:49:47+00:00",
       "summary": "",
       "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50690625",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50690625",
+        "name": "ryanedennis",
+        "hn_url": "https://news.ycombinator.com/item?id=50690625"
+      },
+      "duration_sec": null,
+      "views": 337,
+      "comments": 159,
+      "published_at": "2026-11-29T18:28:11+00:00",
+      "summary": "",
+      "matched_keyword": "Federal Reserve",
       "lang": "en"
     },
     {
