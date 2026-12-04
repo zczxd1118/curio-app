@@ -1,255 +1,259 @@
 {
-  "date": "2026-12-03",
-  "intro": "今天最值得盯的两条线：一是 Nvidia 的权力与合规风暴——黄仁勋被众议院委员会指为'故意视而不见'、芯片经 Megaspeed 流向中国、SEC 查会计问题，同时腾讯/阿里/字节把 Nvidia 预算转向国产芯片，算力供应链正在被政治重写。二是 Google 一天内放出 Gemini 4 Live 与 CellGemma，语音模型响应快 3 倍，模型迭代节奏已经压到周级别。",
+  "date": "2026-12-04",
+  "intro": "今天全网只有一个真正的信号：Jensen Huang 在参议院银行委员会的三小时听证会，把 Nvidia 从「AI 算力唯一供给方」拉进了政治与合规风险区——两党同时质疑其可信度，Warren 直接提到刑事移送。另一条被低估的线是资本端：Cognition 三个月内估值从 480 亿跳到 780 亿、Baseten 半年内估值翻倍到 300 亿，推理层正在成为新的估值高地。",
   "headlines": [
     {
       "rank": 1,
-      "domain": "AI 算力 / 半导体",
-      "id": "hn:50731700",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-      "source": "blinding-streak",
+      "domain": "大厂 AI 动态",
+      "id": "rss:https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "TechCrunch",
       "stars": 5,
-      "title": "黄仁勋国会听证被指'故意视而不见'，承认芯片经 Megaspeed 流向中国",
-      "lead": "Nvidia CEO 黄仁勋在众议院特别委员会做了 11 小时闭门听证，议员称其对 Megaspeed 转口、Alice Huang 关系等关键细节'记不清'，并首次承认知道部分芯片被转移。这不是一次公关危机，而是 Nvidia 全球销售合规体系被摆上台面审查的起点。",
+      "title": "Jensen Huang 在参议院听证会上被两党围攻，Warren 称其「向国会撒谎」并讨论刑事移送",
+      "lead": "12 月 3 日，Huang 出席参议院银行委员会听证，这是他与中国籍前 Megaspeed 高管关系曝光后的首次公开作证，历时约三小时。共和党与民主党议员同时质疑他在芯片流向中国、与 Trump 的关系、以及 Megaspeed 事件上的说法。委员会首席民主党人 Elizabeth Warren 会后表示将与同僚讨论把 Huang 移送司法部。",
       "confirmed": [
-        "黄仁勋出席众议院特别委员会闭门听证，时长约 11 小时",
-        "议员公开指控其对芯片转口问题存在'故意视而不见'（willful blindness）",
-        "黄首次承认知晓部分芯片被转移至中国，但否认参与走私",
-        "Nvidia 同期宣布扩编合规团队，新设 CCO、CSO、全球情报/国家安全 VP 三个岗位",
-        "联邦四起案件已追踪到约 9.74 亿美元 Nvidia 芯片与服务器流向中国",
-        "SEC 对 Nvidia 的调查聚焦潜在会计问题"
+        "听证会持续约三小时，由参议院银行委员会主持，两党议员均参与质询",
+        "Huang 首次承认对芯片被转运至中国「有一定了解」，此前一直否认",
+        "Warren 明确表示将讨论向 DOJ 移送 Huang 的可能性",
+        "Trump 公开表态支持对 Nvidia 展开「强硬、有力、简洁」的调查",
+        "Nvidia 董事在 Huang 丑闻曝光前数周抛售近 10 亿美元股票",
+        "众议院中国特别委员会指控 Nvidia 与中方存在「秘密协议」"
       ],
       "judgment": [
-        "'故意视而不见'目前是议员措辞，尚无司法定性",
-        "Megaspeed 被商务部列入出口禁令，但转口链条的完整责任方未明",
-        "合规扩编是主动整改还是应对调查的被动姿态，尚不清楚",
-        "会计问题调查是否会升级为正式指控，时间表未知"
+        "是否真的构成伪证罪，取决于 DOJ 是否立案，目前只是政治表态",
+        "Nvidia 的出口许可与在华业务是否会被实质性收紧，尚无行政动作",
+        "Huang 能否保住 CEO 位置——董事会目前无公开异动，但 Polymarket 已有内幕交易调查",
+        "对 AI 算力供给的短期影响可能被高估：GPU 租金价格尚未松动"
       ],
-      "implication": "你如果关注 AI 基建投资逻辑，这条比任何模型发布都重要：Nvidia 的中国收入通道正在被逐段掐断，而合规成本上升会直接压毛利。别只看股价波动，盯 12 月国会是否推出新的出口管制法案——那才是真正改变算力供需的变量。"
+      "implication": "你如果关注 AI 产业链，这条比任何模型发布都重要：Nvidia 的政治风险第一次被定价。别急着把它读成「Nvidia 要完」——真正的观察点是两个可量化指标：GPU 现货租金是否松动、以及 Q4 财报里中国区收入口径怎么改。前者决定算力成本，后者决定国产替代的窗口有多宽。"
     },
     {
       "rank": 2,
       "domain": "大厂 AI 动态",
-      "id": "rss:https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "source": "Emma Roth",
-      "stars": 4,
-      "title": "Google 发布 Gemini 4 Live 语音模型，响应速度提升 3 倍、可'抢话'",
-      "lead": "Google 推出 Gemini 4 Live 与 Live Translate，官方称响应速度是上一代的 3 倍，并能在用户说话间隙提前生成回应。语音交互的延迟瓶颈一旦被压到接近人类对话节奏，实时翻译、语音 Agent 的产品形态会重新洗牌。",
+      "id": "rss:https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "source": "TechCrunch",
+      "stars": 5,
+      "title": "Cognition 三个月内估值从 480 亿冲到 780 亿，年化收入跑到 14 亿美元",
+      "lead": "Cognition 在 12 月 3 日确认新一轮融资，估值 780 亿美元，距上一轮 480 亿仅隔三个月。公司称年化收入运行率已达 14 亿美元。同一天，推理服务商 Baseten 以 300 亿美元估值融资 30 亿，距上轮仅半年、估值翻倍。AI 应用与推理层的估值斜率正在超过模型层。",
       "confirmed": [
-        "Gemini 4 Live 与 Gemini 4 Live Translate 同日发布",
-        "官方称响应速度较上一代提升 3 倍",
-        "新模型可在用户说话过程中提前开始生成回应",
-        "Live Translate 面向实时跨语言对话场景",
-        "发布时点紧随 Gemini 4 Neon 登顶 Models Engineering Index"
+        "Cognition 估值 780 亿美元，三个月前为 480 亿，涨幅 62.5%",
+        "公司自报年化收入运行率 14 亿美元",
+        "Baseten 同日宣布 30 亿美元融资、300 亿美元估值，半年内估值翻倍",
+        "T. Rowe Price 募集 8.8 亿美元专项基金，用于在 Anthropic、Databricks 上市前买入",
+        "Anthropic IPO 定价 83 美元/股、估值 1.5 万亿，但已跌破发行价"
       ],
       "judgment": [
-        "'3 倍'是 Google 自测口径，第三方延迟基准尚未公布",
-        "提前生成是否带来误判与打断体验问题，需实测",
-        "Live Translate 的语言覆盖与准确率未披露",
-        "对开发者开放的 API 定价与配额尚不明确"
+        "14 亿年化收入对应 780 亿估值，倍数约 55 倍，是否可持续取决于企业续费率",
+        "「年化运行率」是单月乘 12 的口径，不等于确认收入",
+        "推理层估值飙升可能反映的是算力转售毛利，而非技术壁垒",
+        "若 Anthropic 持续破发，一级市场估值向二级传导的时滞可能只有一两个季度"
       ],
-      "implication": "你做 content-curator 这类 Agent 项目，语音层延迟下降意味着'边说边出结果'的交互范式可行了。建议这周就去 Gemini API 文档看 Live 接口的流式回调设计，哪怕先不接，理解'提前生成+可打断'的状态机对你后面做子 Agent 编排很有参考价值。"
+      "implication": "这条对你做 content-curator 有直接参考价值：Cognition 卖的是「AI 写代码」，你每天在用的 Claude Code / Cursor 就是同一赛道的产品化形态。值得你花 10 分钟想清楚一件事——当 Agent 编程工具的估值建立在「替代工程师工时」的叙事上，你作为实习生的差异化就不是「会用工具」，而是「能定义工具该解决什么问题」。简历上写「我用 Claude Code 做了 X」不如写「我判断这个环节该不该交给 Agent，依据是什么」。"
     },
     {
       "rank": 3,
-      "domain": "股票",
-      "id": "hn:50629413",
-      "url": "https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/",
-      "source": "thm",
+      "domain": "AI 算力 / 半导体",
+      "id": "rss:https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust",
+      "url": "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust",
+      "source": "Tom's Hardware",
       "stars": 4,
-      "title": "Anthropic 跌破 83 美元发行价，1.5 万亿美元估值的 IPO 叙事开始松动",
-      "lead": "Anthropic 以每股 83 美元、约 1.5 万亿美元估值完成 IPO，但上市后迅速跌破发行价，路透称首日涨势'瓦解'。同时 WSJ 报道其承诺的 9000 亿美元支出被华尔街按垃圾债定价——AI 公司的估值逻辑正从'叙事'转向'现金流审查'。",
+      "title": "开源 Rust 写的 Nvidia Linux 驱动 nvdriver：Tesla V100 显存带宽提升 26%，解锁 SR-IOV 与 P2P PCIe",
+      "lead": "GitHub 上的 QuixiAI/nvdriver 是一个 clean-room 实现的开源 Nvidia GPU Linux 内核驱动，用 Rust 编写。实测在 Tesla V100 上带来 26% 的显存带宽提升，并解锁了 SR-IOV vGPU 与 GPU 间 P2P PCIe 通信——这两项在官方驱动里长期被限制在数据中心付费档位。HN 上拿到 950 分。",
       "confirmed": [
-        "Anthropic IPO 定价 83 美元/股，对应约 1.5 万亿美元估值",
-        "上市后股价跌破发行价，首日涨幅回吐",
-        "IPO 文件披露季度人力成本约 17 亿美元，人均月成本约 10.7 万美元",
-        "承销行已平掉用于稳定股价的仓位",
-        "WSJ 报道其 9000 亿美元承诺支出对应的债务被市场按垃圾级看待",
-        "Amazon 与 Google 合计将持有 IPO 后近 30% 股份"
+        "驱动为 clean-room 实现，语言是 Rust，托管在 github.com/QuixiAI/nvdriver",
+        "Tesla V100 上实测显存带宽提升 26%",
+        "解锁 SR-IOV vGPU 支持与 GPU 间 peer-to-peer PCIe 通信",
+        "提供完整遥测能力",
+        "HN 讨论热度 950 分，属于本周技术类最高之一"
       ],
       "judgment": [
-        "跌破发行价是短期情绪还是估值重估的开始，尚未定论",
-        "9000 亿美元承诺支出的具体时间表与资金来源未完全披露",
-        "'接近 RSI（递归自我改进）'的招股书警告是风险提示还是营销话术，存疑",
-        "AI 板块整体回调对后续 IPO 定价的传导幅度未知"
+        "26% 提升是否可复现到 A100/H100 等新卡，目前只有 V100 数据",
+        "clean-room 实现的法律风险未明，Nvidia 官方未表态",
+        "生产环境可用性存疑：缺 CUDA 生态兼容性验证",
+        "对个人开发者最实际的价值可能是二手 V100 的性价比重估"
       ],
-      "implication": "这条对你不是让你去炒股，而是给你一个判断 AI 行业融资环境的温度计：当头部公司都要靠承销商托市，说明资本对'高估值+高承诺支出'的组合开始谨慎。你写简历或做项目时，讲'成本可控、可落地'比讲'愿景宏大'更能打动面试官。"
+      "implication": "这条是典型的「工程细节密度高、但和你的主线项目距离稍远」——所以我放头条但不建议你精读全文。你该拿走的是一个判断：开源驱动正在把原本锁在数据中心档位的虚拟化能力下放，这意味着二手 V100/A100 的本地推理性价比会被重估。如果你以后想做本地跑模型的 side project，现在可以开始盯二手卡价格了。"
     },
     {
       "rank": 4,
-      "domain": "金融",
-      "id": "hn:50722408",
-      "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
-      "source": "dcgudeman",
+      "domain": "股票",
+      "id": "hn:50629413",
+      "url": "https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/",
+      "source": "Reuters",
       "stars": 4,
-      "title": "巴菲特去世，享年 96 岁：一个用现金流而非叙事定价的时代落幕",
-      "lead": "'奥马哈先知'沃伦·巴菲特去世，享年 96 岁。放在 Anthropic 跌破发行价、AI 板块回调的同一周，这条讣闻有了额外的对照意味：他一生坚持的'看现金流、看护城河'的框架，正在被 AI 叙事定价反复挑战。",
+      "title": "Anthropic 跌破 83 美元 IPO 发行价，1.5 万亿估值的上市首秀正在瓦解",
+      "lead": "Reuters 报道，Anthropic 在 11 月 19 日以 83 美元/股、1.5 万亿美元估值完成史上最大 IPO 后，股价在数日内跌破发行价。承销银行已关闭原本用于稳定股价的仓位。与此同时，Amazon 与 Google 在 IPO 后将合计持有 Anthropic 近 30% 股份。",
       "confirmed": [
-        "巴菲特去世，享年 96 岁",
-        "其长期执掌伯克希尔·哈撒韦，以价值投资框架著称",
-        "去世时点与 AI 板块大幅回调、Anthropic IPO 破发同期",
-        "Net Interest 等财经通讯已发布纪念与回顾专题"
+        "IPO 定价 83 美元/股，对应估值 1.5 万亿美元",
+        "上市后数日内跌破发行价",
+        "承销银行关闭了用于稳定股价的仓位",
+        "Amazon 与 Google 合计将持有近 30% 股份",
+        "IPO 前有科学家、法律学者与技术领袖组成的联盟公开质疑其「安全」品牌",
+        "Michael Burry 公开称 Anthropic 是在「拿存在本身押注乐观情绪」"
       ],
       "judgment": [
-        "伯克希尔后续投资风格是否延续，取决于接班团队安排",
-        "'价值投资已死'的论调会借此时机再起，但缺乏实证",
-        "其对 AI 公司的公开立场与持仓细节需看后续披露"
+        "破发是否代表 AI 泡沫顶点，还是仅为首日炒作后的正常回归，需看 30 天后的成交量",
+        "承销稳定仓位关闭意味着后续波动将由市场自行消化",
+        "「安全」叙事的商业价值是否被高估，尚无定论",
+        "对一级市场的影响可能滞后，Cognition 同日的高估值说明分化而非全面收缩"
       ],
-      "implication": "别把这条当纯讣闻跳过。你正在建立自己的信息判断框架，巴菲特的核心方法——'只投你能算清现金流的生意'——恰好是抵抗 AI 叙事噪音的解药。建议周末花 20 分钟读一篇他的股东信原文，比看十篇 AI 泡沫分析更有用。"
+      "implication": "你不需要交易股票，但这条给你一个可迁移的判断框架：当一家公司的估值建立在「叙事」而非「现金流」上，IPO 首日涨幅是最不可靠的信号。你在做 content-curator 时同理——别被「这个项目火了」带节奏，去看它有没有可验证的使用留存。这条我标为反偏好项，因为它是你平时会跳过的金融类，但它解释了为什么本周 AI 融资新闻要打折看。"
     },
     {
       "rank": 5,
-      "domain": "AI",
-      "id": "bvid:BV1U8d8BzEUK",
-      "url": "http://www.bilibili.com/video/av116413847044339",
-      "source": "赋范课堂",
+      "domain": "金融",
+      "id": "hn:50754549",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "source": "Hacker News",
       "stars": 4,
-      "title": "51 万行源码拆解 Claude Code：四大约束架构与 8 大设计模式，讲清上下文爆炸怎么治",
-      "lead": "这条视频对 Claude Code 的 51 万行工程源码做深度复盘，提炼出四大约束架构与 8 种设计模式，核心回答一个问题：工业级 Agent 如何从 Demo 走到可靠产品，尤其是上下文爆炸与成本失控这两个你迟早会撞上的坑。",
+      "title": "Claude 上线 Personal Finance：把银行账户、支出与预算接进对话式 Agent",
+      "lead": "Anthropic 在 12 月 4 日发布 Claude 的 Personal Finance 功能，允许用户把个人财务数据接入 Claude 进行查询、分类与预算规划。这是 Claude 从「通用助手」向「有状态个人 Agent」延伸的一步，也是 MCP 类工具连接真实账户数据的消费级落地。",
       "confirmed": [
-        "内容基于 Claude Code 约 51 万行源码的逐层拆解",
-        "归纳出四大约束架构与 8 种设计模式",
-        "明确以'上下文爆炸'与'成本失控'为两大核心问题",
-        "给出从 Demo 到可靠产品的演进路径框架"
+        "功能名为 Personal Finance in Claude，官方文档已上线",
+        "支持个人财务数据的查询、分类与预算规划",
+        "由 Anthropic 官方发布，非第三方插件",
+        "HN 发布数小时内获得 92 分讨论"
       ],
       "judgment": [
-        "'四大约束架构'是作者提炼的框架，非 Anthropic 官方术语",
-        "51 万行源码的版本对应关系未标注，可能与当前版本有偏差",
-        "设计模式的实际复用价值需结合你自己的项目验证"
+        "具体接入哪些银行/数据源、是否走 Plaid 类聚合商，官方文档未完整披露",
+        "数据留存与模型训练使用的边界尚不清晰",
+        "与 Gemini 此前被曝「个人 Drive 文件流向人工标注员」的隐私争议形成对照",
+        "是否开放 MCP 接口供第三方扩展，目前未知"
       ],
-      "implication": "你正在做 content-curator，上下文管理就是你的核心难题。这条值得完整看一遍，重点记它怎么用约束把'无限膨胀的上下文'切成可控块——这比任何'10 个 Agent 技巧'合集都实在。看完直接对照你的 Agent 做一次上下文预算审计。"
+      "implication": "这条对你做 Agent 项目最有实操价值：Personal Finance 本质是一个「有状态 + 真实数据源 + 权限边界」的 Agent 样板。你可以在 content-curator 里借鉴它的结构——把「读什么源」和「写什么结论」拆成两个权限层，而不是让一个 Agent 全权处理。另外提醒一句：任何把真实账户数据接进模型的方案，先想清楚数据留存条款再动手。"
     }
   ],
   "shortlist": [
     {
-      "domain": "AI 算力 / 半导体",
-      "title": "腾讯、阿里、字节把 Nvidia 预算转向国产芯片",
-      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
-      "source": "yogthos",
-      "one_liner": "中国三大云厂在美国管制后调整采购结构，是算力供应链重写的最直接信号，但细节披露有限故放备选。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "Nvidia 联手 SpaceX 把数据中心送上太空",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "source": "jonbaer",
-      "one_liner": "话题性强但工程细节少，属于'未来动作'类新闻，适合知道但不必今天深读。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "Nvdriver：面向 Nvidia GPU 的开源 Rust 内核驱动",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "source": "rreyes1979",
-      "one_liner": "clean-room 开源驱动，对做底层或想摆脱闭源驱动的人有价值，但受众偏窄。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "Nvidia 再砍 Q4 游戏 GPU 供应 20-30%",
-      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-      "source": "extasetoi12",
-      "one_liner": "产能向数据中心倾斜的又一证据，对装机党是坏消息，对判断算力分配是好信号。"
-    },
-    {
-      "domain": "大厂 AI 动态",
-      "title": "Jeff Dean 新公司 Discovery Loop 拿下 12 亿美元种子轮",
-      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-      "source": "Julie Bort",
-      "one_liner": "种子轮 12 亿美元是纪录级数字，且团队称基础设施全用 Agent 自建，值得关注但产品未披露。"
-    },
-    {
-      "domain": "大厂 AI 动态",
-      "title": "CellGemma：预测细胞反应以加速癌症研究",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-      "source": "carlesonielfa",
-      "one_liner": "DeepMind 的科研向模型，方向重要但与你的工程实践距离较远。"
-    },
-    {
-      "domain": "大厂 AI 动态",
-      "title": "Gemini 账号封禁风波：泄露 API Key 可能导致整个 Google 账号被停",
-      "url": "https://twitter.com/edandersen/status/2127012038471987306",
-      "source": "nomilk",
-      "one_liner": "对你这种重度用 API 的人是实用警告，但信息源是推文，细节待官方说明。"
-    },
-    {
-      "domain": "大厂 AI 动态",
-      "title": "Bernie Sanders 称 AI 是'国家紧急状态'，呼吁国会立法",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "source": "Amanda Silberling",
-      "one_liner": "政治表态类，与黄仁勋听证同周出现，反映 AI 监管进入国会主议程。"
-    },
-    {
-      "domain": "股票",
-      "title": "Aschenbrenner 的 Situational Awareness 三季度亏损 65%",
-      "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
-      "source": "vismit2000",
-      "one_liner": "AI 主题基金巨亏，是'叙事定价'退潮的具体案例，可与 Anthropic 破发对照看。"
-    },
-    {
-      "domain": "股票",
-      "title": "Net Interest：Bye Bye Buffett",
-      "url": "https://www.netinterest.co/p/bye-bye-buffett",
-      "source": "Marc Rubinstein",
-      "one_liner": "巴菲特去世当周的回顾专题，质量高但属纪念性内容，头条已用讣闻本体。"
-    },
-    {
-      "domain": "金融",
-      "title": "华尔街预期 Anthropic 承诺的 9000 亿美元债务为垃圾级",
-      "url": "https://www.wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d",
-      "source": "mgh2",
-      "one_liner": "与 Anthropic 破发同源，是估值审查的另一面，已在头条 3 的判断中覆盖。"
-    },
-    {
-      "domain": "金融",
-      "title": "美联储担心 AI Agent 可能引发银行挤兑",
-      "url": "https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566",
-      "source": "pera",
-      "one_liner": "Agent 与金融系统的交叉风险，概念新颖但报道深度一般。"
-    },
-    {
-      "domain": "金融",
-      "title": "AI 已成全球金融最大威胁（FT 观点）",
-      "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202",
-      "source": "samizdis",
-      "one_liner": "FT 评论文章，观点鲜明但属论调类，适合作为背景阅读。"
-    },
-    {
-      "domain": "电子信息与芯片",
-      "title": "Polymarket 上黄仁勋回归相关内幕交易调查",
-      "url": "https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/",
-      "source": "oska",
-      "one_liner": "预测市场内幕交易的技术取证，角度独特，但属黄仁勋事件支线。"
-    },
-    {
-      "domain": "电子信息与芯片",
-      "title": "Foreign Policy：黄仁勋回归是美国史上最大国家安全丑闻",
-      "url": "https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/",
-      "source": "ortusdux",
-      "one_liner": "观点强烈的评论，与头条 1 同事件，提供国家安全视角的补充。"
+      "domain": "AI",
+      "title": "从 LLM 到 Agent Skill，一期视频带你打通底层逻辑",
+      "url": "http://www.bilibili.com/video/av116227955497963",
+      "source": "马克的技术工作坊",
+      "one_liner": "把 LLM/Token/Context/MCP/Agent Skill 串成一条线的概念梳理，适合当复习地图，但无新信息，进备选。"
     },
     {
       "domain": "AI",
-      "title": "Claude Code 从 0 到 1 全攻略：MCP / SubAgent / Skill / Hook 全流程",
+      "title": "Claude Code 从 0 到 1 全攻略：MCP / SubAgent / Agent Skill / Hook / 图片 / 上下文处理/ 后台任务",
       "url": "http://www.bilibili.com/video/av115954889596221",
       "source": "马克的技术工作坊",
-      "one_liner": "带时间戳的完整操作流，工程细节足，但属教程类，头条已选更深的源码拆解。"
+      "one_liner": "带时间戳的完整操作流，工程细节密度够，但发布于 1 月、非本周新内容，降级备选。"
     },
     {
       "domain": "AI",
-      "title": "Claude 桌面端全攻略：Code / Design / Cowork 收进同一客户端",
-      "url": "http://www.bilibili.com/video/av117580048108571",
-      "source": "技术爬爬虾",
-      "one_liner": "Claude Desktop 把 Code 从命令行搬进 GUI，产品形态变化值得知道，但发布时间稍早。"
+      "title": "我的 AI 编程全流程：如何使用 AI 稳定交付一个高质量的产品",
+      "url": "http://www.bilibili.com/video/av117178586240848",
+      "source": "马克的技术工作坊",
+      "one_liner": "讲「稳定交付」而非「快速生成」，契合你对 why 的偏好，但缺具体命令级细节，备选观察。"
     },
     {
       "domain": "AI",
-      "title": "一期视频搞懂 58 个 AI 术语：从大模型到 Agent、MCP、Skill",
-      "url": "http://www.bilibili.com/video/av117587144940374",
-      "source": "亚里今天也要AI",
-      "one_liner": "概念梳理扎实，适合查漏补缺，但对重度玩家增量有限。"
+      "title": "这 3 年 AI 是怎么进化的？一口气看完！",
+      "url": "http://www.bilibili.com/video/av117723006768526",
+      "source": "程序员鱼皮",
+      "one_liner": "12 月 3 日新发，ReAct/MCP/Skills/Subagent/Agent Teams 概念全景，但属综述型，密度低于你的门槛。"
+    },
+    {
+      "domain": "AI",
+      "title": "DeepSeek 新出的 Super Agent 是什么？真有用么？",
+      "url": "http://www.bilibili.com/video/av117564076202051",
+      "source": "程序员鱼皮",
+      "one_liner": "DeepSeek Harness 团队开源 Super-agent 的拆解，国产 Agent 框架里少见的实测视角，值得补看。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "source": "The Next Platform",
+      "one_liner": "12 月 2 日发布，算力基础设施的极端形态，短期无工程价值但方向信号强，备选。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "Tencent, Alibaba, ByteDance shift Nvidia budget to domestic chips after US curbs",
+      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
+      "source": "Reuters",
+      "one_liner": "三大厂把 Nvidia 预算转向国产芯片，是听证会之外更实的一条线，但细节少，等后续数据。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+      "source": "Tom's Hardware",
+      "one_liner": "Nvidia 在出口管制收紧后推开放权重模型，Nemotron 4 Super 值得关注，但发布信息偏薄。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "Cloudflare accelerates full shift to post-quantum encryption, TLS certs to be replaced in 2027",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027",
+      "source": "Tom's Hardware",
+      "one_liner": "2027 年换 Merkle Tree 证书，时间表明确，对做部署的人有实际影响，但离你当前项目远。"
+    },
+    {
+      "domain": "大厂 AI 动态",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "source": "Google DeepMind",
+      "one_liner": "12 月 2 日发布，预测细胞响应用于癌症研究，垂直领域模型落地的好样本，非你主线。"
+    },
+    {
+      "domain": "大厂 AI 动态",
+      "title": "Gemini 4 Live and Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "source": "Google",
+      "one_liner": "实时语音与翻译能力更新，产品向而非工程向，信息量不足以进头条。"
+    },
+    {
+      "domain": "大厂 AI 动态",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch",
+      "one_liner": "Emergent 与 Replit 把 Google Ads 接进 AI 编程平台，vibe coding 赛道开始卷增长，值得留意。"
+    },
+    {
+      "domain": "股票",
+      "title": "The most important indicator in AI hasn't turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch",
+      "one_liner": "GPU 租金价格仍稳，是判断 AI 泡沫最硬的领先指标，建议和头条 1 对照读。"
+    },
+    {
+      "domain": "股票",
+      "title": "Nasdaq erases all 2026 gains",
+      "url": "https://www.cnbc.com/2026/11/19/stock-market-today-live-updates.html",
+      "source": "CNBC",
+      "one_liner": "纳指抹平全年涨幅，与 Anthropic 破发互为印证，宏观背景而非独立事件。"
+    },
+    {
+      "domain": "金融",
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "source": "Yahoo Finance",
+      "one_liner": "高盛观察到 AI 替代岗位的早期信号，与你「AI 编程工具替代工时」的判断直接相关，但缺数据细节。"
+    },
+    {
+      "domain": "金融",
+      "title": "The Fed Is Worried AI Agents Could Trigger a Bank Run",
+      "url": "https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566",
+      "source": "Gizmodo",
+      "one_liner": "美联储担心 Agent 并发操作引发挤兑，是 Agent 权限设计的反面教材，做项目时值得想一层。"
+    },
+    {
+      "domain": "电子信息与芯片",
+      "title": "Investigation of Polymarket Insider Trading on the Reinstatement of Jensen Huang",
+      "url": "https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/",
+      "source": "Hacker News",
+      "one_liner": "两个 Polymarket 账户在 Huang 复职事件上赚超 34 万美元，预测市场内幕交易的实证分析，方法有趣。"
+    },
+    {
+      "domain": "电子信息与芯片",
+      "title": "Huang's Return Is the Biggest National Security Scandal in U.S. History",
+      "url": "https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/",
+      "source": "Foreign Policy",
+      "one_liner": "Foreign Policy 的强硬评论，观点鲜明但属评论非事实，作为头条 1 的对立视角备选。"
     }
   ],
   "_meta": {
     "scored_by": "deepseek/deepseek-chat",
-    "scored_at": "2026-12-03T04:43:31+0000"
+    "scored_at": "2026-12-04T04:54:57+0000"
   }
 }
