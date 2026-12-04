@@ -2,17 +2,17 @@
 
 > 今日 1 条头条 + 1 条备选
 
-_今天全网只有一个真正的信号：Jensen Huang 在参议院银行委员会的三小时听证会，把 Nvidia 从「AI 算力唯一供给方」拉进了政治与合规风险区——两党同时质疑其可信度，Warren 直接提到刑事移送。另一条被低估的线是资本端：Cognition 三个月内估值从 480 亿跳到 780 亿、Baseten 半年内估值翻倍到 300 亿，推理层正在成为新的估值高地。_
+_今天最重的信号只有一个：Jensen Huang 在参议院银行委员会被两党轮番质询，Warren 直接说他在国会作伪证、应被移交司法部，Trump 却公开支持国会调查——Nvidia 的政治护城河第一次出现裂缝。第二个信号是资本端仍在加速：Baseten 半年内估值翻倍到 300 亿美元，Cognition 三个月从 480 亿冲到 780 亿，Anthropic IPO 已跌破 83 美元发行价。产业基本面和政治风险正在分叉。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Investigation of Polymarket Insider Trading on the Reinstatement of Jensen Huang
+### 1. Polymarket 上 Huang 复职相关的内幕交易调查
 
 **[电子信息与芯片]** · ⭐⭐⭐ · _Hacker News_
 
-两个 Polymarket 账户在 Huang 复职事件上赚超 34 万美元，预测市场内幕交易的实证分析，方法有趣。
+两个可疑账户在 Huang 复职事件上赚超 34 万美元，483 分，是预测市场有效性的反面案例。
 
 📺 [打开原文](https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/)
 
@@ -20,8 +20,8 @@ _今天全网只有一个真正的信号：Jensen Huang 在参议院银行委员
 
 ## 📋 备选阅读
 
-- [Huang's Return Is the Biggest National Security Scandal in U.S. History](https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/) —— Foreign Policy 的强硬评论，观点鲜明但属评论非事实，作为头条 1 的对立视角备选。
-  _Foreign Policy_
+- [WSJ 社论：让 Huang 复任 CEO 将付出重大国家安全与政治代价](https://www.wsj.com/opinion/nvidia-jensen-huang-donald-trump-130e644c) —— 建制派对 Huang 复职的公开反对，是今天听证会的舆论前奏，可与头条对照阅读。
+  _WSJ_
 
 ---
 

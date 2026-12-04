@@ -1,66 +1,67 @@
 # Curio · 大厂 AI 动态 · 2026-12-04
 
-> 今日 2 条头条 + 3 条备选
+> 今日 2 条头条 + 4 条备选
 
-_今天全网只有一个真正的信号：Jensen Huang 在参议院银行委员会的三小时听证会，把 Nvidia 从「AI 算力唯一供给方」拉进了政治与合规风险区——两党同时质疑其可信度，Warren 直接提到刑事移送。另一条被低估的线是资本端：Cognition 三个月内估值从 480 亿跳到 780 亿、Baseten 半年内估值翻倍到 300 亿，推理层正在成为新的估值高地。_
+_今天最重的信号只有一个：Jensen Huang 在参议院银行委员会被两党轮番质询，Warren 直接说他在国会作伪证、应被移交司法部，Trump 却公开支持国会调查——Nvidia 的政治护城河第一次出现裂缝。第二个信号是资本端仍在加速：Baseten 半年内估值翻倍到 300 亿美元，Cognition 三个月从 480 亿冲到 780 亿，Anthropic IPO 已跌破 83 美元发行价。产业基本面和政治风险正在分叉。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Jensen Huang 在参议院听证会上被两党围攻，Warren 称其「向国会撒谎」并讨论刑事移送
+### 1. Huang 在参议院听证会上被指"故意视而不见"，Warren 称其作伪证、应移交司法部
 
 **[大厂 AI 动态]** · ⭐⭐⭐⭐⭐ · _TechCrunch_
 
-12 月 3 日，Huang 出席参议院银行委员会听证，这是他与中国籍前 Megaspeed 高管关系曝光后的首次公开作证，历时约三小时。共和党与民主党议员同时质疑他在芯片流向中国、与 Trump 的关系、以及 Megaspeed 事件上的说法。委员会首席民主党人 Elizabeth Warren 会后表示将与同僚讨论把 Huang 移送司法部。
+12 月 3 日，Jensen Huang 出席参议院银行委员会听证，这是他与中国籍前 Megaspeed 高管关系曝光后的首次公开作证，历时约三小时。两党议员集中追问对华芯片走私、与 Trump 的关系，以及他是否知情 Megaspeed 转售。Warren 会后表示将与同僚讨论把 Huang 移交司法部。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 听证会持续约三小时，由参议院银行委员会主持，两党议员均参与质询 | 是否真的构成伪证罪，取决于 DOJ 是否立案，目前只是政治表态 |
-| Huang 首次承认对芯片被转运至中国「有一定了解」，此前一直否认 | Nvidia 的出口许可与在华业务是否会被实质性收紧，尚无行政动作 |
-| Warren 明确表示将讨论向 DOJ 移送 Huang 的可能性 | Huang 能否保住 CEO 位置——董事会目前无公开异动，但 Polymarket 已有内幕交易调查 |
-| Trump 公开表态支持对 Nvidia 展开「强硬、有力、简洁」的调查 | 对 AI 算力供给的短期影响可能被高估：GPU 租金价格尚未松动 |
-| Nvidia 董事在 Huang 丑闻曝光前数周抛售近 10 亿美元股票 |  |
-| 众议院中国特别委员会指控 Nvidia 与中方存在「秘密协议」 |  |
+| 听证持续约三小时，Huang 首次承认对芯片被转运至中国"有一定了解" | Warren 的刑事移送目前只是表态，是否正式提交、DOJ 是否受理均未确定 |
+| 参议院银行委员会首席民主党人 Warren 称将与同僚讨论向 DOJ 提交刑事移送 | "秘密协议"指控来自众议院委员会单方面说法，Nvidia 未逐条回应 |
+| Trump 公开表态支持对 Nvidia 进行"强硬、有力、简洁"的国会调查 | 听证对 Nvidia 实际业务（尤其对华销售许可）的短期影响尚不明朗 |
+| 众议院中国特别委员会指控 Nvidia 与中方存在"秘密协议" | Trump 一边支持调查一边称 Huang 是盟友，行政分支的真实立场存疑 |
+| Huang 提交了五页书面陈述，主张开放权重 AI 与 CUDA 的长期相关性 | GPU 租赁价格目前仍稳定，市场尚未把政治风险计入算力定价 |
 
 **📖 主编点评**
 
-你如果关注 AI 产业链，这条比任何模型发布都重要：Nvidia 的政治风险第一次被定价。别急着把它读成「Nvidia 要完」——真正的观察点是两个可量化指标：GPU 现货租金是否松动、以及 Q4 财报里中国区收入口径怎么改。前者决定算力成本，后者决定国产替代的窗口有多宽。
+这条对你不是"看热闹"：Nvidia 的政治风险会直接传导到算力价格和模型 API 定价。建议你盯住两个先行指标——GPU 租赁现货价（TechCrunch 今天那篇说还没转红）和 Nvidia 下一份财报的对华收入口径。如果你在做 Agent 项目依赖第三方推理 API，趁现在把供应商备份方案列出来，别等涨价才动手。
 
 📺 [打开原文](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/)
 
 ---
 
-### 2. Cognition 三个月内估值从 480 亿冲到 780 亿，年化收入跑到 14 亿美元
+### 2. Baseten 融资 30 亿美元、估值 300 亿，距上轮仅六个月估值翻倍
 
-**[大厂 AI 动态]** · ⭐⭐⭐⭐⭐ · _TechCrunch_
+**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _TechCrunch_
 
-Cognition 在 12 月 3 日确认新一轮融资，估值 780 亿美元，距上一轮 480 亿仅隔三个月。公司称年化收入运行率已达 14 亿美元。同一天，推理服务商 Baseten 以 300 亿美元估值融资 30 亿，距上轮仅半年、估值翻倍。AI 应用与推理层的估值斜率正在超过模型层。
+推理基础设施公司 Baseten 完成 30 亿美元融资，估值 300 亿美元，距离上一轮巨额融资只过了六个月，估值翻了一倍多。同一周 Cognition 从 480 亿冲到 780 亿，T. Rowe Price 募了 8.8 亿美元专门买 Anthropic、Databricks 这类晚期标的。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Cognition 估值 780 亿美元，三个月前为 480 亿，涨幅 62.5% | 14 亿年化收入对应 780 亿估值，倍数约 55 倍，是否可持续取决于企业续费率 |
-| 公司自报年化收入运行率 14 亿美元 | 「年化运行率」是单月乘 12 的口径，不等于确认收入 |
-| Baseten 同日宣布 30 亿美元融资、300 亿美元估值，半年内估值翻倍 | 推理层估值飙升可能反映的是算力转售毛利，而非技术壁垒 |
-| T. Rowe Price 募集 8.8 亿美元专项基金，用于在 Anthropic、Databricks 上市前买入 | 若 Anthropic 持续破发，一级市场估值向二级传导的时滞可能只有一两个季度 |
-| Anthropic IPO 定价 83 美元/股、估值 1.5 万亿，但已跌破发行价 |  |
+| Baseten 本轮融资 30 亿美元，投后估值 300 亿美元 | Baseten 未披露收入与毛利率，300 亿估值缺乏可验证的基本面锚点 |
+| 距上一轮融资仅六个月，估值涨幅超过 100% | 推理层竞争激烈（Together、Fireworks、Groq 及云厂商自建），护城河是否成立待观察 |
+| Cognition 同日披露估值 780 亿美元，三个月前为 480 亿，年化收入 14 亿美元 | 晚期资本集中涌入是否意味着 IPO 窗口正在关闭，尚无定论 |
+| T. Rowe Price 募集约 8.8 亿美元，用于在 Anthropic、Databricks 上市前买入 | Anthropic 破发与一级市场狂热并存，两个信号互相矛盾，暂无法判断哪边是领先指标 |
+| Anthropic IPO 后已跌破 83 美元发行价 |  |
 
 **📖 主编点评**
 
-这条对你做 content-curator 有直接参考价值：Cognition 卖的是「AI 写代码」，你每天在用的 Claude Code / Cursor 就是同一赛道的产品化形态。值得你花 10 分钟想清楚一件事——当 Agent 编程工具的估值建立在「替代工程师工时」的叙事上，你作为实习生的差异化就不是「会用工具」，而是「能定义工具该解决什么问题」。简历上写「我用 Claude Code 做了 X」不如写「我判断这个环节该不该交给 Agent，依据是什么」。
+推理层是 AI 工程里最实际的一环——你部署 RAG 或 Agent 后端时迟早要在 Baseten、Together、自建 vLLM 之间选。这类公司估值暴涨通常伴随定价策略变化，建议你现在就去读 Baseten 的定价页和 cold start 文档，把"如果它涨价 50% 我换谁"这个问题提前答完，写进你的项目 README。
 
-📺 [打开原文](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/)
+📺 [打开原文](https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/)
 
 ---
 
 ## 📋 备选阅读
 
-- [CellGemma – Model built to help accelerate discovery of new cancer therapies](https://deepmind.google/models/gemma/cellgemma/) —— 12 月 2 日发布，预测细胞响应用于癌症研究，垂直领域模型落地的好样本，非你主线。
+- [CellGemma：DeepMind 发布预测细胞反应、加速癌症疗法的模型](https://deepmind.google/models/gemma/cellgemma/) —— 本周少见的"AI 用于真科学"的发布，576 分，但离你的工程实践较远，备选。
   _Google DeepMind_
-- [Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) —— 实时语音与翻译能力更新，产品向而非工程向，信息量不足以进头条。
+- [Gemini 4 Live 与 Live Translate 上线](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) —— 实时语音+翻译是 Agent 语音入口的关键拼图，但官方博客信息密度低，等实测再说。
   _Google_
-- [Vibe-coding startups look to advertising for growth, but spam risks loom](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/) —— Emergent 与 Replit 把 Google Ads 接进 AI 编程平台，vibe coding 赛道开始卷增长，值得留意。
+- [vibe-coding 创业公司转向广告增长，垃圾信息风险浮现](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/) —— Replit、Emergent 开始接 Google Ads，说明 vibe coding 赛道已进入获客战，对判断工具选型有参考。
   _TechCrunch_
+- [OpenAI 因气候污染被提交联合国人权理事会投诉](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate) —— 数据中心能耗第一次被抬到人权框架下，是长期监管信号，短期无实质动作。
+  _The Verge_
 
 ---
 

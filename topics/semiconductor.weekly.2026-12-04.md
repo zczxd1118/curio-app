@@ -1,30 +1,30 @@
 # Curio · AI 算力 / 半导体 · 2026-12-04
 
-> 今日 1 条头条 + 4 条备选
+> 今日 1 条头条 + 5 条备选
 
-_今天全网只有一个真正的信号：Jensen Huang 在参议院银行委员会的三小时听证会，把 Nvidia 从「AI 算力唯一供给方」拉进了政治与合规风险区——两党同时质疑其可信度，Warren 直接提到刑事移送。另一条被低估的线是资本端：Cognition 三个月内估值从 480 亿跳到 780 亿、Baseten 半年内估值翻倍到 300 亿，推理层正在成为新的估值高地。_
+_今天最重的信号只有一个：Jensen Huang 在参议院银行委员会被两党轮番质询，Warren 直接说他在国会作伪证、应被移交司法部，Trump 却公开支持国会调查——Nvidia 的政治护城河第一次出现裂缝。第二个信号是资本端仍在加速：Baseten 半年内估值翻倍到 300 亿美元，Cognition 三个月从 480 亿冲到 780 亿，Anthropic IPO 已跌破 83 美元发行价。产业基本面和政治风险正在分叉。_
 
 ---
 
 ## 🌟 今日精选
 
-### 3. 开源 Rust 写的 Nvidia Linux 驱动 nvdriver：Tesla V100 显存带宽提升 26%，解锁 SR-IOV 与 P2P PCIe
+### 3. Rust 写的开源 Nvidia Linux 驱动 nvdriver：V100 显存带宽提升 26%，解锁 SR-IOV 与 P2P
 
 **[AI 算力 / 半导体]** · ⭐⭐⭐⭐ · _Tom's Hardware_
 
-GitHub 上的 QuixiAI/nvdriver 是一个 clean-room 实现的开源 Nvidia GPU Linux 内核驱动，用 Rust 编写。实测在 Tesla V100 上带来 26% 的显存带宽提升，并解锁了 SR-IOV vGPU 与 GPU 间 P2P PCIe 通信——这两项在官方驱动里长期被限制在数据中心付费档位。HN 上拿到 950 分。
+一个 clean-room 实现的开源 Nvidia Linux 内核驱动 nvdriver 出现在 GitHub，用 Rust 写成。实测在 Tesla V100 上带来 26% 的显存带宽提升，并解锁了官方驱动长期不开放给消费级/旧卡的 SR-IOV vGPU 和 PCIe peer-to-peer。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 驱动为 clean-room 实现，语言是 Rust，托管在 github.com/QuixiAI/nvdriver | 26% 提升是否可复现到 A100/H100 等新卡，目前只有 V100 数据 |
-| Tesla V100 上实测显存带宽提升 26% | clean-room 实现的法律风险未明，Nvidia 官方未表态 |
-| 解锁 SR-IOV vGPU 支持与 GPU 间 peer-to-peer PCIe 通信 | 生产环境可用性存疑：缺 CUDA 生态兼容性验证 |
-| 提供完整遥测能力 | 对个人开发者最实际的价值可能是二手 V100 的性价比重估 |
-| HN 讨论热度 950 分，属于本周技术类最高之一 |  |
+| nvdriver 为 clean-room 开源实现，代码托管在 github.com/QuixiAI/nvdriver | 26% 带宽提升的具体测试条件（负载类型、驱动版本对比）尚未公开，可能不适用于所有工作负载 |
+| 驱动使用 Rust 编写，面向 Linux 内核 | clean-room 实现的法律风险未明，Nvidia 官方态度未知 |
+| Tesla V100 上实测显存带宽提升 26% | 对 H100/B200 等新卡的支持程度未披露，目前证据集中在 V100 |
+| 解锁 SR-IOV vGPU 支持与 PCIe peer-to-peer 通信 | 生产环境稳定性未经大规模验证，不建议直接上生产 |
+| 提供完整遥测能力 |  |
 
 **📖 主编点评**
 
-这条是典型的「工程细节密度高、但和你的主线项目距离稍远」——所以我放头条但不建议你精读全文。你该拿走的是一个判断：开源驱动正在把原本锁在数据中心档位的虚拟化能力下放，这意味着二手 V100/A100 的本地推理性价比会被重估。如果你以后想做本地跑模型的 side project，现在可以开始盯二手卡价格了。
+这条对你是硬件+软件交叉的甜点区：电子信息背景 + AI 工程实践。V100 是二手市场最便宜的 32GB 显存卡，26% 带宽提升意味着本地跑 7B-13B 模型的性价比又上一档。周末可以拿一台带 V100 的机器试装，重点验证两件事：SR-IOV 能不能真的切出多个 vGPU 给不同容器，以及 P2P 对多卡张量并行的实际收益。这类一手实测写出来就是简历素材。
 
 📺 [打开原文](https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust)
 
@@ -32,13 +32,15 @@ GitHub 上的 QuixiAI/nvdriver 是一个 clean-room 实现的开源 Nvidia GPU L
 
 ## 📋 备选阅读
 
-- [Nvidia partners with SpaceX to launch datacenters into space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) —— 12 月 2 日发布，算力基础设施的极端形态，短期无工程价值但方向信号强，备选。
+- [Nvidia 与 SpaceX 合作，把数据中心送上太空](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) —— 556 分，但细节太少、时间表不明，更像 PR 而非可评估的工程计划，放备选观察后续。
   _The Next Platform_
-- [Tencent, Alibaba, ByteDance shift Nvidia budget to domestic chips after US curbs](https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/) —— 三大厂把 Nvidia 预算转向国产芯片，是听证会之外更实的一条线，但细节少，等后续数据。
+- [腾讯、阿里、字节在美管制后把 Nvidia 预算转向国产芯片](https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/) —— 中国三家最大买家的采购转向是结构性信号，但 HN 只有 22 分、原文细节有限，值得知道不必深读。
   _Reuters_
-- [Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model](https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls) —— Nvidia 在出口管制收紧后推开放权重模型，Nemotron 4 Super 值得关注，但发布信息偏薄。
-  _Tom's Hardware_
-- [Cloudflare accelerates full shift to post-quantum encryption, TLS certs to be replaced in 2027](https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027) —— 2027 年换 Merkle Tree 证书，时间表明确，对做部署的人有实际影响，但离你当前项目远。
+- [四起联邦案件追出 9.74 亿美元 Nvidia 芯片与服务器流向中国](https://ailately.com/articles/chip-smuggling-route-to-china) —— 给今天听证会提供事实底座的具体数字，但单一来源、未经交叉验证，等主流媒体跟进再升级。
+  _Hacker News_
+- [Nvidia 据报 Q4 游戏 GPU 供应再砍 20-30%](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4) —— 对想攒机器跑本地模型的人是实际影响，但属传闻级别，且与 AI 主线关系较弱。
+  _VideoCardz_
+- [AMD CTO：内存涨价会让更多内存流向服务器，客户端收入将下滑](https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage) —— 内存短缺正在重塑 PC 与服务器的资源分配，对自建推理机器的人是成本预警。
   _Tom's Hardware_
 
 ---

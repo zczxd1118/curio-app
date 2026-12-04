@@ -1,33 +1,32 @@
 # Curio · AI · 2026-12-04
 
-> 今日 1 条头条 + 4 条备选
+> 今日 1 条头条 + 0 条备选
 
-_今天全网只有一个真正的信号：Jensen Huang 在参议院银行委员会的三小时听证会，把 Nvidia 从「AI 算力唯一供给方」拉进了政治与合规风险区——两党同时质疑其可信度，Warren 直接提到刑事移送。另一条被低估的线是资本端：Cognition 三个月内估值从 480 亿跳到 780 亿、Baseten 半年内估值翻倍到 300 亿，推理层正在成为新的估值高地。_
+_今天最重的信号只有一个：Jensen Huang 在参议院银行委员会被两党轮番质询，Warren 直接说他在国会作伪证、应被移交司法部，Trump 却公开支持国会调查——Nvidia 的政治护城河第一次出现裂缝。第二个信号是资本端仍在加速：Baseten 半年内估值翻倍到 300 亿美元，Cognition 三个月从 480 亿冲到 780 亿，Anthropic IPO 已跌破 83 美元发行价。产业基本面和政治风险正在分叉。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. 从 LLM 到 Agent Skill，一期视频带你打通底层逻辑
+### 5. 从 ChatBot 到 Super Agent：三年演进史把 ReAct、MCP、Skills、Subagent、Harness 串成一条线
 
-**[AI]** · ⭐⭐⭐ · _马克的技术工作坊_
+**[AI]** · ⭐⭐⭐ · _程序员鱼皮_
 
-把 LLM/Token/Context/MCP/Agent Skill 串成一条线的概念梳理，适合当复习地图，但无新信息，进备选。
+程序员鱼皮昨天发布一条梳理视频，把 AI Agent 这三年的演进按 ReAct → MCP → Skills → Loop → Subagent → Agent Teams → Harness → Personal Agent 的顺序串起来讲。不是教程，是概念地图。
 
-📺 [打开原文](http://www.bilibili.com/video/av116227955497963)
+| ✅ 已确认 | ⚖️ 尚属判断 |
+|---|---|
+| 视频发布于 2026-12-03，时长覆盖完整概念链 | 概念划分是否准确、有无过度简化，需对照原始论文与官方文档核实 |
+| 覆盖 ReAct、MCP、Skills、Loop、Subagent、Agent Teams、Harness、Personal Agent 八个概念 | 视频未提供代码或配置示例，工程价值有限 |
+| 定位为概念串联而非实操教学 | "三年演进"的叙事框架属于作者个人归纳，非行业共识 |
+
+**📖 主编点评**
+
+你已经在做 content-curator，缺的不是再学一个概念，而是一张能自检的地图。建议用这条视频当索引，但别当教材——看完后拿它列的八个概念逐个对照你自己的项目：你的 Agent 用了几层？缺哪层？把答案写成一段项目架构说明，比看十遍视频有用。
+
+📺 [打开原文](http://www.bilibili.com/video/av117723006768526)
 
 ---
-
-## 📋 备选阅读
-
-- [Claude Code 从 0 到 1 全攻略：MCP / SubAgent / Agent Skill / Hook / 图片 / 上下文处理/ 后台任务](http://www.bilibili.com/video/av115954889596221) —— 带时间戳的完整操作流，工程细节密度够，但发布于 1 月、非本周新内容，降级备选。
-  _马克的技术工作坊_
-- [我的 AI 编程全流程：如何使用 AI 稳定交付一个高质量的产品](http://www.bilibili.com/video/av117178586240848) —— 讲「稳定交付」而非「快速生成」，契合你对 why 的偏好，但缺具体命令级细节，备选观察。
-  _马克的技术工作坊_
-- [这 3 年 AI 是怎么进化的？一口气看完！](http://www.bilibili.com/video/av117723006768526) —— 12 月 3 日新发，ReAct/MCP/Skills/Subagent/Agent Teams 概念全景，但属综述型，密度低于你的门槛。
-  _程序员鱼皮_
-- [DeepSeek 新出的 Super Agent 是什么？真有用么？](http://www.bilibili.com/video/av117564076202051) —— DeepSeek Harness 团队开源 Super-agent 的拆解，国产 Agent 框架里少见的实测视角，值得补看。
-  _程序员鱼皮_
 
 ---
 
