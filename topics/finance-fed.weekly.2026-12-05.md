@@ -2,28 +2,29 @@
 
 > 今日 1 条头条 + 3 条备选
 
-_今天最重的信号有两个：一是 Nvidia 的治理危机从传闻变成 SEC 文件里的白纸黑字——季报延期、承认财报内控存在 material weakness、并把问题指向"tone at the top"，黄仁勋在参议院两天听证后信誉受损；二是 TSMC 亚利桑那第五座厂动工并追加 1000 亿美元投资，先进制程产能继续往美国搬。这两件事叠加，说明 AI 算力叙事正在从"需求无限"转向"供给与治理双重约束"，值得你重新校准对上游的判断。_
+_今天最重要的信号只有一个：Nvidia 的治理危机已经盖过了它的产品叙事——季度财报因内部控制「重大缺陷」延期、黄仁勋在参议院被两党围攻、国会指控其与中共有秘密协议，同时 TSMC 亚利桑那再追加 1000 亿美元。另一条线是 OpenAI 年化收入停在 500 亿美元、增长停滞，AI 资本叙事的两端同时出现裂缝。_
 
 ---
 
 ## 🌟 今日精选
 
-### 4. Claude 上线个人理财功能，把银行账户数据接进对话
+### 4. Claude 上线 Personal Finance 功能，把个人财务数据接进对话式 Agent
 
-**[金融]** · ⭐⭐⭐⭐ · _Hacker News / Anthropic_
+**[金融]** · ⭐⭐⭐⭐ · _Claude / HN_
 
-Anthropic 在 Claude 里推出 Personal Finance 功能，让用户把个人财务数据接入对话。这是把 Agent 能力从"写代码、查资料"推进到"管钱"这类高敏感场景的一步，也直接踩在数据隐私与信任的红线上。对做 Agent 产品的人来说，这是一个值得拆解的产品设计样本。
+Anthropic 在 Claude 内推出 Personal Finance 功能，HN 212 点。这是 Claude 从「编程与写作工具」向「个人数据 Agent」延伸的一步——把账户、支出、预算这类高敏感数据接进对话层。对做个人 Agent 的人来说，这是一个值得拆解的产品范式：它怎么处理授权、怎么划数据边界。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Anthropic 官方发布 Claude 的 Personal Finance 功能 | 数据如何存储、是否用于训练，官方说明的边界尚需细读 |
-| 功能允许用户接入个人财务数据并在对话中使用 | 是否与具体银行/金融机构直连，还是靠用户手动导入，未明确 |
-| 发布渠道为 claude.com 官方资源页 | 面向哪些地区与套餐开放，尚不清楚 |
-| 该条目在 Hacker News 获得 200+ 点讨论 | 监管层面对"AI 管钱"的态度仍是空白 |
+| Anthropic 官方发布 Claude 内的 Personal Finance 功能 | 数据来源是用户手动导入还是第三方账户聚合，官方文章未在摘要中说明 |
+| 功能定位为在对话中处理个人财务数据 | 敏感财务数据的存储位置与保留策略未公开 |
+| HN 讨论 212 点，属中等热度但方向明确 | 是否使用用户财务数据训练模型，需要看条款细则 |
+| 同期 Anthropic 正处于 IPO 后股价承压期 | 该功能是否对免费用户开放、区域限制如何，尚不清楚 |
+| Anthropic 此前已因安全品牌问题被联盟公开质疑 | 在 IPO 后推个人数据功能，商业动机与产品动机的比例无法判断 |
 
 **📖 主编点评**
 
-这是你该认真读的产品文档，不是新闻：它示范了 Agent 如何处理高敏感数据、如何设计授权边界。你做 content-curator 时迟早要碰"用户数据接入"，先看别人怎么划权限、怎么写免责，比事后补锅便宜得多。
+这是你 content-curator 的直接参照物：个人 Agent 的价值不在「能聊」，在「能安全地碰真实数据」。去读它的授权流程和权限提示设计，抄它的边界感。如果你之后想让 Agent 读你的账单或日程，现在就该想清楚：哪些数据进 context、哪些只进工具调用、哪些永不落盘。
 
 📺 [打开原文](https://claude.com/resources/articles/introducing-personal-finance-in-claude)
 
@@ -31,12 +32,12 @@ Anthropic 在 Claude 里推出 Personal Finance 功能，让用户把个人财�
 
 ## 📋 备选阅读
 
-- [高盛称已看到 AI 取代美国岗位的首批迹象](https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html) —— 就业冲击的早期数据点，但"首批迹象"措辞模糊，缺具体行业与幅度。
+- [Goldman Sachs 称已看到 AI 取代美国岗位的初步迹象](https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html) —— 就业冲击从预测变成数据观察，但报道口径模糊，需要原始报告才能用。
   _Yahoo Finance_
-- [AI 或许不是泡沫，但我们的融资方式可能是](https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html) —— 把"技术"与"融资结构"分开看的视角不错，但属评论而非新事实，适合周末慢读。
-  _Yahoo Finance_
-- [Aschenbrenner 的 Situational Awareness 基金三季度亏损 65%](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797) —— AI 主题基金的高波动实证，数字扎眼；与你的工程主线关联弱，放备选。
+- [Aschenbrenner 的 Situational Awareness 基金三季度亏损 65%](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797) —— AI 主题基金的最大回撤样本，和 Anthropic 破发是同一条叙事，作为金融域补充。
   _WSJ_
+- [「AI 可能不是泡沫，但我们为它融资的方式可能是」](https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html) —— 把「技术真」和「融资假」拆开看的少数文章，观点清晰但缺硬数据，备选。
+  _Yahoo Finance_
 
 ---
 

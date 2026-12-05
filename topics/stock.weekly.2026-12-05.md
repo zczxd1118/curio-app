@@ -1,18 +1,18 @@
 # Curio · 股票 · 2026-12-05
 
-> 今日 1 条头条 + 1 条备选
+> 今日 1 条头条 + 2 条备选
 
-_今天最重的信号有两个：一是 Nvidia 的治理危机从传闻变成 SEC 文件里的白纸黑字——季报延期、承认财报内控存在 material weakness、并把问题指向"tone at the top"，黄仁勋在参议院两天听证后信誉受损；二是 TSMC 亚利桑那第五座厂动工并追加 1000 亿美元投资，先进制程产能继续往美国搬。这两件事叠加，说明 AI 算力叙事正在从"需求无限"转向"供给与治理双重约束"，值得你重新校准对上游的判断。_
+_今天最重要的信号只有一个：Nvidia 的治理危机已经盖过了它的产品叙事——季度财报因内部控制「重大缺陷」延期、黄仁勋在参议院被两党围攻、国会指控其与中共有秘密协议，同时 TSMC 亚利桑那再追加 1000 亿美元。另一条线是 OpenAI 年化收入停在 500 亿美元、增长停滞，AI 资本叙事的两端同时出现裂缝。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Anthropic 跌破 83 美元发行价，上市后涨势逆转
+### 1. Anthropic 跌破 83 美元 IPO 价，创纪录上市后急速反转
 
 **[股票]** · ⭐⭐⭐ · _Reuters_
 
-AI 龙头 IPO 破发的关键节点，是理解"AI 估值叙事"的锚；但事件已过去一周多，时效性让位给头条。
+11 月最重要的资本市场事件，但已过去两周，作为背景而非新闻放入备选。
 
 📺 [打开原文](https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/)
 
@@ -20,8 +20,10 @@ AI 龙头 IPO 破发的关键节点，是理解"AI 估值叙事"的锚；但事�
 
 ## 📋 备选阅读
 
-- [纳斯达克抹平 2026 年全部涨幅，AI 抛售拖累 Anthropic 上市第二日](https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off) —— 把单只 IPO 与大盘回撤串起来的报道，宏观视角好；同样受时效拖累。
+- [Nasdaq 抹平 2026 年全部涨幅，AI 抛售压制 Anthropic 上市第二日](https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off) —— 与头条 2 互为印证，宏观层面的 AI 估值重估，单独看信息量不足。
   _The Guardian_
+- [T. Rowe Price 募资 8.8 亿美元，专投 Anthropic、Databricks 等晚期公司](https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/) —— 一级市场仍在为 AI 晚期公司输血，与二级市场抛售形成对照，值得知道。
+  _TechCrunch_
 
 ---
 
