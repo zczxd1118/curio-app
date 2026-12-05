@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-04T04:04:26.028982+00:00",
+  "fetched_at": "2026-12-05T11:42:54.835973+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -12,15 +12,49 @@
     "Net Interest（金融行业深度）": 20,
     "华尔街见闻 API": 0,
     "arXiv q-fin（量化金融论文）": 0,
-    "HN · Federal Reserve": 1,
+    "HN · Federal Reserve": 0,
     "HN · inflation": 1,
     "HN · Tesla": 1,
-    "HN · finance": 14,
-    "HN · fed": 12
+    "HN · finance": 16,
+    "HN · fed": 11
   },
   "subtopics": [],
-  "total": 58,
+  "total": 59,
   "items": [
+    {
+      "id": "rss:https://stratechery.com/2026/agent-questions/",
+      "title": "2026.49: Agent Questions",
+      "url": "https://stratechery.com/2026/agent-questions/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://stratechery.com/feed/",
+        "name": "Ben Thompson",
+        "feed_title": "Stratechery by Ben Thompson"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-04T18:00:00+00:00",
+      "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+      "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://stratechery.com/feed/",
+        "name": "Ben Thompson",
+        "feed_title": "Stratechery by Ben Thompson"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-04T11:34:51+00:00",
+      "summary": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+      "lang": "en"
+    },
     {
       "id": "rss:https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
       "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
@@ -158,37 +192,20 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://stratechery.com/2026/an-interview-with-eric-seufert-about-agentic-commerce/",
-      "title": "An Interview With Eric Seufert About Agentic Commerce",
-      "url": "https://stratechery.com/2026/an-interview-with-eric-seufert-about-agentic-commerce/",
+      "id": "rss:https://www.netinterest.co/p/zero-balance",
+      "title": "Zero Balance",
+      "url": "https://www.netinterest.co/p/zero-balance",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://stratechery.com/feed/",
-        "name": "Ben Thompson",
-        "feed_title": "Stratechery by Ben Thompson"
+        "id": "https://www.netinterest.co/feed",
+        "name": "Marc Rubinstein",
+        "feed_title": "Net Interest"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-19T11:00:00+00:00",
-      "summary": "An interview with Eric Seufert about agentic commerce, including why he thinks ads will be the answer, and why I want retailers who cater to agents.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/",
-      "title": "Nvidia Earnings; Office Convergence; OS Wars, AI Edition",
-      "url": "https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://stratechery.com/feed/",
-        "name": "Ben Thompson",
-        "feed_title": "Stratechery by Ben Thompson"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-18T11:00:00+00:00",
-      "summary": "Nvidia's earnings were boring, and also a statement as to why Jensen Huang probably isn't coming back; then, Microsoft and Anthropic ship dueling operating system updates.",
+      "published_at": "2026-12-04T17:30:14+00:00",
+      "summary": "What Happens When a Bank Loses its Ledger",
       "lang": "en"
     },
     {
@@ -515,42 +532,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.netinterest.co/p/options-for-everyone",
-      "title": "Options for Everyone",
-      "url": "https://www.netinterest.co/p/options-for-everyone",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.netinterest.co/feed",
-        "name": "Marc Rubinstein",
-        "feed_title": "Net Interest"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-07-10T15:06:18+00:00",
-      "summary": "How the National Stock Exchange of India built the world&#8217;s busiest equity derivatives market",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50690625",
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50690625",
-        "name": "ryanedennis",
-        "hn_url": "https://news.ycombinator.com/item?id=50690625"
-      },
-      "duration_sec": null,
-      "views": 337,
-      "comments": 159,
-      "published_at": "2026-11-29T18:28:11+00:00",
-      "summary": "",
-      "matched_keyword": "Federal Reserve",
-      "lang": "en"
-    },
-    {
       "id": "hn:50746592",
       "title": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
       "url": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
@@ -562,8 +543,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50746592"
       },
       "duration_sec": null,
-      "views": 131,
-      "comments": 164,
+      "views": 139,
+      "comments": 198,
       "published_at": "2026-12-03T14:52:13+00:00",
       "summary": "",
       "matched_keyword": "inflation",
@@ -589,6 +570,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50754549",
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50754549",
+        "name": "alwillis",
+        "hn_url": "https://news.ycombinator.com/item?id=50754549"
+      },
+      "duration_sec": null,
+      "views": 212,
+      "comments": 208,
+      "published_at": "2026-12-04T00:23:05+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
       "id": "hn:50525658",
       "title": "Pentagon fails ninth straight audit despite progress in organizing finances",
       "url": "https://www.reuters.com/business/aerospace-defense/pentagon-fails-ninth-straight-audit-despite-progress-organizing-finances-2026-11-16/",
@@ -603,25 +603,6 @@
       "views": 152,
       "comments": 64,
       "published_at": "2026-11-17T00:23:21+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50754549",
-      "title": "Personal Finance in Claude",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50754549",
-        "name": "alwillis",
-        "hn_url": "https://news.ycombinator.com/item?id=50754549"
-      },
-      "duration_sec": null,
-      "views": 92,
-      "comments": 110,
-      "published_at": "2026-12-04T00:23:05+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -703,6 +684,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50767641",
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50767641",
+        "name": "recsv-heredoc",
+        "hn_url": "https://news.ycombinator.com/item?id=50767641"
+      },
+      "duration_sec": null,
+      "views": 195,
+      "comments": 149,
+      "published_at": "2026-12-04T22:12:40+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
       "id": "hn:50749819",
       "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
       "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
@@ -714,8 +714,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50749819"
       },
       "duration_sec": null,
-      "views": 109,
-      "comments": 93,
+      "views": 116,
+      "comments": 103,
       "published_at": "2026-12-03T17:59:50+00:00",
       "summary": "",
       "matched_keyword": "finance",
@@ -855,6 +855,44 @@
       "lang": "en"
     },
     {
+      "id": "hn:50766296",
+      "title": "AI may not be a bubble. But the way we're financing it might be",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50766296",
+        "name": "cybermango",
+        "hn_url": "https://news.ycombinator.com/item?id=50766296"
+      },
+      "duration_sec": null,
+      "views": 28,
+      "comments": 8,
+      "published_at": "2026-12-04T20:23:20+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50690625",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50690625",
+        "name": "ryanedennis",
+        "hn_url": "https://news.ycombinator.com/item?id=50690625"
+      },
+      "duration_sec": null,
+      "views": 337,
+      "comments": 159,
+      "published_at": "2026-11-29T18:28:11+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
       "id": "hn:50602847",
       "title": "Canada recommits to federal funding for news",
       "url": "https://www.niemanlab.org/2026/11/a-government-that-gets-it-canada-recommits-to-federal-funding-for-news/",
@@ -888,25 +926,6 @@
       "views": 87,
       "comments": 48,
       "published_at": "2026-11-17T15:03:25+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50372038",
-      "title": "Harmony: Chat like Discord. Federated like email",
-      "url": "https://mony.lol/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50372038",
-        "name": "FinalDestiny",
-        "hn_url": "https://news.ycombinator.com/item?id=50372038"
-      },
-      "duration_sec": null,
-      "views": 37,
-      "comments": 28,
-      "published_at": "2026-11-04T21:49:40+00:00",
       "summary": "",
       "matched_keyword": "fed",
       "lang": "en"
@@ -999,7 +1018,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50532613"
       },
       "duration_sec": null,
-      "views": 790,
+      "views": 791,
       "comments": 266,
       "published_at": "2026-11-17T15:22:57+00:00",
       "summary": "",

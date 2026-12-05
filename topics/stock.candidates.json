@@ -2,23 +2,23 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-04T04:04:17.123968+00:00",
+  "fetched_at": "2026-12-05T11:42:44.876827+00:00",
   "platforms": [
     "hackernews",
     "rss"
   ],
   "source_stats": {
     "华尔街见闻 API": 0,
-    "HN · stock market": 12,
-    "HN · IPO": 24,
+    "HN · stock market": 8,
+    "HN · IPO": 25,
     "HN · earnings": 0,
-    "HN · Federal Reserve": 1,
+    "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
     "Bilibili · A股": 0,
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 52,
+  "total": 50,
   "items": [
     {
       "id": "hn:50626861",
@@ -51,7 +51,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50733554"
       },
       "duration_sec": null,
-      "views": 63,
+      "views": 64,
       "comments": 25,
       "published_at": "2026-12-02T18:38:42+00:00",
       "summary": "",
@@ -97,44 +97,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50574383",
-      "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
-      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50574383",
-        "name": "cdrnsf",
-        "hn_url": "https://news.ycombinator.com/item?id=50574383"
-      },
-      "duration_sec": null,
-      "views": 534,
-      "comments": 944,
-      "published_at": "2026-11-20T13:29:59+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50583254",
-      "title": "Nasdaq erases all 2026 gains",
-      "url": "https://www.cnbc.com/2026/11/19/stock-market-today-live-updates.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50583254",
-        "name": "mv4",
-        "hn_url": "https://news.ycombinator.com/item?id=50583254"
-      },
-      "duration_sec": null,
-      "views": 134,
-      "comments": 2,
-      "published_at": "2026-11-20T22:29:06+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
       "id": "hn:50628932",
       "title": "Anthropic is below its IPO price",
       "url": "https://www.msn.com/en-us/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/ar-AA2i7rqa",
@@ -154,25 +116,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50582280",
-      "title": "Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall Street",
-      "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50582280",
-        "name": "qlte",
-        "hn_url": "https://news.ycombinator.com/item?id=50582280"
-      },
-      "duration_sec": null,
-      "views": 67,
-      "comments": 5,
-      "published_at": "2026-11-20T21:18:46+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
       "id": "hn:50617640",
       "title": "Two \"suspicious clusters\" on Polymarket Made Over $340k on Huang Comeback",
       "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-23-2026/card/two-groups-of-polymarket-accounts-made-over-340-000-on-huang-comeback-Lan2T0TwbJPNsyhmQHGq",
@@ -187,25 +130,6 @@
       "views": 60,
       "comments": 10,
       "published_at": "2026-11-23T19:25:21+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50581060",
-      "title": "Army delays detonating \"catastrophically hazardous\" lead azide amid fear, anger",
-      "url": "https://arstechnica.com/science/2026/11/outrage-questions-swirl-as-army-delays-blowing-up-stockpile-of-toxic-lead-azide/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50581060",
-        "name": "Bender",
-        "hn_url": "https://news.ycombinator.com/item?id=50581060"
-      },
-      "duration_sec": null,
-      "views": 34,
-      "comments": 14,
-      "published_at": "2026-11-20T20:01:48+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -299,7 +223,7 @@
       },
       "duration_sec": null,
       "views": 322,
-      "comments": 632,
+      "comments": 631,
       "published_at": "2026-11-06T16:54:36+00:00",
       "summary": "",
       "matched_keyword": "IPO",
@@ -377,6 +301,25 @@
       "views": 91,
       "comments": 108,
       "published_at": "2026-11-06T00:31:11+00:00",
+      "summary": "",
+      "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50582280",
+      "title": "Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall Street",
+      "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50582280",
+        "name": "qlte",
+        "hn_url": "https://news.ycombinator.com/item?id=50582280"
+      },
+      "duration_sec": null,
+      "views": 67,
+      "comments": 5,
+      "published_at": "2026-11-20T21:18:46+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
@@ -534,6 +477,44 @@
       "lang": "en"
     },
     {
+      "id": "hn:50574383",
+      "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
+      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50574383",
+        "name": "cdrnsf",
+        "hn_url": "https://news.ycombinator.com/item?id=50574383"
+      },
+      "duration_sec": null,
+      "views": 534,
+      "comments": 945,
+      "published_at": "2026-11-20T13:29:59+00:00",
+      "summary": "",
+      "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50764475",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50764475",
+        "name": "speckx",
+        "hn_url": "https://news.ycombinator.com/item?id=50764475"
+      },
+      "duration_sec": null,
+      "views": 370,
+      "comments": 218,
+      "published_at": "2026-12-04T18:03:19+00:00",
+      "summary": "",
+      "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
       "id": "hn:50548485",
       "title": "\"Anthropic Is Not a Safe AI Company\" – Coalition Challenges Anthropic Safety",
       "url": "https://www.businesswire.com/news/home/20261118974464/en/Anthropic-is-Not-a-Safe-AI-Company---Broad-Coalition-of-Scientists-Legal-Scholars-and-Tech-Leaders-Challenge-Anthropics-Safety-Branding-Ahead-of-IPO",
@@ -610,22 +591,20 @@
       "lang": "en"
     },
     {
-      "id": "hn:50690625",
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "platform": "hackernews",
+      "id": "rss:https://www.netinterest.co/p/zero-balance",
+      "title": "Zero Balance",
+      "url": "https://www.netinterest.co/p/zero-balance",
+      "platform": "rss",
       "source": {
-        "type": "hackernews",
-        "id": "50690625",
-        "name": "ryanedennis",
-        "hn_url": "https://news.ycombinator.com/item?id=50690625"
+        "type": "rss",
+        "id": "https://www.netinterest.co/feed",
+        "name": "Marc Rubinstein",
+        "feed_title": "Net Interest"
       },
       "duration_sec": null,
-      "views": 337,
-      "comments": 159,
-      "published_at": "2026-11-29T18:28:11+00:00",
-      "summary": "",
-      "matched_keyword": "Federal Reserve",
+      "views": null,
+      "published_at": "2026-12-04T17:30:14+00:00",
+      "summary": "What Happens When a Bank Loses its Ledger",
       "lang": "en"
     },
     {
@@ -949,23 +928,6 @@
       "views": null,
       "published_at": "2026-07-17T15:22:26+00:00",
       "summary": "What it takes to run JPMorgan, and to hand it over",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.netinterest.co/p/options-for-everyone",
-      "title": "Options for Everyone",
-      "url": "https://www.netinterest.co/p/options-for-everyone",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.netinterest.co/feed",
-        "name": "Marc Rubinstein",
-        "feed_title": "Net Interest"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-07-10T15:06:18+00:00",
-      "summary": "How the National Stock Exchange of India built the world&#8217;s busiest equity derivatives market",
       "lang": "en"
     }
   ]

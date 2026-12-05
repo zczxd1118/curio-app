@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-12-04T04:04:31.323113+00:00",
+  "fetched_at": "2026-12-05T11:43:00.168111+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -189,6 +189,91 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/teaching-robots-to-read-the-room/",
+      "title": "Teaching Robots to Read the Room",
+      "url": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Rebecca Pool",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-04T23:00:00+00:00",
+      "summary": "From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools. The post Teaching Robots to Read the Room appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
+      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
+      "url": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "David Olsen, Senior Manager, Product Marketing, SiMa.ai",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "summary": "As autonomous mobile robots (AMRs) move into increasingly dynamic and unstructured environments, traditional navigation systems face growing challenges in interpreting their surroundings and responding intelligently. Machine learning offers powerful new capabilities for environmental understanding, but deploying these capabilities on-device introduces significant challenges in compute performance, power consumption, and software complexity. This paper explores how SiMa.ai&#8217;s [&#8230;] The p...",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/u-s-manufacturing-activity-sustains-expansion-in-november/",
+      "title": "U.S. Manufacturing Activity Sustains Expansion in November",
+      "url": "https://www.eetimes.com/u-s-manufacturing-activity-sustains-expansion-in-november/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "News Desk",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-04T14:26:55+00:00",
+      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/advanced-packaging-and-ai-chips-drive-materials-innovation/",
+      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
+      "url": "https://www.eetimes.com/advanced-packaging-and-ai-chips-drive-materials-innovation/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Merck KGaA, Darmstadt, Germany",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-04T08:52:11+00:00",
+      "summary": "AI chip demand, advanced packaging and faster materials development are reshaping Merck KGaA, Darmstadt, Germany's semiconductor technology strategy. The post Advanced Packaging and AI Chips Drive Materials Innovation appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/clouds-over-quantum-security-the-dutch-bid-to-make-satellite-qkd-useful/",
+      "title": "Clouds Over Quantum Security: The Dutch Bid to Make Satellite QKD Useful",
+      "url": "https://www.eetimes.com/clouds-over-quantum-security-the-dutch-bid-to-make-satellite-qkd-useful/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Pat Brans",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-04T08:39:28+00:00",
+      "summary": "Experts from TNO and SES offer perspectives on satellite quantum key distribution. Security, cost, and customer demand remain open questions. The post Clouds Over Quantum Security: The Dutch Bid to Make Satellite QKD Useful appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
       "title": "Let’s Get Physical (AI) with Humanoid Robotics",
       "url": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
@@ -274,91 +359,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/unikey-electronics-simplifying-online-electronic-component-purchasing/",
-      "title": "Unikey Electronics: Simplifying Online Electronic Component Purchasing",
-      "url": "https://www.eetimes.com/unikey-electronics-simplifying-online-electronic-component-purchasing/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "EE Times",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-02T21:10:51+00:00",
-      "summary": "Explore how Unikey streamlines component buying with BOM tools, API ordering, technical alternatives, EDA links, and AI agents. The post Unikey Electronics: Simplifying Online Electronic Component Purchasing appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/southchip-at-electronica-munich-automotive-cockpit-adas-powertrain-solutions/",
-      "title": "Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions",
-      "url": "https://www.eetimes.com/southchip-at-electronica-munich-automotive-cockpit-adas-powertrain-solutions/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "EE Times",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-02T20:58:04+00:00",
-      "summary": "Explore Southchip’s electronica 2026 automotive chips for cockpits, ADAS, and powertrains, from 240W USB to ASIL D PMICs and eFuses. The post Southchip at Electronica Munich: Automotive Cockpit, ADAS &amp; Powertrain Solutions appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/how-flytronics-is-expanding-sourcing-options-for-electronics-manufacturers/",
-      "title": "How Flytronics Is Expanding Sourcing Options for Electronics Manufacturers",
-      "url": "https://www.eetimes.com/how-flytronics-is-expanding-sourcing-options-for-electronics-manufacturers/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "EE Times",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-02T20:46:00+00:00",
-      "summary": "See how Flytronics blends local teams, authorized lines, and digital sourcing to help electronics makers ease shortages and cost pressure. The post How Flytronics Is Expanding Sourcing Options for Electronics Manufacturers appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/beyond-distribution-explore-smart-core-clouds-booth-highlights-at-electronica-2026-munich/",
-      "title": "Beyond Distribution: Explore Smart-core Cloud’s Booth Highlights at electronica 2026, Munich",
-      "url": "https://www.eetimes.com/beyond-distribution-explore-smart-core-clouds-booth-highlights-at-electronica-2026-munich/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "EE Times",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-02T20:31:36+00:00",
-      "summary": "Explore Smart-core Cloud at electronica 2026: 300+ authorized brands, labs, global sourcing, vision PCBA, and low-light imaging. The post Beyond Distribution: Explore Smart-core Cloud’s Booth Highlights at electronica 2026, Munich appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/the-secret-sauce-why-amazon-is-paying-7-5b-for-decart/",
-      "title": "The Secret Sauce: Why Amazon Is Paying $7.5B for Decart",
-      "url": "https://www.eetimes.com/the-secret-sauce-why-amazon-is-paying-7-5b-for-decart/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Moshe Zalcberg",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-02T19:31:29+00:00",
-      "summary": "Amazon's $7.5 billion acquisition of Decart underscores the growing importance of software optimization as it prepares to sell Trainium chips beyond AWS. The post The Secret Sauce: Why Amazon Is Paying $7.5B for Decart appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
       "id": "hn:50479721",
       "title": "TSMC Hacked",
       "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm",
@@ -428,7 +428,7 @@
       },
       "duration_sec": null,
       "views": 2871,
-      "comments": 3838,
+      "comments": 3839,
       "published_at": "2026-11-23T14:00:18+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -465,8 +465,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50698903"
       },
       "duration_sec": null,
-      "views": 950,
-      "comments": 471,
+      "views": 951,
+      "comments": 475,
       "published_at": "2026-11-30T12:24:47+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -484,8 +484,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50730556"
       },
       "duration_sec": null,
-      "views": 556,
-      "comments": 1645,
+      "views": 566,
+      "comments": 1757,
       "published_at": "2026-12-02T15:41:51+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -549,25 +549,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50581438",
-      "title": "US SEC's Nvidia probe is examining potential accounting issues – sources",
-      "url": "https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50581438",
-        "name": "ftchd",
-        "hn_url": "https://news.ycombinator.com/item?id=50581438"
-      },
-      "duration_sec": null,
-      "views": 309,
-      "comments": 171,
-      "published_at": "2026-11-20T20:22:41+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50626861",
       "title": "Who in Washington owns and trades Nvidia stock",
       "url": "https://www.kadoa.com/congress/insights/trump-nvidia",
@@ -599,8 +580,27 @@
       },
       "duration_sec": null,
       "views": 290,
-      "comments": 249,
+      "comments": 251,
       "published_at": "2026-11-30T00:53:27+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50767641",
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50767641",
+        "name": "recsv-heredoc",
+        "hn_url": "https://news.ycombinator.com/item?id=50767641"
+      },
+      "duration_sec": null,
+      "views": 195,
+      "comments": 149,
+      "published_at": "2026-12-04T22:12:40+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -617,7 +617,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50731700"
       },
       "duration_sec": null,
-      "views": 154,
+      "views": 156,
       "comments": 132,
       "published_at": "2026-12-02T16:47:26+00:00",
       "summary": "",
@@ -674,7 +674,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50754174"
       },
       "duration_sec": null,
-      "views": 55,
+      "views": 59,
       "comments": 1,
       "published_at": "2026-12-03T23:44:49+00:00",
       "summary": "",
@@ -808,7 +808,7 @@
       },
       "duration_sec": null,
       "views": 30,
-      "comments": 5,
+      "comments": 6,
       "published_at": "2026-11-30T19:24:25+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -853,25 +853,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50570920",
-      "title": "No spy. No temptress. The Nvidia love affair is called RICO",
-      "url": "https://www.gregpalast.com/the-so-called-affair-between-the-nvidia-chief-and-the-chinese-spy/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50570920",
-        "name": "MilnerRoute",
-        "hn_url": "https://news.ycombinator.com/item?id=50570920"
-      },
-      "duration_sec": null,
-      "views": 26,
-      "comments": 2,
-      "published_at": "2026-11-20T06:33:34+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50625602",
       "title": "Nvidia CEO Jensen Huang Disclosed More Affairs to Board Before Reinstatement",
       "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/nvidia-ceo-jensen-huang-disclosed-more-affairs-to-board-before-reinstatement-report-says/",
@@ -886,6 +867,44 @@
       "views": 23,
       "comments": 11,
       "published_at": "2026-11-24T08:59:17+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50734049",
+      "title": "Tencent, Alibaba, ByteDance shift Nvidia budget to domestic chips after US curbs",
+      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50734049",
+        "name": "yogthos",
+        "hn_url": "https://news.ycombinator.com/item?id=50734049"
+      },
+      "duration_sec": null,
+      "views": 22,
+      "comments": 5,
+      "published_at": "2026-12-02T19:02:59+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50650099",
+      "title": "Nvidia Replaces Enron On S&P 500 (2001)",
+      "url": "https://www.gamedeveloper.com/game-platforms/nvidia-replaces-enron-on-s-p-500",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50650099",
+        "name": "_DeadFred_",
+        "hn_url": "https://news.ycombinator.com/item?id=50650099"
+      },
+      "duration_sec": null,
+      "views": 22,
+      "comments": 0,
+      "published_at": "2026-11-26T01:13:36+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -967,25 +986,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50573972",
-      "title": "Threats, Insults, Settlements: How Jensen Huang Made Humiliation Routine",
-      "url": "https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50573972",
-        "name": "cainxinth",
-        "hn_url": "https://news.ycombinator.com/item?id=50573972"
-      },
-      "duration_sec": null,
-      "views": 40,
-      "comments": 12,
-      "published_at": "2026-11-20T12:49:23+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50618834",
       "title": "Jensen Huang's Apology May Be the Only Correct Use of AI",
       "url": "https://www.theatlantic.com/newsletters/2026/11/jensen-huang-ai-apology-nvidia/689366/",
@@ -997,7 +997,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50618834"
       },
       "duration_sec": null,
-      "views": 29,
+      "views": 30,
       "comments": 4,
       "published_at": "2026-11-23T20:33:07+00:00",
       "summary": "",
