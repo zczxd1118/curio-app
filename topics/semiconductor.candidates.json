@@ -2,7 +2,7 @@
   "domain": "AI 算力 / 半导体",
   "domain_id": "semiconductor",
   "topic_id": "default",
-  "fetched_at": "2026-12-05T11:42:26.526253+00:00",
+  "fetched_at": "2026-12-06T11:39:25.822168+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -13,7 +13,7 @@
     "AnandTech": 0,
     "Tom's Hardware": 30,
     "HN · TSMC": 3,
-    "HN · Nvidia": 36,
+    "HN · Nvidia": 37,
     "HN · semiconductor": 2,
     "HN · ASML / EUV": 1,
     "HN · AI chip 厂商": 0,
@@ -24,7 +24,7 @@
       "name": "default"
     }
   ],
-  "total": 91,
+  "total": 92,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -367,8 +367,195 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
+      "title": "Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV",
+      "url": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Jowi Morales",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-06T11:30:00+00:00",
+      "summary": "It only needs a few seconds of audio to figure out what's on your screen.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
+      "title": "Taiwan flag in a GTA 6 auto shop angers Chinese gamers",
+      "url": "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Jowi Morales",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-06T11:00:00+00:00",
+      "summary": "Chinese gamers, who officially do not have access to the GTA franchise because it's not licensed in China, are complaining about the presence of a Taiwanese flag in a minor auto shop in Vice City.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware",
+      "title": "Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair",
+      "url": "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Kunal Khullar",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-05T21:00:00+00:00",
+      "summary": "The laptop owner claims the Best Buy repair center replaced their 4TB Samsung SSD with an OEM 1TB drive, when it was submitted for repairs.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review",
+      "title": "Corsair TC80 Gaming Chair Review: A balance of affordability and comfort",
+      "url": "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Matt Keith",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-05T16:13:39+00:00",
+      "summary": "The Corsair TC80 Gaming Chair is a budget-friendly option that prioritizes comfort over features.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
+      "title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory",
+      "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Kunal Khullar",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-05T15:11:20+00:00",
+      "summary": "The HP HyperX Omen 15 combines a 16-core Ryzen 9 processor, RTX 5070 graphics, and an 180 Hz 2.5K display to deliver a compelling gaming experience.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
+      "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Zak Killian",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-05T14:47:15+00:00",
+      "summary": "Developer ages2001's WINDRV makes running old Windows on new hardware a much less painful proposition, adding support for modern storage, audio, and input devices to the old OSes.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
+      "title": "China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space",
+      "url": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Jowi Morales",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-05T14:06:03+00:00",
+      "summary": "Beijing claims that the Shiyan-33 is for \"scientific experiments related to space environment exploration.\"",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale",
+      "title": "Score a 3D printer for as low as $199 before the holidays, thanks to these huge winter sale discounts",
+      "url": "https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Ben Stockton",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-05T13:00:00+00:00",
+      "summary": "Pick up a bargain 3D printer, thanks to these big discounts on resin and filament 3DP models from big names like Creality, Elegoo, Prusa and more.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
+      "title": "Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Jowi Morales",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-05T12:42:33+00:00",
+      "summary": "The AI tool used audio spectrography and NVH analysis to determine what's wrong with the car.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic",
+      "title": "Go ad-free with Tom's Hardware Premium and unlock this week's bonus stories",
+      "url": "https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Sayem Ahmed",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-05T12:30:00+00:00",
+      "summary": "With Tom's Hardware Premium, we don't simply offer ad-free reading across the entire website, but you can also feast upon our wealth of bonus stories ranging from exclusive local AI benchmarking and faceoffs to news analysis from the biggest topics of the week, which we've rounded up for you right here.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
+      "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Bruno Ferreira",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-05T12:00:00+00:00",
+      "summary": "The pipeline feeding xAI's Colossus 2 data center vented 219 tonnes of natural gas to the atmosphere, as loss of air pressure in safety systems triggered emergency discharge",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
-      "title": "Micron exits mobile NAND after dropping its Crucial retail business",
+      "title": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales",
       "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
       "platform": "rss",
       "source": {
@@ -385,7 +572,7 @@
     },
     {
       "id": "rss:https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class",
-      "title": "Russian overclocker pushes Ryzen 5 5600 to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather",
+      "title": "Russian overclocker pushes Ryzen CPU to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather",
       "url": "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class",
       "platform": "rss",
       "source": {
@@ -690,193 +877,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027",
-      "title": "Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Bruno Ferreira",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T19:19:11+00:00",
-      "summary": "Cloudflare moves up second half of shift to post-quantum encryption — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/save-usd90-on-this-3-item-gaming-combo-with-ryzen-7-5800x3d-32gb-ram-and-asus-tuf-gaming-motherboard-from-newegg-only-usd578-buys-your-way-into-a-capable-am4-based-rig",
-      "title": "Save $90 on this 3-item gaming combo with Ryzen 7 5800X3D, 32GB RAM, and Asus TUF Gaming motherboard from Newegg",
-      "url": "https://www.tomshardware.com/pc-components/save-usd90-on-this-3-item-gaming-combo-with-ryzen-7-5800x3d-32gb-ram-and-asus-tuf-gaming-motherboard-from-newegg-only-usd578-buys-your-way-into-a-capable-am4-based-rig",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Joe Shields",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T15:16:15+00:00",
-      "summary": "This AM4-based combo is still plenty potent and a lot easier on the wallet. Save $90 on this potent AM4-based combo with a Ryzen 7 5800X3D, 32GB of Geil RAM, and an Asus motherboard for only $578.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/video-games/gamestops-14-000-item-ebay-auction-of-gaming-memorabilia-reaches-usd100-million-game-informer-vault-collection-built-over-three-decades-by-former-magazine-staff-sparking-anger-from-ex-editors-who-wanted-it-donated-instead",
-      "title": "GameStop’s 14,000-item eBay auction of gaming memorabilia reaches $100 million",
-      "url": "https://www.tomshardware.com/video-games/gamestops-14-000-item-ebay-auction-of-gaming-memorabilia-reaches-usd100-million-game-informer-vault-collection-built-over-three-decades-by-former-magazine-staff-sparking-anger-from-ex-editors-who-wanted-it-donated-instead",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Ben Stockton",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T15:06:57+00:00",
-      "summary": "GameStop is auctioning off the Game Informer Vault, an archive of 14,000 items from video gaming history and culture built by previous staff from the magazine it used to own.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software",
-      "title": "Windows 11 lockouts being caused by legacy optical disc driver, says Microsoft",
-      "url": "https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Mark Tyson",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T15:00:25+00:00",
-      "summary": "Microsoft has updated its Release Health pages to inform users that updates delivered to Windows 11 since October can clash with older software that uses a CD/DVD burning driver from Sonic Solutions.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
-      "title": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims",
-      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Anton Shilov",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T14:30:00+00:00",
-      "summary": "The House Select Committee on China accuses Nvidia of systematic negligence of U.S. national security concerns.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income",
-      "title": "Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Mark Tyson",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T13:52:34+00:00",
-      "summary": "A British Columbia homeowner was thrown in jail for a day as a dozen Canadian Mounties uncovered a North Korean laptop farm at their property.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms",
-      "title": "Anthropic paper leaves RSA encryption intact as global cybersecurity panic intensifies",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Bruno Ferreira",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T13:00:00+00:00",
-      "summary": "Cries of encryption-devouring AI wolves that turned out to be sheep — a retrospective on the Anthropic paper that was rumored to break RSA",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
-      "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jon Martindale",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T12:30:00+00:00",
-      "summary": "Nvidia made a number of open-model announcements at GTC Washington, including launching its own high-end Nemotron 4 and a new Nemotron 3.5 decision model. This comes in the wake of America shutting down routes to smuggle GPUs to China, and a subsequent fall in the rental prices of cloud-based GPUs in Asia.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month",
-      "title": "China tested kinetic space weapon that can fire missiles or projectiles at other satellites, report claims",
-      "url": "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Mark Tyson",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "summary": "China recently tested a kinetic weapon system in space, according to insiders talking to news media.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
-      "title": "Epic Games brings Fortnite to Linux with EAC v2, but Steam Deck and Steam Machine miss out",
-      "url": "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T11:30:00+00:00",
-      "summary": "Epic Games has successfully tested EAC for Linux v2 and Fortnite on Bazzite, CachyOS, Fedora, Omarchy, and Ubuntu.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd",
-      "title": "Save $730 on a 4K-ready RTX 5070 Ti gaming PC right now, only $2,479",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Ben Stockton",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T10:54:09+00:00",
-      "summary": "Pick up this impressive CyberPowerPC 4K gaming PC with an RTX 5070 Ti for just $2,479.99.",
-      "lang": "en"
-    },
-    {
       "id": "hn:50479721",
       "title": "TSMC Hacked",
       "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm",
@@ -983,7 +983,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50698903"
       },
       "duration_sec": null,
-      "views": 951,
+      "views": 952,
       "comments": 475,
       "published_at": "2026-11-30T12:24:47+00:00",
       "summary": "",
@@ -1002,8 +1002,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50730556"
       },
       "duration_sec": null,
-      "views": 566,
-      "comments": 1757,
+      "views": 568,
+      "comments": 1761,
       "published_at": "2026-12-02T15:41:51+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -1116,8 +1116,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50767641"
       },
       "duration_sec": null,
-      "views": 195,
-      "comments": 148,
+      "views": 214,
+      "comments": 187,
       "published_at": "2026-12-04T22:12:40+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -1135,7 +1135,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50731700"
       },
       "duration_sec": null,
-      "views": 156,
+      "views": 157,
       "comments": 132,
       "published_at": "2026-12-02T16:47:26+00:00",
       "summary": "",
@@ -1466,6 +1466,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50768190",
+      "title": "Nvidia NT-10Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50768190",
+        "name": "petethomas",
+        "hn_url": "https://news.ycombinator.com/item?id=50768190"
+      },
+      "duration_sec": null,
+      "views": 20,
+      "comments": 3,
+      "published_at": "2026-12-04T23:12:54+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
       "id": "hn:50768492",
       "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
       "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
@@ -1478,27 +1497,8 @@
       },
       "duration_sec": null,
       "views": 19,
-      "comments": 3,
+      "comments": 4,
       "published_at": "2026-12-04T23:48:09+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50768190",
-      "title": "Nvidia NT-10Q",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50768190",
-        "name": "petethomas",
-        "hn_url": "https://news.ycombinator.com/item?id=50768190"
-      },
-      "duration_sec": null,
-      "views": 19,
-      "comments": 3,
-      "published_at": "2026-12-04T23:12:54+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -1537,6 +1537,25 @@
       "views": 18,
       "comments": 18,
       "published_at": "2026-12-01T16:05:36+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50776695",
+      "title": "Nvidia delays quarterly report, says PwC audit no longer reliable",
+      "url": "https://www.afr.com/world/north-america/nvidia-delays-quarterly-report-says-pwc-audit-no-longer-reliable-20261205-p61k21",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50776695",
+        "name": "onemoresoop",
+        "hn_url": "https://news.ycombinator.com/item?id=50776695"
+      },
+      "duration_sec": null,
+      "views": 17,
+      "comments": 3,
+      "published_at": "2026-12-05T19:04:37+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"

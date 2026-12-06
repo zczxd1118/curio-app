@@ -2,7 +2,7 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-05T11:42:44.876827+00:00",
+  "fetched_at": "2026-12-06T11:39:43.788019+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -10,7 +10,7 @@
   "source_stats": {
     "华尔街见闻 API": 0,
     "HN · stock market": 8,
-    "HN · IPO": 25,
+    "HN · IPO": 23,
     "HN · earnings": 0,
     "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
@@ -18,7 +18,7 @@
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 50,
+  "total": 49,
   "items": [
     {
       "id": "hn:50626861",
@@ -35,6 +35,25 @@
       "views": 293,
       "comments": 167,
       "published_at": "2026-11-24T11:51:05+00:00",
+      "summary": "",
+      "matched_keyword": "stock",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50779630",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50779630",
+        "name": "hochmartinez",
+        "hn_url": "https://news.ycombinator.com/item?id=50779630"
+      },
+      "duration_sec": null,
+      "views": 140,
+      "comments": 38,
+      "published_at": "2026-12-06T00:37:45+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -73,25 +92,6 @@
       "views": 52,
       "comments": 15,
       "published_at": "2026-11-24T22:27:19+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50588647",
-      "title": "Anthropic's IPO bank closed position meant to stabilize stock",
-      "url": "https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50588647",
-        "name": "anon373839",
-        "hn_url": "https://news.ycombinator.com/item?id=50588647"
-      },
-      "duration_sec": null,
-      "views": 35,
-      "comments": 1,
-      "published_at": "2026-11-21T12:43:24+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -287,25 +287,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50386597",
-      "title": "Major Investors Are Skeptical Anthropic IPO Can Achieve $1.5T Valuation",
-      "url": "https://www.wsj.com/finance/major-investors-are-skeptical-anthropic-ipo-can-achieve-1-5-trillion-valuation-ca965d8b’",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50386597",
-        "name": "JumpCrisscross",
-        "hn_url": "https://news.ycombinator.com/item?id=50386597"
-      },
-      "duration_sec": null,
-      "views": 91,
-      "comments": 108,
-      "published_at": "2026-11-06T00:31:11+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
       "id": "hn:50582280",
       "title": "Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall Street",
       "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
@@ -377,6 +358,25 @@
       "views": 51,
       "comments": 36,
       "published_at": "2026-11-19T18:42:13+00:00",
+      "summary": "",
+      "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50588647",
+      "title": "Anthropic's IPO bank closed position meant to stabilize stock",
+      "url": "https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50588647",
+        "name": "anon373839",
+        "hn_url": "https://news.ycombinator.com/item?id=50588647"
+      },
+      "duration_sec": null,
+      "views": 35,
+      "comments": 1,
+      "published_at": "2026-11-21T12:43:24+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
@@ -507,8 +507,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50764475"
       },
       "duration_sec": null,
-      "views": 370,
-      "comments": 218,
+      "views": 404,
+      "comments": 240,
       "published_at": "2026-12-04T18:03:19+00:00",
       "summary": "",
       "matched_keyword": "IPO",
@@ -567,25 +567,6 @@
       "views": 20,
       "comments": 9,
       "published_at": "2026-11-17T10:25:11+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50385642",
-      "title": "Michael Burry says Anthropic is 'betting its existence' on optimism",
-      "url": "https://www.businessinsider.com/michael-burry-anthropic-ipo-outlook-ant-big-short-2026-11",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50385642",
-        "name": "mgh2",
-        "hn_url": "https://news.ycombinator.com/item?id=50385642"
-      },
-      "duration_sec": null,
-      "views": 18,
-      "comments": 6,
-      "published_at": "2026-11-05T22:49:47+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"

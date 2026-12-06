@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-05T11:42:54.835973+00:00",
+  "fetched_at": "2026-12-06T11:39:51.157510+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -14,12 +14,12 @@
     "arXiv q-fin（量化金融论文）": 0,
     "HN · Federal Reserve": 0,
     "HN · inflation": 1,
-    "HN · Tesla": 1,
-    "HN · finance": 16,
+    "HN · Tesla": 0,
+    "HN · finance": 13,
     "HN · fed": 11
   },
   "subtopics": [],
-  "total": 59,
+  "total": 55,
   "items": [
     {
       "id": "rss:https://stratechery.com/2026/agent-questions/",
@@ -544,29 +544,10 @@
       },
       "duration_sec": null,
       "views": 139,
-      "comments": 198,
+      "comments": 203,
       "published_at": "2026-12-03T14:52:13+00:00",
       "summary": "",
       "matched_keyword": "inflation",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50594937",
-      "title": "Tesla launches FSD v15, targets its biggest weaknesses, from signs to potholes",
-      "url": "https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50594937",
-        "name": "m348e912",
-        "hn_url": "https://news.ycombinator.com/item?id=50594937"
-      },
-      "duration_sec": null,
-      "views": 33,
-      "comments": 8,
-      "published_at": "2026-11-22T00:14:05+00:00",
-      "summary": "",
-      "matched_keyword": "Tesla",
       "lang": "en"
     },
     {
@@ -581,8 +562,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50754549"
       },
       "duration_sec": null,
-      "views": 212,
-      "comments": 208,
+      "views": 214,
+      "comments": 213,
       "published_at": "2026-12-04T00:23:05+00:00",
       "summary": "",
       "matched_keyword": "finance",
@@ -627,25 +608,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50385870",
-      "title": "Cuban: Facebook knowingly runs AI deepfake scam ads; docs say $16B fraud revenue",
-      "url": "https://finance.yahoo.com/technology/ai/articles/mark-cuban-says-facebook-knowingly-213000020.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50385870",
-        "name": "randycupertino",
-        "hn_url": "https://news.ycombinator.com/item?id=50385870"
-      },
-      "duration_sec": null,
-      "views": 525,
-      "comments": 233,
-      "published_at": "2026-11-05T23:09:57+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
       "id": "hn:50492993",
       "title": "Nvidia director sold nearly $1B in stock weeks before the Jensen Huang scandal",
       "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-director-sold-nearly-1b-160000846.html",
@@ -660,6 +622,25 @@
       "views": 218,
       "comments": 58,
       "published_at": "2026-11-14T02:21:36+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50767641",
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50767641",
+        "name": "recsv-heredoc",
+        "hn_url": "https://news.ycombinator.com/item?id=50767641"
+      },
+      "duration_sec": null,
+      "views": 214,
+      "comments": 187,
+      "published_at": "2026-12-04T22:12:40+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -684,20 +665,20 @@
       "lang": "en"
     },
     {
-      "id": "hn:50767641",
-      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "id": "hn:50777949",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50767641",
-        "name": "recsv-heredoc",
-        "hn_url": "https://news.ycombinator.com/item?id=50767641"
+        "id": "50777949",
+        "name": "gnabgib",
+        "hn_url": "https://news.ycombinator.com/item?id=50777949"
       },
       "duration_sec": null,
-      "views": 195,
-      "comments": 149,
-      "published_at": "2026-12-04T22:12:40+00:00",
+      "views": 188,
+      "comments": 74,
+      "published_at": "2026-12-05T21:20:56+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -714,28 +695,9 @@
         "hn_url": "https://news.ycombinator.com/item?id=50749819"
       },
       "duration_sec": null,
-      "views": 116,
+      "views": 117,
       "comments": 103,
       "published_at": "2026-12-03T17:59:50+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50386597",
-      "title": "Major Investors Are Skeptical Anthropic IPO Can Achieve $1.5T Valuation",
-      "url": "https://www.wsj.com/finance/major-investors-are-skeptical-anthropic-ipo-can-achieve-1-5-trillion-valuation-ca965d8b’",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50386597",
-        "name": "JumpCrisscross",
-        "hn_url": "https://news.ycombinator.com/item?id=50386597"
-      },
-      "duration_sec": null,
-      "views": 91,
-      "comments": 108,
-      "published_at": "2026-11-06T00:31:11+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -831,44 +793,6 @@
       "views": 59,
       "comments": 66,
       "published_at": "2026-11-23T00:23:37+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50384382",
-      "title": "Chip stocks get slaughtered as Wall Street in worst post-midterm day since 1896",
-      "url": "https://finance.yahoo.com/markets/article/chip-stocks-get-slaughtered-as-wall-street-heads-for-its-worst-post-midterm-day-since-1896-163413900.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50384382",
-        "name": "novaRom",
-        "hn_url": "https://news.ycombinator.com/item?id=50384382"
-      },
-      "duration_sec": null,
-      "views": 32,
-      "comments": 7,
-      "published_at": "2026-11-05T20:58:36+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50766296",
-      "title": "AI may not be a bubble. But the way we're financing it might be",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50766296",
-        "name": "cybermango",
-        "hn_url": "https://news.ycombinator.com/item?id=50766296"
-      },
-      "duration_sec": null,
-      "views": 28,
-      "comments": 8,
-      "published_at": "2026-12-04T20:23:20+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
