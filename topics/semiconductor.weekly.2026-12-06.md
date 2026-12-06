@@ -1,46 +1,68 @@
 # Curio · AI 算力 / 半导体 · 2026-12-06
 
-> 今日 1 条头条 + 5 条备选
+> 今日 2 条头条 + 5 条备选
 
-_今天最重的信号是 Nvidia 的治理危机：黄仁勋被董事会重新任命为 CEO 后，国会听证、SEC 文件承认内控存在 material weakness、季报延期、审计不再可靠，一连串事件把 AI 算力叙事从'需求有多猛'推到'这家公司还能不能信'。第二个信号是 OpenAI 与 Anthropic 罕见联合披露互联网密码学底层弱点，安全议题第一次由模型公司自己抬到台面。_
+_今天最重要的信号有两个：一是 Nvidia 的治理危机已经从八卦升级成财务事件——延迟季报、承认内控存在 material weakness、PwC 审计不再可靠，Jensen Huang 在国会听证上说了 138 次「我不记得」；二是 OpenAI 与 Anthropic 罕见联合声明，称各自独立发现了互联网密码学底层的弱点。前者是 AI 资本链条的信用裂缝，后者是安全议题第一次由模型公司主动引爆。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Nvidia 季报延期、称 PwC 审计不再可靠：黄仁勋回归两周后，公司治理问题浮出水面
+### 1. Nvidia 推迟季报、自认内控存在 material weakness，PwC 审计被判定不再可靠
 
 **[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _onemoresoop_
 
-Nvidia 推迟发布季报，理由是财务报告内部控制存在 material weakness，并明确表示 PwC 此前的审计结论不再可靠。同一周，黄仁勋在参议院银行委员会就芯片走私问题接受质询，TechCrunch 统计他在闭门听证中说'I do not recall' 138 次、'I don't know' 122 次。这不是一次财报节奏问题，而是 AI 算力唯一卖铲人的可信度问题。
+这不是一次普通的财报延期。Nvidia 在 NT-10Q 里承认财务报告内部控制存在重大缺陷，并把问题指向「tone at the top」——也就是管理层本身；同时表示 PwC 此前的审计意见已不可依赖。时间点很微妙：Huang 刚在参议院银行委员会就芯片走私接受质询，TechCrunch 统计他在闭门听证里说了 138 次「我不记得」、122 次「我不知道」。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Nvidia 推迟季报，SEC 文件披露财务报告内部控制存在 material weakness | 内控缺陷是会计技术问题还是治理结构问题，目前没有独立结论 |
-| 公司称 PwC 审计结论不再可靠，指向'tone at the top'问题 | 重新任命 CEO 与季报延期之间是否存在因果，公司未作说明 |
-| 黄仁勋 11 月被董事会重新任命为 CEO，随即出席参议院银行委员会听证 | 芯片走私规模是否已影响合规收入确认，尚无量化披露 |
-| 听证聚焦芯片走私入华，四起联邦案件涉及 9.74 亿美元 Nvidia 芯片与服务器 | 若审计重做，历史财报是否需要重述仍不明朗 |
-| TechCrunch 统计其闭门证词中'I do not recall'出现 138 次 |  |
+| Nvidia 向 SEC 提交 NT-10Q，正式推迟季度报告 | 内控缺陷的具体范围与是否涉及收入确认，目前未披露 |
+| 公司承认财务报告内部控制存在 material weakness | PwC 是否会重新审计、是否触发重述，尚无定论 |
+| Nvidia 表示 PwC 此前的审计意见不再可靠 | Huang 的 CEO 职位是否再度动摇，Polymarket 已有资金下注但无实据 |
+| SEC 文件将问题归因于「tone at the top」，即高层基调 | 芯片走私调查与财务问题是否同源，仍是猜测 |
+| Huang 在国会闭门听证中反复表示不记得、不知道 | 对下游云厂商与 AI 创业公司的供货合同影响尚未显现 |
 
 **📖 主编点评**
 
-你不需要交易 Nvidia，但需要把它当成 AI 基建叙事的风险锚。做 content-curator 这类项目时，别把'算力永远涨'当默认前提写进任何对外材料；如果你在简历里引用 AI 行业数据，优先引已审计口径，避开这周的数字。
+你如果关注 AI 产业链，这条比任何模型发布都重要——它动的是「AI 资本开支能不能持续」这个前提。别急着交易或下结论，但要把 Nvidia 的 10-Q 补交时间记进日历，那才是真正的分水岭。做 content-curator 这类项目时，也值得观察一件事：当上游供应商出现治理风险，依赖它的 Agent 工具链会怎么被重新定价。
 
 📺 [打开原文](https://www.afr.com/world/north-america/nvidia-delays-quarterly-report-says-pwc-audit-no-longer-reliable-20261205-p61k21)
 
 ---
 
+### 5. 有人用 Claude 设计中央计算机，把 1994 年 Jeep Cherokee 改成 AI 可控整车
+
+**[AI 算力 / 半导体]** · ⭐⭐⭐⭐ · _Joel Loynds_
+
+一个 YouTuber 最初只是想让老车通过排放检测，最后用 Claude 设计了一套中央计算机，现在能控制雨刷、车灯、监控油量，而且不绑定单一模型——ChatGPT 或任何 AI 都能接管。这是「AI + 嵌入式 + 老硬件」的完整工程案例，对你这种电子信息工程背景的人来说，比任何 Agent 教程都更接近真实系统。
+
+| ✅ 已确认 | ⚖️ 尚属判断 |
+|---|---|
+| 改造对象是 1994 年 Jeep Cherokee | 安全边界如何保证，报道未涉及 |
+| 中央计算机由 Claude 参与设计 | 是否涉及 CAN 总线逆向，细节不明 |
+| 已能控制雨刷、车灯并监控油量 | 长期可靠性未经时间验证 |
+| 不绑定单一模型，ChatGPT 等均可操作 | 是否开源、硬件清单是否公开，未知 |
+| 最初目的是通过排放检测 |  |
+
+**📖 主编点评**
+
+这条是你专业和兴趣的交点：嵌入式 + Agent + 真实硬件。如果你想把 content-curator 往「简历亮点」推，这类项目形态值得借鉴——不是又一个聊天机器人，而是让模型去操作一个物理系统。可以先从你手边的 STM32 板子起步，把「模型输出 → 硬件动作」这条链路跑通一次。
+
+📺 [打开原文](https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more)
+
+---
+
 ## 📋 备选阅读
 
-- [Tencent、Alibaba、ByteDance 在美管制后把 Nvidia 预算转向国产芯片](https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/) —— 三家中国大厂集体调预算，是国产替代从口号到采购单的信号；放备选是因为缺具体金额与型号。
+- [Tencent、Alibaba、ByteDance 在美国管制后把 Nvidia 预算转向国产芯片](https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/) —— 三家中国大厂集体转向国产芯片，是 Nvidia 中国收入的结构性变化，但 Reuters 原文信息量有限，放备选。
   _yogthos_
-- [TSMC 亚利桑那厂追加 1000 亿美元投资](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) —— 1000 亿美元是硬数字，但产能落地时间表未给，短期对供需曲线影响有限。
+- [TSMC 亚利桑那工厂追加 1000 亿美元投资](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) —— 1000 亿美元是硬数字，但属于扩产叙事的延续，缺新变量，头条位让给治理危机。
   _Kirsten Korosec_
-- [Micron 退出手机 NAND，3D NAND 产能全部转向数据中心 SSD](https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6) —— 存储厂用脚投票，AI 数据中心吃掉消费级产能，手机与 DIY 市场会先感到疼。
+- [Micron 退出手机 NAND 业务，产能全面转向数据中心 SSD](https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6) —— 存储产能向 AI 数据中心倾斜的又一实证，消费电子涨价压力会传导，值得知道但非本周核心。
   _Anton Shilov_
-- [Marvell 取消原生 UALink 交换机：'Ethernet always wins'](https://www.tomshardware.com/networking/ualink-adopters-drop-the-technology-as-marvell-cancels-native-ualink-switches-as-they-say-in-the-networking-business-ethernet-always-wins-says-ceo-during-earnings-call) —— 互联标准之争的一次明确站队，对理解 scale-up 网络选型有参考价值。
+- [Marvell 取消原生 UALink 交换机，CEO 称「以太网永远赢」](https://www.tomshardware.com/networking/ualink-adopters-drop-the-technology-as-marvell-cancels-native-ualink-switches-as-they-say-in-the-networking-business-ethernet-always-wins-says-ceo-during-earnings-call) —— 互联标准之争的一次明确站队，对理解 AI 集群组网路线有参考价值，但偏基础设施细节。
   _Anton Shilov_
-- [Intel Foundry 客户考虑入股，CFO 称不需要融资](https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered) —— 客户用股权锁产能是罕见结构，但仍在'mulling'阶段，未成事实。
+- [Intel Foundry 客户考虑入股，CFO 称「我们不需要融资」](https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered) —— 客户用股权锁定产能，是代工紧张的新信号，但信息仍停留在「考虑」阶段。
   _Anton Shilov_
 
 ---

@@ -1,100 +1,100 @@
 # Curio 趋势雷达 · 2026-12-06
 
-> 你的私人主编 · 今日跨域精选 5 条头条 + 15 条备选
+> 你的私人主编 · 今日跨域精选 5 条头条 + 16 条备选
 
-_今天最重的信号是 Nvidia 的治理危机：黄仁勋被董事会重新任命为 CEO 后，国会听证、SEC 文件承认内控存在 material weakness、季报延期、审计不再可靠，一连串事件把 AI 算力叙事从'需求有多猛'推到'这家公司还能不能信'。第二个信号是 OpenAI 与 Anthropic 罕见联合披露互联网密码学底层弱点，安全议题第一次由模型公司自己抬到台面。_
+_今天最重要的信号有两个：一是 Nvidia 的治理危机已经从八卦升级成财务事件——延迟季报、承认内控存在 material weakness、PwC 审计不再可靠，Jensen Huang 在国会听证上说了 138 次「我不记得」；二是 OpenAI 与 Anthropic 罕见联合声明，称各自独立发现了互联网密码学底层的弱点。前者是 AI 资本链条的信用裂缝，后者是安全议题第一次由模型公司主动引爆。_
 
 ---
 
 ## 🌟 AI 算力 / 半导体
 
-### 1. Nvidia 季报延期、称 PwC 审计不再可靠：黄仁勋回归两周后，公司治理问题浮出水面
+### 1. Nvidia 推迟季报、自认内控存在 material weakness，PwC 审计被判定不再可靠
 
 **[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _onemoresoop_
 
-Nvidia 推迟发布季报，理由是财务报告内部控制存在 material weakness，并明确表示 PwC 此前的审计结论不再可靠。同一周，黄仁勋在参议院银行委员会就芯片走私问题接受质询，TechCrunch 统计他在闭门听证中说'I do not recall' 138 次、'I don't know' 122 次。这不是一次财报节奏问题，而是 AI 算力唯一卖铲人的可信度问题。
+这不是一次普通的财报延期。Nvidia 在 NT-10Q 里承认财务报告内部控制存在重大缺陷，并把问题指向「tone at the top」——也就是管理层本身；同时表示 PwC 此前的审计意见已不可依赖。时间点很微妙：Huang 刚在参议院银行委员会就芯片走私接受质询，TechCrunch 统计他在闭门听证里说了 138 次「我不记得」、122 次「我不知道」。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Nvidia 推迟季报，SEC 文件披露财务报告内部控制存在 material weakness | 内控缺陷是会计技术问题还是治理结构问题，目前没有独立结论 |
-| 公司称 PwC 审计结论不再可靠，指向'tone at the top'问题 | 重新任命 CEO 与季报延期之间是否存在因果，公司未作说明 |
-| 黄仁勋 11 月被董事会重新任命为 CEO，随即出席参议院银行委员会听证 | 芯片走私规模是否已影响合规收入确认，尚无量化披露 |
-| 听证聚焦芯片走私入华，四起联邦案件涉及 9.74 亿美元 Nvidia 芯片与服务器 | 若审计重做，历史财报是否需要重述仍不明朗 |
-| TechCrunch 统计其闭门证词中'I do not recall'出现 138 次 |  |
+| Nvidia 向 SEC 提交 NT-10Q，正式推迟季度报告 | 内控缺陷的具体范围与是否涉及收入确认，目前未披露 |
+| 公司承认财务报告内部控制存在 material weakness | PwC 是否会重新审计、是否触发重述，尚无定论 |
+| Nvidia 表示 PwC 此前的审计意见不再可靠 | Huang 的 CEO 职位是否再度动摇，Polymarket 已有资金下注但无实据 |
+| SEC 文件将问题归因于「tone at the top」，即高层基调 | 芯片走私调查与财务问题是否同源，仍是猜测 |
+| Huang 在国会闭门听证中反复表示不记得、不知道 | 对下游云厂商与 AI 创业公司的供货合同影响尚未显现 |
 
 **📖 主编点评**
 
-你不需要交易 Nvidia，但需要把它当成 AI 基建叙事的风险锚。做 content-curator 这类项目时，别把'算力永远涨'当默认前提写进任何对外材料；如果你在简历里引用 AI 行业数据，优先引已审计口径，避开这周的数字。
+你如果关注 AI 产业链，这条比任何模型发布都重要——它动的是「AI 资本开支能不能持续」这个前提。别急着交易或下结论，但要把 Nvidia 的 10-Q 补交时间记进日历，那才是真正的分水岭。做 content-curator 这类项目时，也值得观察一件事：当上游供应商出现治理风险，依赖它的 Agent 工具链会怎么被重新定价。
 
 📺 [打开原文](https://www.afr.com/world/north-america/nvidia-delays-quarterly-report-says-pwc-audit-no-longer-reliable-20261205-p61k21)
 
 ---
 
-## 🌟 大厂 AI 动态
+### 5. 有人用 Claude 设计中央计算机，把 1994 年 Jeep Cherokee 改成 AI 可控整车
 
-### 2. OpenAI 与 Anthropic 联合披露互联网密码学弱点：模型公司第一次自己把安全问题抬上台面
+**[AI 算力 / 半导体]** · ⭐⭐⭐⭐ · _Joel Loynds_
 
-**[大厂 AI 动态]** · ⭐⭐⭐⭐⭐ · _Anthony Ha_
-
-两家互为竞争对手的实验室发布联合声明，称各自独立发现了支撑互联网安全的密码学数学基础中的弱点，并强调'不构成即时威胁'。The Verge 同日跟进，指出这些缺陷 baked into the mathematics。措辞克制，但两家同时发现、同时公开、同时安抚，本身就是新事实。
+一个 YouTuber 最初只是想让老车通过排放检测，最后用 Claude 设计了一套中央计算机，现在能控制雨刷、车灯、监控油量，而且不绑定单一模型——ChatGPT 或任何 AI 都能接管。这是「AI + 嵌入式 + 老硬件」的完整工程案例，对你这种电子信息工程背景的人来说，比任何 Agent 教程都更接近真实系统。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| OpenAI 与 Anthropic 发布联合声明，称分别独立识别出互联网密码学底层弱点 | 弱点具体位于哪一层（协议、实现还是数学假设）尚未公开细节 |
-| 两家均表示这些弱点不构成即时威胁 | 是否与模型能力提升直接相关，两家未明确因果 |
-| The Verge 与 TechCrunch 同日报道，称相关研究已引起联邦安全机构警觉 | 联邦机构是否已启动评估流程，无官方确认 |
-| 声明由两家竞争公司共同署名，属罕见联合动作 | '不即时'的时间窗口有多长，没有给出量化 |
+| 改造对象是 1994 年 Jeep Cherokee | 安全边界如何保证，报道未涉及 |
+| 中央计算机由 Claude 参与设计 | 是否涉及 CAN 总线逆向，细节不明 |
+| 已能控制雨刷、车灯并监控油量 | 长期可靠性未经时间验证 |
+| 不绑定单一模型，ChatGPT 等均可操作 | 是否开源、硬件清单是否公开，未知 |
+| 最初目的是通过排放检测 |  |
 
 **📖 主编点评**
 
-这条值得你完整读原文而不是二手摘要——它是'模型公司开始承担基础设施级安全责任'的第一个样本。如果你在做 Agent 项目，现在就该把密钥管理与传输层假设写进设计文档，别等官方补丁。
+这条是你专业和兴趣的交点：嵌入式 + Agent + 真实硬件。如果你想把 content-curator 往「简历亮点」推，这类项目形态值得借鉴——不是又一个聊天机器人，而是让模型去操作一个物理系统。可以先从你手边的 STM32 板子起步，把「模型输出 → 硬件动作」这条链路跑通一次。
+
+📺 [打开原文](https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more)
+
+---
+
+## 🌟 大厂 AI 动态
+
+### 2. OpenAI 与 Anthropic 联合声明：各自发现互联网密码学底层弱点，但「不是眼前威胁」
+
+**[大厂 AI 动态]** · ⭐⭐⭐⭐⭐ · _Anthony Ha_
+
+两家直接竞争对手发联合声明本身就罕见。声明说他们分别独立识别出支撑互联网安全的密码学中的弱点，这些缺陷「嵌在数学里」，同时强调不构成即时威胁。The Verge 的报道提到这轮研究已经惊动了联邦安全机构。措辞很克制，但「嵌在数学里」这个说法意味着修复不是打补丁能解决的。
+
+| ✅ 已确认 | ⚖️ 尚属判断 |
+|---|---|
+| OpenAI 与 Anthropic 发布联合声明 | 具体是哪些算法、哪个环节，声明未公开 |
+| 双方称是各自独立发现的密码学弱点 | 是否与后量子迁移有关，目前只能推测 |
+| 缺陷被描述为嵌入在密码学数学基础中 | 「非即时威胁」是技术判断还是公关措辞，无法验证 |
+| 两家均表示不构成即时威胁 | 联邦机构是否已启动应对，没有公开信息 |
+| 报道称相关研究已引起联邦安全机构警觉 | 对 TLS、证书体系的实际影响范围未知 |
+
+**📖 主编点评**
+
+这条对你的直接价值不在密码学本身，而在「模型公司开始主动披露安全研究」这个行为模式。你做 Agent 项目时，任何涉及密钥、OAuth、第三方 API 的环节都该假设底层会有变动——把凭据管理做成可替换的一层，而不是硬编码。另外，这条适合作为你判断「哪家模型公司更值得长期押注」的一个观察点。
 
 📺 [打开原文](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
 
 ---
 
-## 🌟 股票
-
-### 3. Anthropic IPO 上市第二天即破发：Nasdaq 抹平 2026 全年涨幅，AI 抛售蒸发 4 万亿美元
-
-**[股票]** · ⭐⭐⭐⭐ · _cdrnsf_
-
-Anthropic 以 83 美元定价、1.5 万亿美元估值上市，第二个交易日就跌破发行价，承销行关闭了原本用于稳价的头寸。Nasdaq 因此抹平 2026 年全部涨幅，WSJ 称这是一场 4 万亿美元的 AI 市值蒸发。IPO 从'AI 兑现'变成'AI 定价测试'，只用了 48 小时。
-
-| ✅ 已确认 | ⚖️ 尚属判断 |
-|---|---|
-| Anthropic IPO 定价 83 美元/股，对应约 1.5 万亿美元估值 | 破发是定价过高还是大盘系统性回调，两种解释都成立 |
-| 上市第二个交易日跌破发行价，承销行关闭稳价头寸 | 承销行撤掉稳价头寸是常规操作还是信心信号，解读分歧大 |
-| Nasdaq 抹平 2026 年全部涨幅 | 1.5 万亿估值对应的收入基础是否可持续，公开数据不足 |
-| WSJ 统计 AI 板块累计蒸发约 4 万亿美元市值 | 后续 AI 公司 IPO 窗口是否关闭，尚无第二例验证 |
-| Amazon 与 Google 合计将在 IPO 后持有近 30% 股份 |  |
-
-**📖 主编点评**
-
-这是你判断'AI 泡沫'叙事时最硬的一组数字。做个人项目时别被估值叙事带节奏——你真正该关心的是 API 价格和模型能力曲线，这两条目前都没转向。
-
-📺 [打开原文](https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off)
-
----
-
 ## 🌟 AI
 
-### 4. Claude Desktop 把 Code、Design、Cowork 收进同一个客户端：Claude Code 从 CLI 进化成桌面完全体
+### 3. Claude Desktop 把 Claude Code、Design、Cowork 收进同一个客户端，Code 从 CLI 进化成桌面完全体
 
 **[AI]** · ⭐⭐⭐⭐ · _技术爬爬虾_
 
-Claude 桌面端近期连续更新，把 Claude Code 的编程能力、Claude Design 的设计能力、Claude Cowork 的办公能力合并进同一个客户端，配 Opus 5.5 模型。Claude Code 从黑乎乎的命令行工具变成有 GUI 的桌面应用，这是产品形态的实质变化，不是换皮。
+这条值得看的原因是它记录了一个产品形态的转折：Claude Code 原本是黑乎乎的命令行工具，现在被并进桌面客户端，和 Design、Cowork 并列。视频演示了搭配 Opus 5.5 的完整工作流。对重度玩家来说，这意味着 Agent 的入口正在从终端往 GUI 迁移，配置和权限模型也会跟着变。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Claude Desktop 已整合 Claude Code、Claude Design、Claude Cowork 三项能力 | 桌面端是否会取代 CLI 成为主入口，官方未表态 |
-| Claude Code 从纯 CLI 扩展为桌面客户端形态 | Cowork 与 Design 的实际完成度，演示与生产环境差距未知 |
-| 当前搭配 Opus 5.5 模型 | 对第三方 IDE 集成（Cursor 等）的挤压程度尚不明确 |
-| 更新为近期连续迭代，非单次发布 | Opus 5.5 在长任务上的稳定性缺乏公开评测 |
+| Claude Desktop 近期有一波功能更新 | 桌面版与 CLI 版在 Hooks、Skills、Subagents 支持上是否完全对齐，未验证 |
+| Claude Code 已被整合进桌面客户端 | 权限系统的行为是否一致，视频未深入 |
+| 同一客户端内还包含 Claude Design 与 Claude Cowork | 是否会影响现有 cc-connect 这类远程方案，未知 |
+| 演示基于 Opus 5.5 模型 | 长期看 CLI 会不会被弱化，只是推测 |
+| 视频发布于 2026-11-08，属近期内容 |  |
 
 **📖 主编点评**
 
-你天天用 Claude Code，这条直接关系到你的工作流要不要迁移。建议先在一个 side project 上试桌面端跑完整闭环（读仓库→改代码→跑测试），再决定是否替换现有 CLI 习惯——别一次性切。
+你在做 content-curator，如果目前是纯 CLI 跑 Claude Code，值得花半小时看这条，判断要不要把工作流迁到桌面端——尤其是 Skills 和子 Agent 的配置方式可能不同。迁移前先在一台机器上并行跑一周，别直接切。
 
 📺 [打开原文](http://www.bilibili.com/video/av117580048108571)
 
@@ -102,22 +102,22 @@ Claude 桌面端近期连续更新，把 Claude Code 的编程能力、Claude De
 
 ## 🌟 金融
 
-### 5. Claude 上线 Personal Finance：模型公司开始直接碰你的账户数据
+### 4. Claude 上线 Personal Finance：把个人财务数据接进对话式 Agent
 
 **[金融]** · ⭐⭐⭐⭐ · _alwillis_
 
-Anthropic 在 Claude 里推出 Personal Finance 功能，让模型直接处理个人财务信息。这是模型公司从'工具'跨到'受托数据方'的一步，和同周 OpenAI、Anthropic 的密码学声明放在一起看，方向很清楚：能力边界在往敏感数据走。
+Anthropic 在 Claude 里推出 Personal Finance 功能，官方资源页直接发布。这是模型公司往「个人数据 + Agent」方向走的又一步，和它 IPO 后的商业化压力直接相关。放在今天 Nvidia 治理危机、AI 资本开支被质疑的背景下看，这类 to C 订阅型功能是模型公司证明收入可持续的具体动作。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Anthropic 官方发布 Claude Personal Finance 功能 | 数据存储与访问权限的具体设计未公开 |
-| 功能定位为在 Claude 内处理个人财务信息 | 是否接入银行 API 还是用户手动导入，细节不明 |
-| 发布渠道为 claude.com 官方资源页 | 与金融监管合规的边界如何划定，官方未说明 |
-|  | 对个人用户的隐私条款是否有实质变化，待核 |
+| Anthropic 官方发布 Personal Finance in Claude | 具体接入哪些数据源、是否需第三方授权，官方页未细说 |
+| 功能位于 claude.com 官方资源页 | 数据留存与隐私边界如何，尚不清楚 |
+| 属于面向个人用户的产品功能 | 是否收费、如何定价，未明 |
+| 发布时点在其 IPO 之后 | 对 Anthropic 收入的实质贡献，短期无法评估 |
 
 **📖 主编点评**
 
-这条对你做 content-curator 有直接参照价值：当你的 Agent 要碰用户敏感数据时，权限模型和数据落点必须提前设计。去看它的权限说明页，比看功能介绍更有用。
+这条对你的意义是产品参考：Personal Finance 本质是一个「个人数据 + 工具调用 + 对话」的 Agent 形态，和你做 content-curator 的结构同构。看它怎么处理授权、怎么组织工具、怎么呈现结果，比看十篇 Agent 教程有用。另外提醒一句：涉及财务数据的功能，先读隐私条款再动手。
 
 📺 [打开原文](https://claude.com/resources/articles/introducing-personal-finance-in-claude)
 
@@ -127,48 +127,50 @@ Anthropic 在 Claude 里推出 Personal Finance 功能，让模型直接处理�
 
 ### AI 算力 / 半导体
 
-- [Tencent、Alibaba、ByteDance 在美管制后把 Nvidia 预算转向国产芯片](https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/) —— 三家中国大厂集体调预算，是国产替代从口号到采购单的信号；放备选是因为缺具体金额与型号。
+- [Tencent、Alibaba、ByteDance 在美国管制后把 Nvidia 预算转向国产芯片](https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/) —— 三家中国大厂集体转向国产芯片，是 Nvidia 中国收入的结构性变化，但 Reuters 原文信息量有限，放备选。
   _yogthos_
-- [TSMC 亚利桑那厂追加 1000 亿美元投资](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) —— 1000 亿美元是硬数字，但产能落地时间表未给，短期对供需曲线影响有限。
+- [TSMC 亚利桑那工厂追加 1000 亿美元投资](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) —— 1000 亿美元是硬数字，但属于扩产叙事的延续，缺新变量，头条位让给治理危机。
   _Kirsten Korosec_
-- [Micron 退出手机 NAND，3D NAND 产能全部转向数据中心 SSD](https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6) —— 存储厂用脚投票，AI 数据中心吃掉消费级产能，手机与 DIY 市场会先感到疼。
+- [Micron 退出手机 NAND 业务，产能全面转向数据中心 SSD](https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6) —— 存储产能向 AI 数据中心倾斜的又一实证，消费电子涨价压力会传导，值得知道但非本周核心。
   _Anton Shilov_
-- [Marvell 取消原生 UALink 交换机：'Ethernet always wins'](https://www.tomshardware.com/networking/ualink-adopters-drop-the-technology-as-marvell-cancels-native-ualink-switches-as-they-say-in-the-networking-business-ethernet-always-wins-says-ceo-during-earnings-call) —— 互联标准之争的一次明确站队，对理解 scale-up 网络选型有参考价值。
+- [Marvell 取消原生 UALink 交换机，CEO 称「以太网永远赢」](https://www.tomshardware.com/networking/ualink-adopters-drop-the-technology-as-marvell-cancels-native-ualink-switches-as-they-say-in-the-networking-business-ethernet-always-wins-says-ceo-during-earnings-call) —— 互联标准之争的一次明确站队，对理解 AI 集群组网路线有参考价值，但偏基础设施细节。
   _Anton Shilov_
-- [Intel Foundry 客户考虑入股，CFO 称不需要融资](https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered) —— 客户用股权锁产能是罕见结构，但仍在'mulling'阶段，未成事实。
+- [Intel Foundry 客户考虑入股，CFO 称「我们不需要融资」](https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered) —— 客户用股权锁定产能，是代工紧张的新信号，但信息仍停留在「考虑」阶段。
   _Anton Shilov_
 
 ### 大厂 AI 动态
 
-- [OpenAI 年化收入约 500 亿美元，但季度环比停滞](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) —— 500 亿是量级事实，'停滞'是更重要的信号，但来源为 reportedly，需等官方口径。
+- [OpenAI 年化收入据报徘徊在 500 亿美元，季度增长停滞](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) —— 500 亿年化但季度停滞，配合两个新前沿模型的计费问题，是 AI 商业化的关键数据点，可惜是「据报」。
   _Julie Bort_
-- [YouTube 把'完全 AI 生成'的音轨排除出订阅分成](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/) —— 平台第一次用钱划 AI 内容边界，但'完全 AI'的判定标准没公开。
+- [OpenAI 限制其独立评估者，Apollo Research 高管公开抱怨](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/) —— 安全评估的独立性受质疑，是治理议题，但影响面窄于头条的密码学声明。
+  _Tim Fernholz_
+- [YouTube 宣布「完全由 AI 生成」的音轨不再计入订阅分成](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/) —— 平台对 AI 内容的第一次明确经济切割，值得关注，但未到产业级影响。
   _Anthony Ha_
-- [Qwen3.8-Flash-Next 自己写出推理引擎，号称 2x llama.cpp](https://github.com/haschka/qe) —— 模型自写推理引擎是新颖度最高的一条，但 2x 数字缺第三方复现，先放备选。
-  _haschka_
-- [Gemini 4 Neon 登顶 Models Engineering Index](https://git-aarvin.github.io/mei/) —— 榜单本身权威性有限，但 Gemini 4 系列的密集发布节奏值得留意。
-  _hn-aarvin_
-
-### 股票
-
-- [Aschenbrenner 的 Situational Awareness 三季度亏损 65%](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797) —— AI 主题基金的最大回撤样本，对理解这轮抛售的杠杆结构有用。
-  _vismit2000_
-- [Goldman Sachs：已看到 AI 取代美国岗位的初步迹象](https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html) —— 就业冲击从预测变成观察，但'初步迹象'缺具体行业与岗位数据。
-  _cybermango_
+- [Chamberlain 给自己永久数据授权，可能用于训练 AI](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license) —— 智能家居 ToS 的典型越界案例，对做个人项目的你有警示意义，但事件本身影响有限。
+  _Sean Hollister_
 
 ### 金融
 
-- [巴西税务局在 GitHub 以 MIT 协议开源其计税引擎](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria) —— 政府级计税逻辑开源很罕见，对做规则引擎的人有直接参考价值。
+- [高盛称已看到 AI 取代美国岗位的首批迹象](https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html) —— 就业冲击从预测变成观察，是重要转折，但 Yahoo 转述缺原始数据，放备选。
+  _cybermango_
+- [Aschenbrenner 的 Situational Awareness 告知投资者第三季度亏损 65%](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797) —— AI 主题基金单季亏 65%，是 AI 资本叙事反转的具体注脚，和 Nvidia 治理危机互为印证。
+  _vismit2000_
+- [巴西税务局的税务计算器以 MIT 协议在 GitHub 开源](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria) —— 政府级税务逻辑开源，工程上很有意思，但和你的方向关联弱，纯备选。
   _dvaplima_
-- [巴西就 YouTube 上的假 AI 医生向 Google 开账单](https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/) —— 平台为 AI 生成内容承担责任的第一个国家级动作，值得跟踪后续。
-  _gnabgib_
-- [Fed 担忧 AI Agent 可能触发银行挤兑](https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566) —— 和你做的 Agent 项目直接相关——自动化决策的群体行为风险开始进入监管视野。
-  _pera_
+
+### 股票
+
+- [Anthropic 跌破 83 美元 IPO 发行价，上市后急速反转](https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/) —— 1.5 万亿估值上市后破发，是 AI 泡沫讨论的硬证据，但已是 11 月底旧闻，头条位让给更新的 Nvidia 事件。
+  _thm_
+- [纳斯达克抹平 2026 年全部涨幅，AI 抛售拖累 Anthropic 上市第二日](https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off) —— 指数级别的回撤数据，比单只股票更能说明情绪，但同样属旧闻，作为背景保留。
+  _cdrnsf_
 
 ### 电子信息与芯片
 
-- [Polymarket 上黄仁勋回归相关内幕交易调查](https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/) —— 两个可疑账户在黄仁勋回归事件上获利超 34 万美元，是预测市场治理的样本。
+- [Polymarket 上两个「可疑账户群」在 Huang 复职事件上获利超 34 万美元](https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/) —— 预测市场内幕交易的调查线索，和 Nvidia 治理危机同源，但证据链尚在民间调查阶段。
   _oska_
+- [Foreign Policy：Huang 回归是美国史上最大的国家安全丑闻](https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/) —— 观点文章，立场鲜明但非事实增量，作为头条 1 的舆论背景补充。
+  _ortusdux_
 
 ---
 

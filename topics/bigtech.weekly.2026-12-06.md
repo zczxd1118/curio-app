@@ -2,28 +2,29 @@
 
 > 今日 1 条头条 + 4 条备选
 
-_今天最重的信号是 Nvidia 的治理危机：黄仁勋被董事会重新任命为 CEO 后，国会听证、SEC 文件承认内控存在 material weakness、季报延期、审计不再可靠，一连串事件把 AI 算力叙事从'需求有多猛'推到'这家公司还能不能信'。第二个信号是 OpenAI 与 Anthropic 罕见联合披露互联网密码学底层弱点，安全议题第一次由模型公司自己抬到台面。_
+_今天最重要的信号有两个：一是 Nvidia 的治理危机已经从八卦升级成财务事件——延迟季报、承认内控存在 material weakness、PwC 审计不再可靠，Jensen Huang 在国会听证上说了 138 次「我不记得」；二是 OpenAI 与 Anthropic 罕见联合声明，称各自独立发现了互联网密码学底层的弱点。前者是 AI 资本链条的信用裂缝，后者是安全议题第一次由模型公司主动引爆。_
 
 ---
 
 ## 🌟 今日精选
 
-### 2. OpenAI 与 Anthropic 联合披露互联网密码学弱点：模型公司第一次自己把安全问题抬上台面
+### 2. OpenAI 与 Anthropic 联合声明：各自发现互联网密码学底层弱点，但「不是眼前威胁」
 
 **[大厂 AI 动态]** · ⭐⭐⭐⭐⭐ · _Anthony Ha_
 
-两家互为竞争对手的实验室发布联合声明，称各自独立发现了支撑互联网安全的密码学数学基础中的弱点，并强调'不构成即时威胁'。The Verge 同日跟进，指出这些缺陷 baked into the mathematics。措辞克制，但两家同时发现、同时公开、同时安抚，本身就是新事实。
+两家直接竞争对手发联合声明本身就罕见。声明说他们分别独立识别出支撑互联网安全的密码学中的弱点，这些缺陷「嵌在数学里」，同时强调不构成即时威胁。The Verge 的报道提到这轮研究已经惊动了联邦安全机构。措辞很克制，但「嵌在数学里」这个说法意味着修复不是打补丁能解决的。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| OpenAI 与 Anthropic 发布联合声明，称分别独立识别出互联网密码学底层弱点 | 弱点具体位于哪一层（协议、实现还是数学假设）尚未公开细节 |
-| 两家均表示这些弱点不构成即时威胁 | 是否与模型能力提升直接相关，两家未明确因果 |
-| The Verge 与 TechCrunch 同日报道，称相关研究已引起联邦安全机构警觉 | 联邦机构是否已启动评估流程，无官方确认 |
-| 声明由两家竞争公司共同署名，属罕见联合动作 | '不即时'的时间窗口有多长，没有给出量化 |
+| OpenAI 与 Anthropic 发布联合声明 | 具体是哪些算法、哪个环节，声明未公开 |
+| 双方称是各自独立发现的密码学弱点 | 是否与后量子迁移有关，目前只能推测 |
+| 缺陷被描述为嵌入在密码学数学基础中 | 「非即时威胁」是技术判断还是公关措辞，无法验证 |
+| 两家均表示不构成即时威胁 | 联邦机构是否已启动应对，没有公开信息 |
+| 报道称相关研究已引起联邦安全机构警觉 | 对 TLS、证书体系的实际影响范围未知 |
 
 **📖 主编点评**
 
-这条值得你完整读原文而不是二手摘要——它是'模型公司开始承担基础设施级安全责任'的第一个样本。如果你在做 Agent 项目，现在就该把密钥管理与传输层假设写进设计文档，别等官方补丁。
+这条对你的直接价值不在密码学本身，而在「模型公司开始主动披露安全研究」这个行为模式。你做 Agent 项目时，任何涉及密钥、OAuth、第三方 API 的环节都该假设底层会有变动——把凭据管理做成可替换的一层，而不是硬编码。另外，这条适合作为你判断「哪家模型公司更值得长期押注」的一个观察点。
 
 📺 [打开原文](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
 
@@ -31,14 +32,14 @@ _今天最重的信号是 Nvidia 的治理危机：黄仁勋被董事会重新�
 
 ## 📋 备选阅读
 
-- [OpenAI 年化收入约 500 亿美元，但季度环比停滞](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) —— 500 亿是量级事实，'停滞'是更重要的信号，但来源为 reportedly，需等官方口径。
+- [OpenAI 年化收入据报徘徊在 500 亿美元，季度增长停滞](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) —— 500 亿年化但季度停滞，配合两个新前沿模型的计费问题，是 AI 商业化的关键数据点，可惜是「据报」。
   _Julie Bort_
-- [YouTube 把'完全 AI 生成'的音轨排除出订阅分成](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/) —— 平台第一次用钱划 AI 内容边界，但'完全 AI'的判定标准没公开。
+- [OpenAI 限制其独立评估者，Apollo Research 高管公开抱怨](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/) —— 安全评估的独立性受质疑，是治理议题，但影响面窄于头条的密码学声明。
+  _Tim Fernholz_
+- [YouTube 宣布「完全由 AI 生成」的音轨不再计入订阅分成](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/) —— 平台对 AI 内容的第一次明确经济切割，值得关注，但未到产业级影响。
   _Anthony Ha_
-- [Qwen3.8-Flash-Next 自己写出推理引擎，号称 2x llama.cpp](https://github.com/haschka/qe) —— 模型自写推理引擎是新颖度最高的一条，但 2x 数字缺第三方复现，先放备选。
-  _haschka_
-- [Gemini 4 Neon 登顶 Models Engineering Index](https://git-aarvin.github.io/mei/) —— 榜单本身权威性有限，但 Gemini 4 系列的密集发布节奏值得留意。
-  _hn-aarvin_
+- [Chamberlain 给自己永久数据授权，可能用于训练 AI](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license) —— 智能家居 ToS 的典型越界案例，对做个人项目的你有警示意义，但事件本身影响有限。
+  _Sean Hollister_
 
 ---
 

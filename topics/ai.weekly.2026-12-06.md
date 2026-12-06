@@ -2,28 +2,29 @@
 
 > 今日 1 条头条 + 0 条备选
 
-_今天最重的信号是 Nvidia 的治理危机：黄仁勋被董事会重新任命为 CEO 后，国会听证、SEC 文件承认内控存在 material weakness、季报延期、审计不再可靠，一连串事件把 AI 算力叙事从'需求有多猛'推到'这家公司还能不能信'。第二个信号是 OpenAI 与 Anthropic 罕见联合披露互联网密码学底层弱点，安全议题第一次由模型公司自己抬到台面。_
+_今天最重要的信号有两个：一是 Nvidia 的治理危机已经从八卦升级成财务事件——延迟季报、承认内控存在 material weakness、PwC 审计不再可靠，Jensen Huang 在国会听证上说了 138 次「我不记得」；二是 OpenAI 与 Anthropic 罕见联合声明，称各自独立发现了互联网密码学底层的弱点。前者是 AI 资本链条的信用裂缝，后者是安全议题第一次由模型公司主动引爆。_
 
 ---
 
 ## 🌟 今日精选
 
-### 4. Claude Desktop 把 Code、Design、Cowork 收进同一个客户端：Claude Code 从 CLI 进化成桌面完全体
+### 3. Claude Desktop 把 Claude Code、Design、Cowork 收进同一个客户端，Code 从 CLI 进化成桌面完全体
 
 **[AI]** · ⭐⭐⭐⭐ · _技术爬爬虾_
 
-Claude 桌面端近期连续更新，把 Claude Code 的编程能力、Claude Design 的设计能力、Claude Cowork 的办公能力合并进同一个客户端，配 Opus 5.5 模型。Claude Code 从黑乎乎的命令行工具变成有 GUI 的桌面应用，这是产品形态的实质变化，不是换皮。
+这条值得看的原因是它记录了一个产品形态的转折：Claude Code 原本是黑乎乎的命令行工具，现在被并进桌面客户端，和 Design、Cowork 并列。视频演示了搭配 Opus 5.5 的完整工作流。对重度玩家来说，这意味着 Agent 的入口正在从终端往 GUI 迁移，配置和权限模型也会跟着变。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Claude Desktop 已整合 Claude Code、Claude Design、Claude Cowork 三项能力 | 桌面端是否会取代 CLI 成为主入口，官方未表态 |
-| Claude Code 从纯 CLI 扩展为桌面客户端形态 | Cowork 与 Design 的实际完成度，演示与生产环境差距未知 |
-| 当前搭配 Opus 5.5 模型 | 对第三方 IDE 集成（Cursor 等）的挤压程度尚不明确 |
-| 更新为近期连续迭代，非单次发布 | Opus 5.5 在长任务上的稳定性缺乏公开评测 |
+| Claude Desktop 近期有一波功能更新 | 桌面版与 CLI 版在 Hooks、Skills、Subagents 支持上是否完全对齐，未验证 |
+| Claude Code 已被整合进桌面客户端 | 权限系统的行为是否一致，视频未深入 |
+| 同一客户端内还包含 Claude Design 与 Claude Cowork | 是否会影响现有 cc-connect 这类远程方案，未知 |
+| 演示基于 Opus 5.5 模型 | 长期看 CLI 会不会被弱化，只是推测 |
+| 视频发布于 2026-11-08，属近期内容 |  |
 
 **📖 主编点评**
 
-你天天用 Claude Code，这条直接关系到你的工作流要不要迁移。建议先在一个 side project 上试桌面端跑完整闭环（读仓库→改代码→跑测试），再决定是否替换现有 CLI 习惯——别一次性切。
+你在做 content-curator，如果目前是纯 CLI 跑 Claude Code，值得花半小时看这条，判断要不要把工作流迁到桌面端——尤其是 Skills 和子 Agent 的配置方式可能不同。迁移前先在一台机器上并行跑一周，别直接切。
 
 📺 [打开原文](http://www.bilibili.com/video/av117580048108571)
 
