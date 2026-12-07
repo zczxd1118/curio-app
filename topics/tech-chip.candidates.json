@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-12-06T11:39:55.747375+00:00",
+  "fetched_at": "2026-12-07T12:59:48.971594+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -10,13 +10,13 @@
   "source_stats": {
     "SemiAnalysis（半导体深度）": 10,
     "EE Times": 10,
-    "HN · TSMC": 3,
-    "HN · Nvidia": 31,
+    "HN · TSMC": 2,
+    "HN · Nvidia": 33,
     "HN · semiconductor": 2,
     "HN · 电子信息与芯片": 0
   },
   "subtopics": [],
-  "total": 55,
+  "total": 57,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -189,6 +189,23 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
+      "title": "Why SK Hynix Shelved Plan to Build NAND Fab in New York",
+      "url": "https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Majeed Ahmad",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T08:52:07+00:00",
+      "summary": "Memory market dynamics and geopolitics seem to have played a vital role in the cancellation of a $45 billion memory fab project. The post Why SK Hynix Shelved Plan to Build NAND Fab in New York appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/teaching-robots-to-read-the-room/",
       "title": "Teaching Robots to Read the Room",
       "url": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
@@ -342,23 +359,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/quantum-goes-looking-for-customers-in-cannes/",
-      "title": "Quantum Goes Looking for Customers in Cannes",
-      "url": "https://www.eetimes.com/quantum-goes-looking-for-customers-in-cannes/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Pat Brans",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T09:02:11+00:00",
-      "summary": "Two articles explore topics discussed at the Cannes festival: Valuing quantum businesses and finding benefits before quantum hardware is ready. The post Quantum Goes Looking for Customers in Cannes appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
       "id": "hn:50479721",
       "title": "TSMC Hacked",
       "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm",
@@ -397,25 +397,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50683380",
-      "title": "TSMC's A14 1.4nm-class node is ready for chip design",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-a14-1-4nm-class-node-is-ready-for-chip-design-boost-cells-promise-14-percent-performance-uplift-or-23-percent-power-cut-over-n2p",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50683380",
-        "name": "gmays",
-        "hn_url": "https://news.ycombinator.com/item?id=50683380"
-      },
-      "duration_sec": null,
-      "views": 11,
-      "comments": 5,
-      "published_at": "2026-11-28T23:42:21+00:00",
-      "summary": "",
-      "matched_keyword": "TSMC",
-      "lang": "en"
-    },
-    {
       "id": "hn:50611576",
       "title": "Nvidia Reinstates Jensen Huang as CEO",
       "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
@@ -428,7 +409,7 @@
       },
       "duration_sec": null,
       "views": 2871,
-      "comments": 3839,
+      "comments": 3838,
       "published_at": "2026-11-23T14:00:18+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -446,7 +427,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50611588"
       },
       "duration_sec": null,
-      "views": 1714,
+      "views": 1715,
       "comments": 4,
       "published_at": "2026-11-23T14:01:23+00:00",
       "summary": "",
@@ -465,9 +446,28 @@
         "hn_url": "https://news.ycombinator.com/item?id=50698903"
       },
       "duration_sec": null,
-      "views": 952,
-      "comments": 475,
+      "views": 955,
+      "comments": 477,
       "published_at": "2026-11-30T12:24:47+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50787332",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50787332",
+        "name": "cdrnsf",
+        "hn_url": "https://news.ycombinator.com/item?id=50787332"
+      },
+      "duration_sec": null,
+      "views": 681,
+      "comments": 372,
+      "published_at": "2026-12-06T20:21:36+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -485,7 +485,7 @@
       },
       "duration_sec": null,
       "views": 568,
-      "comments": 1761,
+      "comments": 1765,
       "published_at": "2026-12-02T15:41:51+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -598,8 +598,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50767641"
       },
       "duration_sec": null,
-      "views": 214,
-      "comments": 187,
+      "views": 216,
+      "comments": 188,
       "published_at": "2026-12-04T22:12:40+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -731,7 +731,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50706892"
       },
       "duration_sec": null,
-      "views": 36,
+      "views": 37,
       "comments": 5,
       "published_at": "2026-11-30T21:43:30+00:00",
       "summary": "",
@@ -872,6 +872,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50792257",
+      "title": "The Nvidia Trainwreck",
+      "url": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50792257",
+        "name": "Betelbuddy",
+        "hn_url": "https://news.ycombinator.com/item?id=50792257"
+      },
+      "duration_sec": null,
+      "views": 23,
+      "comments": 5,
+      "published_at": "2026-12-07T07:28:53+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
       "id": "hn:50734049",
       "title": "Tencent, Alibaba, ByteDance shift Nvidia budget to domestic chips after US curbs",
       "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
@@ -921,7 +940,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50626578"
       },
       "duration_sec": null,
-      "views": 483,
+      "views": 484,
       "comments": 278,
       "published_at": "2026-11-24T11:13:55+00:00",
       "summary": "",
@@ -1019,6 +1038,25 @@
       "views": 39,
       "comments": 33,
       "published_at": "2026-11-18T13:46:35+00:00",
+      "summary": "",
+      "matched_keyword": "semiconductor",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50683380",
+      "title": "TSMC's A14 1.4nm-class node is ready for chip design",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-a14-1-4nm-class-node-is-ready-for-chip-design-boost-cells-promise-14-percent-performance-uplift-or-23-percent-power-cut-over-n2p",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50683380",
+        "name": "gmays",
+        "hn_url": "https://news.ycombinator.com/item?id=50683380"
+      },
+      "duration_sec": null,
+      "views": 11,
+      "comments": 5,
+      "published_at": "2026-11-28T23:42:21+00:00",
       "summary": "",
       "matched_keyword": "semiconductor",
       "lang": "en"

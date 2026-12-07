@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-06T11:39:51.157510+00:00",
+  "fetched_at": "2026-12-07T12:59:43.563373+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -13,14 +13,31 @@
     "华尔街见闻 API": 0,
     "arXiv q-fin（量化金融论文）": 0,
     "HN · Federal Reserve": 0,
-    "HN · inflation": 1,
+    "HN · inflation": 2,
     "HN · Tesla": 0,
     "HN · finance": 13,
-    "HN · fed": 11
+    "HN · fed": 12
   },
   "subtopics": [],
-  "total": 55,
+  "total": 57,
   "items": [
+    {
+      "id": "rss:https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+      "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+      "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://stratechery.com/feed/",
+        "name": "Ben Thompson",
+        "feed_title": "Stratechery by Ben Thompson"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T11:00:00+00:00",
+      "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
+      "lang": "en"
+    },
     {
       "id": "rss:https://stratechery.com/2026/agent-questions/",
       "title": "2026.49: Agent Questions",
@@ -172,23 +189,6 @@
       "views": null,
       "published_at": "2026-11-20T19:09:57+00:00",
       "summary": "The best Stratechery content from the week of November 16, 2026, including obituaries and exceptionalism, arguments about agents, and Ben gets a Duo.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://stratechery.com/2026/sharp-tech-on-video-jensens-not-coming-back-ai-shopping-the-iphone-duo/",
-      "title": "Sharp Tech on Video: Jensen’s Not Coming Back, AI Shopping, The iPhone Duo",
-      "url": "https://stratechery.com/2026/sharp-tech-on-video-jensens-not-coming-back-ai-shopping-the-iphone-duo/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://stratechery.com/feed/",
-        "name": "Ben Thompson",
-        "feed_title": "Stratechery by Ben Thompson"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-20T11:00:00+00:00",
-      "summary": "Sharp Tech is, for the first time, available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
       "lang": "en"
     },
     {
@@ -532,6 +532,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50785433",
+      "title": "US home prices: record highs in dollars, but not after inflation",
+      "url": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50785433",
+        "name": "kkk4seis",
+        "hn_url": "https://news.ycombinator.com/item?id=50785433"
+      },
+      "duration_sec": null,
+      "views": 45,
+      "comments": 92,
+      "published_at": "2026-12-06T17:06:56+00:00",
+      "summary": "",
+      "matched_keyword": "inflation",
+      "lang": "en"
+    },
+    {
       "id": "hn:50746592",
       "title": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
       "url": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
@@ -544,7 +563,7 @@
       },
       "duration_sec": null,
       "views": 139,
-      "comments": 203,
+      "comments": 206,
       "published_at": "2026-12-03T14:52:13+00:00",
       "summary": "",
       "matched_keyword": "inflation",
@@ -562,7 +581,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50754549"
       },
       "duration_sec": null,
-      "views": 214,
+      "views": 215,
       "comments": 213,
       "published_at": "2026-12-04T00:23:05+00:00",
       "summary": "",
@@ -638,9 +657,28 @@
         "hn_url": "https://news.ycombinator.com/item?id=50767641"
       },
       "duration_sec": null,
-      "views": 214,
-      "comments": 187,
+      "views": 216,
+      "comments": 188,
       "published_at": "2026-12-04T22:12:40+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50777949",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50777949",
+        "name": "gnabgib",
+        "hn_url": "https://news.ycombinator.com/item?id=50777949"
+      },
+      "duration_sec": null,
+      "views": 203,
+      "comments": 93,
+      "published_at": "2026-12-05T21:20:56+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -660,25 +698,6 @@
       "views": 198,
       "comments": 50,
       "published_at": "2026-11-19T23:32:11+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50777949",
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50777949",
-        "name": "gnabgib",
-        "hn_url": "https://news.ycombinator.com/item?id=50777949"
-      },
-      "duration_sec": null,
-      "views": 188,
-      "comments": 74,
-      "published_at": "2026-12-05T21:20:56+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -855,25 +874,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50394771",
-      "title": "Only 16% of U.S. fast-charging stations meet federal NEVI standards (open data)",
-      "url": "https://chargingnear.me/data",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50394771",
-        "name": "parkgraph",
-        "hn_url": "https://news.ycombinator.com/item?id=50394771"
-      },
-      "duration_sec": null,
-      "views": 33,
-      "comments": 12,
-      "published_at": "2026-11-06T16:45:10+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
       "id": "hn:50523346",
       "title": "The Fed Is Worried AI Agents Could Trigger a Bank Run",
       "url": "https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566",
@@ -926,6 +926,44 @@
       "views": 20,
       "comments": 1,
       "published_at": "2026-11-13T03:13:21+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50606872",
+      "title": "H-1B Visa Workers Are Fed Up and Abandoning American Tech Jobs",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-20/h-1b-visa-delays-and-trump-rules-force-tech-workers-to-leave-us",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50606872",
+        "name": "nreece",
+        "hn_url": "https://news.ycombinator.com/item?id=50606872"
+      },
+      "duration_sec": null,
+      "views": 14,
+      "comments": 2,
+      "published_at": "2026-11-23T02:39:48+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50685251",
+      "title": "Feds shut $6B Indiana lender in biggest bank failure in over two years",
+      "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50685251",
+        "name": "panny",
+        "hn_url": "https://news.ycombinator.com/item?id=50685251"
+      },
+      "duration_sec": null,
+      "views": 14,
+      "comments": 1,
+      "published_at": "2026-11-29T05:23:51+00:00",
       "summary": "",
       "matched_keyword": "fed",
       "lang": "en"

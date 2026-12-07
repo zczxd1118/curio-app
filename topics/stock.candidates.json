@@ -2,23 +2,23 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-06T11:39:43.788019+00:00",
+  "fetched_at": "2026-12-07T12:59:36.094592+00:00",
   "platforms": [
     "hackernews",
     "rss"
   ],
   "source_stats": {
     "华尔街见闻 API": 0,
-    "HN · stock market": 8,
-    "HN · IPO": 23,
-    "HN · earnings": 0,
+    "HN · stock market": 11,
+    "HN · IPO": 22,
+    "HN · earnings": 1,
     "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
     "Bilibili · A股": 0,
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 49,
+  "total": 52,
   "items": [
     {
       "id": "hn:50626861",
@@ -51,8 +51,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50779630"
       },
       "duration_sec": null,
-      "views": 140,
-      "comments": 38,
+      "views": 186,
+      "comments": 53,
       "published_at": "2026-12-06T00:37:45+00:00",
       "summary": "",
       "matched_keyword": "stock",
@@ -92,6 +92,63 @@
       "views": 52,
       "comments": 15,
       "published_at": "2026-11-24T22:27:19+00:00",
+      "summary": "",
+      "matched_keyword": "stock",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50785446",
+      "title": "US stock market 23/5 trading begins tonight",
+      "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50785446",
+        "name": "sahilsingla47",
+        "hn_url": "https://news.ycombinator.com/item?id=50785446"
+      },
+      "duration_sec": null,
+      "views": 48,
+      "comments": 20,
+      "published_at": "2026-12-06T17:07:41+00:00",
+      "summary": "",
+      "matched_keyword": "stock",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50786706",
+      "title": "US stock exchanges begin 23/5 trading, moving closer to continuous equity market",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50786706",
+        "name": "mikhael",
+        "hn_url": "https://news.ycombinator.com/item?id=50786706"
+      },
+      "duration_sec": null,
+      "views": 47,
+      "comments": 20,
+      "published_at": "2026-12-06T19:16:58+00:00",
+      "summary": "",
+      "matched_keyword": "stock",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50783963",
+      "title": "You can now trade stocks around the clock, 5 days a week. Not many are happy",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50783963",
+        "name": "blinding-streak",
+        "hn_url": "https://news.ycombinator.com/item?id=50783963"
+      },
+      "duration_sec": null,
+      "views": 41,
+      "comments": 7,
+      "published_at": "2026-12-06T14:14:30+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -203,28 +260,9 @@
         "hn_url": "https://news.ycombinator.com/item?id=50627836"
       },
       "duration_sec": null,
-      "views": 435,
+      "views": 436,
       "comments": 809,
       "published_at": "2026-11-24T13:23:47+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50394906",
-      "title": "Anthropic IPO buyers see valuation as low as $1.1T",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50394906",
-        "name": "dgellow",
-        "hn_url": "https://news.ycombinator.com/item?id=50394906"
-      },
-      "duration_sec": null,
-      "views": 322,
-      "comments": 631,
-      "published_at": "2026-11-06T16:54:36+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
@@ -263,25 +301,6 @@
       "views": 151,
       "comments": 20,
       "published_at": "2026-11-23T23:03:13+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50395318",
-      "title": "Anthropic IPO valuation talks drop to $1.3T",
-      "url": "https://epyhia.com/anthropic-ipo-valuation-talks-drop-to-1-3-trillion-as-major-investors",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50395318",
-        "name": "arbuge",
-        "hn_url": "https://news.ycombinator.com/item?id=50395318"
-      },
-      "duration_sec": null,
-      "views": 93,
-      "comments": 2,
-      "published_at": "2026-11-06T17:21:15+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
@@ -507,8 +526,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50764475"
       },
       "duration_sec": null,
-      "views": 404,
-      "comments": 240,
+      "views": 408,
+      "comments": 250,
       "published_at": "2026-12-04T18:03:19+00:00",
       "summary": "",
       "matched_keyword": "IPO",
@@ -529,6 +548,25 @@
       "views": 149,
       "comments": 80,
       "published_at": "2026-11-18T16:41:22+00:00",
+      "summary": "",
+      "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50759372",
+      "title": "OpenAI trails internal targets in year-end push to increase revenue",
+      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50759372",
+        "name": "vinayakborkar",
+        "hn_url": "https://news.ycombinator.com/item?id=50759372"
+      },
+      "duration_sec": null,
+      "views": 63,
+      "comments": 71,
+      "published_at": "2026-12-04T11:26:34+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
@@ -569,6 +607,25 @@
       "published_at": "2026-11-17T10:25:11+00:00",
       "summary": "",
       "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50787125",
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50787125",
+        "name": "konnora",
+        "hn_url": "https://news.ycombinator.com/item?id=50787125"
+      },
+      "duration_sec": null,
+      "views": 109,
+      "comments": 20,
+      "published_at": "2026-12-06T20:02:17+00:00",
+      "summary": "",
+      "matched_keyword": "earnings",
       "lang": "en"
     },
     {
