@@ -1,245 +1,238 @@
 {
-  "date": "2026-12-06",
-  "intro": "今天最重要的信号有两个：一是 Nvidia 的治理危机已经从八卦升级成财务事件——延迟季报、承认内控存在 material weakness、PwC 审计不再可靠，Jensen Huang 在国会听证上说了 138 次「我不记得」；二是 OpenAI 与 Anthropic 罕见联合声明，称各自独立发现了互联网密码学底层的弱点。前者是 AI 资本链条的信用裂缝，后者是安全议题第一次由模型公司主动引爆。",
+  "date": "2026-12-07",
+  "intro": "今天最重要的信号是 Nvidia 的治理危机：黄仁勋被董事会重新任命为 CEO 后，国会两党轮番质询、季度财报因内控重大缺陷延期、PwC 审计被指不再可靠，这一连串事件已经从公司治理问题升级为国家级风险。另一条线是 TSMC 的 C.C. Wei 当面点名 ASML、Lam、Applied Materials——晶圆供给已经卡在设备端，AI 算力的瓶颈从需求侧移到了制造侧。",
   "headlines": [
     {
       "rank": 1,
       "domain": "AI 算力 / 半导体",
-      "id": "hn:50776695",
-      "url": "https://www.afr.com/world/north-america/nvidia-delays-quarterly-report-says-pwc-audit-no-longer-reliable-20261205-p61k21",
-      "source": "onemoresoop",
+      "id": "hn:50767641",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "source": "recsv-heredoc",
       "stars": 5,
-      "title": "Nvidia 推迟季报、自认内控存在 material weakness，PwC 审计被判定不再可靠",
-      "lead": "这不是一次普通的财报延期。Nvidia 在 NT-10Q 里承认财务报告内部控制存在重大缺陷，并把问题指向「tone at the top」——也就是管理层本身；同时表示 PwC 此前的审计意见已不可依赖。时间点很微妙：Huang 刚在参议院银行委员会就芯片走私接受质询，TechCrunch 统计他在闭门听证里说了 138 次「我不记得」、122 次「我不知道」。",
+      "title": "Nvidia 因内控重大缺陷延期发布季报，PwC 审计被指不再可靠",
+      "lead": "Nvidia 把季度财报往后推，理由是财务报告内部控制存在 material weakness，同时表示 PwC 的审计意见已不能依赖。这不是一次普通的会计调整——它发生在黄仁勋被董事会重新任命为 CEO、国会就国家安全问题连续质询之后。财报延期叠加审计信任崩塌，意味着市场拿不到一份干净的季度数字来给这家 AI 牛市的核心资产定价。",
       "confirmed": [
-        "Nvidia 向 SEC 提交 NT-10Q，正式推迟季度报告",
-        "公司承认财务报告内部控制存在 material weakness",
-        "Nvidia 表示 PwC 此前的审计意见不再可靠",
-        "SEC 文件将问题归因于「tone at the top」，即高层基调",
-        "Huang 在国会闭门听证中反复表示不记得、不知道"
+        "Nvidia 正式宣布延期发布季度财报，援引财务报告内部控制存在 material weakness",
+        "公司称 PwC 此前出具的审计意见不再可靠，需重新评估",
+        "延期发生在黄仁勋被董事会重新任命为 CEO 之后数周",
+        "国会两党已就其对华出口与国家安全问题举行公开听证",
+        "公司已向 SEC 提交 NT-10Q 表格说明延期"
       ],
       "judgment": [
-        "内控缺陷的具体范围与是否涉及收入确认，目前未披露",
-        "PwC 是否会重新审计、是否触发重述，尚无定论",
-        "Huang 的 CEO 职位是否再度动摇，Polymarket 已有资金下注但无实据",
-        "芯片走私调查与财务问题是否同源，仍是猜测",
-        "对下游云厂商与 AI 创业公司的供货合同影响尚未显现"
+        "material weakness 的具体范围尚未披露，是否涉及收入确认或关联交易不明",
+        "PwC 是否会辞任或扩大审计范围，目前没有官方说法",
+        "延期是否触发债务契约或指数调整条款，尚无确认",
+        "黄仁勋在闭门听证中 138 次回答「I do not recall」，其个人法律风险是否升级仍属未知",
+        "AI 资本开支叙事是否因此被重新定价，取决于下一份财报能否如期给出"
       ],
-      "implication": "你如果关注 AI 产业链，这条比任何模型发布都重要——它动的是「AI 资本开支能不能持续」这个前提。别急着交易或下结论，但要把 Nvidia 的 10-Q 补交时间记进日历，那才是真正的分水岭。做 content-curator 这类项目时，也值得观察一件事：当上游供应商出现治理风险，依赖它的 Agent 工具链会怎么被重新定价。"
+      "implication": "如果你在跟踪 AI 算力链，这条比任何模型发布都重要：Nvidia 是整个链条的定价锚，锚的财务可信度出问题，下游所有估值都要打折。建议把「Nvidia 财报是否按期发布」加进你的观察清单，并留意它对上游设备、HBM、云厂商资本开支指引的传导。"
     },
     {
       "rank": 2,
-      "domain": "大厂 AI 动态",
-      "id": "rss:https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "source": "Anthony Ha",
+      "domain": "AI 算力 / 半导体",
+      "id": "rss:https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply",
+      "source": "Anton Shilov",
       "stars": 5,
-      "title": "OpenAI 与 Anthropic 联合声明：各自发现互联网密码学底层弱点，但「不是眼前威胁」",
-      "lead": "两家直接竞争对手发联合声明本身就罕见。声明说他们分别独立识别出支撑互联网安全的密码学中的弱点，这些缺陷「嵌在数学里」，同时强调不构成即时威胁。The Verge 的报道提到这轮研究已经惊动了联邦安全机构。措辞很克制，但「嵌在数学里」这个说法意味着修复不是打补丁能解决的。",
+      "title": "TSMC 的 C.C. Wei 当面点名 ASML、Lam、Applied Materials：设备短缺才是晶圆供给的真正瓶颈",
+      "lead": "在一屋子客户和设备商 CEO 面前，台积电的魏哲家把话说得很直：坏消息是没有多余晶圆，好消息是你们都在场，现在所有人都知道问题出在哪。他把全球算力短缺的根因指向 fab 设备供应，而不是需求。这句话的分量在于，它把 AI 算力叙事从「买不到 GPU」改写成「造不出晶圆」。",
       "confirmed": [
-        "OpenAI 与 Anthropic 发布联合声明",
-        "双方称是各自独立发现的密码学弱点",
-        "缺陷被描述为嵌入在密码学数学基础中",
-        "两家均表示不构成即时威胁",
-        "报道称相关研究已引起联邦安全机构警觉"
+        "台积电负责人公开表示当前没有额外晶圆产能可分配",
+        "其将设备短缺指认为晶圆供给触顶的根因，点名 ASML、Lam Research、Applied Materials",
+        "表态发生在有客户与设备商 CEO 同时在场的场合",
+        "全球先进制程与先进封装产能持续紧张",
+        "AI 芯片需求推动 wafer 供给处于满载状态"
       ],
       "judgment": [
-        "具体是哪些算法、哪个环节，声明未公开",
-        "是否与后量子迁移有关，目前只能推测",
-        "「非即时威胁」是技术判断还是公关措辞，无法验证",
-        "联邦机构是否已启动应对，没有公开信息",
-        "对 TLS、证书体系的实际影响范围未知"
+        "设备短缺的缓解时间表未给出，2027 年前是否改善不明",
+        "ASML 等厂商是否会因此获得更强议价权，尚待观察",
+        "短缺对消费级 GPU 与游戏显卡供给的挤压程度仍属推测",
+        "台积电海外扩产能否实质缓解瓶颈，没有量化数据",
+        "这是否会改变云厂商的长期采购合约结构，尚无证据"
       ],
-      "implication": "这条对你的直接价值不在密码学本身，而在「模型公司开始主动披露安全研究」这个行为模式。你做 Agent 项目时，任何涉及密钥、OAuth、第三方 API 的环节都该假设底层会有变动——把凭据管理做成可替换的一层，而不是硬编码。另外，这条适合作为你判断「哪家模型公司更值得长期押注」的一个观察点。"
+      "implication": "这条解释了为什么 Nvidia 削减游戏 GPU 供给 20-30%——产能被 AI 挤占不是营销话术，是设备端的硬约束。你做 AI 工程选型时，把「推理成本不会快速下降」当作默认假设更稳妥，本地部署和推理优化的价值会比预期更持久。"
     },
     {
       "rank": 3,
-      "domain": "AI",
-      "id": "bvid:BV1h3W76wEem",
-      "url": "http://www.bilibili.com/video/av117580048108571",
-      "source": "技术爬爬虾",
+      "domain": "大厂 AI 动态",
+      "id": "rss:https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "Jagmeet Singh",
       "stars": 4,
-      "title": "Claude Desktop 把 Claude Code、Design、Cowork 收进同一个客户端，Code 从 CLI 进化成桌面完全体",
-      "lead": "这条值得看的原因是它记录了一个产品形态的转折：Claude Code 原本是黑乎乎的命令行工具，现在被并进桌面客户端，和 Design、Cowork 并列。视频演示了搭配 Opus 5.5 的完整工作流。对重度玩家来说，这意味着 Agent 的入口正在从终端往 GUI 迁移，配置和权限模型也会跟着变。",
+      "title": "Vibe-coding 创业公司 Anything 关停 AI app builder，一年前估值刚过 1 亿美元",
+      "lead": "Anything 通知其 app 构建客户迁移到竞争对手 Replit，距离它达到 1 亿美元估值大约一年。这是 vibe coding 赛道第一起有明确估值坐标的关停案例。它值得注意的地方不是又一家公司死了，而是「自然语言生成 app」这个品类在商业化上的天花板开始显形——用户愿意试，但不愿意持续付费。",
       "confirmed": [
-        "Claude Desktop 近期有一波功能更新",
-        "Claude Code 已被整合进桌面客户端",
-        "同一客户端内还包含 Claude Design 与 Claude Cowork",
-        "演示基于 Opus 5.5 模型",
-        "视频发布于 2026-11-08，属近期内容"
+        "Anything 已关停其 AI app builder 产品",
+        "公司建议客户迁移至 Replit",
+        "关停发生在达到 1 亿美元估值约一年后",
+        "vibe coding 赛道近期有多款工具在功能上高度同质",
+        "Replit 成为承接其客户的指定去向"
       ],
       "judgment": [
-        "桌面版与 CLI 版在 Hooks、Skills、Subagents 支持上是否完全对齐，未验证",
-        "权限系统的行为是否一致，视频未深入",
-        "是否会影响现有 cc-connect 这类远程方案，未知",
-        "长期看 CLI 会不会被弱化，只是推测"
+        "关停的具体原因（现金流、留存、成本）未公开",
+        "1 亿美元估值是股权融资还是二级交易价格，报道未明确",
+        "该品类整体是否进入整合期，单一样本不足以定论",
+        "迁移客户的留存率与付费转化仍未知",
+        "是否会有更多同类工具跟进关停，属推测"
       ],
-      "implication": "你在做 content-curator，如果目前是纯 CLI 跑 Claude Code，值得花半小时看这条，判断要不要把工作流迁到桌面端——尤其是 Skills 和子 Agent 的配置方式可能不同。迁移前先在一台机器上并行跑一周，别直接切。"
+      "implication": "你在做 content-curator 这类个人 Agent 项目，这条是反面教材：工具层的护城河比想象中浅，纯「生成」能力很快被模型厂商和大平台吃掉。把价值放在工作流、数据积累和长期使用习惯上，而不是「一句话生成」这个卖点。"
     },
     {
       "rank": 4,
-      "domain": "金融",
-      "id": "hn:50754549",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "source": "alwillis",
+      "domain": "大厂 AI 动态",
+      "id": "rss:https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "Terrence O’Brien",
       "stars": 4,
-      "title": "Claude 上线 Personal Finance：把个人财务数据接进对话式 Agent",
-      "lead": "Anthropic 在 Claude 里推出 Personal Finance 功能，官方资源页直接发布。这是模型公司往「个人数据 + Agent」方向走的又一步，和它 IPO 后的商业化压力直接相关。放在今天 Nvidia 治理危机、AI 资本开支被质疑的背景下看，这类 to C 订阅型功能是模型公司证明收入可持续的具体动作。",
+      "title": "Apple 可能为 AI agent 建一个 App Store，Siri 的第三方扩展或走分发渠道",
+      "lead": "报道称 Apple 正把 Siri 改造成完整的 agentic 聊天机器人，并计划接入第三方服务；此前外界猜测这些第三方扩展会以某种商店形式分发。如果成立，这会是 agent 第一次被平台方当作「应用」来管理和抽成。对做 Agent 的人来说，分发规则比模型能力更值得盯。",
       "confirmed": [
-        "Anthropic 官方发布 Personal Finance in Claude",
-        "功能位于 claude.com 官方资源页",
-        "属于面向个人用户的产品功能",
-        "发布时点在其 IPO 之后"
+        "Apple 正在将 Siri 改造为具备 agent 能力的对话产品",
+        "公司计划让 Siri 接入第三方服务",
+        "外界对第三方扩展的分发形式存在「AI agent 商店」的猜测",
+        "Apple 尚未公布具体的分发与抽成规则"
       ],
       "judgment": [
-        "具体接入哪些数据源、是否需第三方授权，官方页未细说",
-        "数据留存与隐私边界如何，尚不清楚",
-        "是否收费、如何定价，未明",
-        "对 Anthropic 收入的实质贡献，短期无法评估"
+        "「AI agent App Store」目前仍是推测，不是官方发布",
+        "第三方 agent 的审核标准与权限边界完全未知",
+        "是否允许 agent 自主调用其他 app 的能力，没有说法",
+        "对开发者的抽成比例与上架门槛属未定事项",
+        "上线时间表不明"
       ],
-      "implication": "这条对你的意义是产品参考：Personal Finance 本质是一个「个人数据 + 工具调用 + 对话」的 Agent 形态，和你做 content-curator 的结构同构。看它怎么处理授权、怎么组织工具、怎么呈现结果，比看十篇 Agent 教程有用。另外提醒一句：涉及财务数据的功能，先读隐私条款再动手。"
+      "implication": "如果 Apple 真的把 agent 当应用来分发，你的 content-curator 未来可能有两种形态：独立服务，或作为某个平台商店里的一个 agent。现在就该想清楚你的核心资产是可迁移的（prompt、工作流、用户数据），而不是绑死在某个客户端上。"
     },
     {
       "rank": 5,
-      "domain": "AI 算力 / 半导体",
-      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more",
-      "source": "Joel Loynds",
+      "domain": "金融",
+      "id": "hn:50786706",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "source": "mikhael",
       "stars": 4,
-      "title": "有人用 Claude 设计中央计算机，把 1994 年 Jeep Cherokee 改成 AI 可控整车",
-      "lead": "一个 YouTuber 最初只是想让老车通过排放检测，最后用 Claude 设计了一套中央计算机，现在能控制雨刷、车灯、监控油量，而且不绑定单一模型——ChatGPT 或任何 AI 都能接管。这是「AI + 嵌入式 + 老硬件」的完整工程案例，对你这种电子信息工程背景的人来说，比任何 Agent 教程都更接近真实系统。",
+      "title": "美股开始 23/5 交易，向连续交易市场再迈一步",
+      "lead": "Nasdaq、NYSE 与 NYSE Arca 启动每周 5 天、每天 23 小时的交易时段。这不是技术升级的花边新闻，它改变的是价格发现的时间结构：财报、听证、突发新闻不再等到开盘才被定价。对 AI 相关标的尤其明显——Nvidia 这类公司的消息经常在亚洲时段落地。",
       "confirmed": [
-        "改造对象是 1994 年 Jeep Cherokee",
-        "中央计算机由 Claude 参与设计",
-        "已能控制雨刷、车灯并监控油量",
-        "不绑定单一模型，ChatGPT 等均可操作",
-        "最初目的是通过排放检测"
+        "美股主要交易所开始实行 23/5 交易时段",
+        "覆盖 Nasdaq、NYSE 与 NYSE Arca",
+        "每周交易 5 天，每日 23 小时",
+        "此举使美股更接近连续交易市场",
+        "NPR 报道称市场参与者对此反应不一"
       ],
       "judgment": [
-        "安全边界如何保证，报道未涉及",
-        "是否涉及 CAN 总线逆向，细节不明",
-        "长期可靠性未经时间验证",
-        "是否开源、硬件清单是否公开，未知"
+        "延长时段的流动性深度是否足够，尚无数据",
+        "散户与机构的行为差异会如何演化，属观察项",
+        "是否加剧盘后消息驱动的波动，未经验证",
+        "监管层对连续交易的后续态度不明",
+        "对亚洲时段 AI 消息定价效率的实际影响待评估"
       ],
-      "implication": "这条是你专业和兴趣的交点：嵌入式 + Agent + 真实硬件。如果你想把 content-curator 往「简历亮点」推，这类项目形态值得借鉴——不是又一个聊天机器人，而是让模型去操作一个物理系统。可以先从你手边的 STM32 板子起步，把「模型输出 → 硬件动作」这条链路跑通一次。"
+      "implication": "你关注 AI 与大厂动态，很多消息在北京时间深夜落地。23/5 之后，这些消息会更快反映在价格上，而不是等到你早上看盘。如果你做任何与市场情绪相关的判断，时间窗口被压缩了。"
     }
   ],
   "shortlist": [
     {
       "domain": "AI 算力 / 半导体",
-      "title": "Tencent、Alibaba、ByteDance 在美国管制后把 Nvidia 预算转向国产芯片",
-      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
-      "source": "yogthos",
-      "one_liner": "三家中国大厂集体转向国产芯片，是 Nvidia 中国收入的结构性变化，但 Reuters 原文信息量有限，放备选。"
+      "title": "Nvidia 与 SpaceX 合作，把数据中心送上太空",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "source": "jonbaer",
+      "one_liner": "算力基建的想象力边界又被推了一次，但工程可行性远未验证，放备选池观察后续。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "TSMC 亚利桑那工厂追加 1000 亿美元投资",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "Kirsten Korosec",
-      "one_liner": "1000 亿美元是硬数字，但属于扩产叙事的延续，缺新变量，头条位让给治理危机。"
+      "title": "四起联邦案件追踪 9.74 亿美元 Nvidia 芯片流入中国",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "source": "ryanedennis",
+      "one_liner": "出口管制的执行细节比政策声明更有信息量，但属于既有叙事的增量。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "Micron 退出手机 NAND 业务，产能全面转向数据中心 SSD",
-      "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
-      "source": "Anton Shilov",
-      "one_liner": "存储产能向 AI 数据中心倾斜的又一实证，消费电子涨价压力会传导，值得知道但非本周核心。"
+      "title": "Nvidia 据报再砍 Q4 游戏 GPU 供给 20-30%",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "source": "extasetoi12",
+      "one_liner": "与 TSMC 设备瓶颈互为印证，但单一来源的供应链传闻，证据等级不够上头条。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "Marvell 取消原生 UALink 交换机，CEO 称「以太网永远赢」",
-      "url": "https://www.tomshardware.com/networking/ualink-adopters-drop-the-technology-as-marvell-cancels-native-ualink-switches-as-they-say-in-the-networking-business-ethernet-always-wins-says-ceo-during-earnings-call",
-      "source": "Anton Shilov",
-      "one_liner": "互联标准之争的一次明确站队，对理解 AI 集群组网路线有参考价值，但偏基础设施细节。"
+      "title": "Intel 将 12/13/14 代 Core 的超线程 bug 标记为「No Fix」",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it",
+      "source": "Shane Downing",
+      "one_liner": "对用老平台做本地推理的人是实际影响，但 BIOS 可缓解，紧迫度中等。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "Intel Foundry 客户考虑入股，CFO 称「我们不需要融资」",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered",
-      "source": "Anton Shilov",
-      "one_liner": "客户用股权锁定产能，是代工紧张的新信号，但信息仍停留在「考虑」阶段。"
+      "title": "开发者让 Claude 操控 100 美元无传感器无人机找隐藏图片",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds",
+      "source": "Shane Downing",
+      "one_liner": "agent 操控物理世界的具体案例，有工程细节，但更偏 demo 而非产业信号。"
     },
     {
       "domain": "大厂 AI 动态",
-      "title": "OpenAI 年化收入据报徘徊在 500 亿美元，季度增长停滞",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "Julie Bort",
-      "one_liner": "500 亿年化但季度停滞，配合两个新前沿模型的计费问题，是 AI 商业化的关键数据点，可惜是「据报」。"
-    },
-    {
-      "domain": "大厂 AI 动态",
-      "title": "OpenAI 限制其独立评估者，Apollo Research 高管公开抱怨",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "Tim Fernholz",
-      "one_liner": "安全评估的独立性受质疑，是治理议题，但影响面窄于头条的密码学声明。"
-    },
-    {
-      "domain": "大厂 AI 动态",
-      "title": "YouTube 宣布「完全由 AI 生成」的音轨不再计入订阅分成",
+      "title": "YouTube 开始对「完全由 AI 生成」的音乐切断订阅分成",
       "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
       "source": "Anthony Ha",
-      "one_liner": "平台对 AI 内容的第一次明确经济切割，值得关注，但未到产业级影响。"
+      "one_liner": "平台对 AI 内容变现的规则开始收紧，对做 AI 内容的人是明确信号，但未到头条量级。"
     },
     {
       "domain": "大厂 AI 动态",
-      "title": "Chamberlain 给自己永久数据授权，可能用于训练 AI",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "source": "Sean Hollister",
-      "one_liner": "智能家居 ToS 的典型越界案例，对做个人项目的你有警示意义，但事件本身影响有限。"
+      "title": "OpenAI 与 Anthropic 联合表态：新发现的密码学漏洞「不是即时威胁」",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "Anthony Ha",
+      "one_liner": "两家竞争对手罕见联合发声，但内容本身是降温而非披露，信息密度有限。"
+    },
+    {
+      "domain": "大厂 AI 动态",
+      "title": "Google Antigravity 周活达 500 万，重置 Gemini 配额",
+      "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+      "source": "Bitvexel",
+      "one_liner": "agent 开发平台的真实使用数据，但来源是二手博客，需等官方口径。"
+    },
+    {
+      "domain": "大厂 AI 动态",
+      "title": "Pebble 推出 75 美元戒指，把 AI agent 放到指尖",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "source": "Ivan Mehta",
+      "one_liner": "agent 硬件化的一个方向，但产品成熟度与实用性都还早。"
+    },
+    {
+      "domain": "股票",
+      "title": "Anthropic IPO 后跌破 83 美元发行价",
+      "url": "https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/",
+      "source": "thm",
+      "one_liner": "AI 泡沫叙事的核心样本，但事件已过去两周，新颖度不足以进头条。"
+    },
+    {
+      "domain": "股票",
+      "title": "Aschenbrenner 的 Situational Awareness 告知投资者三季度亏损 65%",
+      "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+      "source": "vismit2000",
+      "one_liner": "AI 主题基金的真实回撤数字，对判断市场情绪有用，但属单点数据。"
+    },
+    {
+      "domain": "金融",
+      "title": "Claude 上线个人理财功能",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "source": "alwillis",
+      "one_liner": "Anthropic 向消费级金融场景延伸，与你的 Agent 项目相关，但产品细节披露少。"
     },
     {
       "domain": "金融",
       "title": "高盛称已看到 AI 取代美国岗位的首批迹象",
       "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
       "source": "cybermango",
-      "one_liner": "就业冲击从预测变成观察，是重要转折，但 Yahoo 转述缺原始数据，放备选。"
+      "one_liner": "就业影响的早期信号，但「首批迹象」这类表述缺乏可核验的方法论。"
     },
     {
       "domain": "金融",
-      "title": "Aschenbrenner 的 Situational Awareness 告知投资者第三季度亏损 65%",
-      "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
-      "source": "vismit2000",
-      "one_liner": "AI 主题基金单季亏 65%，是 AI 资本叙事反转的具体注脚，和 Nvidia 治理危机互为印证。"
-    },
-    {
-      "domain": "金融",
-      "title": "巴西税务局的税务计算器以 MIT 协议在 GitHub 开源",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
-      "source": "dvaplima",
-      "one_liner": "政府级税务逻辑开源，工程上很有意思，但和你的方向关联弱，纯备选。"
-    },
-    {
-      "domain": "股票",
-      "title": "Anthropic 跌破 83 美元 IPO 发行价，上市后急速反转",
-      "url": "https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/",
-      "source": "thm",
-      "one_liner": "1.5 万亿估值上市后破发，是 AI 泡沫讨论的硬证据，但已是 11 月底旧闻，头条位让给更新的 Nvidia 事件。"
-    },
-    {
-      "domain": "股票",
-      "title": "纳斯达克抹平 2026 年全部涨幅，AI 抛售拖累 Anthropic 上市第二日",
-      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-      "source": "cdrnsf",
-      "one_liner": "指数级别的回撤数据，比单只股票更能说明情绪，但同样属旧闻，作为背景保留。"
+      "title": "美联储担心 AI agent 可能触发银行挤兑",
+      "url": "https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566",
+      "source": "pera",
+      "one_liner": "agent 系统性风险的监管视角，概念有意思，但报道偏转述、缺一手文件。"
     },
     {
       "domain": "电子信息与芯片",
-      "title": "Polymarket 上两个「可疑账户群」在 Huang 复职事件上获利超 34 万美元",
+      "title": "Polymarket 上黄仁勋复职相关内幕交易调查",
       "url": "https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/",
       "source": "oska",
-      "one_liner": "预测市场内幕交易的调查线索，和 Nvidia 治理危机同源，但证据链尚在民间调查阶段。"
-    },
-    {
-      "domain": "电子信息与芯片",
-      "title": "Foreign Policy：Huang 回归是美国史上最大的国家安全丑闻",
-      "url": "https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/",
-      "source": "ortusdux",
-      "one_liner": "观点文章，立场鲜明但非事实增量，作为头条 1 的舆论背景补充。"
+      "one_liner": "预测市场与公司治理丑闻的交叉点，但来源是个人站点，证据链需自行判断。"
     }
   ],
   "_meta": {
     "scored_by": "deepseek/deepseek-chat",
-    "scored_at": "2026-12-06T13:49:31+0000"
+    "scored_at": "2026-12-07T14:30:38+0000"
   }
 }
