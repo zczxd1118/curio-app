@@ -2,26 +2,26 @@
 
 > 今日 1 条头条 + 1 条备选
 
-_今天最重要的两个信号：一是 Nvidia 的治理危机已经从八卦升级为财务事件——季报延期、PwC 审计不再可信、内部控制被认定存在 material weakness，同时 Jensen Huang 在国会听证上 138 次「不记得」；二是 TSMC 的 C.C. Wei 当面把 ASML、Lam、Applied Materials 的 CEO 叫到台前，直说「没有多余晶圆」，算力短缺的根因被明确指认为设备产能。这两件事叠起来，意味着未来 6 个月 AI 产业的瓶颈不在模型、在供给与信任。_
+_今天最重要的信号有两个：一是 Nvidia 的治理危机已经从人事八卦升级成财务问题——延迟季报、PwC 审计不再可信、内部控制存在重大缺陷，叠加黄仁勋在国会听证会上的表现，AI 算力的最大单一变量正在变成不确定性来源。二是 TSMC 的 C.C. Wei 当面把 ASML、Lam、Applied Materials 的 CEO 叫到一起说"没有多余晶圆"，说明瓶颈已经从需求端彻底转到设备端。你该把注意力从"哪个模型更强"移到"算力和供应链能不能跟上"。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Anthropic IPO 跌破 83 美元发行价，上市后急转
+### 1. Anthropic IPO 后跌破 83 美元发行价，护盘头寸已平仓
 
-**[股票]** · ⭐⭐⭐ · _Reuters / HN_
+**[股票]** · ⭐⭐⭐ · _anon373839_
 
-AI 泡沫叙事的关键数据点，但事件已过去两周。
+承销商撤掉稳定股价的头寸，是 IPO 后最值得盯的一个技术性信号。
 
-📺 [打开原文](https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/)
+📺 [打开原文](https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20)
 
 ---
 
 ## 📋 备选阅读
 
-- [Nasdaq 抹平 2026 全年涨幅，AI 抛售拖累 Anthropic 上市第二日](https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off) —— 宏观层面的 AI 情绪指标，适合放进周报而非日报。
-  _The Guardian / HN_
+- [Anthropic IPO 失败加深华尔街 4 万亿美元 AI 市值蒸发](https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90) —— 把单一 IPO 和整体 AI 板块回撤绑在一起叙事，读的时候要拆开看因果。
+  _qlte_
 
 ---
 

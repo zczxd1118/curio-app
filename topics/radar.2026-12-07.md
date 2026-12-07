@@ -1,97 +1,93 @@
 # Curio 趋势雷达 · 2026-12-07
 
-> 你的私人主编 · 今日跨域精选 5 条头条 + 16 条备选
+> 你的私人主编 · 今日跨域精选 5 条头条 + 15 条备选
 
-_今天最重要的两个信号：一是 Nvidia 的治理危机已经从八卦升级为财务事件——季报延期、PwC 审计不再可信、内部控制被认定存在 material weakness，同时 Jensen Huang 在国会听证上 138 次「不记得」；二是 TSMC 的 C.C. Wei 当面把 ASML、Lam、Applied Materials 的 CEO 叫到台前，直说「没有多余晶圆」，算力短缺的根因被明确指认为设备产能。这两件事叠起来，意味着未来 6 个月 AI 产业的瓶颈不在模型、在供给与信任。_
+_今天最重要的信号有两个：一是 Nvidia 的治理危机已经从人事八卦升级成财务问题——延迟季报、PwC 审计不再可信、内部控制存在重大缺陷，叠加黄仁勋在国会听证会上的表现，AI 算力的最大单一变量正在变成不确定性来源。二是 TSMC 的 C.C. Wei 当面把 ASML、Lam、Applied Materials 的 CEO 叫到一起说"没有多余晶圆"，说明瓶颈已经从需求端彻底转到设备端。你该把注意力从"哪个模型更强"移到"算力和供应链能不能跟上"。_
 
 ---
 
 ## 🌟 AI 算力 / 半导体
 
-### 1. TSMC 的 C.C. Wei 当面点名 ASML、Lam、Applied Materials 三位 CEO：没有多余晶圆，根因是设备产能
+### 1. Nvidia 延迟季报，称内部控制存在"重大缺陷"、PwC 审计不再可靠
 
-**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _Anton Shilov / Tom's Hardware_
+**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _recsv-heredoc_
 
-在一场满座客户的场合，台积电掌门人 C.C. Wei 把 ASML、Lam Research、Applied Materials 的 CEO 一起摆到台面上，说了句「好消息是你们都在，坏消息是我们没有多余晶圆」。这句话把 AI 算力短缺的责任链从「台积电产能不足」重新指向了上游设备交付。过去两年市场一直把瓶颈算在先进封装和 HBM 上，现在台积电自己给出了另一个答案。
-
-| ✅ 已确认 | ⚖️ 尚属判断 |
-|---|---|
-| C.C. Wei 在客户与设备商同场的会议上公开表示台积电没有额外晶圆可供 | 设备商能否在 2027 年前把交付周期压回可接受区间，目前没有任何一方给出时间表 |
-| 他明确把晶圆供给吃满的根因归为 fab 设备（光刻/沉积/刻蚀）短缺，而非单纯需求过热 | 这是否意味着台积电会推迟部分客户的产能分配，尚未有具体名单 |
-| 被点名的三家为 ASML、Lam Research、Applied Materials，均为台积电关键设备供应商 | 市场是否会因此重估设备三巨头的议价能力，属于待观察 |
-| 该表态发生在 2026 年 12 月初，属于最新一轮公开喊话 | 「没有多余晶圆」是谈判话术还是硬约束，需要看下季度法说会数字 |
-
-**📖 主编点评**
-
-你如果关注 AI 工程落地，这条比任何模型发布都更影响你未来一年的成本结构——推理算力价格大概率不会降。做 side project 时优先选能跑在消费级 GPU 或 API 按量计费的方案，别把架构押在「明年算力会便宜」上。
-
-📺 [打开原文](https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply)
-
----
-
-### 2. Nvidia 推迟季报，称内部控制存在 material weakness，PwC 审计「不再可靠」
-
-**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _WSJ / Hacker News_
-
-Nvidia 把季报往后推，理由是财务报告内部控制存在重大缺陷，并进一步表示 PwC 此前的审计意见不再可信。这不是一次普通的会计调整——它同时牵动审计师关系、10-Q 披露和此前的国会听证风波。同一周内，Jensen Huang 在闭门听证里说了 138 次「我不记得」、122 次「我不知道」。治理问题已经从新闻版面进入财务版面。
+Nvidia 推迟发布季报，理由是财务报告内部控制存在 material weakness，同时表示 PwC 此前的审计意见已不再可靠。这不是一次普通的会计调整——它发生在黄仁勋被重新任命为 CEO、国会就其国家安全问题连续开火之后。一家市值级别最高的公司同时出现治理、审计、政治三条线的裂缝，市场对 AI 算力叙事的定价基础正在被动摇。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Nvidia 官方宣布推迟季度报告发布 | material weakness 具体涉及哪些科目（收入确认？关联方？）尚未公开 |
-| 公司披露财务报告内部控制存在 material weakness | 是否会导致重述（restatement）目前没有官方说法 |
-| 公司表示 PwC 的审计意见不再可靠（AFR 与 WSJ 均有报道） | PwC 是否会辞任或扩大审计范围，属于未定 |
-| 同期 Huang 在国会闭门听证中大量使用「不记得/不知道」作答，TechCrunch 统计为 138 次与 122 次 | 对 GPU 供货与客户合约的实际影响，短期看不到但中期需警惕 |
-| 国会两党均对其提出批评，SNL 也做了讽刺段子 |  |
+| Nvidia 正式宣布推迟发布季度报告，未给出新的发布日期 | material weakness 的具体范围尚未披露，是否涉及收入确认或关联交易仍不明 |
+| 公司披露财务报告内部控制存在 material weakness（重大缺陷） | PwC 审计不可靠是否会导致财报重述，目前没有官方口径 |
+| Nvidia 称 PwC 此前的审计意见已不再可靠，需重新评估 | 黄仁勋在闭门听证中 138 次回答"不记得"，其个人去留仍是未定变量 |
+| 此前公司已因黄仁勋复任 CEO 一事遭到国会两党质询 | 市场是否会把这次延迟解读为 AI 需求见顶的信号，尚待开盘验证 |
+| 公司同时向 SEC 提交了 NT 10-Q 表格说明延迟原因 |  |
 
 **📖 主编点评**
 
-如果你在做任何依赖 Nvidia 生态的技术选型或投资判断，把「治理风险」正式加进你的变量表。对个人项目而言，这提醒你：单一供应商依赖是真实风险，推理层留一个 AMD/自研芯片的备选路径不亏。
+如果你在做任何与 AI 算力相关的判断——无论是买卡、选云厂商还是评估推理成本——现在要把"Nvidia 财报可信度"当成一个显式风险项写进去。短期最实际的动作是：不要基于 Nvidia 上一季的指引做 6 个月以上的容量承诺，等重述口径出来再说。
 
 📺 [打开原文](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)
 
 ---
 
-## 🌟 大厂 AI 动态
+### 2. TSMC 的 C.C. Wei 当面点名 ASML、Lam、Applied Materials：设备短缺才是晶圆供应见顶的根因
 
-### 3. Vibe-coding 创业公司 Anything 关停 AI app builder，距其 1 亿美元估值仅一年，建议客户迁往 Replit
+**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _Anton Shilov_
 
-**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _Jagmeet Singh / TechCrunch_
-
-Anything 曾是被拿来证明「vibe coding 能撑起一家公司」的样本之一，一年前估值 1 亿美元，现在关掉了核心的 AI app builder，并主动建议客户迁移到竞争对手 Replit。这条对重度使用 AI 编程工具的人是一个冷水信号：工具层的护城河比想象中浅，模型能力一旦被上游收编，中间层最先被挤掉。
+在一场满是在场客户的场合，TSMC 掌门人 C.C. Wei 把 ASML、Lam Research、Applied Materials 三家设备巨头的 CEO 叫到一起，原话是"好消息是你们都在这，现在大家都知道问题在哪了"——坏消息是台积电没有多余晶圆。这句话把全球算力短缺的责任链从"AI 需求太旺"精确地推到了"半导体设备产能"这一环。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Anything 关停其 AI app builder 产品 | 关停的具体原因（成本、留存、被上游挤压）公司未详细说明 |
-| 公司建议 app-building 客户迁移至 Replit | Replit 是否接手其用户数据或技术资产，未确认 |
-| 关停发生在达到 1 亿美元估值约一年之后 | 这是否代表整个 vibe-coding 工具赛道进入整合期，还需更多样本 |
-| 消息由 TechCrunch 于 2026-12-06 报道 | 对个人开发者的迁移成本有多大，取决于其导出能力 |
+| C.C. Wei 公开表示 TSMC 当前没有额外晶圆产能可分配 | 设备短缺的具体瓶颈环节（光刻 / 沉积 / 刻蚀）未逐项量化 |
+| 他将根因指向 fab 设备短缺，而非单纯的需求过热 | 2027 年前设备产能能否扩到匹配 AI 需求，目前只有厂商口径 |
+| ASML、Lam Research、Applied Materials 三家设备商 CEO 在场 | 这是否会推高代工报价、进而传导到 GPU 售价，尚属推演 |
+| 该表态发生在客户与设备商同席的公开场合，属罕见的当面施压 | 中国厂商在成熟制程上的替代速度是否会改变整体供需，未明朗 |
 
 **📖 主编点评**
 
-你在做 content-curator 这类个人 Agent 项目时，尽量把核心逻辑放在自己的代码和 prompt 里，别把工作流绑死在某一家 app builder 上。工具会死，你的 prompt 库和评测集不会。
+这条对你做 AI 产品最直接的含义是：未来 12 个月的推理成本下降曲线可能比预期平缓。如果你在规划 content-curator 这类需要长期跑 LLM 的项目，优先做缓存、批处理和本地小模型兜底，别把成本模型建立在"明年 token 更便宜"的假设上。
 
-📺 [打开原文](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)
+---
+
+## 🌟 大厂 AI 动态
+
+### 3. Vibe-coding 创业公司 Anything 关停 AI 应用构建器，距 1 亿美元估值仅一年
+
+**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _Jagmeet Singh_
+
+Anything 在达到 1 亿美元估值一年后关停了其 AI 应用构建器，并建议客户迁移到竞品 Replit。这是 vibe coding 赛道第一起有明确估值背书的关停案例。它说明"用自然语言生成完整应用"这个卖点，在留存和单位经济上还没跑通——而这对你正在做的个人 Agent 项目是一个值得读的反面样本。
+
+| ✅ 已确认 | ⚖️ 尚属判断 |
+|---|---|
+| Anything 已关停其 AI 应用构建器产品 | 关停的具体原因（成本、留存、被收购）公司未完整披露 |
+| 公司建议现有客户迁移至竞争对手 Replit | Replit 接手迁移用户是否付费，条款不明 |
+| 关停发生在公司达到 1 亿美元估值约一年之后 | 这是否预示同类 no-code 应用生成器集体退潮，尚需观察 |
+| 这是 vibe coding 赛道首个公开的、有估值背景的产品关停 | 对 Claude Code / Cursor 这类"给开发者用"的工具是否构成利好，属推断 |
+
+**📖 主编点评**
+
+你在做 content-curator 时应该吸取的教训很具体：Anything 卖的是"一句话出应用"，但真实用户要的是"能持续改、能维护"。你的项目定位应该反过来——强调可迭代、可读代码、可自己接手，而不是生成速度。这恰好也是简历上更值钱的叙事。
 
 ---
 
 ## 🌟 金融
 
-### 4. Claude 上线 Personal Finance：把个人财务数据接进对话式 Agent
+### 4. Claude 上线个人财务功能，Agent 开始直接接入你的账户数据
 
-**[金融]** · ⭐⭐⭐⭐ · _Hacker News / Anthropic_
+**[金融]** · ⭐⭐⭐⭐ · _alwillis_
 
-Anthropic 在 Claude 里推出了 Personal Finance 功能，把个人财务场景直接做进产品。这条在 HN 上拿到 215 点，说明开发者社区对「Agent 接管真实账户数据」既兴奋又警惕。它和 Fed 此前「AI Agent 可能引发 bank run」的担忧形成对照——同一个能力，一边是产品化，一边是监管风险。
+Anthropic 在 Claude 里推出了 Personal Finance 功能，让模型直接处理个人财务数据。这条在 HN 上拿到 215 分，讨论焦点不是功能本身，而是"把银行账户交给模型"的信任边界。对做 Agent 的人来说，这是一个明确的信号：头部厂商正在把 Agent 从"工具调用"推进到"持有凭证、操作真实资产"的深水区。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Anthropic 官方发布 Personal Finance in Claude 功能 | 具体接入了哪些数据源（银行 API？手工导入？）官方文章未在摘要中说明 |
-| 该功能在 Hacker News 获得 200+ 点讨论 | 数据留存与权限模型是否满足金融级合规，尚不明确 |
-| 功能定位为在 Claude 内处理个人财务相关任务 | 是否面向所有地区开放，未知 |
-| 发布时间为 2026 年 12 月初 | 监管层（如 Fed）会如何回应这类产品，属于待观察 |
+| Anthropic 官方发布 Claude 的 Personal Finance 功能 | 具体接入哪些金融机构、是否只读，官方说明尚不完整 |
+| 该功能允许 Claude 处理个人财务相关数据 | 数据是否用于训练、保留多久，需看隐私条款细节 |
+| 产品通过 claude.com 官方资源页公布 | 监管层面（金融数据授权）是否合规，未见明确表态 |
+| HN 讨论热度 215 分，社区关注点集中在数据信任 | 这是否会成为 Agent 持有凭证的通用范式，仍属早期 |
 
 **📖 主编点评**
 
-这是你研究 Agent 权限设计的好样本——真实账户数据 + LLM 的边界怎么划，是 content-curator 未来接任何外部数据时都要面对的问题。建议你实际用一次，重点看它的授权与撤销流程怎么设计。
+如果你打算给 content-curator 加"自动订阅付费内容"或"预算控制"这类能力，Claude 这个功能的设计值得拆开看——尤其是它怎么处理凭证隔离和用户确认环节。这类"Agent 碰钱"的交互模式，未来半年会是你简历项目里最能讲的一个技术点。
 
 📺 [打开原文](https://claude.com/resources/articles/introducing-personal-finance-in-claude)
 
@@ -99,22 +95,22 @@ Anthropic 在 Claude 里推出了 Personal Finance 功能，把个人财务场�
 
 ## 🌟 AI
 
-### 5. DeepSeek 开源 Super-agent：Harness 团队的新 Agent 架构，和传统 Agent 差在哪
+### 5. DeepSeek 开源 Super-agent，与 Claude Code 同模型对比实测差距明显
 
-**[AI]** · ⭐⭐⭐⭐ · _程序员鱼皮 / Bilibili_
+**[AI]** · ⭐⭐⭐⭐ · _程序员鱼皮_
 
-DeepSeek Harness 团队开源了 Super-agent，程序员鱼皮做了一期拆解：它和传统 Agent 的区别、怎么工作、是否真能提效。这是近期中文技术圈里少有的、带架构解释而非纯演示的 Agent 内容，对正在搭自己 Agent 的人有直接参考价值。
+DeepSeek Harness 团队开源了 Super-agent，鱼皮的这期视频拆了它和传统 Agent 的区别。更值得看的是另一条实测：同一个 DeepSeek Pro 0813 模型，分别跑在 Claude Code 和 DeepSeek Harness 里，任务完成质量差距比预期大——说明工具链（插件化、流程记录、缓存命中）对最终效果的影响，已经不亚于模型本身。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| DeepSeek Harness 团队开源了 Super-agent | Super-agent 的「super」具体体现在编排层还是工具层，需要看源码确认 |
-| 该视频由程序员鱼皮发布于 2026-11-05，播放量 60 万+ | 开源协议与可商用范围未在摘要中说明 |
-| 视频内容覆盖 Super-agent 与传统 Agent 的差异及工作原理 | 它与 Claude Code 的子 Agent / Skills 机制孰优，尚无中立评测 |
-| DeepSeek 同期有 Harness 工具链相关实测内容出现 | 社区复现效果是否稳定，属于待验证 |
+| DeepSeek Harness 团队开源了 Super-agent | Super-agent 的架构优势是否可复现，缺少第三方基准 |
+| 该 Agent 与传统 Agent 在架构上有明确区别 | 同模型差距中模型与 Harness 的贡献占比，尚无量化拆分 |
+| 社区已出现同模型跨 Harness 的对比实测 | 开源协议与商用限制需自行核对 |
+| 实测覆盖 FPS Demo、沙盘、动画等多类任务 | 这套 Harness 是否会被主流 IDE 集成，尚属未知 |
 
 **📖 主编点评**
 
-你正在做 content-curator，这条值得花 20 分钟看——重点不是结论，是它怎么拆子任务、怎么管上下文。看完直接对照你自己的 Agent 编排逻辑改一版。
+这条对你直接有用：它给了你一个可复现的实验模板——固定模型、换 Harness、比结果。你可以把 content-curator 的选稿环节做成同样的 A/B：同一批候选，换不同的 prompt 编排和工具调用顺序，记录命中率。这种"工程变量控制"的写法，比单纯说"我用了 Claude Code"在面试里强得多。
 
 📺 [打开原文](http://www.bilibili.com/video/av117564076202051)
 
@@ -124,50 +120,48 @@ DeepSeek Harness 团队开源了 Super-agent，程序员鱼皮做了一期拆解
 
 ### AI 算力 / 半导体
 
-- [Nvidia 与 SpaceX 合作，把数据中心送上太空](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) —— 568 点，方向够新但细节少，放备选观察其工程可行性。
-  _The Next Platform / HN_
-- [Nvdriver：面向 Nvidia GPU 的 clean-room 开源 Rust Linux 内核驱动](https://github.com/QuixiAI/nvdriver) —— 955 点，开源驱动是长期议题，但离你的日常工程还有距离。
-  _GitHub / HN_
-- [开源 Nvidia GPU 驱动将登陆 Windows，解锁 Linux 上的性能与锁定功能](https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations) —— 对本地跑模型的玩家有意义，但还不是本周主线。
-  _Tom's Hardware_
-- [SK Hynix 放弃在纽约建 450 亿美元 NAND 工厂的计划](https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/) —— 存储供给的地缘变量，值得记一笔但今天不展开。
-  _EE Times_
-- [Intel 将 12/13/14 代 Core 的 Hyper-Threading bug 标为「No Fix」](https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it) —— 硬件级 erratum，影响面广但和 AI 主线弱相关。
-  _Tom's Hardware_
+- [Nvidia 与 SpaceX 合作，把数据中心送上太空](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) —— 568 分的 HN 讨论，算力基建往轨道走，短期不影响你的成本模型，但值得知道产业在往哪押注。
+  _jonbaer_
+- [四起联邦案件追踪 9.74 亿美元 Nvidia 芯片流入中国](https://ailately.com/articles/chip-smuggling-route-to-china) —— 出口管制的执行细节，比政策条文更能说明真实供需缺口在哪。
+  _ryanedennis_
+- [开源 Rust 写的 Nvidia Linux 内核驱动 nvdriver](https://github.com/QuixiAI/nvdriver) —— 955 分的 clean-room 驱动项目，电子信息方向的人可以看它的 DMA 和中断处理实现。
+  _rreyes1979_
+- [Windows 将获得开源 Nvidia GPU 驱动分支](https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations) —— Linux 开源驱动移植到 Windows，对本地跑推理的人是实际利好，但还在早期。
+  _Jhet Borja_
+- [SK Hynix 放弃在纽约建 450 亿美元 NAND 工厂](https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/) —— 存储扩产被地缘政治劝退，是"设备与产能瓶颈"那条主线的另一面证据。
+  _Majeed Ahmad_
 
 ### 大厂 AI 动态
 
-- [Apple 可能为 AI Agent 建一个 App Store](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store) —— Agent 分发的平台化信号，但目前仍是「可能」，等实锤。
-  _The Verge_
-- [YouTube 开始对「完全 AI 生成」的音乐切断订阅分成](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/) —— 平台对 AI 内容的第一次实质性经济惩罚，值得关注后续连锁反应。
-  _TechCrunch_
-- [Google Antigravity 周活达 500 万，重置 Gemini 配额](https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset) —— 数字有意思，但来源是二手博客，可信度打折。
-  _HN_
-- [Gemini API 支持对话中途更新 system instructions](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) —— 对做 Agent 的人是实用更新，但属于增量特性。
-  _Google / HN_
+- [Apple 可能为 AI Agent 建一个 App Store](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store) —— 如果成真，Agent 的分发逻辑会重演移动应用生态，值得提前想你的项目怎么被"上架"。
+  _Terrence O’Brien_
+- [YouTube 开始对纯 AI 生成音乐取消订阅分成](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/) —— 平台对 AI 内容的变现闸门在收紧，做内容 Agent 的人要留意这条政策线。
+  _Anthony Ha_
+- [Google Antigravity 周活达 500 万，重置 Gemini 配额](https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset) —— Agent 类产品第一次出现明确的周活数字，500 万是个可参照的量级。
+  _Bitvexel_
+- [OpenAI 与 Anthropic 联合表态：新发现的密码学漏洞"不是即时威胁"](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/) —— 两家同时发声很罕见，说明联邦安全机构确实被惊动了，值得跟后续。
+  _Anthony Ha_
 
 ### 金融
 
-- [美股开启 23/5 交易，向连续交易市场靠近](https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html) —— 市场结构级变化，但和你的技术主线距离较远。
-  _CNBC / HN_
-- [Fed 担心 AI Agent 可能触发 bank run](https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566) —— 和 Claude Personal Finance 是同一枚硬币的两面，值得并读。
-  _Gizmodo / HN_
-- [Goldman Sachs 看到 AI 取代美国岗位的首批迹象](https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html) —— 就业侧信号，适合作为长期背景而非今日头条。
-  _Yahoo Finance / HN_
+- [美国股市启动 23/5 交易，接近连续交易市场](https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html) —— 交易时段结构变化，对做量化或盯盘的人是真变化，对普通读者是背景。
+  _mikhael_
+- [高盛称已看到 AI 取代美国岗位的首批迹象](https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html) —— 从"预测"变成"观察到"，措辞变化比结论本身更值得注意。
+  _cybermango_
+- [美联储担心 AI Agent 可能触发银行挤兑](https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566) —— 和 Claude 个人财务功能对照看很有意思：Agent 碰钱，监管已经在提前想后果。
+  _pera_
 
 ### 股票
 
-- [Anthropic IPO 跌破 83 美元发行价，上市后急转](https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/) —— AI 泡沫叙事的关键数据点，但事件已过去两周。
-  _Reuters / HN_
-- [Nasdaq 抹平 2026 全年涨幅，AI 抛售拖累 Anthropic 上市第二日](https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off) —— 宏观层面的 AI 情绪指标，适合放进周报而非日报。
-  _The Guardian / HN_
+- [Anthropic IPO 后跌破 83 美元发行价，护盘头寸已平仓](https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20) —— 承销商撤掉稳定股价的头寸，是 IPO 后最值得盯的一个技术性信号。
+  _anon373839_
+- [Anthropic IPO 失败加深华尔街 4 万亿美元 AI 市值蒸发](https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90) —— 把单一 IPO 和整体 AI 板块回撤绑在一起叙事，读的时候要拆开看因果。
+  _qlte_
 
 ### 电子信息与芯片
 
-- [Polymarket 上两个「可疑账户簇」在 Huang 回归事件上获利超 34 万美元](https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/) —— 内幕交易调查，和 Nvidia 治理主线相关，但证据链尚浅。
-  _HN_
-- [Foreign Policy：Huang 的回归是美国史上最大的国家安全丑闻](https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/) —— 观点文，351 点，作为 Nvidia 治理头条的对立视角可读。
-  _Foreign Policy / HN_
+- [Polymarket 上黄仁勋复任相关内幕交易调查](https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/) —— 484 分，预测市场的信息泄露问题第一次被具体追查，方法比结论更有意思。
+  _oska_
 
 ---
 
