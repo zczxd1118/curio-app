@@ -1,68 +1,68 @@
 # Curio · AI 算力 / 半导体 · 2026-12-07
 
-> 今日 2 条头条 + 6 条备选
+> 今日 2 条头条 + 5 条备选
 
-_今天最重要的信号有两个：一是 Nvidia 的治理危机从"人事八卦"升级成财务问题——延迟季报、称 PwC 审计不再可靠、披露内控重大缺陷，这比黄仁勋复任本身严重得多；二是 TSMC 的 C.C. Wei 当面把全球算力短缺的锅甩给 ASML、Lam、AMAT 的设备供给，说明瓶颈已从晶圆需求转到设备产能。AI 应用侧则是另一条线：vibe coding 创业公司 Anything 在估值 1 亿美元一年后关停产品，泡沫开始出清。_
+_今天最重要的两个信号：一是 Nvidia 的治理危机已经从八卦升级为财务事件——季报延期、PwC 审计不再可信、内部控制被认定存在 material weakness，同时 Jensen Huang 在国会听证上 138 次「不记得」；二是 TSMC 的 C.C. Wei 当面把 ASML、Lam、Applied Materials 的 CEO 叫到台前，直说「没有多余晶圆」，算力短缺的根因被明确指认为设备产能。这两件事叠起来，意味着未来 6 个月 AI 产业的瓶颈不在模型、在供给与信任。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Nvidia 延迟季报并称 PwC 审计"不再可靠"，披露内控重大缺陷——比黄仁勋复任严重得多
+### 1. TSMC 的 C.C. Wei 当面点名 ASML、Lam、Applied Materials 三位 CEO：没有多余晶圆，根因是设备产能
 
-**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _recsv-heredoc_
+**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _Anton Shilov / Tom's Hardware_
 
-Nvidia 推迟发布季报，理由是财务报告内部控制存在"重大缺陷"（material weakness），同时表示 PwC 此前的审计意见已不可依赖。这条与 11 月底以来的黄仁勋复任、国会听证、出口走私案串在一起，性质从治理争议变成了财务可信度问题。一家市值级别如此的公司主动说审计不可靠，是极少见的动作。
+在一场满座客户的场合，台积电掌门人 C.C. Wei 把 ASML、Lam Research、Applied Materials 的 CEO 一起摆到台面上，说了句「好消息是你们都在，坏消息是我们没有多余晶圆」。这句话把 AI 算力短缺的责任链从「台积电产能不足」重新指向了上游设备交付。过去两年市场一直把瓶颈算在先进封装和 HBM 上，现在台积电自己给出了另一个答案。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Nvidia 推迟发布季度报告，官方理由是内部控制存在 material weakness | 内控缺陷的具体范围尚未披露，可能涉及收入确认或关联方交易 |
-| 公司称 PwC 此前出具的审计意见"不再可靠"，需重新评估 | 是否触发 SEC 正式调查、是否导致财报重述，目前无公开信息 |
-| 同期已向 SEC 提交 NT 10-Q（延迟申报通知） | 黄仁勋复任与内控问题之间是否存在因果关系，尚无证据 |
-| 此前国会听证中黄仁勋对 138 个问题答"不记得"、122 个答"不知道" | 对 AI 算力供应链的短期交付影响不明，客户订单是否受扰动待观察 |
-| 11 月 23 日董事会宣布复任黄仁勋为 CEO，引发两党批评 |  |
+| C.C. Wei 在客户与设备商同场的会议上公开表示台积电没有额外晶圆可供 | 设备商能否在 2027 年前把交付周期压回可接受区间，目前没有任何一方给出时间表 |
+| 他明确把晶圆供给吃满的根因归为 fab 设备（光刻/沉积/刻蚀）短缺，而非单纯需求过热 | 这是否意味着台积电会推迟部分客户的产能分配，尚未有具体名单 |
+| 被点名的三家为 ASML、Lam Research、Applied Materials，均为台积电关键设备供应商 | 市场是否会因此重估设备三巨头的议价能力，属于待观察 |
+| 该表态发生在 2026 年 12 月初，属于最新一轮公开喊话 | 「没有多余晶圆」是谈判话术还是硬约束，需要看下季度法说会数字 |
 
 **📖 主编点评**
 
-如果你在做任何与算力成本相关的项目规划，别把"Nvidia 供货稳定"当默认前提。更实际的动作是：把推理成本预算按 20-30% 上浮做压力测试，同时认真评估国产卡和 AMD 路线的迁移成本——这类事件一旦演变成财报重述，采购节奏会被打乱。
+你如果关注 AI 工程落地，这条比任何模型发布都更影响你未来一年的成本结构——推理算力价格大概率不会降。做 side project 时优先选能跑在消费级 GPU 或 API 按量计费的方案，别把架构押在「明年算力会便宜」上。
+
+📺 [打开原文](https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply)
+
+---
+
+### 2. Nvidia 推迟季报，称内部控制存在 material weakness，PwC 审计「不再可靠」
+
+**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _WSJ / Hacker News_
+
+Nvidia 把季报往后推，理由是财务报告内部控制存在重大缺陷，并进一步表示 PwC 此前的审计意见不再可信。这不是一次普通的会计调整——它同时牵动审计师关系、10-Q 披露和此前的国会听证风波。同一周内，Jensen Huang 在闭门听证里说了 138 次「我不记得」、122 次「我不知道」。治理问题已经从新闻版面进入财务版面。
+
+| ✅ 已确认 | ⚖️ 尚属判断 |
+|---|---|
+| Nvidia 官方宣布推迟季度报告发布 | material weakness 具体涉及哪些科目（收入确认？关联方？）尚未公开 |
+| 公司披露财务报告内部控制存在 material weakness | 是否会导致重述（restatement）目前没有官方说法 |
+| 公司表示 PwC 的审计意见不再可靠（AFR 与 WSJ 均有报道） | PwC 是否会辞任或扩大审计范围，属于未定 |
+| 同期 Huang 在国会闭门听证中大量使用「不记得/不知道」作答，TechCrunch 统计为 138 次与 122 次 | 对 GPU 供货与客户合约的实际影响，短期看不到但中期需警惕 |
+| 国会两党均对其提出批评，SNL 也做了讽刺段子 |  |
+
+**📖 主编点评**
+
+如果你在做任何依赖 Nvidia 生态的技术选型或投资判断，把「治理风险」正式加进你的变量表。对个人项目而言，这提醒你：单一供应商依赖是真实风险，推理层留一个 AMD/自研芯片的备选路径不亏。
 
 📺 [打开原文](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)
 
 ---
 
-### 2. TSMC 的 C.C. Wei 当面点名 ASML、Lam、AMAT：全球算力短缺的根因是设备供给，不是晶圆需求
-
-**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _Anton Shilov_
-
-在一场客户与设备商 CEO 同席的场合，台积电掌门人 C.C. Wei 直接说"好消息是你们都在这里，坏消息是我们没有多余的晶圆"，并把矛头指向 ASML、Lam Research、Applied Materials 的芯片制造设备短缺。这是把 AI 算力瓶颈的归因从"需求太旺"改写为"上游设备产能不足"，等于公开给三家设备商施压。
-
-| ✅ 已确认 | ⚖️ 尚属判断 |
-|---|---|
-| C.C. Wei 在客户与设备商 CEO 同场的会议上公开表示台积电没有多余晶圆产能 | 设备交期具体拉长到多少个月，未公开量化 |
-| 明确把根因指向 fab 设备短缺，点名 ASML、Lam Research、Applied Materials | 三家设备商是否会因此加速扩产或调整分配优先级，尚无表态 |
-| 会议现场同时有台积电客户与设备商 CEO 出席，属公开施压 | 短缺持续时间不明，可能贯穿 2027 全年 |
-| 此前 SK Hynix 已取消纽约 450 亿美元 NAND 厂计划，存储扩产同步受阻 | 对消费级 GPU 与游戏卡的挤出效应有多大，待观察（Nvidia 已传 Q4 游戏 GPU 供应再砍 20-30%） |
-
-**📖 主编点评**
-
-这条对你最直接的含义是：未来一年内，任何依赖 GPU 的个人项目（本地推理、微调、跑大模型）成本都不会降。与其等降价，不如现在就把工作流设计成"小模型 + 云端按需"的混合形态，把本地卡留给开发和调试，别指望靠一张消费卡扛生产负载。
-
----
-
 ## 📋 备选阅读
 
-- [Nvidia 与 SpaceX 合作，把数据中心送上太空](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) —— 轨道数据中心从概念进入合作落地，散热和供电逻辑完全不同于地面机房，值得知道但离你太远。
-  _jonbaer_
-- [nvdriver：面向 Nvidia GPU 的 clean-room 开源 Rust Linux 内核驱动](https://github.com/QuixiAI/nvdriver) —— 955 分，clean-room 实现意味着不碰 Nvidia 专有代码，对想理解 GPU 驱动栈的人是少见的可读样本。
-  _rreyes1979_
-- [开源 Nvidia GPU 驱动将移植到 Windows，目标桌面与游戏场景](https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations) —— Linux 侧开源驱动的 Windows 分支，若能解锁被锁功能，对本地推理玩家是实质利好。
-  _Jhet Borja_
-- [Intel 把 12/13/14 代 Core 的超线程 bug 标为"No Fix"](https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it) —— 线程延迟异常被官方放弃修复，只留 BIOS 缓解——如果你用这几代 U 跑长任务，值得查一下自己的型号。
-  _Shane Downing_
-- [开发者让 Claude 操控 100 美元无传感器无人机，无平面图找隐藏图像](https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds) —— 把 LLM 思考延迟（5-6 秒拉到 9 秒）当控制回路瓶颈来测，是少见的"Agent 进物理世界"工程记录。
-  _Shane Downing_
-- [日本研究者用 AI 在 14 次实验内筛出 60TB+ 硬盘的新材料](https://www.tomshardware.com/pc-components/hdds/japanese-researchers-use-ai-to-discover-new-materials-for-60tb-hard-drives-in-just-14-experiments-machine-learning-sifts-480-combinations-for-over-3-tbit-in2-magnetic-media) —— 从 480 种组合里 14 次实验收敛，是 AI for Science 里"省实验次数"这条最实的价值证明。
-  _Anton Shilov_
+- [Nvidia 与 SpaceX 合作，把数据中心送上太空](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) —— 568 点，方向够新但细节少，放备选观察其工程可行性。
+  _The Next Platform / HN_
+- [Nvdriver：面向 Nvidia GPU 的 clean-room 开源 Rust Linux 内核驱动](https://github.com/QuixiAI/nvdriver) —— 955 点，开源驱动是长期议题，但离你的日常工程还有距离。
+  _GitHub / HN_
+- [开源 Nvidia GPU 驱动将登陆 Windows，解锁 Linux 上的性能与锁定功能](https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations) —— 对本地跑模型的玩家有意义，但还不是本周主线。
+  _Tom's Hardware_
+- [SK Hynix 放弃在纽约建 450 亿美元 NAND 工厂的计划](https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/) —— 存储供给的地缘变量，值得记一笔但今天不展开。
+  _EE Times_
+- [Intel 将 12/13/14 代 Core 的 Hyper-Threading bug 标为「No Fix」](https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it) —— 硬件级 erratum，影响面广但和 AI 主线弱相关。
+  _Tom's Hardware_
 
 ---
 

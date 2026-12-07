@@ -2,26 +2,26 @@
 
 > 今日 1 条头条 + 1 条备选
 
-_今天最重要的信号有两个：一是 Nvidia 的治理危机从"人事八卦"升级成财务问题——延迟季报、称 PwC 审计不再可靠、披露内控重大缺陷，这比黄仁勋复任本身严重得多；二是 TSMC 的 C.C. Wei 当面把全球算力短缺的锅甩给 ASML、Lam、AMAT 的设备供给，说明瓶颈已从晶圆需求转到设备产能。AI 应用侧则是另一条线：vibe coding 创业公司 Anything 在估值 1 亿美元一年后关停产品，泡沫开始出清。_
+_今天最重要的两个信号：一是 Nvidia 的治理危机已经从八卦升级为财务事件——季报延期、PwC 审计不再可信、内部控制被认定存在 material weakness，同时 Jensen Huang 在国会听证上 138 次「不记得」；二是 TSMC 的 C.C. Wei 当面把 ASML、Lam、Applied Materials 的 CEO 叫到台前，直说「没有多余晶圆」，算力短缺的根因被明确指认为设备产能。这两件事叠起来，意味着未来 6 个月 AI 产业的瓶颈不在模型、在供给与信任。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Anthropic IPO 后跌破 83 美元发行价，护盘头寸已被关闭
+### 1. Anthropic IPO 跌破 83 美元发行价，上市后急转
 
-**[股票]** · ⭐⭐⭐ · _anon373839_
+**[股票]** · ⭐⭐⭐ · _Reuters / HN_
 
-承销商撤掉稳定股价的头寸，是 IPO 后最值得警惕的技术性信号，比股价本身更说明问题。
+AI 泡沫叙事的关键数据点，但事件已过去两周。
 
-📺 [打开原文](https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20)
+📺 [打开原文](https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/)
 
 ---
 
 ## 📋 备选阅读
 
-- [Aschenbrenner 的 Situational Awareness 告知投资者三季度亏损 65%](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797) —— 喊 AI 最凶的基金自己亏 65%，是这轮 AI 叙事里最锋利的一条反证。
-  _vismit2000_
+- [Nasdaq 抹平 2026 全年涨幅，AI 抛售拖累 Anthropic 上市第二日](https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off) —— 宏观层面的 AI 情绪指标，适合放进周报而非日报。
+  _The Guardian / HN_
 
 ---
 

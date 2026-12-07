@@ -2,28 +2,28 @@
 
 > 今日 1 条头条 + 0 条备选
 
-_今天最重要的信号有两个：一是 Nvidia 的治理危机从"人事八卦"升级成财务问题——延迟季报、称 PwC 审计不再可靠、披露内控重大缺陷，这比黄仁勋复任本身严重得多；二是 TSMC 的 C.C. Wei 当面把全球算力短缺的锅甩给 ASML、Lam、AMAT 的设备供给，说明瓶颈已从晶圆需求转到设备产能。AI 应用侧则是另一条线：vibe coding 创业公司 Anything 在估值 1 亿美元一年后关停产品，泡沫开始出清。_
+_今天最重要的两个信号：一是 Nvidia 的治理危机已经从八卦升级为财务事件——季报延期、PwC 审计不再可信、内部控制被认定存在 material weakness，同时 Jensen Huang 在国会听证上 138 次「不记得」；二是 TSMC 的 C.C. Wei 当面把 ASML、Lam、Applied Materials 的 CEO 叫到台前，直说「没有多余晶圆」，算力短缺的根因被明确指认为设备产能。这两件事叠起来，意味着未来 6 个月 AI 产业的瓶颈不在模型、在供给与信任。_
 
 ---
 
 ## 🌟 今日精选
 
-### 5. DeepSeek 开源 Super-agent（Harness 团队），鱼皮实测：和传统 Agent 的差别到底在哪
+### 5. DeepSeek 开源 Super-agent：Harness 团队的新 Agent 架构，和传统 Agent 差在哪
 
-**[AI]** · ⭐⭐⭐⭐ · _程序员鱼皮_
+**[AI]** · ⭐⭐⭐⭐ · _程序员鱼皮 / Bilibili_
 
-DeepSeek Harness 团队开源了 Super-agent，鱼皮这期做了实测拆解：它和传统 Agent 的架构差异、工作方式、以及是否真能提升效率。这是近期国产开源 Agent 框架里信息密度较高的一条，且带实测而非纯介绍。
+DeepSeek Harness 团队开源了 Super-agent，程序员鱼皮做了一期拆解：它和传统 Agent 的区别、怎么工作、是否真能提效。这是近期中文技术圈里少有的、带架构解释而非纯演示的 Agent 内容，对正在搭自己 Agent 的人有直接参考价值。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| DeepSeek Harness 团队开源了 Super-agent | "Super"的具体技术定义（是否指多 Agent 编排/自反思循环）需看源码确认 |
-| 视频对其架构与传统 Agent 的差异做了拆解 | 开源协议的商用限制未在视频中说明 |
-| 内容含实际使用效果评估，非纯概念介绍 | 实测结论受单一人任务影响，泛化性待验证 |
-| 同期另有开发者用同一 DeepSeek Pro 模型在 Claude Code 与 DeepSeek Harness 中做同任务对比 | 与 Claude Code 的差距是模型差距还是 harness 差距，仍需更多对照实验 |
+| DeepSeek Harness 团队开源了 Super-agent | Super-agent 的「super」具体体现在编排层还是工具层，需要看源码确认 |
+| 该视频由程序员鱼皮发布于 2026-11-05，播放量 60 万+ | 开源协议与可商用范围未在摘要中说明 |
+| 视频内容覆盖 Super-agent 与传统 Agent 的差异及工作原理 | 它与 Claude Code 的子 Agent / Skills 机制孰优，尚无中立评测 |
+| DeepSeek 同期有 Harness 工具链相关实测内容出现 | 社区复现效果是否稳定，属于待验证 |
 
 **📖 主编点评**
 
-你正在搭 Agent，这条的价值不在结论而在对照方法：同一个模型换 harness，效果差多少。建议你自己复现一次——用同一个 prompt 在 Claude Code 和 DeepSeek Harness 各跑一遍你的 curator 任务，记录工具调用次数和失败点。这个对照实验本身就是简历上很硬的一段。
+你正在做 content-curator，这条值得花 20 分钟看——重点不是结论，是它怎么拆子任务、怎么管上下文。看完直接对照你自己的 Agent 编排逻辑改一版。
 
 📺 [打开原文](http://www.bilibili.com/video/av117564076202051)
 
