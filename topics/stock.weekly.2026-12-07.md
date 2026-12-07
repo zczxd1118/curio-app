@@ -2,25 +2,25 @@
 
 > 今日 1 条头条 + 1 条备选
 
-_今天最重要的信号是 Nvidia 的治理危机：黄仁勋被董事会重新任命为 CEO 后，国会两党轮番质询、季度财报因内控重大缺陷延期、PwC 审计被指不再可靠，这一连串事件已经从公司治理问题升级为国家级风险。另一条线是 TSMC 的 C.C. Wei 当面点名 ASML、Lam、Applied Materials——晶圆供给已经卡在设备端，AI 算力的瓶颈从需求侧移到了制造侧。_
+_今天最重要的信号有两个：一是 Nvidia 的治理危机从"人事八卦"升级成财务问题——延迟季报、称 PwC 审计不再可靠、披露内控重大缺陷，这比黄仁勋复任本身严重得多；二是 TSMC 的 C.C. Wei 当面把全球算力短缺的锅甩给 ASML、Lam、AMAT 的设备供给，说明瓶颈已从晶圆需求转到设备产能。AI 应用侧则是另一条线：vibe coding 创业公司 Anything 在估值 1 亿美元一年后关停产品，泡沫开始出清。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Anthropic IPO 后跌破 83 美元发行价
+### 1. Anthropic IPO 后跌破 83 美元发行价，护盘头寸已被关闭
 
-**[股票]** · ⭐⭐⭐ · _thm_
+**[股票]** · ⭐⭐⭐ · _anon373839_
 
-AI 泡沫叙事的核心样本，但事件已过去两周，新颖度不足以进头条。
+承销商撤掉稳定股价的头寸，是 IPO 后最值得警惕的技术性信号，比股价本身更说明问题。
 
-📺 [打开原文](https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/)
+📺 [打开原文](https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20)
 
 ---
 
 ## 📋 备选阅读
 
-- [Aschenbrenner 的 Situational Awareness 告知投资者三季度亏损 65%](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797) —— AI 主题基金的真实回撤数字，对判断市场情绪有用，但属单点数据。
+- [Aschenbrenner 的 Situational Awareness 告知投资者三季度亏损 65%](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797) —— 喊 AI 最凶的基金自己亏 65%，是这轮 AI 叙事里最锋利的一条反证。
   _vismit2000_
 
 ---
