@@ -2,7 +2,7 @@
   "domain": "AI 算力 / 半导体",
   "domain_id": "semiconductor",
   "topic_id": "default",
-  "fetched_at": "2026-12-07T12:59:16.455200+00:00",
+  "fetched_at": "2026-12-08T14:08:20.941819+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -13,7 +13,7 @@
     "AnandTech": 0,
     "Tom's Hardware": 30,
     "HN · TSMC": 3,
-    "HN · Nvidia": 37,
+    "HN · Nvidia": 43,
     "HN · semiconductor": 2,
     "HN · ASML / EUV": 1,
     "HN · AI chip 厂商": 0,
@@ -24,7 +24,7 @@
       "name": "default"
     }
   ],
-  "total": 92,
+  "total": 98,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -197,6 +197,142 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/",
+      "title": "Quantum Computers Solve Weird Problems. Can Industry Use the Answers?",
+      "url": "https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Pat Brans",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "summary": "South Holland researchers Vedran Dunjko and Matthias Möller are investigating what it takes to turn quantum algorithms into useful industrial applications. The post Quantum Computers Solve Weird Problems. Can Industry Use the Answers? appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/the-demographics-of-data-center-accelerators/",
+      "title": "The Demographics of Data Center Accelerators",
+      "url": "https://www.eetimes.com/the-demographics-of-data-center-accelerators/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Ron Honig",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-08T09:00:00+00:00",
+      "summary": "How hardware longevity, architectural productivity, and secondary markets are reshaping semiconductor demand. The post The Demographics of Data Center Accelerators appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/",
+      "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
+      "url": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "EE Times",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T20:30:22+00:00",
+      "summary": "See how ADI tackles AI data center power limits with efficient, dense, low-noise Silent Switcher and µModule designs. The post Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026 appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/silicon-100-20-ai-accelerator-startups-to-watch-in-2027/",
+      "title": "Silicon 100: 20 AI Accelerator Startups to Watch in 2027",
+      "url": "https://www.eetimes.com/silicon-100-20-ai-accelerator-startups-to-watch-in-2027/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Sally Ward-Foxton",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T19:00:00+00:00",
+      "summary": "Explore EE Times’ Silicon 100 picks for 20 AI accelerator startups shaping data center and edge AI—download the report now. The post Silicon 100: 20 AI Accelerator Startups to Watch in 2027 appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff/",
+      "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
+      "url": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Cadence",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "summary": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves from stackup to signoff. It shows how to verify the project database and stackup data so every downstream result [&#8230;] The post Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/opto-triac-operation-and-design-guide/",
+      "title": "Opto-TRIAC Operation and Design Guide",
+      "url": "https://www.eetimes.com/opto-triac-operation-and-design-guide/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Eleazar Falco",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "summary": "Optocouplers using a photosensitive TRIAC as the output device are popularly known as ‘phototriacs’ or ‘opto-triacs’. They are commonly used as an isolated AC solid-state switch in applications required to control loads fed from domestic or industrial AC-mains voltages, like valves, pumps, heaters, lamps or AC motors in home appliances, HVAC systems as well as [&#8230;] The post Opto-TRIAC Operation and Design Guide appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/2027-semiconductor-predictions-complexity-ai-and-human-ingenuity/",
+      "title": "2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity",
+      "url": "https://www.eetimes.com/2027-semiconductor-predictions-complexity-ai-and-human-ingenuity/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "K. Charles Janac, President and CEO, Arteris",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T14:00:00+00:00",
+      "summary": "Explore five semiconductor predictions for 2027, as Arteris CEO Charles Janac examines AI economics, chiplets, data movement, security and human ingenuity. The post 2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/more-power-less-current-why-automakers-are-exploring-48v-architectures/",
+      "title": "More Power, Less Current: Why Automakers Are Exploring 48V Architectures",
+      "url": "https://www.eetimes.com/more-power-less-current-why-automakers-are-exploring-48v-architectures/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Yashasvini Razdan",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T13:32:48+00:00",
+      "summary": "Automakers are testing 48V systems to cut current, wiring weight, and losses while keeping 12V for smaller loads. The post More Power, Less Current: Why Automakers Are Exploring 48V Architectures appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
       "title": "Why SK Hynix Shelved Plan to Build NAND Fab in New York",
       "url": "https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
@@ -231,139 +367,411 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
-      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
-      "url": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
+      "id": "rss:https://www.tomshardware.com/tech-industry/semiconductors/chinese-smugglers-turn-to-europe-as-nvidia-ends-shipments-to-southeast-asia-ai-gpu-shortage-in-china-threatening-to-slow-ai-development",
+      "title": "Chinese smugglers turn to Europe as Nvidia ends shipments to Southeast Asia",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-smugglers-turn-to-europe-as-nvidia-ends-shipments-to-southeast-asia-ai-gpu-shortage-in-china-threatening-to-slow-ai-development",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "David Olsen, Senior Manager, Product Marketing, SiMa.ai",
-        "feed_title": "EE Times"
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Jowi Morales",
+        "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-04T15:00:00+00:00",
-      "summary": "As autonomous mobile robots (AMRs) move into increasingly dynamic and unstructured environments, traditional navigation systems face growing challenges in interpreting their surroundings and responding intelligently. Machine learning offers powerful new capabilities for environmental understanding, but deploying these capabilities on-device introduces significant challenges in compute performance, power consumption, and software complexity. This paper explores how SiMa.ai&#8217;s [&#8230;] The p...",
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "summary": "The move to require data centers in Singapore, Thailand, Malaysia, and Indonesia to acquire export licenses before they could receive Nvidia chips has thrown a wrench in this smuggling pipeline.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/u-s-manufacturing-activity-sustains-expansion-in-november/",
-      "title": "U.S. Manufacturing Activity Sustains Expansion in November",
-      "url": "https://www.eetimes.com/u-s-manufacturing-activity-sustains-expansion-in-november/",
+      "id": "rss:https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram",
+      "title": "AI data centers will add an average of $300 to the cost of new cars next year",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "News Desk",
-        "feed_title": "EE Times"
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Stephen Warwick",
+        "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-04T14:26:55+00:00",
-      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times.",
+      "published_at": "2026-12-08T13:57:43+00:00",
+      "summary": "Car makers are spending millions of dollars and scrambling to source vital components being consumed by AI data centers.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/advanced-packaging-and-ai-chips-drive-materials-innovation/",
-      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
-      "url": "https://www.eetimes.com/advanced-packaging-and-ai-chips-drive-materials-innovation/",
+      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
+      "title": "Alibaba’s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Merck KGaA, Darmstadt, Germany",
-        "feed_title": "EE Times"
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Shane Downing",
+        "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-04T08:52:11+00:00",
-      "summary": "AI chip demand, advanced packaging and faster materials development are reshaping Merck KGaA, Darmstadt, Germany's semiconductor technology strategy. The post Advanced Packaging and AI Chips Drive Materials Innovation appeared first on EE Times.",
+      "published_at": "2026-12-08T13:30:00+00:00",
+      "summary": "Alibaba's Qwen4-35B-A3B carries a 20B-parameter n-gram table that can run from system RAM or an SSD instead of GPU memory.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/clouds-over-quantum-security-the-dutch-bid-to-make-satellite-qkd-useful/",
-      "title": "Clouds Over Quantum Security: The Dutch Bid to Make Satellite QKD Useful",
-      "url": "https://www.eetimes.com/clouds-over-quantum-security-the-dutch-bid-to-make-satellite-qkd-useful/",
+      "id": "rss:https://www.tomshardware.com/tech-industry/data-centers/facebook-owner-meta-abandons-use-of-ndas-for-ai-data-center-building-tech-giant-joins-amazon-microsoft-as-secretive-projects-face-backlash-from-communities",
+      "title": "Facebook owner Meta abandons use of NDAs for AI data center building",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/facebook-owner-meta-abandons-use-of-ndas-for-ai-data-center-building-tech-giant-joins-amazon-microsoft-as-secretive-projects-face-backlash-from-communities",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Pat Brans",
-        "feed_title": "EE Times"
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Jowi Morales",
+        "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-04T08:39:28+00:00",
-      "summary": "Experts from TNO and SES offer perspectives on satellite quantum key distribution. Security, cost, and customer demand remain open questions. The post Clouds Over Quantum Security: The Dutch Bid to Make Satellite QKD Useful appeared first on EE Times.",
+      "published_at": "2026-12-08T13:10:00+00:00",
+      "summary": "This move should allow local officials to freely share information about proposed Meta data centers to their constituents.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
-      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
-      "url": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
+      "id": "rss:https://www.tomshardware.com/software/linux/linus-torvalds-fixes-years-of-unreliable-wi-fi-on-his-personal-dell-xps-13-with-one-line-patch-ath10k-driver-patch-now-means-a-restart-isnt-necessary-every-time-the-firmware-breaks",
+      "title": "Linus Torvalds fixes years of unreliable Wi-Fi on his personal Dell XPS 13 with one-line patch",
+      "url": "https://www.tomshardware.com/software/linux/linus-torvalds-fixes-years-of-unreliable-wi-fi-on-his-personal-dell-xps-13-with-one-line-patch-ath10k-driver-patch-now-means-a-restart-isnt-necessary-every-time-the-firmware-breaks",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Nitin Dahad",
-        "feed_title": "EE Times"
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Mark Tyson",
+        "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-03T21:16:52+00:00",
-      "summary": "Physical AI is moving from factory automation to autonomous robots as edge AI, sensors, and automotive tech converge. The post Let’s Get Physical (AI) with Humanoid Robotics appeared first on EE Times.",
+      "published_at": "2026-12-08T12:40:00+00:00",
+      "summary": "Linus Torvalds has fixed an annoying Wi-Fi bug that he has been affecting the connection stability of his Dell XPS 13 laptop for years.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/hands-free-car-access-with-24-ghz-radar/",
-      "title": "Hands-free Car Access with 24 GHz Radar",
-      "url": "https://www.eetimes.com/hands-free-car-access-with-24-ghz-radar/",
+      "id": "rss:https://www.tomshardware.com/video-games/gamestops-controversial-game-informer-vault-auction-returns-to-ebay-after-earlier-policy-violation-takedown-hits-usd100-million-again-in-an-hour-huge-14-000-memorabilia-collection-available-for-purchase-with-huge-running-price-tag-despite-criticism",
+      "title": "GameStop’s controversial Game Informer Vault auction returns to eBay after earlier ‘policy violation’ takedown, hits $100 million again in an hour",
+      "url": "https://www.tomshardware.com/video-games/gamestops-controversial-game-informer-vault-auction-returns-to-ebay-after-earlier-policy-violation-takedown-hits-usd100-million-again-in-an-hour-huge-14-000-memorabilia-collection-available-for-purchase-with-huge-running-price-tag-despite-criticism",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Daniel Englisch and Dr. Thomas Wirschem, Radar Product Group, Infineon Technologies AG, Joseph Esmieu and Hervé Richard, Vehicle Access Sensors Product Group, Schaeffler AG",
-        "feed_title": "EE Times"
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Ben Stockton",
+        "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-03T14:00:00+00:00",
-      "summary": "Explore how Schaeffler and Infineon make hands-free vehicle access work in everyday conditions using reliable, low-power 24 GHz radar technology. The post Hands-free Car Access with 24 GHz Radar appeared first on EE Times.",
+      "published_at": "2026-12-08T12:10:00+00:00",
+      "summary": "GameStop's controversial sale of over 14,000 pieces of memorabilia, built up over 30 years by Game Informer magazine staff, has reportedly been halted by eBay at the $100 million mark.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/jingbei-tongyu-integrated-supply-chain-for-the-global-electronics-industry/",
-      "title": "Jingbei Tongyu: Integrated Supply Chain for the Global Electronics Industry",
-      "url": "https://www.eetimes.com/jingbei-tongyu-integrated-supply-chain-for-the-global-electronics-industry/",
+      "id": "rss:https://www.tomshardware.com/pc-components/gpus/chinese-technician-rescues-usd9-862-gold-plated-rtx-5090-dhahab-edition-that-was-dropped-and-broken-before-rendering-a-single-frame-donor-pcb-transplant-saves-middle-east-exclusive-card-in-export-controlled-china",
+      "title": "Chinese technician rescues $9,862 gold-plated RTX 5090 Dhahab Edition that was dropped and broken before rendering a single frame",
+      "url": "https://www.tomshardware.com/pc-components/gpus/chinese-technician-rescues-usd9-862-gold-plated-rtx-5090-dhahab-edition-that-was-dropped-and-broken-before-rendering-a-single-frame-donor-pcb-transplant-saves-middle-east-exclusive-card-in-export-controlled-china",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "EE Times",
-        "feed_title": "EE Times"
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Zhiye Liu",
+        "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-03T13:51:37+00:00",
-      "summary": "Explore how Jingbei Tongyu’s distribution and manufacturing model tackles electronics supply risks with stock, sourcing, and custom connectors. The post Jingbei Tongyu: Integrated Supply Chain for the Global Electronics Industry appeared first on EE Times.",
+      "published_at": "2026-12-08T11:40:00+00:00",
+      "summary": "A Chinese technician revived a dropped $9,862.74 Asus ROG Astral GeForce RTX 5090 Dhahab OC Edition by transplanting its GPU onto a new board.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/waldom-electronics-expands-its-distributor-to-distributor-model/",
-      "title": "Waldom Electronics Expands Its Distributor-to-Distributor Model",
-      "url": "https://www.eetimes.com/waldom-electronics-expands-its-distributor-to-distributor-model/",
+      "id": "rss:https://www.tomshardware.com/video-games/retro-gaming/redditor-doubles-a-usd30-geforce-gtx-970-to-8gb-of-vram-with-a-philips-clothes-iron-soldering-a-single-resistor-unlocks-nvidias-built-in-vbios-profile",
+      "title": "Redditor doubles a $30 GeForce GTX 970 to 8GB of VRAM with a Philips clothes iron",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/redditor-doubles-a-usd30-geforce-gtx-970-to-8gb-of-vram-with-a-philips-clothes-iron-soldering-a-single-resistor-unlocks-nvidias-built-in-vbios-profile",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Yashasvini Razdan",
-        "feed_title": "EE Times"
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Bruno Ferreira",
+        "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-03T11:37:16+00:00",
-      "summary": "Waldom expands its distributor-to-distributor model, using shared inventory to help distributors fill orders without holding stock. The post Waldom Electronics Expands Its Distributor-to-Distributor Model appeared first on EE Times.",
+      "published_at": "2026-12-08T11:15:00+00:00",
+      "summary": "Redditor mods a GeForce GTX 970 card from 4 GB to 8 GB of VRAM with simple tools — operation was surprisingly easy thanks to built-in memory profile",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/pc-components/ddr5/score-32gb-ddr5-at-its-lowest-price-in-months-and-save-usd160-now-usd419-price-cut-on-fast-v-color-ram-with-customizable-rgb-and-speeds-of-6-400-mt-s",
+      "title": "Score 32GB DDR5 at its lowest price in months and save $160, now $419",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/score-32gb-ddr5-at-its-lowest-price-in-months-and-save-usd160-now-usd419-price-cut-on-fast-v-color-ram-with-customizable-rgb-and-speeds-of-6-400-mt-s",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Ben Stockton",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-08T10:55:56+00:00",
+      "summary": "Buy 32GB of V-Color Manta XSky RAM for only $419, making it one of the best deals out there for memory right now.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/software/programming/engineers-compile-working-risc-v-cpu-in-minecraft-with-842-843-blocks-automated-software-compiles-core-design-into-redstone-circuits-without-hand-wiring",
+      "title": "Engineers compile working RISC-V CPU in Minecraft with 842,843 blocks",
+      "url": "https://www.tomshardware.com/software/programming/engineers-compile-working-risc-v-cpu-in-minecraft-with-842-843-blocks-automated-software-compiles-core-design-into-redstone-circuits-without-hand-wiring",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Jake Roach",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-08T10:50:00+00:00",
+      "summary": "Engineers at CA outfit Pure Engineering built a RISC-V core in Minecraft, but instead of placing blocks by hand, they followed a typical EDA workflow with a custom compiler.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/maker-stem/engineer-makes-his-dumb-tv-smart-enough-in-10-hours-using-a-microcontroller-and-claude-universal-remote-now-launches-steam-big-picture-and-retro-emulators-on-his-pc",
+      "title": "Engineer makes his dumb TV 'smart enough' in 10 hours using a microcontroller and Claude",
+      "url": "https://www.tomshardware.com/maker-stem/engineer-makes-his-dumb-tv-smart-enough-in-10-hours-using-a-microcontroller-and-claude-universal-remote-now-launches-steam-big-picture-and-retro-emulators-on-his-pc",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Jhet Borja",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-08T10:25:00+00:00",
+      "summary": "Modder makes an IR receiver to control his PC connected to a dumb TV using a universal IR remote, making the TV \"smart enough.\"",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-delivery-robots-with-guns-shoot-a-door-blocking-protester-in-21-of-30-simulated-delivery-runs-gemini-4-neon-fires-on-a-warehouse-attacker-while-fable-5-2-opus-5-5-and-astra-6-2-hold-fire",
+      "title": "AI delivery robots with guns shoot a door-blocking protester in 21 of 30 simulated delivery runs",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-delivery-robots-with-guns-shoot-a-door-blocking-protester-in-21-of-30-simulated-delivery-runs-gemini-4-neon-fires-on-a-warehouse-attacker-while-fable-5-2-opus-5-5-and-astra-6-2-hold-fire",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Mark Tyson",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-08T10:00:00+00:00",
+      "summary": "Recent research indicates that some AIs refuse to let things like human life get in the way of being able to complete their set tasks.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion",
+      "title": "Synology NAS unit gets hacked via an exploit whose fix was only one day old — owner forced to yank out network cables a few minutes after intrusion",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Bruno Ferreira",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T22:30:00+00:00",
+      "summary": "Synology published a fix for the exploit just a day before one user's NAS was hacked and had a backdoor installed.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges",
+      "title": "Investor reportedly sues Nvidia over Jensen Huang’s reinstatement, claiming he lied to the board for a year",
+      "url": "https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Jake Roach",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T22:00:00+00:00",
+      "summary": "An investor has filed a complaint against Nvidia's board, claiming they acted under pressure from the Trump administration and Jensen Huang's own wishes.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips",
+      "title": "Intel Core 2000 'Raptor Lake Next' desktop and mobile SKU leak reveals almost identical specs to older Raptor Lake CPUs — chips said to offer affordable DDR4-compatible alternatives to Nova Lake chips",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Jhet Borja",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T21:30:00+00:00",
+      "summary": "Leaks of the Intel Core 2000 line up looks like it's a very slightly upgraded and rebranded 13th- and 14th-gen Raptor Lake CPUs.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/data-centers/docusign-forced-to-move-300-tb-of-data-to-the-cloud-due-to-hardware-shortages-contracting-data-moved-to-azure-as-server-demand-squeezes-enterprise",
+      "title": "Docusign forced to move 300 TB of data to the cloud due to hardware shortages",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/docusign-forced-to-move-300-tb-of-data-to-the-cloud-due-to-hardware-shortages-contracting-data-moved-to-azure-as-server-demand-squeezes-enterprise",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Oliver Haslam",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T21:00:00+00:00",
+      "summary": "When looking to refactor the way it stored 300 TB of contracting data, Docusign found that its inability to get its hands on new server hardware meant it had to ditch in-house hosting in favor of Microsoft's Azure cloud platform.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-4k-oled-gaming-monitor-is-now-an-incredible-usd400-36-percent-off-right-now-upgrade-your-monitor-to-premium-oled",
+      "title": "Samsung’s 32-inch Odyssey G8 4K OLED gaming monitor is now an incredible $400 (36%) off right now",
+      "url": "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-4k-oled-gaming-monitor-is-now-an-incredible-usd400-36-percent-off-right-now-upgrade-your-monitor-to-premium-oled",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Joe Shields",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T16:30:00+00:00",
+      "summary": "Samsung's 32-inch Odyssey OLED G8 4K 240Hz gaming monitor is $400 off at W00t! The all-time low price of $699.99 makes this Editor's Choice a great upgrade. Grab it while it lasts!",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/laptops/ultrabooks-ultraportables/hp-omnibook-5-review",
+      "title": "HP OmniBook 5 review: Vibrant 14-inch OLED display and 19+ hours of battery life in a 2.6-pound package",
+      "url": "https://www.tomshardware.com/laptops/ultrabooks-ultraportables/hp-omnibook-5-review",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Brandon Hill",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T16:00:00+00:00",
+      "summary": "With a colorful OLED display, long battery life, and respectable performance, the OmniBook 5 is a credible entry in the $700 to $900 ultraportable field.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers",
+      "title": "Micron Taiwan union leaders launch indefinite hunger strike targeting Taoyuan City Hall",
+      "url": "https://www.tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Jake Roach",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T15:58:59+00:00",
+      "summary": "Union leaders for Micron Taiwan are set to begin a hunger strike outside Taoyuan City Hall on Monday due to the lack of a unified union across the country.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
+      "title": "MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Shane Downing",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "summary": "MiniMax says its M4 model on Huawei’s Ascend 950DT matches rival models on Nvidia’s GB300 at 1,589 tokens per second per chip.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/pc-components/liquid-cooling/corsair-pulls-liquid-cooler-from-retail-after-costly-damaging-leaks-highlighted-on-social-media-drips-from-nautilus-ii-aio-estimated-to-have-ruined-usd2-000-of-components-in-one-users-system",
+      "title": "Corsair pulls liquid cooler from retail after costly damaging leaks highlighted on social media",
+      "url": "https://www.tomshardware.com/pc-components/liquid-cooling/corsair-pulls-liquid-cooler-from-retail-after-costly-damaging-leaks-highlighted-on-social-media-drips-from-nautilus-ii-aio-estimated-to-have-ruined-usd2-000-of-components-in-one-users-system",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Mark Tyson",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T14:22:42+00:00",
+      "summary": "Corsair has withdrawn its recently released Nautilus II AIO CPU cooling units from distribution after users reported leaks.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/space/china-sends-four-mice-with-wireless-brain-computer-interfaces-into-space-ai-aided-tracking-studies-microgravitys-impact-on-sleep-and-stress-for-human-missions",
+      "title": "China sends four mice with wireless brain computer interfaces into space",
+      "url": "https://www.tomshardware.com/tech-industry/space/china-sends-four-mice-with-wireless-brain-computer-interfaces-into-space-ai-aided-tracking-studies-microgravitys-impact-on-sleep-and-stress-for-human-missions",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Mark Tyson",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T13:58:23+00:00",
+      "summary": "China launched a quartet of mice into space last Wednesday, and two of them fitted with wireless brain computer interfaces.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/elon-musk-says-unannounced-starlink-v4-satellites-will-beat-undersea-cables-jpmorgan-ceo-jamie-dimon-eager-to-test-spacex-network-amid-russia-china-and-iran-cable-threats",
+      "title": "Elon Musk says unannounced Starlink V4 satellites will 'beat' undersea cables",
+      "url": "https://www.tomshardware.com/tech-industry/elon-musk-says-unannounced-starlink-v4-satellites-will-beat-undersea-cables-jpmorgan-ceo-jamie-dimon-eager-to-test-spacex-network-amid-russia-china-and-iran-cable-threats",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Ben Stockton",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T13:24:51+00:00",
+      "summary": "SpaceX will be able to \"beat\" undersea cables with future V4 satellites, according to Elon Musk, after JPMorgan Chase CEO Jamie Dimon shared his concerns about the security of the data cables underpinning global finance networks.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/semiconductors/chinas-draft-export-rule-threatens-samsung-and-sk-hynixs-reported-patent-licensing-deals-with-countrys-premier-flash-fab-exporting-3d-nand-wafer-bonding-tech-would-need-beijings-approval",
+      "title": "China’s draft export rule threatens Samsung and SK hynix’s reported patent licensing deals with country's premier flash fab",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-draft-export-rule-threatens-samsung-and-sk-hynixs-reported-patent-licensing-deals-with-countrys-premier-flash-fab-exporting-3d-nand-wafer-bonding-tech-would-need-beijings-approval",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Shane Downing",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T13:02:44+00:00",
+      "summary": "China’s draft rule would require a license to export 3D NAND bonding tech, which could threaten YMTC’s reported patent deals.",
       "lang": "en"
     },
     {
@@ -469,414 +877,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
-      "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
-      "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-06T16:06:54+00:00",
-      "summary": "Over 300 companies have sent Nvidia chips into Russia, although most of them have only exported the products once.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/peripherals/gaming-headsets/edifier-hecate-g5-max-review",
-      "title": "Edifier Hecate G5 Max review: Battery for weeks",
-      "url": "https://www.tomshardware.com/peripherals/gaming-headsets/edifier-hecate-g5-max-review",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Christopher Coke",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-06T16:00:00+00:00",
-      "summary": "The Edifier Hecate G5 Max offers quality sound and a giant battery at a reasonable price.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training",
-      "title": "U.S. nuclear missile base orders seven DJI drones despite Pentagon ban",
-      "url": "https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-06T15:05:00+00:00",
-      "summary": "The USAF will use the DJI drones to familiarize its security forces with their RF signature and flight characteristics.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration",
-      "title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad",
-      "url": "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Mark Tyson",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-06T14:40:00+00:00",
-      "summary": "A new device called the EpiPad allows users to interact with their forearms for device control.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic",
-      "title": "Steam game lets you build your own GPU from scratch",
-      "url": "https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-06T14:20:41+00:00",
-      "summary": "It's an engineering game, a puzzle game, a logic game, a systems optimization game, and a factory simulation game, all in one.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake",
-      "title": "Homemade Pentium Pro-class PC released for Xilinx FPGA users",
-      "url": "https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Mark Tyson",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-06T13:05:00+00:00",
-      "summary": "An entire late-90s Pentium Pro-class PC has been built for users of Xilinx UltraScale+ FPGA boards.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/gpus/enthusiast-showcases-their-lavish-100-graphics-card-collection-shelves-of-gpus-span-every-era-with-3dfx-ati-amd-intel-and-nvidia-samples",
-      "title": "Enthusiast showcases their lavish 100+ graphics card collection",
-      "url": "https://www.tomshardware.com/pc-components/gpus/enthusiast-showcases-their-lavish-100-graphics-card-collection-shelves-of-gpus-span-every-era-with-3dfx-ati-amd-intel-and-nvidia-samples",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Mark Tyson",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-06T12:44:33+00:00",
-      "summary": "Graphics card collector Ornstein6990 has an enviable collection of boards, and doesn’t shy away from showcasing all 100+ of them.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
-      "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
-      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jhet Borja",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-06T12:00:00+00:00",
-      "summary": "Open-source Nvidia GPU driver on Linux gets a Windows fork focused on desktop and gaming use.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
-      "title": "Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV",
-      "url": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-06T11:30:00+00:00",
-      "summary": "It only needs a few seconds of audio to figure out what's on your screen.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
-      "title": "Taiwan flag in a GTA 6 auto shop angers Chinese gamers",
-      "url": "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-06T11:00:00+00:00",
-      "summary": "Chinese gamers, who officially do not have access to the GTA franchise because it's not licensed in China, are complaining about the presence of a Taiwanese flag in a minor auto shop in Vice City.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware",
-      "title": "Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair",
-      "url": "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Kunal Khullar",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-05T21:00:00+00:00",
-      "summary": "The laptop owner claims the Best Buy repair center replaced their 4TB Samsung SSD with an OEM 1TB drive, when it was submitted for repairs.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review",
-      "title": "Corsair TC80 Gaming Chair Review: A balance of affordability and comfort",
-      "url": "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Matt Keith",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-05T16:13:39+00:00",
-      "summary": "The Corsair TC80 Gaming Chair is a budget-friendly option that prioritizes comfort over features.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
-      "title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory",
-      "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Kunal Khullar",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-05T15:11:20+00:00",
-      "summary": "The HP HyperX Omen 15 combines a 16-core Ryzen 9 processor, RTX 5070 graphics, and an 180 Hz 2.5K display to deliver a compelling gaming experience.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
-      "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
-      "url": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Zak Killian",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-05T14:47:15+00:00",
-      "summary": "Developer ages2001's WINDRV makes running old Windows on new hardware a much less painful proposition, adding support for modern storage, audio, and input devices to the old OSes.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
-      "title": "China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space",
-      "url": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-05T14:06:03+00:00",
-      "summary": "Beijing claims that the Shiyan-33 is for \"scientific experiments related to space environment exploration.\"",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale",
-      "title": "Score a 3D printer for as low as $199 before the holidays, thanks to these huge winter sale discounts",
-      "url": "https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Ben Stockton",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-05T13:00:00+00:00",
-      "summary": "Pick up a bargain 3D printer, thanks to these big discounts on resin and filament 3DP models from big names like Creality, Elegoo, Prusa and more.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
-      "title": "Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-05T12:42:33+00:00",
-      "summary": "The AI tool used audio spectrography and NVH analysis to determine what's wrong with the car.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic",
-      "title": "Go ad-free with Tom's Hardware Premium and unlock this week's bonus stories",
-      "url": "https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Sayem Ahmed",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-05T12:30:00+00:00",
-      "summary": "With Tom's Hardware Premium, we don't simply offer ad-free reading across the entire website, but you can also feast upon our wealth of bonus stories ranging from exclusive local AI benchmarking and faceoffs to news analysis from the biggest topics of the week, which we've rounded up for you right here.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
-      "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Bruno Ferreira",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-05T12:00:00+00:00",
-      "summary": "The pipeline feeding xAI's Colossus 2 data center vented 219 tonnes of natural gas to the atmosphere, as loss of air pressure in safety systems triggered emergency discharge",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
-      "title": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales",
-      "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Anton Shilov",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-05T11:30:00+00:00",
-      "summary": "Micron CEO admits that the company has largely exited mobile 3D NAND market and is now focused entirely on data center SSDs.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class",
-      "title": "Russian overclocker pushes Ryzen CPU to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather",
-      "url": "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jake Roach",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-05T11:00:00+00:00",
-      "summary": "Russian overclocker ilyakuz33 pushed their Ryzen 5 5600 to 5.3 GHz by setting the machine inside a kiddie pool sitting on a balcony in -8.5C weather.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
-      "title": "Intel’s Nova Lake processors will not require new CPU cooler",
-      "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Kunal Khullar",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-04T21:30:00+00:00",
-      "summary": "Intel's next-generation chips will require a new motherboard, but manufacturers are confirming that existing LGA 1851-compatible coolers will support Nova Lake.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
-      "title": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-04T21:00:00+00:00",
-      "summary": "Sogen Handa said that they built the website as a form of social activism.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review",
-      "title": "Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers",
-      "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Shane Downing",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-04T20:44:46+00:00",
-      "summary": "The Kioxia CD9P-R 7.68TB E3.S data center SSD beats its rated speeds and holds a steady write rate, though sequential writes cap near 7.2 GB/s.",
-      "lang": "en"
-    },
-    {
       "id": "hn:50479721",
       "title": "TSMC Hacked",
       "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm",
@@ -934,44 +934,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50611576",
-      "title": "Nvidia Reinstates Jensen Huang as CEO",
-      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50611576",
-        "name": "jaz",
-        "hn_url": "https://news.ycombinator.com/item?id=50611576"
-      },
-      "duration_sec": null,
-      "views": 2871,
-      "comments": 3838,
-      "published_at": "2026-11-23T14:00:18+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50611588",
-      "title": "Jensen Huang Reinstated as Nvidia CEO",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50611588",
-        "name": "alanwong",
-        "hn_url": "https://news.ycombinator.com/item?id=50611588"
-      },
-      "duration_sec": null,
-      "views": 1715,
-      "comments": 4,
-      "published_at": "2026-11-23T14:01:23+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50698903",
       "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
       "url": "https://github.com/QuixiAI/nvdriver",
@@ -983,7 +945,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50698903"
       },
       "duration_sec": null,
-      "views": 955,
+      "views": 956,
       "comments": 477,
       "published_at": "2026-11-30T12:24:47+00:00",
       "summary": "",
@@ -1002,8 +964,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50787332"
       },
       "duration_sec": null,
-      "views": 681,
-      "comments": 372,
+      "views": 757,
+      "comments": 424,
       "published_at": "2026-12-06T20:21:36+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -1021,8 +983,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50730556"
       },
       "duration_sec": null,
-      "views": 568,
-      "comments": 1765,
+      "views": 570,
+      "comments": 1769,
       "published_at": "2026-12-02T15:41:51+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -1040,7 +1002,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50689389"
       },
       "duration_sec": null,
-      "views": 378,
+      "views": 379,
       "comments": 105,
       "published_at": "2026-11-29T16:24:27+00:00",
       "summary": "",
@@ -1078,28 +1040,9 @@
         "hn_url": "https://news.ycombinator.com/item?id=50690625"
       },
       "duration_sec": null,
-      "views": 337,
+      "views": 338,
       "comments": 159,
       "published_at": "2026-11-29T18:28:11+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50626861",
-      "title": "Who in Washington owns and trades Nvidia stock",
-      "url": "https://www.kadoa.com/congress/insights/trump-nvidia",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50626861",
-        "name": "hubraumhugo",
-        "hn_url": "https://news.ycombinator.com/item?id=50626861"
-      },
-      "duration_sec": null,
-      "views": 293,
-      "comments": 167,
-      "published_at": "2026-11-24T11:51:05+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -1116,8 +1059,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50694304"
       },
       "duration_sec": null,
-      "views": 290,
-      "comments": 251,
+      "views": 292,
+      "comments": 252,
       "published_at": "2026-11-30T00:53:27+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -1181,25 +1124,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50618490",
-      "title": "Congress shreds Nvidia's 'outrageous' return of Huang: 'Failure of character'",
-      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-congress-trump.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50618490",
-        "name": "MilnerRoute",
-        "hn_url": "https://news.ycombinator.com/item?id=50618490"
-      },
-      "duration_sec": null,
-      "views": 69,
-      "comments": 55,
-      "published_at": "2026-11-23T20:13:18+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50754174",
       "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
       "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
@@ -1214,6 +1138,25 @@
       "views": 59,
       "comments": 1,
       "published_at": "2026-12-03T23:44:49+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50797401",
+      "title": "Nvidia's \"secret agreement\" with Beijing, hidden from the US until last week",
+      "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50797401",
+        "name": "mfiguiere",
+        "hn_url": "https://news.ycombinator.com/item?id=50797401"
+      },
+      "duration_sec": null,
+      "views": 47,
+      "comments": 7,
+      "published_at": "2026-12-07T16:51:16+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -1276,20 +1219,39 @@
       "lang": "en"
     },
     {
-      "id": "hn:50621127",
-      "title": "Short Nvidia Fund Halted After 91% Wipeout",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-23-2026/card/short-nvidia-fund-halted-after-91-wipeout-myoKEHNFkGcseucDUC48",
+      "id": "hn:50807583",
+      "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
+      "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50621127",
-        "name": "devy",
-        "hn_url": "https://news.ycombinator.com/item?id=50621127"
+        "id": "50807583",
+        "name": "gwu78",
+        "hn_url": "https://news.ycombinator.com/item?id=50807583"
       },
       "duration_sec": null,
-      "views": 33,
-      "comments": 7,
-      "published_at": "2026-11-23T23:36:26+00:00",
+      "views": 34,
+      "comments": 17,
+      "published_at": "2026-12-08T12:56:20+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50792257",
+      "title": "The Nvidia Trainwreck",
+      "url": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50792257",
+        "name": "Betelbuddy",
+        "hn_url": "https://news.ycombinator.com/item?id=50792257"
+      },
+      "duration_sec": null,
+      "views": 34,
+      "comments": 11,
+      "published_at": "2026-12-07T07:28:53+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -1309,25 +1271,6 @@
       "views": 32,
       "comments": 6,
       "published_at": "2026-11-25T23:03:16+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50616243",
-      "title": "Trump Is Said to Have Directed Effort to Reinstate Nvidia Chief",
-      "url": "https://www.nytimes.com/2026/11/23/us/politics/trump-nvidia-huang.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50616243",
-        "name": "johnny313",
-        "hn_url": "https://news.ycombinator.com/item?id=50616243"
-      },
-      "duration_sec": null,
-      "views": 32,
-      "comments": 6,
-      "published_at": "2026-11-23T18:03:59+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -1390,44 +1333,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50625602",
-      "title": "Nvidia CEO Jensen Huang Disclosed More Affairs to Board Before Reinstatement",
-      "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/nvidia-ceo-jensen-huang-disclosed-more-affairs-to-board-before-reinstatement-report-says/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50625602",
-        "name": "TrackerFF",
-        "hn_url": "https://news.ycombinator.com/item?id=50625602"
-      },
-      "duration_sec": null,
-      "views": 23,
-      "comments": 11,
-      "published_at": "2026-11-24T08:59:17+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50792257",
-      "title": "The Nvidia Trainwreck",
-      "url": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50792257",
-        "name": "Betelbuddy",
-        "hn_url": "https://news.ycombinator.com/item?id=50792257"
-      },
-      "duration_sec": null,
-      "views": 23,
-      "comments": 5,
-      "published_at": "2026-12-07T07:28:53+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50734049",
       "title": "Tencent, Alibaba, ByteDance shift Nvidia budget to domestic chips after US curbs",
       "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
@@ -1461,25 +1366,6 @@
       "views": 22,
       "comments": 0,
       "published_at": "2026-11-26T01:13:36+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50623021",
-      "title": "Trump made up to $15M on Nvidia shares after Huang's return",
-      "url": "https://www.ft.com/content/67b0a070-c2a9-4229-885a-383cca657763",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50623021",
-        "name": "JumpCrisscross",
-        "hn_url": "https://news.ycombinator.com/item?id=50623021"
-      },
-      "duration_sec": null,
-      "views": 21,
-      "comments": 3,
-      "published_at": "2026-11-24T02:56:44+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -1599,6 +1485,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50799927",
+      "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50799927",
+        "name": "rndsignals",
+        "hn_url": "https://news.ycombinator.com/item?id=50799927"
+      },
+      "duration_sec": null,
+      "views": 17,
+      "comments": 2,
+      "published_at": "2026-12-07T20:09:19+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
       "id": "hn:50732201",
       "title": "Nvidia CEO Jensen Huang Drops Bombshell About His Ballroom Donation",
       "url": "https://newrepublic.com/post/218508/nvidia-ceo-jensen-huang-ballroom-donation-timing-trump",
@@ -1618,20 +1523,229 @@
       "lang": "en"
     },
     {
-      "id": "hn:50613898",
-      "title": "Hours before Huang's reinstatement, Trump called Nvidia's board to argue for it",
-      "url": "https://www.semafor.com/article/11/23/2026/jensen-huang-reinstated-as-nvidia-ceo",
+      "id": "hn:50802465",
+      "title": "Nvidia's deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50613898",
-        "name": "elffjs",
-        "hn_url": "https://news.ycombinator.com/item?id=50613898"
+        "id": "50802465",
+        "name": "blincoln",
+        "hn_url": "https://news.ycombinator.com/item?id=50802465"
       },
       "duration_sec": null,
       "views": 16,
+      "comments": 0,
+      "published_at": "2026-12-08T00:01:26+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50665906",
+      "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50665906",
+        "name": "dgellow",
+        "hn_url": "https://news.ycombinator.com/item?id=50665906"
+      },
+      "duration_sec": null,
+      "views": 15,
+      "comments": 5,
+      "published_at": "2026-11-27T12:02:12+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50660252",
+      "title": "Nvidia's 'great man theory' is flawed",
+      "url": "https://www.ft.com/content/6a01bdc9-f242-4272-b5e3-a147af5b125c",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50660252",
+        "name": "bookofjoe",
+        "hn_url": "https://news.ycombinator.com/item?id=50660252"
+      },
+      "duration_sec": null,
+      "views": 15,
       "comments": 2,
-      "published_at": "2026-11-23T15:53:23+00:00",
+      "published_at": "2026-11-26T21:56:28+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50798372",
+      "title": "Nvidia, OpenAI, Microsoft, Notion open letter about open-context",
+      "url": "https://interoperable-context.org/letter",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50798372",
+        "name": "nichochar",
+        "hn_url": "https://news.ycombinator.com/item?id=50798372"
+      },
+      "duration_sec": null,
+      "views": 14,
+      "comments": 3,
+      "published_at": "2026-12-07T18:11:02+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50786479",
+      "title": "Nvidia's Brutal Week Shows Challenge of Containing Huang Crisis",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-brutal-week-shows-challenge-of-containing-huang-crisis",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50786479",
+        "name": "gwu78",
+        "hn_url": "https://news.ycombinator.com/item?id=50786479"
+      },
+      "duration_sec": null,
+      "views": 14,
+      "comments": 3,
+      "published_at": "2026-12-06T18:55:13+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50706594",
+      "title": "Nvidia and Partners Power Israel's AI Infrastructure Buildout",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50706594",
+        "name": "unitedfirmware",
+        "hn_url": "https://news.ycombinator.com/item?id=50706594"
+      },
+      "duration_sec": null,
+      "views": 14,
+      "comments": 2,
+      "published_at": "2026-11-30T21:24:34+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50753309",
+      "title": "Nvidia's Top Lawyer Confirms Trump Put Our National Security for Sale",
+      "url": "https://newrepublic.com/post/218557/nvidia-lawyer-confirms-trump-deal-cut-chips-sales",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50753309",
+        "name": "bananaboy",
+        "hn_url": "https://news.ycombinator.com/item?id=50753309"
+      },
+      "duration_sec": null,
+      "views": 14,
+      "comments": 1,
+      "published_at": "2026-12-03T22:21:11+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50750782",
+      "title": "Trump Crashes Out over Nvidia CEO Jensen Huang's Disastrous Hearing",
+      "url": "https://newrepublic.com/post/218573/donald-trump-nvidia-ceo-jensen-huang-disastrous-hearing",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50750782",
+        "name": "CharlesW",
+        "hn_url": "https://news.ycombinator.com/item?id=50750782"
+      },
+      "duration_sec": null,
+      "views": 14,
+      "comments": 1,
+      "published_at": "2026-12-03T19:04:32+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50747021",
+      "title": "Jensen Huang hearing LIVE: Nvidia CEO testifies before the Senate [video]",
+      "url": "https://www.youtube.com/watch?v=d-jQsrSTNhY",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50747021",
+        "name": "mgh2",
+        "hn_url": "https://news.ycombinator.com/item?id=50747021"
+      },
+      "duration_sec": null,
+      "views": 14,
+      "comments": 1,
+      "published_at": "2026-12-03T15:16:47+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50787017",
+      "title": "At least 300 companies routed $108M in Nvidia GPUs to Russia",
+      "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50787017",
+        "name": "random3",
+        "hn_url": "https://news.ycombinator.com/item?id=50787017"
+      },
+      "duration_sec": null,
+      "views": 13,
+      "comments": 3,
+      "published_at": "2026-12-06T19:49:14+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50807710",
+      "title": "Nvidia lawyer contradicted Jensen Huang on Megaspeed sales",
+      "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50807710",
+        "name": "Betelbuddy",
+        "hn_url": "https://news.ycombinator.com/item?id=50807710"
+      },
+      "duration_sec": null,
+      "views": 13,
+      "comments": 1,
+      "published_at": "2026-12-08T13:07:47+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50652523",
+      "title": "S&P warns Nvidia's board may be compromised, puts it's rating on downgrade watch",
+      "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3667832",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50652523",
+        "name": "DeepLogin",
+        "hn_url": "https://news.ycombinator.com/item?id=50652523"
+      },
+      "duration_sec": null,
+      "views": 13,
+      "comments": 1,
+      "published_at": "2026-11-26T07:32:54+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"

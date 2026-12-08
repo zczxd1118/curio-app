@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-07T12:59:43.563373+00:00",
+  "fetched_at": "2026-12-08T14:08:48.704777+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -14,13 +14,30 @@
     "arXiv q-fin（量化金融论文）": 0,
     "HN · Federal Reserve": 0,
     "HN · inflation": 2,
-    "HN · Tesla": 0,
+    "HN · Tesla": 2,
     "HN · finance": 13,
     "HN · fed": 12
   },
   "subtopics": [],
-  "total": 57,
+  "total": 59,
   "items": [
+    {
+      "id": "rss:https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+      "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+      "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://stratechery.com/feed/",
+        "name": "Ben Thompson",
+        "feed_title": "Stratechery by Ben Thompson"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "summary": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
+      "lang": "en"
+    },
     {
       "id": "rss:https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
       "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
@@ -172,23 +189,6 @@
       "views": null,
       "published_at": "2026-11-23T11:00:00+00:00",
       "summary": "Amazon makes the case they are not like other compute providers, even as they signal the willingness to give up margin to serve the frontier.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://stratechery.com/2026/down-in-dc/",
-      "title": "2026.47: Down in DC",
-      "url": "https://stratechery.com/2026/down-in-dc/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://stratechery.com/feed/",
-        "name": "Ben Thompson",
-        "feed_title": "Stratechery by Ben Thompson"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-20T19:09:57+00:00",
-      "summary": "The best Stratechery content from the week of November 16, 2026, including obituaries and exceptionalism, arguments about agents, and Ben gets a Duo.",
       "lang": "en"
     },
     {
@@ -543,8 +543,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50785433"
       },
       "duration_sec": null,
-      "views": 45,
-      "comments": 92,
+      "views": 46,
+      "comments": 98,
       "published_at": "2026-12-06T17:06:56+00:00",
       "summary": "",
       "matched_keyword": "inflation",
@@ -570,6 +570,44 @@
       "lang": "en"
     },
     {
+      "id": "hn:50794287",
+      "title": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50794287",
+        "name": "ViktorRay",
+        "hn_url": "https://news.ycombinator.com/item?id=50794287"
+      },
+      "duration_sec": null,
+      "views": 364,
+      "comments": 598,
+      "published_at": "2026-12-07T12:12:10+00:00",
+      "summary": "",
+      "matched_keyword": "Tesla",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50794338",
+      "title": "Tesla, SpaceX Call Off Merger Talks",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50794338",
+        "name": "berkeleyjunk",
+        "hn_url": "https://news.ycombinator.com/item?id=50794338"
+      },
+      "duration_sec": null,
+      "views": 170,
+      "comments": 3,
+      "published_at": "2026-12-07T12:18:03+00:00",
+      "summary": "",
+      "matched_keyword": "Tesla",
+      "lang": "en"
+    },
+    {
       "id": "hn:50754549",
       "title": "Personal Finance in Claude",
       "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
@@ -581,7 +619,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50754549"
       },
       "duration_sec": null,
-      "views": 215,
+      "views": 216,
       "comments": 213,
       "published_at": "2026-12-04T00:23:05+00:00",
       "summary": "",
@@ -676,8 +714,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50777949"
       },
       "duration_sec": null,
-      "views": 203,
-      "comments": 93,
+      "views": 206,
+      "comments": 95,
       "published_at": "2026-12-05T21:20:56+00:00",
       "summary": "",
       "matched_keyword": "finance",
@@ -828,7 +866,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50690625"
       },
       "duration_sec": null,
-      "views": 337,
+      "views": 338,
       "comments": 159,
       "published_at": "2026-11-29T18:28:11+00:00",
       "summary": "",

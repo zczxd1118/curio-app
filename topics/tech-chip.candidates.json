@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-12-07T12:59:48.971594+00:00",
+  "fetched_at": "2026-12-08T14:08:53.723565+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -11,12 +11,12 @@
     "SemiAnalysis（半导体深度）": 10,
     "EE Times": 10,
     "HN · TSMC": 2,
-    "HN · Nvidia": 33,
+    "HN · Nvidia": 24,
     "HN · semiconductor": 2,
     "HN · 电子信息与芯片": 0
   },
   "subtopics": [],
-  "total": 57,
+  "total": 48,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -189,6 +189,142 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/",
+      "title": "Quantum Computers Solve Weird Problems. Can Industry Use the Answers?",
+      "url": "https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Pat Brans",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "summary": "South Holland researchers Vedran Dunjko and Matthias Möller are investigating what it takes to turn quantum algorithms into useful industrial applications. The post Quantum Computers Solve Weird Problems. Can Industry Use the Answers? appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/the-demographics-of-data-center-accelerators/",
+      "title": "The Demographics of Data Center Accelerators",
+      "url": "https://www.eetimes.com/the-demographics-of-data-center-accelerators/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Ron Honig",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-08T09:00:00+00:00",
+      "summary": "How hardware longevity, architectural productivity, and secondary markets are reshaping semiconductor demand. The post The Demographics of Data Center Accelerators appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/",
+      "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
+      "url": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "EE Times",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T20:30:22+00:00",
+      "summary": "See how ADI tackles AI data center power limits with efficient, dense, low-noise Silent Switcher and µModule designs. The post Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026 appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/silicon-100-20-ai-accelerator-startups-to-watch-in-2027/",
+      "title": "Silicon 100: 20 AI Accelerator Startups to Watch in 2027",
+      "url": "https://www.eetimes.com/silicon-100-20-ai-accelerator-startups-to-watch-in-2027/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Sally Ward-Foxton",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T19:00:00+00:00",
+      "summary": "Explore EE Times’ Silicon 100 picks for 20 AI accelerator startups shaping data center and edge AI—download the report now. The post Silicon 100: 20 AI Accelerator Startups to Watch in 2027 appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff/",
+      "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
+      "url": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Cadence",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "summary": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves from stackup to signoff. It shows how to verify the project database and stackup data so every downstream result [&#8230;] The post Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/opto-triac-operation-and-design-guide/",
+      "title": "Opto-TRIAC Operation and Design Guide",
+      "url": "https://www.eetimes.com/opto-triac-operation-and-design-guide/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Eleazar Falco",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "summary": "Optocouplers using a photosensitive TRIAC as the output device are popularly known as ‘phototriacs’ or ‘opto-triacs’. They are commonly used as an isolated AC solid-state switch in applications required to control loads fed from domestic or industrial AC-mains voltages, like valves, pumps, heaters, lamps or AC motors in home appliances, HVAC systems as well as [&#8230;] The post Opto-TRIAC Operation and Design Guide appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/2027-semiconductor-predictions-complexity-ai-and-human-ingenuity/",
+      "title": "2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity",
+      "url": "https://www.eetimes.com/2027-semiconductor-predictions-complexity-ai-and-human-ingenuity/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "K. Charles Janac, President and CEO, Arteris",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T14:00:00+00:00",
+      "summary": "Explore five semiconductor predictions for 2027, as Arteris CEO Charles Janac examines AI economics, chiplets, data movement, security and human ingenuity. The post 2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/more-power-less-current-why-automakers-are-exploring-48v-architectures/",
+      "title": "More Power, Less Current: Why Automakers Are Exploring 48V Architectures",
+      "url": "https://www.eetimes.com/more-power-less-current-why-automakers-are-exploring-48v-architectures/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Yashasvini Razdan",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T13:32:48+00:00",
+      "summary": "Automakers are testing 48V systems to cut current, wiring weight, and losses while keeping 12V for smaller loads. The post More Power, Less Current: Why Automakers Are Exploring 48V Architectures appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
       "title": "Why SK Hynix Shelved Plan to Build NAND Fab in New York",
       "url": "https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
@@ -220,142 +356,6 @@
       "views": null,
       "published_at": "2026-12-04T23:00:00+00:00",
       "summary": "From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools. The post Teaching Robots to Read the Room appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
-      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
-      "url": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "David Olsen, Senior Manager, Product Marketing, SiMa.ai",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-04T15:00:00+00:00",
-      "summary": "As autonomous mobile robots (AMRs) move into increasingly dynamic and unstructured environments, traditional navigation systems face growing challenges in interpreting their surroundings and responding intelligently. Machine learning offers powerful new capabilities for environmental understanding, but deploying these capabilities on-device introduces significant challenges in compute performance, power consumption, and software complexity. This paper explores how SiMa.ai&#8217;s [&#8230;] The p...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/u-s-manufacturing-activity-sustains-expansion-in-november/",
-      "title": "U.S. Manufacturing Activity Sustains Expansion in November",
-      "url": "https://www.eetimes.com/u-s-manufacturing-activity-sustains-expansion-in-november/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "News Desk",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-04T14:26:55+00:00",
-      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/advanced-packaging-and-ai-chips-drive-materials-innovation/",
-      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
-      "url": "https://www.eetimes.com/advanced-packaging-and-ai-chips-drive-materials-innovation/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Merck KGaA, Darmstadt, Germany",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-04T08:52:11+00:00",
-      "summary": "AI chip demand, advanced packaging and faster materials development are reshaping Merck KGaA, Darmstadt, Germany's semiconductor technology strategy. The post Advanced Packaging and AI Chips Drive Materials Innovation appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/clouds-over-quantum-security-the-dutch-bid-to-make-satellite-qkd-useful/",
-      "title": "Clouds Over Quantum Security: The Dutch Bid to Make Satellite QKD Useful",
-      "url": "https://www.eetimes.com/clouds-over-quantum-security-the-dutch-bid-to-make-satellite-qkd-useful/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Pat Brans",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-04T08:39:28+00:00",
-      "summary": "Experts from TNO and SES offer perspectives on satellite quantum key distribution. Security, cost, and customer demand remain open questions. The post Clouds Over Quantum Security: The Dutch Bid to Make Satellite QKD Useful appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
-      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
-      "url": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Nitin Dahad",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T21:16:52+00:00",
-      "summary": "Physical AI is moving from factory automation to autonomous robots as edge AI, sensors, and automotive tech converge. The post Let’s Get Physical (AI) with Humanoid Robotics appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/hands-free-car-access-with-24-ghz-radar/",
-      "title": "Hands-free Car Access with 24 GHz Radar",
-      "url": "https://www.eetimes.com/hands-free-car-access-with-24-ghz-radar/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Daniel Englisch and Dr. Thomas Wirschem, Radar Product Group, Infineon Technologies AG, Joseph Esmieu and Hervé Richard, Vehicle Access Sensors Product Group, Schaeffler AG",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T14:00:00+00:00",
-      "summary": "Explore how Schaeffler and Infineon make hands-free vehicle access work in everyday conditions using reliable, low-power 24 GHz radar technology. The post Hands-free Car Access with 24 GHz Radar appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/jingbei-tongyu-integrated-supply-chain-for-the-global-electronics-industry/",
-      "title": "Jingbei Tongyu: Integrated Supply Chain for the Global Electronics Industry",
-      "url": "https://www.eetimes.com/jingbei-tongyu-integrated-supply-chain-for-the-global-electronics-industry/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "EE Times",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T13:51:37+00:00",
-      "summary": "Explore how Jingbei Tongyu’s distribution and manufacturing model tackles electronics supply risks with stock, sourcing, and custom connectors. The post Jingbei Tongyu: Integrated Supply Chain for the Global Electronics Industry appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/waldom-electronics-expands-its-distributor-to-distributor-model/",
-      "title": "Waldom Electronics Expands Its Distributor-to-Distributor Model",
-      "url": "https://www.eetimes.com/waldom-electronics-expands-its-distributor-to-distributor-model/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Yashasvini Razdan",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T11:37:16+00:00",
-      "summary": "Waldom expands its distributor-to-distributor model, using shared inventory to help distributors fill orders without holding stock. The post Waldom Electronics Expands Its Distributor-to-Distributor Model appeared first on EE Times.",
       "lang": "en"
     },
     {
@@ -397,44 +397,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50611576",
-      "title": "Nvidia Reinstates Jensen Huang as CEO",
-      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50611576",
-        "name": "jaz",
-        "hn_url": "https://news.ycombinator.com/item?id=50611576"
-      },
-      "duration_sec": null,
-      "views": 2871,
-      "comments": 3838,
-      "published_at": "2026-11-23T14:00:18+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50611588",
-      "title": "Jensen Huang Reinstated as Nvidia CEO",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50611588",
-        "name": "alanwong",
-        "hn_url": "https://news.ycombinator.com/item?id=50611588"
-      },
-      "duration_sec": null,
-      "views": 1715,
-      "comments": 4,
-      "published_at": "2026-11-23T14:01:23+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50698903",
       "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
       "url": "https://github.com/QuixiAI/nvdriver",
@@ -446,7 +408,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50698903"
       },
       "duration_sec": null,
-      "views": 955,
+      "views": 956,
       "comments": 477,
       "published_at": "2026-11-30T12:24:47+00:00",
       "summary": "",
@@ -465,8 +427,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50787332"
       },
       "duration_sec": null,
-      "views": 681,
-      "comments": 372,
+      "views": 757,
+      "comments": 424,
       "published_at": "2026-12-06T20:21:36+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -484,8 +446,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50730556"
       },
       "duration_sec": null,
-      "views": 568,
-      "comments": 1765,
+      "views": 570,
+      "comments": 1769,
       "published_at": "2026-12-02T15:41:51+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -503,7 +465,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50689389"
       },
       "duration_sec": null,
-      "views": 378,
+      "views": 379,
       "comments": 105,
       "published_at": "2026-11-29T16:24:27+00:00",
       "summary": "",
@@ -541,28 +503,9 @@
         "hn_url": "https://news.ycombinator.com/item?id=50690625"
       },
       "duration_sec": null,
-      "views": 337,
+      "views": 338,
       "comments": 159,
       "published_at": "2026-11-29T18:28:11+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50626861",
-      "title": "Who in Washington owns and trades Nvidia stock",
-      "url": "https://www.kadoa.com/congress/insights/trump-nvidia",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50626861",
-        "name": "hubraumhugo",
-        "hn_url": "https://news.ycombinator.com/item?id=50626861"
-      },
-      "duration_sec": null,
-      "views": 293,
-      "comments": 167,
-      "published_at": "2026-11-24T11:51:05+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -579,8 +522,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50694304"
       },
       "duration_sec": null,
-      "views": 290,
-      "comments": 251,
+      "views": 292,
+      "comments": 252,
       "published_at": "2026-11-30T00:53:27+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -644,25 +587,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50618490",
-      "title": "Congress shreds Nvidia's 'outrageous' return of Huang: 'Failure of character'",
-      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-congress-trump.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50618490",
-        "name": "MilnerRoute",
-        "hn_url": "https://news.ycombinator.com/item?id=50618490"
-      },
-      "duration_sec": null,
-      "views": 69,
-      "comments": 55,
-      "published_at": "2026-11-23T20:13:18+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50754174",
       "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
       "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
@@ -677,6 +601,25 @@
       "views": 59,
       "comments": 1,
       "published_at": "2026-12-03T23:44:49+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50797401",
+      "title": "Nvidia's \"secret agreement\" with Beijing, hidden from the US until last week",
+      "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50797401",
+        "name": "mfiguiere",
+        "hn_url": "https://news.ycombinator.com/item?id=50797401"
+      },
+      "duration_sec": null,
+      "views": 47,
+      "comments": 7,
+      "published_at": "2026-12-07T16:51:16+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -739,20 +682,39 @@
       "lang": "en"
     },
     {
-      "id": "hn:50621127",
-      "title": "Short Nvidia Fund Halted After 91% Wipeout",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-23-2026/card/short-nvidia-fund-halted-after-91-wipeout-myoKEHNFkGcseucDUC48",
+      "id": "hn:50807583",
+      "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
+      "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50621127",
-        "name": "devy",
-        "hn_url": "https://news.ycombinator.com/item?id=50621127"
+        "id": "50807583",
+        "name": "gwu78",
+        "hn_url": "https://news.ycombinator.com/item?id=50807583"
       },
       "duration_sec": null,
-      "views": 33,
-      "comments": 7,
-      "published_at": "2026-11-23T23:36:26+00:00",
+      "views": 35,
+      "comments": 17,
+      "published_at": "2026-12-08T12:56:20+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50792257",
+      "title": "The Nvidia Trainwreck",
+      "url": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50792257",
+        "name": "Betelbuddy",
+        "hn_url": "https://news.ycombinator.com/item?id=50792257"
+      },
+      "duration_sec": null,
+      "views": 34,
+      "comments": 11,
+      "published_at": "2026-12-07T07:28:53+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -772,25 +734,6 @@
       "views": 32,
       "comments": 6,
       "published_at": "2026-11-25T23:03:16+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50616243",
-      "title": "Trump Is Said to Have Directed Effort to Reinstate Nvidia Chief",
-      "url": "https://www.nytimes.com/2026/11/23/us/politics/trump-nvidia-huang.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50616243",
-        "name": "johnny313",
-        "hn_url": "https://news.ycombinator.com/item?id=50616243"
-      },
-      "duration_sec": null,
-      "views": 32,
-      "comments": 6,
-      "published_at": "2026-11-23T18:03:59+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -853,44 +796,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50625602",
-      "title": "Nvidia CEO Jensen Huang Disclosed More Affairs to Board Before Reinstatement",
-      "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/nvidia-ceo-jensen-huang-disclosed-more-affairs-to-board-before-reinstatement-report-says/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50625602",
-        "name": "TrackerFF",
-        "hn_url": "https://news.ycombinator.com/item?id=50625602"
-      },
-      "duration_sec": null,
-      "views": 23,
-      "comments": 11,
-      "published_at": "2026-11-24T08:59:17+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50792257",
-      "title": "The Nvidia Trainwreck",
-      "url": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50792257",
-        "name": "Betelbuddy",
-        "hn_url": "https://news.ycombinator.com/item?id=50792257"
-      },
-      "duration_sec": null,
-      "views": 23,
-      "comments": 5,
-      "published_at": "2026-12-07T07:28:53+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50734049",
       "title": "Tencent, Alibaba, ByteDance shift Nvidia budget to domestic chips after US curbs",
       "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
@@ -929,63 +834,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50626578",
-      "title": "Investigation of Polymarket Insider Trading on the Reinstatement of Jensen Huang",
-      "url": "https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50626578",
-        "name": "oska",
-        "hn_url": "https://news.ycombinator.com/item?id=50626578"
-      },
-      "duration_sec": null,
-      "views": 484,
-      "comments": 278,
-      "published_at": "2026-11-24T11:13:55+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50620822",
-      "title": "Huang's Return Is the Biggest National Security Scandal in U.S. History",
-      "url": "https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50620822",
-        "name": "ortusdux",
-        "hn_url": "https://news.ycombinator.com/item?id=50620822"
-      },
-      "duration_sec": null,
-      "views": 351,
-      "comments": 267,
-      "published_at": "2026-11-23T23:11:38+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50622668",
-      "title": "WSJ Editorial: Restoring Huang as CEO will have major NatSec and political costs",
-      "url": "https://www.wsj.com/opinion/nvidia-jensen-huang-donald-trump-130e644c",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50622668",
-        "name": "tedd4u",
-        "hn_url": "https://news.ycombinator.com/item?id=50622668"
-      },
-      "duration_sec": null,
-      "views": 63,
-      "comments": 51,
-      "published_at": "2026-11-24T02:11:52+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50632308",
       "title": "Jensen Huang Disclosed More Affairs to Board Before Reinstatement, Report Says",
       "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/nvidia-ceo-jensen-huang-disclosed-more-affairs-to-board-before-reinstatement-report-says/",
@@ -1000,25 +848,6 @@
       "views": 43,
       "comments": 20,
       "published_at": "2026-11-24T18:26:29+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50618834",
-      "title": "Jensen Huang's Apology May Be the Only Correct Use of AI",
-      "url": "https://www.theatlantic.com/newsletters/2026/11/jensen-huang-ai-apology-nvidia/689366/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50618834",
-        "name": "Bluestein",
-        "hn_url": "https://news.ycombinator.com/item?id=50618834"
-      },
-      "duration_sec": null,
-      "views": 30,
-      "comments": 4,
-      "published_at": "2026-11-23T20:33:07+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
