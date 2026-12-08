@@ -1,42 +1,42 @@
 # Curio · 大厂 AI 动态 · 2026-12-08
 
-> 今日 1 条头条 + 3 条备选
+> 今日 1 条头条 + 4 条备选
 
-_今天最值得关注的是 Nvidia 的治理危机：Huang 复职风波、内控重大缺陷导致季报延期、对华秘密协议被曝光，多条线索同时指向同一件事——AI 算力供应链的合规风险正在从传闻变成法律事实。另一条线是 Anthropic IPO 后跌破发行价、纳指抹平 2026 全年涨幅，AI 泡沫叙事第一次有了价格证据。工程侧则有一条实用信号：Qwen4 用 n-gram 表把 20B 参数卸载到 SSD/RAM，本地跑大模型的门槛又被压低一档。_
+_今天最值得盯的两条主线：一是 Nvidia 的治理与合规危机全面发酵——财报延期、董事提前套现近 10 亿美元、国会指控黄仁勋『故意视而不见』、对华秘密协议曝光，这已经不是单点负面而是系统性风险；二是 Anthropic IPO 破发后 AI 泡沫叙事持续扩散，纳斯达克年内涨幅被抹平。对做 AI 产品的人来说，模型侧反而有实料：Qwen4 把 20B 参数卸载到 SSD、华为 Ascend 950DT 在 MiniMax M4 上追平 GB300，本地跑大模型的成本门槛正在被重新定义。_
 
 ---
 
 ## 🌟 今日精选
 
-### 3. Qwen3.8-Flash-Next 自己写出了推理引擎 qe，号称 2 倍于 llama.cpp
+### 3. 成立 6 个月的 Inco AI 融资 4500 万美元，用 AI Agent 去优化 AI 推理，研究全部开源
 
-**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _haschka_
+**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _Ram Iyer_
 
-一个叫 qe 的 GitHub 项目声称：Qwen3.8-Flash-Next 模型自己编写了这套推理引擎，性能达到 llama.cpp 的 2 倍。这个说法的可信度需要自己验证，但「让模型写推理引擎」这件事本身值得看——它是「模型参与自身基础设施优化」这条路径上少见的公开产物，而且代码是开源的。
+Inco AI 成立仅六个月，拿到 4500 万美元融资，做的事是用 AI Agent 来加速其他 AI 的推理——让 Agent 去搜索更优的推理配置、算子组合和调度策略。有意思的是它的研究对所有人免费开放，但依赖的芯片很贵。这是一个『用 Agent 做系统优化』的具体案例，比抽象地谈 Agent 有用得多。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| qe 项目已在 GitHub 开源，作者 haschka | 「模型自己写引擎」目前只有作者自述，没有第三方复现，2x 数字需自行 benchmark |
-| 项目自述为 Qwen3.8-Flash-Next 编写，宣称 2x llama.cpp 性能 | 2x 是相对哪个 llama.cpp 版本、什么硬件、什么量化配置，README 未给出完整对照 |
-| HN 上获得 41 分，讨论量不大但属于技术圈内传播 | 是否真的由模型端到端生成、还是人写为主模型辅助，无法从仓库历史完全判断 |
-| 同周还有 AMD 专用 llama.cpp fork 出现，说明推理引擎层正在快速分化 | 这类项目的长期价值取决于能否跟上上游 llama.cpp 的迭代速度 |
+| Inco AI 成立六个月，完成 4500 万美元融资 | 『Agent 优化推理』的实际加速比未公开，可能只在特定模型/硬件组合上有效 |
+| 核心方法是用 AI Agent 优化 AI 推理性能与成本 | 研究开源但芯片昂贵，意味着壁垒在算力而非算法，商业模式能否成立存疑 |
+| 公司表示研究成果对任何人免费开放 | 六个月融 4500 万在当下 AI 泡沫叙事里属于逆势，投资逻辑可能是团队而非产品 |
+| 由 TechCrunch 报道，融资额与成立时间明确 | 是否会被 vLLM/SGLang 这类开源推理栈吸收，决定它的长期价值 |
 
 **📖 主编点评**
 
-别急着信 2x，但值得花 20 分钟把仓库拉下来跑一次你自己的 workload——如果数字站得住，这就是你简历上「推理优化」这一栏最省力的实证素材。顺便留意它的 prompt 与生成流程，那部分比性能数字更有复用价值。
-
-📺 [打开原文](https://github.com/haschka/qe)
+这条值得你读全文而不是只看标题：它示范了『Agent 作为优化器』这个范式，跟你做 content-curator 的子 Agent 设计是同一类思路——把 Agent 当成能搜索解空间的执行器，而不是聊天框。你可以借鉴它的评测方法，给自己的选稿 Agent 做一轮『用 Agent 调 Agent 参数』的实验。
 
 ---
 
 ## 📋 备选阅读
 
-- [纽约时报起诉 SpaceX，指 Grok 训练侵犯版权](https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright) —— NYT 版权诉讼战线从 OpenAI 扩到 xAI/SpaceX，是训练数据合规这条线的又一节点。
+- [纽约时报起诉 SpaceX，指控 Grok 用其文章训练模型](https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright) —— 版权诉讼又添一例，但被告是 SpaceX 而非 xAI，法律主体错位本身就有新闻点。
   _Robert Hart_
-- [Google Antigravity 周活达 500 万，重置 Gemini 配额](https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset) —— 500 万周活是 Agent 编程工具少见的规模数字，但来源为二手报道，可信度打折。
+- [Roblox 的 AI 游戏生成工具在美国上线，9 岁以上验证用户可用](https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us) —— 面向未成年人的 AI 创作工具落地，是观察『AI 产品如何做年龄分级』的样本。
+  _Jay Peters_
+- [Google Antigravity 周活达 500 万，重置 Gemini 配额](https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset) —— 500 万周活是 Agent IDE 赛道少见的规模数字，但来源是小站，数据待官方确认。
   _Bitvexel_
-- [Apple 可能为 AI Agent 建一个 App Store](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store) —— 如果成真，Agent 分发会重演移动应用商店的路径；目前只是 The Verge 的推测性报道。
-  _01-_-_
+- [Qwen3.8-Flash-Next 自己写了一个推理引擎，速度是 llama.cpp 的 2 倍](https://github.com/haschka/qe) —— 『模型写推理引擎』的 Show HN 项目，代码可查，适合你周末 clone 下来读。
+  _haschka_
 
 ---
 
