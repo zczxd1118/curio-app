@@ -1,8 +1,8 @@
 # Curio · AI · 2026-12-08
 
-> 今日 1 条头条 + 3 条备选
+> 今日 1 条头条 + 4 条备选
 
-_今天最重要的信号是 Nvidia 的治理危机从合规问题升级为财务问题：季度财报因内控重大缺陷延期，同时国会、FBI、投资者诉讼、出口走私四条线同时压过来。另一条是 Anthropic IPO 后跌破发行价、纳指回吐全年涨幅，AI 泡沫叙事第一次有了可量化的价格。工程侧值得看的是 Qwen4 把 20B 参数卸载到 SSD/RAM，本地跑大模型的门槛又被拉低一档。_
+_今天最值得关注的是 Nvidia 的治理危机：Huang 复职风波、内控重大缺陷导致季报延期、对华秘密协议被曝光，多条线索同时指向同一件事——AI 算力供应链的合规风险正在从传闻变成法律事实。另一条线是 Anthropic IPO 后跌破发行价、纳指抹平 2026 全年涨幅，AI 泡沫叙事第一次有了价格证据。工程侧则有一条实用信号：Qwen4 用 n-gram 表把 20B 参数卸载到 SSD/RAM，本地跑大模型的门槛又被压低一档。_
 
 ---
 
@@ -12,7 +12,7 @@ _今天最重要的信号是 Nvidia 的治理危机从合规问题升级为财�
 
 **[AI]** · ⭐⭐⭐ · _木子不写代码_
 
-覆盖 Hooks/Skills/Subagents 的完整链路，是候选池里少数讲工程细节而非概念的教程，但发布已 7 个月，部分 API 可能过时。
+覆盖 Hooks/Skills/Subagents 的完整链路，密度在 B 站同类里偏高；但发布于 5 月，不算新，放备选。
 
 📺 [打开原文](http://www.bilibili.com/video/av116529475622752)
 
@@ -20,12 +20,14 @@ _今天最重要的信号是 Nvidia 的治理危机从合规问题升级为财�
 
 ## 📋 备选阅读
 
-- [Claude Code 从 0 到 1 全攻略：装环境、设权限、接 MCP、写可复用技能、拆子智能体、配自动钩子](http://www.bilibili.com/video/av117642291582518) —— 11 月发布，时效性比上面那条好，SDD 规范那部分对你做 content-curator 的流程固化有参考价值。
+- [Claude Code 从 0 到 1 全攻略：装环境、设权限、接 MCP、写可复用技能、拆子智能体、配自动钩子](http://www.bilibili.com/video/av117642291582518) —— 11 月发布，是目前时间最新的一版 Claude Code 全流程，含 SDD 规范落地；比头条差一档但值得收藏。
   _大模型分享员_
-- [从零实现自己的 agent 第十一期：多 agent 协作](http://www.bilibili.com/video/av117496514418485) —— 带 GitHub 源码的系列教程，多 agent 协作那期有可跑的 repo，适合对照你自己的子 Agent 设计。
+- [从零实现自己的 agent 第十一期：多 agent 协作](http://www.bilibili.com/video/av117496514418485) —— 带 GitHub 教学仓库和实战项目，多 Agent 协作是 content-curator 的直接相关主题，代码可读。
   _小单说AI_
-- [把 Agent 连上本地 ComfyUI：让 Agent 帮你把 ComfyUI 自动玩明白](http://www.bilibili.com/video/av117120721489651) —— Comfy MCP 本地版开源，演示了 Agent 自动检测显存、下载模型、配置工作流，是 MCP 落地的一个具体样本。
+- [把 Agent 连上本地 ComfyUI：让 Agent 帮你把 ComfyUI 自动玩明白](http://www.bilibili.com/video/av117120721489651) —— Comfy MCP 本地版开源，Agent 自动检测显存、下模型、配工作流，是 MCP 落地的一个具体样本。
   _Buk-M_
+- [DeepSeek 新出的 Super Agent 是什么？真有用么？](http://www.bilibili.com/video/av117564076202051) —— DeepSeek Harness 团队开源 Super-agent 的解读，11 月初发布，属国产 Agent 框架动态。
+  _程序员鱼皮_
 
 ---
 

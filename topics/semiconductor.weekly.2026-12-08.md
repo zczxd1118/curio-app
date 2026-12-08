@@ -1,68 +1,64 @@
 # Curio · AI 算力 / 半导体 · 2026-12-08
 
-> 今日 2 条头条 + 5 条备选
+> 今日 2 条头条 + 4 条备选
 
-_今天最重要的信号是 Nvidia 的治理危机从合规问题升级为财务问题：季度财报因内控重大缺陷延期，同时国会、FBI、投资者诉讼、出口走私四条线同时压过来。另一条是 Anthropic IPO 后跌破发行价、纳指回吐全年涨幅，AI 泡沫叙事第一次有了可量化的价格。工程侧值得看的是 Qwen4 把 20B 参数卸载到 SSD/RAM，本地跑大模型的门槛又被拉低一档。_
+_今天最值得关注的是 Nvidia 的治理危机：Huang 复职风波、内控重大缺陷导致季报延期、对华秘密协议被曝光，多条线索同时指向同一件事——AI 算力供应链的合规风险正在从传闻变成法律事实。另一条线是 Anthropic IPO 后跌破发行价、纳指抹平 2026 全年涨幅，AI 泡沫叙事第一次有了价格证据。工程侧则有一条实用信号：Qwen4 用 n-gram 表把 20B 参数卸载到 SSD/RAM，本地跑大模型的门槛又被压低一档。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Nvidia 因内控重大缺陷推迟季报，Huang 危机从合规问题升级为财务可信度问题
+### 1. Nvidia 因内控存在重大缺陷推迟季报，Huang 复职风波从人事问题升级为财务合规问题
 
 **[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _recsv-heredoc_
 
-WSJ 报道 Nvidia 推迟发布季度财报，理由是内部控制存在 material weaknesses。这是本周最重的一条：此前围绕 Huang 的争议还停留在出口管制和国会听证层面，一旦内控缺陷进入财报口径，性质就变成审计与披露问题。叠加同周国会指其"willful blindness"、投资者起诉董事会、FT 报道法务负责人与 Huang 在 Megaspeed 销售上口径不一，市场对这家 AI 算力唯一锚点公司的信任开始出现裂缝。
+WSJ 报道 Nvidia 以「内部控制存在重大缺陷」为由推迟季度报告发布。这不是一次普通的会计延迟——同期还有投资者起诉董事会、国会听证会上被指「故意视而不见」、以及对华秘密协议被 CBS 和 TechCrunch 接连曝光。四条线指向同一个结论：Nvidia 的问题已经从「卖不卖芯片给中国」变成了「公司治理还能不能自证清白」。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Nvidia 推迟季度财报发布，官方理由为内部控制存在重大缺陷（material weaknesses） | 内控缺陷的具体范围未披露，是否涉及收入确认或关联交易尚不清楚 |
-| 同一周 NPR 报道国会议员用"willful blindness"形容 Huang 对国家安全问题的态度 | 推迟财报是否会演变为重述（restatement），目前无任何官方信号 |
-| 有投资者起诉 Nvidia 董事会，指控其在重新聘用 Huang 一事上受外部压力影响 | Huang 的职位稳定性未被董事会公开表态，诉讼结果难以预判 |
-| FT 报道 Nvidia 法务负责人 Tim Teter 在 Megaspeed 销售问题上与 Huang 的证词不一致 | 出口走私的规模数字来自不同信源，口径未统一，不能直接相加 |
-| 四起联邦案件追踪到约 9.74 亿美元 Nvidia 芯片与服务器流向中国 | 对下游云厂商和 AI 创业公司的芯片交付节奏影响，尚无一手信息 |
-| 另有报道称至少 300 家公司将 1.08 亿美元 GPU 转运至俄罗斯 |  |
+| Nvidia 官方以内部控制存在重大缺陷（material weaknesses）为由推迟季报，消息由 WSJ 首发 | 「重大缺陷」具体涉及哪些科目、是否影响已披露营收，目前没有细节，不能直接等同于财务造假 |
+| 投资者已就 Huang 复职一事起诉董事会，诉状称董事会「按其意志行事」 | 推迟季报是否会被 SEC 升级为正式调查，尚无迹象 |
+| 国会议员在听证会上用「willful blindness」形容 Huang 对国家安全问题的态度 | 对华秘密协议的法律性质（是否违反出口管制）取决于协议文本，目前只有媒体转述 |
+| CBS 与 TechCrunch 报道 Nvidia 与北京监管方存在未向美方披露的秘密协议 | Huang 是否会因此失去 CEO 职位，目前只有诉讼层面的压力，没有董事会动作 |
+| Nvidia 法务负责人 Teter 在国会作证时，就 Megaspeed 销售问题的说法与 Huang 本人相矛盾 | 供应链端（台积电、OEM）是否会因合规审查出现交付延迟，尚未有厂商表态 |
 
 **📖 主编点评**
 
-你不需要交易这只股票，但需要把它当作 AI 行业的基础设施风险读：算力供给的唯一锚点公司正在同时承受治理、合规、财务三重压力。如果你在做任何依赖 GPU 配额的项目规划，现在应该假设 2027 上半年的交付存在不确定性，提前准备多供应商或国产卡（Ascend 950DT 那条也值得看）的备选路径。
+如果你在做任何依赖 Nvidia 供货节奏的判断——无论是买卡、租算力还是评估推理成本——现在要把「合规审查导致交付不确定性」当成一个真实变量写进假设里。更实际的动作是：关注下周季报是否如期发布，那是这条线能否从「治理丑闻」降级为「一次性事件」的分水岭。
 
 📺 [打开原文](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)
 
 ---
 
-### 5. MiniMax 称 M4 在华为 Ascend 950DT 上单芯片 1589 tokens/s，追平 Nvidia GB300
+### 4. 阿里 Qwen4-35B-A3B 用 20B 参数的 n-gram 查表卸载到 SSD/RAM，让 57B 模型跑在普通硬件上
 
 **[AI 算力 / 半导体]** · ⭐⭐⭐⭐ · _Shane Downing_
 
-MiniMax 公布 M4 模型在华为 Ascend 950DT 上的解码性能为单芯片 1589 tokens/s，称与 Nvidia GB300 上的竞品持平。关键手法是把 KV cache 卸载到 SSD 以绕开 HBM 容量限制——这和 Qwen4 的 n-gram 卸载是同一类思路：用存储层级换显存。如果数字成立，这是国产算力在推理侧第一次有可对标的公开指标。
+Tom's Hardware 报道 Qwen4-35B-A3B 带了一张 200 亿参数的 n-gram 查找表，可以放在系统内存甚至 SSD 上而不是显存里，从而让 57B 规模的模型在消费级硬件上跑起来。这是「用存储换显存」思路的一次具体工程实现，对本地部署的成本结构影响直接。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| MiniMax 称 M4 在 Ascend 950DT 上达到 1589 tokens/s per chip | 1589 tokens/s 的测试条件（batch size、序列长度、量化精度）未完整披露 |
-| 对比对象为 Nvidia GB300 上的同类模型 | "matches rivals"的对比模型未明确是哪一款，可比性存疑 |
-| M4 通过将 KV cache 卸载到 SSD 来突破 HBM 容量限制 | SSD 卸载 KV cache 在高并发下的稳定性未经第三方验证 |
-| 消息来源为 Tom's Hardware 报道 | Ascend 950DT 的实际供货量未知，性能数字与可获得性是两件事 |
-| 同期有报道称中国走私渠道因 Nvidia 停止对东南亚出货而转向欧洲 | 该结果是否可复现，需要等 MiniMax 放出技术报告 |
+| Qwen4-35B-A3B 包含一张 20B 参数的 n-gram 表，可驻留 RAM 或 SSD | 实际 tokens/s 与首 token 延迟在 SSD 路径上会退化多少，报道未给数据 |
+| 该设计使 57B 参数规模的模型能装入普通硬件 | n-gram 查表对生成质量的折损程度，需要独立评测 |
+| 来源为 Tom's Hardware，属产品发布期报道 | 「57B 能跑」与「57B 好用」之间差距多大，取决于具体任务 |
+| 同周 MiniMax 也披露 M4 模型把 KV cache 卸载到 SSD 以绕开 HBM 限制 | 这套方案对 Agent 长上下文场景是否友好，尚未验证 |
 
 **📖 主编点评**
 
-这条值得你放进"国产算力"的观察清单，但先别当成结论。真正该学的是它的工程手法：KV cache 卸载到 SSD 这个思路，你在本地跑长上下文 Agent 时同样适用——当显存不够时，把历史对话的 KV 落到磁盘比截断上下文更划算。这是一个可以立刻在你自己的推理实验里复用的技巧。
+如果你在给 content-curator 这类项目做本地化备选方案，这条值得跟进：它意味着「不上云也能跑一个够用的模型」这件事的成本曲线又往下走了一格。等社区放出实测 tokens/s 再决定要不要换，但先把模型卡和仓库收藏起来。
 
 ---
 
 ## 📋 备选阅读
 
-- [Nvdriver：面向 Nvidia GPU 的 clean-room 开源 Rust Linux 内核驱动](https://github.com/QuixiAI/nvdriver) —— HN 956 分，clean-room 实现意味着法律风险更低，对关心开源驱动生态的人是本周最硬的技术条目。
-  _rreyes1979_
-- [Nvidia 与 SpaceX 合作将数据中心送入太空](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) —— 570 分，听起来像科幻但确实是官方合作，值得知道方向，短期对你没有可操作含义。
-  _jonbaer_
-- [SK Hynix 为何搁置在纽约建 NAND 工厂的计划](https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/) —— 450 亿美元项目取消，存储市场周期与地缘政治共同作用，是理解 2027 内存供给的关键背景。
+- [MiniMax 称 M4 模型在华为 Ascend 950DT 上单芯片 tokens/s 追平 Nvidia GB300](https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits) —— 1,589 tokens/s/chip 的国产替代数据点，但为厂商自述，缺第三方复现，所以没进头条。
+  _Shane Downing_
+- [中国走私者转向欧洲，Nvidia 停止对东南亚出货](https://www.tomshardware.com/tech-industry/semiconductors/chinese-smugglers-turn-to-europe-as-nvidia-ends-shipments-to-southeast-asia-ai-gpu-shortage-in-china-threatening-to-slow-ai-development) —— 出口管制收紧后的路线迁移，与头条 1 的合规线互为背景，单独看信息增量有限。
+  _Jowi Morales_
+- [SK Hynix 为何搁置纽约 450 亿美元 NAND 工厂计划](https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/) —— 存储市场周期与地缘政治共同作用下的产能决策，对理解明年的内存价格有参考价值。
   _Majeed Ahmad_
-- [AI 数据中心将使明年新车均价上涨约 300 美元](https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram) —— AI 算力挤占车规芯片和 DRAM 供给的第一个可量化外溢效应，说明算力短缺已经传导到消费端。
+- [AI 数据中心将让明年新车均价上涨约 300 美元](https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram) —— AI 算力挤占车规芯片与 DRAM 供给的具体价格传导，是个少见的「算力成本外溢」实证。
   _Stephen Warwick_
-- [工程师用 842,843 个方块在 Minecraft 里编译出可运行的 RISC-V CPU](https://www.tomshardware.com/software/programming/engineers-compile-working-risc-v-cpu-in-minecraft-with-842-843-blocks-automated-software-compiles-core-design-into-redstone-circuits-without-hand-wiring) —— 用自定义编译器走标准 EDA 流程生成红石电路，对你这种电子信息背景的人是很好的"编译到硬件"直觉训练。
-  _Jake Roach_
 
 ---
 

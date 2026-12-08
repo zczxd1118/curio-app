@@ -2,29 +2,28 @@
 
 > 今日 1 条头条 + 2 条备选
 
-_今天最重要的信号是 Nvidia 的治理危机从合规问题升级为财务问题：季度财报因内控重大缺陷延期，同时国会、FBI、投资者诉讼、出口走私四条线同时压过来。另一条是 Anthropic IPO 后跌破发行价、纳指回吐全年涨幅，AI 泡沫叙事第一次有了可量化的价格。工程侧值得看的是 Qwen4 把 20B 参数卸载到 SSD/RAM，本地跑大模型的门槛又被拉低一档。_
+_今天最值得关注的是 Nvidia 的治理危机：Huang 复职风波、内控重大缺陷导致季报延期、对华秘密协议被曝光，多条线索同时指向同一件事——AI 算力供应链的合规风险正在从传闻变成法律事实。另一条线是 Anthropic IPO 后跌破发行价、纳指抹平 2026 全年涨幅，AI 泡沫叙事第一次有了价格证据。工程侧则有一条实用信号：Qwen4 用 n-gram 表把 20B 参数卸载到 SSD/RAM，本地跑大模型的门槛又被压低一档。_
 
 ---
 
 ## 🌟 今日精选
 
-### 4. Claude 上线 Personal Finance，Agent 开始接管个人财务数据
+### 5. Claude 上线个人财务功能，AI 助手开始直接接入账户级金融数据
 
 **[金融]** · ⭐⭐⭐⭐ · _alwillis_
 
-Anthropic 在 Claude 里推出 Personal Finance 功能，让模型直接处理用户的账户、支出和资产数据。这条的价值不在功能本身，而在于它是"Agent 接入敏感数据"的一个标志性案例：当一个通用助手开始持有你的财务上下文，权限边界、数据留存、错误操作的责任归属都会变成必须回答的工程问题。同周美联储还在讨论 AI Agent 可能引发 bank run 的风险。
+Anthropic 在 Claude 里推出 Personal Finance 功能，让助手直接处理个人财务数据。这条在 HN 拿到 216 分，讨论焦点不在功能本身，而在「把账户数据交给模型」的信任边界。对一个正在做 Agent 项目的人来说，这是官方给出的一个「高敏感数据 + Agent」的产品范式参考。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Anthropic 官方发布 Claude Personal Finance 功能 | 该功能的数据接入方式（只读 API / 屏幕抓取 / 手动导入）官方未详细说明 |
-| 功能定位为在 Claude 内处理个人财务相关任务 | 是否支持第三方金融机构直连，取决于后续合作公告 |
-| 同周 HN 上有美联储担忧 AI Agent 触发银行挤兑的讨论 | 错误交易或错误建议的责任划分，目前无明确条款 |
-| 巴西税务机关于同期在 GitHub 以 MIT 协议开源其税务计算器 | 对国内用户是否可用，大概率受区域限制 |
-| Goldman Sachs 称已看到 AI 取代美国岗位的初步迹象 | 与 Plaid 等既有聚合服务的竞争关系尚不明朗 |
+| Anthropic 官方发布 Personal Finance in Claude 功能 | 具体接入了哪些数据源（银行 API、手工导入、还是只做计算），官方说明尚不完整 |
+| HN 讨论 216 分，属当日金融域最高热度之一 | 数据留存与训练使用政策是否与普通对话不同，需要读细则 |
+| 功能定位为在 Claude 内处理个人财务相关任务 | 是否面向美国以外地区开放，未明确 |
+| 同期 Fed 有报告讨论 AI Agent 可能引发 bank run 的风险 | 这类功能会不会成为 Agent 处理敏感数据的合规范本，还要看监管反应 |
 
 **📖 主编点评**
 
-这条对你做 Agent 项目是很好的参照样本：当 Agent 要接触用户的真实数据（你的 content-curator 未来如果要接 RSS 之外的私人订阅源、阅读记录），你需要提前想清楚三件事——数据存哪里、模型能看到多少、出错时用户怎么回滚。建议去读一遍这个功能的官方文档，重点看它的权限模型描述，这是目前少有的、由一线厂商给出的 Agent 数据边界实践。
+做 Agent 项目时，「敏感数据怎么进模型、怎么不出模型」是绕不开的设计题。这条给你一个可以直接抄的参照：看 Anthropic 怎么划分权限、怎么表述数据用途，比你自己从零想一套信任模型省事得多。建议把它的产品说明页存下来当模板。
 
 📺 [打开原文](https://claude.com/resources/articles/introducing-personal-finance-in-claude)
 
@@ -32,9 +31,9 @@ Anthropic 在 Claude 里推出 Personal Finance 功能，让模型直接处理�
 
 ## 📋 备选阅读
 
-- [巴西联邦税务局在 GitHub 以 MIT 协议开源其税务计算器](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria) —— HN 791 分，政府级税务逻辑开源是罕见的透明度案例，代码本身也是复杂业务规则建模的范本。
+- [巴西税务局在 GitHub 以 MIT 协议开源其税务计算器](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria) —— 政府级税务逻辑开源，HN 791 分；对做金融类 Agent 的人是难得的真实业务规则样本。
   _dvaplima_
-- [美联储担忧 AI Agent 可能触发银行挤兑](https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566) —— 与 Claude Personal Finance 那条互为镜像：当 Agent 能自主执行提款，挤兑的速度可能从数天压缩到数分钟。
+- [Fed 担忧 AI Agent 可能触发银行挤兑](https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566) —— 监管视角下的 Agent 系统性风险，和 Claude 个人财务功能放在一起看很有意思，但报道本身偏浅。
   _pera_
 
 ---

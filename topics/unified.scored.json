@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "intro": "今天最重要的信号是 Nvidia 的治理危机从合规问题升级为财务问题：季度财报因内控重大缺陷延期，同时国会、FBI、投资者诉讼、出口走私四条线同时压过来。另一条是 Anthropic IPO 后跌破发行价、纳指回吐全年涨幅，AI 泡沫叙事第一次有了可量化的价格。工程侧值得看的是 Qwen4 把 20B 参数卸载到 SSD/RAM，本地跑大模型的门槛又被拉低一档。",
+  "intro": "今天最值得关注的是 Nvidia 的治理危机：Huang 复职风波、内控重大缺陷导致季报延期、对华秘密协议被曝光，多条线索同时指向同一件事——AI 算力供应链的合规风险正在从传闻变成法律事实。另一条线是 Anthropic IPO 后跌破发行价、纳指抹平 2026 全年涨幅，AI 泡沫叙事第一次有了价格证据。工程侧则有一条实用信号：Qwen4 用 n-gram 表把 20B 参数卸载到 SSD/RAM，本地跑大模型的门槛又被压低一档。",
   "headlines": [
     {
       "rank": 1,
@@ -9,123 +9,116 @@
       "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
       "source": "recsv-heredoc",
       "stars": 5,
-      "title": "Nvidia 因内控重大缺陷推迟季报，Huang 危机从合规问题升级为财务可信度问题",
-      "lead": "WSJ 报道 Nvidia 推迟发布季度财报，理由是内部控制存在 material weaknesses。这是本周最重的一条：此前围绕 Huang 的争议还停留在出口管制和国会听证层面，一旦内控缺陷进入财报口径，性质就变成审计与披露问题。叠加同周国会指其\"willful blindness\"、投资者起诉董事会、FT 报道法务负责人与 Huang 在 Megaspeed 销售上口径不一，市场对这家 AI 算力唯一锚点公司的信任开始出现裂缝。",
+      "title": "Nvidia 因内控存在重大缺陷推迟季报，Huang 复职风波从人事问题升级为财务合规问题",
+      "lead": "WSJ 报道 Nvidia 以「内部控制存在重大缺陷」为由推迟季度报告发布。这不是一次普通的会计延迟——同期还有投资者起诉董事会、国会听证会上被指「故意视而不见」、以及对华秘密协议被 CBS 和 TechCrunch 接连曝光。四条线指向同一个结论：Nvidia 的问题已经从「卖不卖芯片给中国」变成了「公司治理还能不能自证清白」。",
       "confirmed": [
-        "Nvidia 推迟季度财报发布，官方理由为内部控制存在重大缺陷（material weaknesses）",
-        "同一周 NPR 报道国会议员用\"willful blindness\"形容 Huang 对国家安全问题的态度",
-        "有投资者起诉 Nvidia 董事会，指控其在重新聘用 Huang 一事上受外部压力影响",
-        "FT 报道 Nvidia 法务负责人 Tim Teter 在 Megaspeed 销售问题上与 Huang 的证词不一致",
-        "四起联邦案件追踪到约 9.74 亿美元 Nvidia 芯片与服务器流向中国",
-        "另有报道称至少 300 家公司将 1.08 亿美元 GPU 转运至俄罗斯"
+        "Nvidia 官方以内部控制存在重大缺陷（material weaknesses）为由推迟季报，消息由 WSJ 首发",
+        "投资者已就 Huang 复职一事起诉董事会，诉状称董事会「按其意志行事」",
+        "国会议员在听证会上用「willful blindness」形容 Huang 对国家安全问题的态度",
+        "CBS 与 TechCrunch 报道 Nvidia 与北京监管方存在未向美方披露的秘密协议",
+        "Nvidia 法务负责人 Teter 在国会作证时，就 Megaspeed 销售问题的说法与 Huang 本人相矛盾"
       ],
       "judgment": [
-        "内控缺陷的具体范围未披露，是否涉及收入确认或关联交易尚不清楚",
-        "推迟财报是否会演变为重述（restatement），目前无任何官方信号",
-        "Huang 的职位稳定性未被董事会公开表态，诉讼结果难以预判",
-        "出口走私的规模数字来自不同信源，口径未统一，不能直接相加",
-        "对下游云厂商和 AI 创业公司的芯片交付节奏影响，尚无一手信息"
+        "「重大缺陷」具体涉及哪些科目、是否影响已披露营收，目前没有细节，不能直接等同于财务造假",
+        "推迟季报是否会被 SEC 升级为正式调查，尚无迹象",
+        "对华秘密协议的法律性质（是否违反出口管制）取决于协议文本，目前只有媒体转述",
+        "Huang 是否会因此失去 CEO 职位，目前只有诉讼层面的压力，没有董事会动作",
+        "供应链端（台积电、OEM）是否会因合规审查出现交付延迟，尚未有厂商表态"
       ],
-      "implication": "你不需要交易这只股票，但需要把它当作 AI 行业的基础设施风险读：算力供给的唯一锚点公司正在同时承受治理、合规、财务三重压力。如果你在做任何依赖 GPU 配额的项目规划，现在应该假设 2027 上半年的交付存在不确定性，提前准备多供应商或国产卡（Ascend 950DT 那条也值得看）的备选路径。"
+      "implication": "如果你在做任何依赖 Nvidia 供货节奏的判断——无论是买卡、租算力还是评估推理成本——现在要把「合规审查导致交付不确定性」当成一个真实变量写进假设里。更实际的动作是：关注下周季报是否如期发布，那是这条线能否从「治理丑闻」降级为「一次性事件」的分水岭。"
     },
     {
       "rank": 2,
-      "domain": "大厂 AI 动态",
-      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
-      "source": "Shane Downing",
-      "stars": 5,
-      "title": "Qwen4-35B-A3B 把 20B 参数卸载到 SSD/RAM，57B 模型能塞进普通硬件",
-      "lead": "阿里 Qwen4-35B-A3B 用一张 200 亿参数的 n-gram 查找表，把原本必须驻留显存的部分搬到系统内存甚至 SSD 上，使得 57B 规模的模型能在消费级硬件上跑起来。这不是又一个跑分新闻，而是把\"本地能跑多大的模型\"这条线整体下移了一档。对做 Agent 的人来说，本地推理的成本结构变了：显存不再是唯一瓶颈，磁盘 IO 和内存带宽成了新的调优点。",
-      "confirmed": [
-        "Qwen4-35B-A3B 采用 MoE 结构，激活参数约 3B",
-        "模型内置 200 亿参数的 n-gram 查找表，可从系统 RAM 或 SSD 加载而非显存",
-        "该设计使 57B 参数规模的模型可在\"modest hardware\"上运行",
-        "来源为 Tom's Hardware 对阿里 Qwen4 系列的报道",
-        "同期 HN 上有 Qwen3.8-Flash-Next 自行编写推理引擎、号称 2x llama.cpp 的项目"
-      ],
-      "judgment": [
-        "实际 tokens/s 和首 token 延迟在 SSD 卸载路径下未给出完整基准",
-        "n-gram 表对生成质量的折损程度，需要独立评测验证",
-        "\"modest hardware\"的具体配置门槛未明确，可能仍需要 32GB 以上内存",
-        "对 Agent 长上下文场景的实际收益，取决于 KV cache 与查找表的内存竞争情况",
-        "是否会被 llama.cpp / Ollama 等主流推理栈快速支持，尚不确定"
-      ],
-      "implication": "这条直接关系到你的 content-curator 和后续 side project：如果本地能稳定跑 30B 级别的模型，很多原本必须调 API 的环节（摘要、分类、embedding 前的粗筛）可以下放到本地，成本和隐私都更好。建议这周找一台 32GB 内存的机器实测一次，重点看 SSD 卸载路径下的首 token 延迟——这决定了它能不能进你的交互式工作流。"
-    },
-    {
-      "rank": 3,
       "domain": "股票",
       "id": "hn:50574383",
       "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
       "source": "cdrnsf",
-      "stars": 4,
-      "title": "纳指回吐 2026 全年涨幅，Anthropic 上市次日即遇 AI 抛售",
-      "lead": "Anthropic 以 83 美元定价、1.5 万亿美元估值上市，第二个交易日就跌破发行价，纳指随之抹平全年涨幅。WSJ 把这一轮称为 4 万亿美元的 AI 市值蒸发。这是 AI 叙事第一次被市场用价格而非观点来检验：此前所有关于泡沫的讨论都是定性的，现在有了一个具体的、可追踪的锚——Anthropic 的股价。",
+      "stars": 5,
+      "title": "Anthropic 上市第二天跌破 83 美元发行价，纳指抹平 2026 年全部涨幅，4 万亿美元 AI 市值蒸发",
+      "lead": "Anthropic 以 1.5 万亿美元估值、83 美元定价完成史上最大 AI IPO，但第二个交易日就跌破发行价，并带动纳指回吐全年涨幅。WSJ 给出的数字是 4 万亿美元 AI 相关市值蒸发。这是「AI 泡沫」这个说法第一次拿到公开市场的价格证据，而不是评论员的修辞。",
       "confirmed": [
         "Anthropic IPO 定价 83 美元/股，对应约 1.5 万亿美元估值",
-        "上市次日跌破 83 美元发行价，Guardian 报道纳指因此抹平 2026 年全部涨幅",
-        "WSJ 称此为 4 万亿美元规模的 AI 市值蒸发",
-        "Amazon 与 Google 在 IPO 后将合计持有 Anthropic 近 30% 股份",
-        "承销银行已平掉用于稳定股价的仓位",
-        "上市前有科学家、法律学者组成的联盟公开质疑其\"安全公司\"定位"
+        "上市次日即跌破发行价，Guardian 报道纳指因此抹平 2026 年全部涨幅",
+        "WSJ 统计 AI 相关标的累计蒸发约 4 万亿美元市值",
+        "承销银行已平掉用于稳定股价的护盘头寸，Reuters 报道",
+        "Amazon 与 Google 在 IPO 后将合计持有 Anthropic 近 30% 股份"
       ],
       "judgment": [
-        "跌破发行价是否代表长期估值重估，还是仅为首日炒作后的正常回归，需要看 3-6 个月走势",
-        "AI 板块的抛售是否会传导到一级市场融资节奏，目前只有零星信号",
-        "Anthropic 的收入增速能否支撑 1.5 万亿估值，公开数据不足",
-        "\"4 万亿蒸发\"的口径包含哪些标的未明确，不宜当作单一公司的影响",
-        "对 AI 创业公司招聘和薪资的传导效应，尚无数据"
+        "跌破发行价是否意味着长期估值重估，还是护盘退出后的短期流动性事件，目前无法区分",
+        "4 万亿蒸发里有多少是 AI 溢价、多少是利率与宏观因素，没有拆解",
+        "Anthropic 基本面（营收、毛利、算力成本）尚未在公开财报中验证",
+        "后续 AI 公司 IPO 窗口是否关闭，取决于未来 1-2 个月是否有第二家定价",
+        "护盘头寸平掉后股价的真实支撑位在哪里，市场还在找"
       ],
-      "implication": "对你最直接的含义是就业市场：AI 岗位的薪资溢价很大程度建立在资本持续流入的预期上。如果这轮抛售延续到 2027 春招，大厂 AI 团队的 HC 和实习转正名额都可能收紧。建议你在简历和项目叙事上更强调\"能落地的工程能力\"而非\"AI 概念\"，content-curator 这类有真实用户、有代码、有迭代记录的项目，在这种环境下比任何证书都值钱。"
+      "implication": "这条对你的直接价值不是「该不该买」，而是它给了你一个可引用的时间锚点：2026 年 11 月是 AI 叙事从「无限乐观」转向「要求证据」的转折。你在做 content-curator 或任何 AI 项目时，向别人解释「为什么现在做 AI 工具要讲成本和落地」时，这条新闻比任何观点文章都有说服力。"
+    },
+    {
+      "rank": 3,
+      "domain": "大厂 AI 动态",
+      "id": "hn:50774037",
+      "url": "https://github.com/haschka/qe",
+      "source": "haschka",
+      "stars": 4,
+      "title": "Qwen3.8-Flash-Next 自己写出了推理引擎 qe，号称 2 倍于 llama.cpp",
+      "lead": "一个叫 qe 的 GitHub 项目声称：Qwen3.8-Flash-Next 模型自己编写了这套推理引擎，性能达到 llama.cpp 的 2 倍。这个说法的可信度需要自己验证，但「让模型写推理引擎」这件事本身值得看——它是「模型参与自身基础设施优化」这条路径上少见的公开产物，而且代码是开源的。",
+      "confirmed": [
+        "qe 项目已在 GitHub 开源，作者 haschka",
+        "项目自述为 Qwen3.8-Flash-Next 编写，宣称 2x llama.cpp 性能",
+        "HN 上获得 41 分，讨论量不大但属于技术圈内传播",
+        "同周还有 AMD 专用 llama.cpp fork 出现，说明推理引擎层正在快速分化"
+      ],
+      "judgment": [
+        "「模型自己写引擎」目前只有作者自述，没有第三方复现，2x 数字需自行 benchmark",
+        "2x 是相对哪个 llama.cpp 版本、什么硬件、什么量化配置，README 未给出完整对照",
+        "是否真的由模型端到端生成、还是人写为主模型辅助，无法从仓库历史完全判断",
+        "这类项目的长期价值取决于能否跟上上游 llama.cpp 的迭代速度"
+      ],
+      "implication": "别急着信 2x，但值得花 20 分钟把仓库拉下来跑一次你自己的 workload——如果数字站得住，这就是你简历上「推理优化」这一栏最省力的实证素材。顺便留意它的 prompt 与生成流程，那部分比性能数字更有复用价值。"
     },
     {
       "rank": 4,
+      "domain": "AI 算力 / 半导体",
+      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
+      "source": "Shane Downing",
+      "stars": 4,
+      "title": "阿里 Qwen4-35B-A3B 用 20B 参数的 n-gram 查表卸载到 SSD/RAM，让 57B 模型跑在普通硬件上",
+      "lead": "Tom's Hardware 报道 Qwen4-35B-A3B 带了一张 200 亿参数的 n-gram 查找表，可以放在系统内存甚至 SSD 上而不是显存里，从而让 57B 规模的模型在消费级硬件上跑起来。这是「用存储换显存」思路的一次具体工程实现，对本地部署的成本结构影响直接。",
+      "confirmed": [
+        "Qwen4-35B-A3B 包含一张 20B 参数的 n-gram 表，可驻留 RAM 或 SSD",
+        "该设计使 57B 参数规模的模型能装入普通硬件",
+        "来源为 Tom's Hardware，属产品发布期报道",
+        "同周 MiniMax 也披露 M4 模型把 KV cache 卸载到 SSD 以绕开 HBM 限制"
+      ],
+      "judgment": [
+        "实际 tokens/s 与首 token 延迟在 SSD 路径上会退化多少，报道未给数据",
+        "n-gram 查表对生成质量的折损程度，需要独立评测",
+        "「57B 能跑」与「57B 好用」之间差距多大，取决于具体任务",
+        "这套方案对 Agent 长上下文场景是否友好，尚未验证"
+      ],
+      "implication": "如果你在给 content-curator 这类项目做本地化备选方案，这条值得跟进：它意味着「不上云也能跑一个够用的模型」这件事的成本曲线又往下走了一格。等社区放出实测 tokens/s 再决定要不要换，但先把模型卡和仓库收藏起来。"
+    },
+    {
+      "rank": 5,
       "domain": "金融",
       "id": "hn:50754549",
       "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
       "source": "alwillis",
       "stars": 4,
-      "title": "Claude 上线 Personal Finance，Agent 开始接管个人财务数据",
-      "lead": "Anthropic 在 Claude 里推出 Personal Finance 功能，让模型直接处理用户的账户、支出和资产数据。这条的价值不在功能本身，而在于它是\"Agent 接入敏感数据\"的一个标志性案例：当一个通用助手开始持有你的财务上下文，权限边界、数据留存、错误操作的责任归属都会变成必须回答的工程问题。同周美联储还在讨论 AI Agent 可能引发 bank run 的风险。",
+      "title": "Claude 上线个人财务功能，AI 助手开始直接接入账户级金融数据",
+      "lead": "Anthropic 在 Claude 里推出 Personal Finance 功能，让助手直接处理个人财务数据。这条在 HN 拿到 216 分，讨论焦点不在功能本身，而在「把账户数据交给模型」的信任边界。对一个正在做 Agent 项目的人来说，这是官方给出的一个「高敏感数据 + Agent」的产品范式参考。",
       "confirmed": [
-        "Anthropic 官方发布 Claude Personal Finance 功能",
+        "Anthropic 官方发布 Personal Finance in Claude 功能",
+        "HN 讨论 216 分，属当日金融域最高热度之一",
         "功能定位为在 Claude 内处理个人财务相关任务",
-        "同周 HN 上有美联储担忧 AI Agent 触发银行挤兑的讨论",
-        "巴西税务机关于同期在 GitHub 以 MIT 协议开源其税务计算器",
-        "Goldman Sachs 称已看到 AI 取代美国岗位的初步迹象"
+        "同期 Fed 有报告讨论 AI Agent 可能引发 bank run 的风险"
       ],
       "judgment": [
-        "该功能的数据接入方式（只读 API / 屏幕抓取 / 手动导入）官方未详细说明",
-        "是否支持第三方金融机构直连，取决于后续合作公告",
-        "错误交易或错误建议的责任划分，目前无明确条款",
-        "对国内用户是否可用，大概率受区域限制",
-        "与 Plaid 等既有聚合服务的竞争关系尚不明朗"
+        "具体接入了哪些数据源（银行 API、手工导入、还是只做计算），官方说明尚不完整",
+        "数据留存与训练使用政策是否与普通对话不同，需要读细则",
+        "是否面向美国以外地区开放，未明确",
+        "这类功能会不会成为 Agent 处理敏感数据的合规范本，还要看监管反应"
       ],
-      "implication": "这条对你做 Agent 项目是很好的参照样本：当 Agent 要接触用户的真实数据（你的 content-curator 未来如果要接 RSS 之外的私人订阅源、阅读记录），你需要提前想清楚三件事——数据存哪里、模型能看到多少、出错时用户怎么回滚。建议去读一遍这个功能的官方文档，重点看它的权限模型描述，这是目前少有的、由一线厂商给出的 Agent 数据边界实践。"
-    },
-    {
-      "rank": 5,
-      "domain": "AI 算力 / 半导体",
-      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
-      "source": "Shane Downing",
-      "stars": 4,
-      "title": "MiniMax 称 M4 在华为 Ascend 950DT 上单芯片 1589 tokens/s，追平 Nvidia GB300",
-      "lead": "MiniMax 公布 M4 模型在华为 Ascend 950DT 上的解码性能为单芯片 1589 tokens/s，称与 Nvidia GB300 上的竞品持平。关键手法是把 KV cache 卸载到 SSD 以绕开 HBM 容量限制——这和 Qwen4 的 n-gram 卸载是同一类思路：用存储层级换显存。如果数字成立，这是国产算力在推理侧第一次有可对标的公开指标。",
-      "confirmed": [
-        "MiniMax 称 M4 在 Ascend 950DT 上达到 1589 tokens/s per chip",
-        "对比对象为 Nvidia GB300 上的同类模型",
-        "M4 通过将 KV cache 卸载到 SSD 来突破 HBM 容量限制",
-        "消息来源为 Tom's Hardware 报道",
-        "同期有报道称中国走私渠道因 Nvidia 停止对东南亚出货而转向欧洲"
-      ],
-      "judgment": [
-        "1589 tokens/s 的测试条件（batch size、序列长度、量化精度）未完整披露",
-        "\"matches rivals\"的对比模型未明确是哪一款，可比性存疑",
-        "SSD 卸载 KV cache 在高并发下的稳定性未经第三方验证",
-        "Ascend 950DT 的实际供货量未知，性能数字与可获得性是两件事",
-        "该结果是否可复现，需要等 MiniMax 放出技术报告"
-      ],
-      "implication": "这条值得你放进\"国产算力\"的观察清单，但先别当成结论。真正该学的是它的工程手法：KV cache 卸载到 SSD 这个思路，你在本地跑长上下文 Agent 时同样适用——当显存不够时，把历史对话的 KV 落到磁盘比截断上下文更划算。这是一个可以立刻在你自己的推理实验里复用的技巧。"
+      "implication": "做 Agent 项目时，「敏感数据怎么进模型、怎么不出模型」是绕不开的设计题。这条给你一个可以直接抄的参照：看 Anthropic 怎么划分权限、怎么表述数据用途，比你自己从零想一套信任模型省事得多。建议把它的产品说明页存下来当模板。"
     }
   ],
   "shortlist": [
@@ -134,123 +127,123 @@
       "title": "Claude Code 零基础终极教程：安装、换模型、插件、Hooks、Skills、Subagents、实战项目一次讲透",
       "url": "http://www.bilibili.com/video/av116529475622752",
       "source": "木子不写代码",
-      "one_liner": "覆盖 Hooks/Skills/Subagents 的完整链路，是候选池里少数讲工程细节而非概念的教程，但发布已 7 个月，部分 API 可能过时。"
+      "one_liner": "覆盖 Hooks/Skills/Subagents 的完整链路，密度在 B 站同类里偏高；但发布于 5 月，不算新，放备选。"
     },
     {
       "domain": "AI",
       "title": "Claude Code 从 0 到 1 全攻略：装环境、设权限、接 MCP、写可复用技能、拆子智能体、配自动钩子",
       "url": "http://www.bilibili.com/video/av117642291582518",
       "source": "大模型分享员",
-      "one_liner": "11 月发布，时效性比上面那条好，SDD 规范那部分对你做 content-curator 的流程固化有参考价值。"
+      "one_liner": "11 月发布，是目前时间最新的一版 Claude Code 全流程，含 SDD 规范落地；比头条差一档但值得收藏。"
     },
     {
       "domain": "AI",
       "title": "从零实现自己的 agent 第十一期：多 agent 协作",
       "url": "http://www.bilibili.com/video/av117496514418485",
       "source": "小单说AI",
-      "one_liner": "带 GitHub 源码的系列教程，多 agent 协作那期有可跑的 repo，适合对照你自己的子 Agent 设计。"
+      "one_liner": "带 GitHub 教学仓库和实战项目，多 Agent 协作是 content-curator 的直接相关主题，代码可读。"
     },
     {
       "domain": "AI",
       "title": "把 Agent 连上本地 ComfyUI：让 Agent 帮你把 ComfyUI 自动玩明白",
       "url": "http://www.bilibili.com/video/av117120721489651",
       "source": "Buk-M",
-      "one_liner": "Comfy MCP 本地版开源，演示了 Agent 自动检测显存、下载模型、配置工作流，是 MCP 落地的一个具体样本。"
+      "one_liner": "Comfy MCP 本地版开源，Agent 自动检测显存、下模型、配工作流，是 MCP 落地的一个具体样本。"
+    },
+    {
+      "domain": "AI",
+      "title": "DeepSeek 新出的 Super Agent 是什么？真有用么？",
+      "url": "http://www.bilibili.com/video/av117564076202051",
+      "source": "程序员鱼皮",
+      "one_liner": "DeepSeek Harness 团队开源 Super-agent 的解读，11 月初发布，属国产 Agent 框架动态。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "Nvdriver：面向 Nvidia GPU 的 clean-room 开源 Rust Linux 内核驱动",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "source": "rreyes1979",
-      "one_liner": "HN 956 分，clean-room 实现意味着法律风险更低，对关心开源驱动生态的人是本周最硬的技术条目。"
+      "title": "MiniMax 称 M4 模型在华为 Ascend 950DT 上单芯片 tokens/s 追平 Nvidia GB300",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
+      "source": "Shane Downing",
+      "one_liner": "1,589 tokens/s/chip 的国产替代数据点，但为厂商自述，缺第三方复现，所以没进头条。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "Nvidia 与 SpaceX 合作将数据中心送入太空",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "source": "jonbaer",
-      "one_liner": "570 分，听起来像科幻但确实是官方合作，值得知道方向，短期对你没有可操作含义。"
+      "title": "中国走私者转向欧洲，Nvidia 停止对东南亚出货",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-smugglers-turn-to-europe-as-nvidia-ends-shipments-to-southeast-asia-ai-gpu-shortage-in-china-threatening-to-slow-ai-development",
+      "source": "Jowi Morales",
+      "one_liner": "出口管制收紧后的路线迁移，与头条 1 的合规线互为背景，单独看信息增量有限。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "SK Hynix 为何搁置在纽约建 NAND 工厂的计划",
+      "title": "SK Hynix 为何搁置纽约 450 亿美元 NAND 工厂计划",
       "url": "https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
       "source": "Majeed Ahmad",
-      "one_liner": "450 亿美元项目取消，存储市场周期与地缘政治共同作用，是理解 2027 内存供给的关键背景。"
+      "one_liner": "存储市场周期与地缘政治共同作用下的产能决策，对理解明年的内存价格有参考价值。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "AI 数据中心将使明年新车均价上涨约 300 美元",
+      "title": "AI 数据中心将让明年新车均价上涨约 300 美元",
       "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram",
       "source": "Stephen Warwick",
-      "one_liner": "AI 算力挤占车规芯片和 DRAM 供给的第一个可量化外溢效应，说明算力短缺已经传导到消费端。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "工程师用 842,843 个方块在 Minecraft 里编译出可运行的 RISC-V CPU",
-      "url": "https://www.tomshardware.com/software/programming/engineers-compile-working-risc-v-cpu-in-minecraft-with-842-843-blocks-automated-software-compiles-core-design-into-redstone-circuits-without-hand-wiring",
-      "source": "Jake Roach",
-      "one_liner": "用自定义编译器走标准 EDA 流程生成红石电路，对你这种电子信息背景的人是很好的\"编译到硬件\"直觉训练。"
+      "one_liner": "AI 算力挤占车规芯片与 DRAM 供给的具体价格传导，是个少见的「算力成本外溢」实证。"
     },
     {
       "domain": "大厂 AI 动态",
-      "title": "Gemini 4 Neon 发布，登上 Models Engineering Index 第一",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-      "source": "yigitdemirag",
-      "one_liner": "HN 1072 分，但发布已三周，你大概率已经知道；没进头条是因为缺少可验证的工程细节。"
-    },
-    {
-      "domain": "大厂 AI 动态",
-      "title": "纽约时报起诉 SpaceX，指控 Grok 侵犯版权",
+      "title": "纽约时报起诉 SpaceX，指 Grok 训练侵犯版权",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
       "source": "Robert Hart",
-      "one_liner": "训练数据版权的又一起诉讼，这次被告是 SpaceX 而非 xAI，法律主体选择本身值得注意。"
+      "one_liner": "NYT 版权诉讼战线从 OpenAI 扩到 xAI/SpaceX，是训练数据合规这条线的又一节点。"
     },
     {
       "domain": "大厂 AI 动态",
-      "title": "Inco AI 用 AI Agent 加速 AI 推理，成立六个月融资 4500 万美元",
-      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "source": "Ram Iyer",
-      "one_liner": "用 Agent 优化推理本身是个有趣的递归命题，但研究免费开源意味着商业化路径存疑。"
+      "title": "Google Antigravity 周活达 500 万，重置 Gemini 配额",
+      "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+      "source": "Bitvexel",
+      "one_liner": "500 万周活是 Agent 编程工具少见的规模数字，但来源为二手报道，可信度打折。"
     },
     {
       "domain": "大厂 AI 动态",
       "title": "Apple 可能为 AI Agent 建一个 App Store",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
       "source": "01-_-",
-      "one_liner": "如果成真，Agent 的分发和抽成规则会重塑整个生态，目前仍是传闻阶段。"
+      "one_liner": "如果成真，Agent 分发会重演移动应用商店的路径；目前只是 The Verge 的推测性报道。"
     },
     {
       "domain": "股票",
-      "title": "美股开始 23/5 交易，向连续交易市场靠近",
+      "title": "美国股市开启 23/5 交易，向连续交易市场靠近",
       "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
       "source": "mikhael",
-      "one_liner": "每周 5 天、每天 23 小时交易正式启动，对做量化或事件驱动策略的人是结构性变化。"
+      "one_liner": "交易时段结构性变化，对做量化或盯盘的人是基础设施级改动，但和你的项目距离较远。"
+    },
+    {
+      "domain": "股票",
+      "title": "Aschenbrenner 的 Situational Awareness 告知投资者三季度亏损 65%",
+      "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+      "source": "vismit2000",
+      "one_liner": "AI 主题基金单季 -65%，是「AI 泡沫」叙事在买方侧的具体注脚，与头条 2 呼应。"
     },
     {
       "domain": "金融",
-      "title": "巴西联邦税务局在 GitHub 以 MIT 协议开源其税务计算器",
+      "title": "巴西税务局在 GitHub 以 MIT 协议开源其税务计算器",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
       "source": "dvaplima",
-      "one_liner": "HN 791 分，政府级税务逻辑开源是罕见的透明度案例，代码本身也是复杂业务规则建模的范本。"
+      "one_liner": "政府级税务逻辑开源，HN 791 分；对做金融类 Agent 的人是难得的真实业务规则样本。"
     },
     {
       "domain": "金融",
-      "title": "美联储担忧 AI Agent 可能触发银行挤兑",
+      "title": "Fed 担忧 AI Agent 可能触发银行挤兑",
       "url": "https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566",
       "source": "pera",
-      "one_liner": "与 Claude Personal Finance 那条互为镜像：当 Agent 能自主执行提款，挤兑的速度可能从数天压缩到数分钟。"
+      "one_liner": "监管视角下的 Agent 系统性风险，和 Claude 个人财务功能放在一起看很有意思，但报道本身偏浅。"
     },
     {
       "domain": "电子信息与芯片",
-      "title": "报道称 Huang 在复职前向董事会披露了更多私人关系",
+      "title": "报道称 Huang 在复职前向董事会披露了更多婚外情",
       "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/nvidia-ceo-jensen-huang-disclosed-more-affairs-to-board-before-reinstatement-report-says/",
       "source": "realjensenhuang",
-      "one_liner": "治理危机的又一块拼图，与头条 1 同源，单独看信息量有限，适合作为背景补充。"
+      "one_liner": "治理丑闻的人物侧细节，单独看是八卦，但它是头条 1 里「董事会独立性」质疑的证据链一环。"
     }
   ],
   "_meta": {
     "scored_by": "deepseek/deepseek-chat",
-    "scored_at": "2026-12-08T15:03:22+0000"
+    "scored_at": "2026-12-08T15:47:16+0000"
   }
 }
