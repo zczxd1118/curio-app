@@ -1,234 +1,236 @@
 {
   "date": "2026-12-09",
-  "intro": "今天最值得盯的是两条线：一是 Google 一天内把 Gemini Agent 推向 Workspace 全量、又放出 Gemini minis，Agent 从\"能聊\"正式进入\"能替你干活\"的交付阶段；二是 Nvidia 的麻烦从芯片走私升级到内控失效、财报延期、董事会诉讼，AI 算力的政治与财务风险同时抬头。工程侧还有一个被低估的信号：MiniMax 开源 MFlashKV，把 KV 缓存从 HBM 挪到 SSD，成本降 176 倍。",
+  "intro": "今天最值得看的两条线：一是 Nvidia 的合规危机已经从'芯片走私'升级成'内控失效 + 高管丑闻 + 国会听证'的组合拳，WSJ 报道它推迟季报，这是产业级信号；二是 Google 一天内把 Gemini agent 推向 Workspace 全球铺开、还发了 Gemini minis，Agent 从'工具'变成'同事'的路径清晰了。你的 content-curator 正好踩在第二条线上。",
   "headlines": [
     {
       "rank": 1,
-      "domain": "大厂 AI 动态",
-      "id": "rss:https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "source": "Jay Peters",
-      "stars": 5,
-      "title": "Google 全球推送 Workspace Gemini Agent，同时发布 Dots、Muse 等 Gemini minis 小助手",
-      "lead": "Google 今天把面向工作的 Gemini Agent 推向全球，能在 Workspace 以及 Slack 等已连接服务里直接执行任务；同一批还上线了 Dots、Muse 这类\"迷你助手\"。这不是又一个聊天入口，而是把 Agent 塞进你每天已经在用的工作流里——对做 Agent 产品的人来说，这是最直接的竞品形态。",
-      "confirmed": [
-        "Gemini Agent 面向 Workspace 全球推送，覆盖 Gmail、Docs 等原生应用",
-        "可连接 Slack 等第三方服务执行跨应用任务",
-        "同日发布 Gemini minis，首批包括 Dots、Muse 等轻量助手",
-        "Google Antigravity 此前已宣布周活 500 万并重置 Gemini 配额"
-      ],
-      "judgment": [
-        "Agent 在 Workspace 内的实际任务成功率与权限边界尚未公开",
-        "minis 与主 Agent 的分工逻辑（何时调用哪个）Google 未说明",
-        "对第三方 Agent 创业公司是挤压还是接口机会，取决于是否开放 API",
-        "企业数据在 Agent 执行链路中的留存策略仍不清晰"
-      ],
-      "implication": "你应该把 Gemini Agent 当成 content-curator 的\"官方对照组\"：它证明了 Agent 的价值不在对话，而在接入用户已有的工具链。你的项目下一步值得补的是\"跨应用执行 + 权限最小化\"这一层，而不是再堆一个聊天界面。"
-    },
-    {
-      "rank": 2,
       "domain": "AI 算力 / 半导体",
       "id": "hn:50767641",
       "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
       "source": "recsv-heredoc",
       "stars": 5,
-      "title": "Nvidia 因内控重大缺陷推迟季报，走私案、董事会诉讼、Huang 信任危机同时发酵",
-      "lead": "Nvidia 以\"内部控制存在重大缺陷\"为由推迟季报，这是本周最硬的一条。叠加此前 9.74 亿美元芯片经日本流入中国的四起联邦案件、董事会因重新聘用 Huang 被投资人起诉、以及 Reuters/Ipsos 显示美国公众对 Huang 与 AI 的态度转冷，问题已经从合规层面蔓延到公司治理层面。",
+      "title": "Nvidia 因内控存在重大缺陷推迟季报，走私案从合规问题升级为财务可信度问题",
+      "lead": "WSJ 报道 Nvidia 推迟发布季报，理由是内部控制存在 material weaknesses。这不是一次普通的财报延期——过去三周里，国会听证指控黄仁勋'刻意视而不见'、司法部起诉 Megaspeed 相关高管、台湾起诉书披露 64 台 B300 服务器经日本转运、公司首席律师在国会作证时与 CEO 说法矛盾。财务内控失守叠加出口管制失守，市场要重新定价的是'这家公司能不能管好自己'。",
       "confirmed": [
-        "Nvidia 以内部控制重大缺陷为由推迟季度财报",
-        "四起联邦案件追踪约 9.74 亿美元 Nvidia 芯片与服务器流向中国",
-        "64 台 B300 服务器经日本转运，56 台被截、8 台成功流入",
-        "Nvidia 董事会因重新聘用 Huang 被投资人起诉",
-        "Reuters/Ipsos 民调显示美国公众对 Huang 与 AI 的信心下滑"
+        "Nvidia 推迟季报，官方理由是内部控制存在 material weaknesses",
+        "国会听证中议员用'willful blindness'形容黄仁勋对国家安全问题的态度",
+        "美国司法部对 Megaspeed 相关高管提起刑事诉讼，指控其协助将 Nvidia AI 芯片转运中国",
+        "台湾起诉书披露 64 台 B300 服务器经日本中转，其中 56 台被截获、8 台流入中国",
+        "Nvidia 首席律师 Tim Teter 在国会作证内容与黄仁勋此前公开说法相矛盾",
+        "Reuters/Ipsos 12 月 9 日民调显示美国公众对黄仁勋的好感度下滑、对 AI 整体转向怀疑"
       ],
       "judgment": [
-        "内控缺陷的具体范围（收入确认还是出口合规）尚未披露",
-        "推迟季报是否引发 SEC 进一步问询仍未知",
-        "走私案是否会牵出对 Nvidia 本身的处罚尚无定论",
-        "Huang 的去留与董事会博弈结果不明",
-        "对下游 GPU 供给与交付节奏的影响待观察"
+        "内控缺陷的具体范围未披露，是否涉及收入确认或关联方交易尚不清楚",
+        "推迟季报会不会演变成重述（restatement），目前没有证据但市场会先按最坏情况定价",
+        "走私链条中 Nvidia 总部是否'知情'仍是法律争议焦点，检方目前起诉的是中间商而非 Nvidia 本身",
+        "特朗普政府考虑对 Nvidia 持股的传闻若成真，会把公司治理问题变成政治问题",
+        "AI 资本开支叙事是否因此出现拐点，取决于下一份财报能否按时交出"
       ],
-      "implication": "如果你在关注算力成本，这条比任何新品发布都重要：治理风险会传导到交付与定价。短期内别把\"GPU 一定更便宜\"当成默认假设，做推理成本规划时留出 20-30% 的供给波动余量。"
+      "implication": "这条不是让你去交易，而是让你理解一个结构性变化：AI 算力供应链的'合规溢价'正在变成真实成本。你在做 content-curator 这类 Agent 项目时，如果未来要接任何与算力/云资源相关的 MCP 或 API，供应商的合规状态会变成选型维度之一。另外，把这条当成'如何读财报新闻'的练习——内控缺陷（material weakness）和业绩不及预期是两种完全不同的坏消息，前者动摇的是信任基础。"
+    },
+    {
+      "rank": 2,
+      "domain": "大厂 AI 动态",
+      "id": "rss:https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "source": "Jay Peters",
+      "stars": 5,
+      "title": "Google 全球铺开 Workspace Gemini agent，同时发布 Gemini minis 系列小助手",
+      "lead": "Google 今天把面向工作的 Gemini agent 全球上线，能在 Workspace 全家桶以及 Slack 等外部服务里执行任务；同一天还发布了 Gemini minis——Dots、Muse 这类'小而专'的助手。两件事一起看，Google 的 Agent 策略是双轨：一个通用执行体接管跨应用工作流，一批垂直小 Agent 负责单点任务。这跟 Anthropic 的 Skills/Subagent 思路是同构的，只是 Google 把它塞进了办公套件。",
+      "confirmed": [
+        "Gemini agent 面向 Workspace 全球上线，可跨 Gmail/Docs/Calendar 及 Slack 等连接服务执行任务",
+        "同日发布 Gemini minis，首批包括 Dots 和 Muse 等垂直小助手",
+        "Gemini API 支持对话中途修改 system instructions（12 月 6 日发布）",
+        "Google Antigravity 周活达到 500 万，并重置了 Gemini 配额",
+        "Gemini 4 Live 与 Live Translate 已于 12 月 2 日上线"
+      ],
+      "judgment": [
+        "Gemini agent 的实际任务成功率、权限边界（能读多少邮件、能代表用户发什么）尚未有第三方评测",
+        "minis 是产品形态创新还是把 prompt 模板包装成产品，要看开发者能否自定义",
+        "跨应用 Agent 的权限模型会成为企业采购的关键卡点，Google 目前披露不足",
+        "Antigravity 500 万周活的统计口径（注册 vs 活跃）不明",
+        "这套东西对个人开发者的开放程度，决定它是不是又一个'只能看不能用'的企业功能"
+      ],
+      "implication": "你正在做 content-curator，这条值得你花 20 分钟实际点开 Gemini agent 的权限设置页看一眼——它的 scope 设计（哪些操作需要二次确认、哪些可以静默执行）是很好的参考样本。你的 Agent 迟早要面对'自动执行 vs 人工确认'的边界问题，Google 的产品化答案比任何教程都直接。另外 minis 这个形态提示了一件事：不是所有能力都该塞进一个全能 Agent，拆成小 Skills 反而更好维护。"
     },
     {
       "rank": 3,
-      "domain": "AI 算力 / 半导体",
-      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
-      "source": "Shane Downing",
+      "domain": "AI",
+      "id": "bvid:BV1h3W76wEem",
+      "url": "http://www.bilibili.com/video/av117580048108571",
+      "source": "技术爬爬虾",
       "stars": 4,
-      "title": "MiniMax 开源 MFlashKV：让 GPU 直接读写 NVMe SSD 存 KV 缓存，成本降 176 倍",
-      "lead": "MiniMax 把 KV 缓存从 HBM 卸载到 SSD，让 Nvidia GPU 和华为昇腾 950 直接读写 NVMe 块设备，官方称性能接近 HBM、成本低 176 倍。这是本周唯一一条\"能直接改你推理架构\"的工程进展，而且开源。",
+      "title": "Claude 桌面端把 Code、Design、Cowork 收进同一个客户端，Agent 软件形态在收敛",
+      "lead": "技术爬爬虾这期拆的是 Claude Desktop 最近一波更新：Claude Code 从纯命令行进化成桌面客户端形态，和 Claude Design、Claude Cowork 合并进同一个 App，配合 Opus 5.5。这条的价值不在于'又出了个教程'，而在于它记录了一个产品形态判断——顶级 Agent 软件正在从'命令行 + 插件'收敛成'一个客户端 + 多种工作模式'。对做个人 Agent 工具的人来说，这是形态参考。",
       "confirmed": [
-        "MFlashKV 已开源，支持 Nvidia GPU 与华为昇腾 950",
-        "GPU 可直接读写 NVMe SSD 块，绕过主机内存拷贝",
-        "官方称性能接近 HBM，成本降低约 176 倍",
-        "同期 NAND 现货价一周跌超 20%，SSD 成本侧也在松动"
+        "Claude Desktop 已整合 Claude Code、Claude Design、Claude Cowork 三类能力到同一客户端",
+        "Claude Code 从命令行工具扩展为桌面客户端形态",
+        "视频发布于 2026-11-08，配套 Opus 5.5 模型讨论",
+        "Claude Code 生态已支持 Hooks、Skills、Subagents、MCP 等扩展机制"
       ],
       "judgment": [
-        "\"性能接近 HBM\"的具体 benchmark 与上下文长度条件未完整披露",
-        "长上下文场景下的延迟抖动是否可接受待验证",
-        "对 vLLM / SGLang 等主流推理框架的适配进度不明",
-        "生产环境的 SSD 寿命与写放大问题尚无数据"
+        "'地表顶级'是 UP 主判断，缺少横向 benchmark 对比",
+        "桌面客户端形态是否牺牲了 CLI 的可脚本化能力，视频未深入",
+        "Cowork 的实际使用场景边界（和普通 Chat 的区别）描述偏模糊",
+        "Opus 5.5 在 Agent 长任务上的稳定性没有量化数据"
       ],
-      "implication": "这是你 content-curator 这类长上下文 Agent 项目的直接利好：如果 KV 缓存能落到 SSD，长会话记忆的成本模型会被重写。建议花一个周末把 MFlashKV 接进你现有的推理链路跑一遍，重点测延迟抖动而不是吞吐。"
+      "implication": "如果你在纠结 content-curator 到底做成 CLI、Web 还是桌面 App，这期值得看——它展示的是'一个壳 + 多模式'的收敛路径，而不是'每个功能一个工具'。你现在的项目规模还小，但可以先把核心逻辑和 UI 层解耦，将来换壳成本才低。跳过前 3 分钟的寒暄，直接看 8 分钟后的功能演示段。"
     },
     {
       "rank": 4,
+      "domain": "金融",
+      "id": "hn:50794287",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "source": "ViktorRay",
+      "stars": 4,
+      "title": "Tesla 与 SpaceX 合并谈判终止， Musk 系资产整合叙事暂时熄火",
+      "lead": "FT 报道 Tesla 和 SpaceX 已结束合并谈判。TechCrunch 的拆解说得直白：这笔交易从一开始就算不平账。对关注 AI 基础设施的人来说，值得注意的不是合并本身，而是它背后的逻辑——SpaceX 的星链和 xAI 的数据中心正在和 Tesla 的能源、自动驾驶业务产生交叉，市场原本预期一次资本层面的整合来支撑这个叙事。谈判终止意味着这条整合路径暂时关闭。",
+      "confirmed": [
+        "FT 与 WSJ 均报道 Tesla 和 SpaceX 已终止合并谈判",
+        "TechCrunch 分析认为合并'从算术上就不成立'",
+        "SpaceX 此前与 Nvidia 合作推进太空数据中心项目",
+        "xAI 相关数据中心因燃气轮机排放问题被研究点名"
+      ],
+      "judgment": [
+        "谈判终止是永久放弃还是暂时搁置，双方均未明确表态",
+        "Musk 系各公司之间的资源协同（算力、能源、发射）是否会以非合并方式继续，尚不清楚",
+        "市场对'太空数据中心'叙事的定价是否受影响，短期看不出来",
+        "Tesla 的自动驾驶与 Rivian 同日发布的 robotaxi 进展形成对照，竞争格局在变"
+      ],
+      "implication": "这条对你的直接价值不大，但它是理解'AI 基础设施资本结构'的一个切片：算力扩张越来越依赖跨公司、跨行业的资本安排，而不是单一公司自己掏钱。你做个人项目不需要关心这个，但如果将来写行业分析或做投资相关的 Agent，这类'叙事 vs 算术'的对照是很好的训练素材。"
+    },
+    {
+      "rank": 5,
       "domain": "股票",
       "id": "hn:50786706",
       "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
       "source": "mikhael",
-      "stars": 4,
-      "title": "美股开启 23/5 交易：Nasdaq、NYSE Arca 把交易时段拉到每周 5 天近全天候",
-      "lead": "美股正式进入 23/5 交易，Nasdaq、NYSE Arca 把每天的交易窗口拉到接近 24 小时、每周 5 天。这是市场基础设施的一次结构性改动，配合 Anthropic IPO 后跌破 83 美元发行价、AI 板块 4 万亿美元市值蒸发，说明流动性与波动的时间分布都在变。",
+      "stars": 3,
+      "title": "美股开启 23/5 交易，接近连续交易市场，但业内并不买账",
+      "lead": "Nasdaq、NYSE、NYSE Arca 本周开始 23/5 交易——每周 5 天、每天 23 小时。这是美股市场结构的一次实质变化，把交易窗口推到接近连续。NPR 的报道标题很直接：'没多少人高兴'。对做量化或自动化交易 Agent 的人来说，这是一个基础设施层面的变量：数据管道、风控窗口、Agent 的运行时假设都要重新考虑。",
       "confirmed": [
-        "Nasdaq、NYSE Arca 已启动 23/5 交易，每周 5 天近全天候",
-        "Anthropic IPO 定价 83 美元、估值约 1.5 万亿美元，随后跌破发行价",
-        "Nasdaq 一度抹平 2026 年全部涨幅",
-        "承销行已关闭用于稳定股价的头寸"
+        "Nasdaq、NYSE、NYSE Arca 于 12 月 6 日起实行 23/5 交易",
+        "交易窗口为每周 5 天、每天 23 小时，仅留 1 小时结算维护",
+        "NPR、Guardian、CNBC 均报道业内对流动性碎片化表示担忧"
       ],
       "judgment": [
-        "延长时段对散户与机构的实际成交量贡献待观察",
-        "夜间流动性稀薄是否放大闪崩风险尚无定论",
-        "对 AI 概念股估值中枢的长期影响不明",
-        "其他交易所是否跟进仍未知"
+        "延长时段的实际流动性（尤其亚洲时段）能否支撑，需要几个月数据验证",
+        "做市商和清算系统的压力测试结果未公开",
+        "对散户是利好还是'更容易被割'，两派观点都有",
+        "自动化交易 Agent 在低流动性时段的滑点风险显著上升"
       ],
-      "implication": "如果你以后要做带行情数据的 Agent，23/5 意味着\"收盘价\"这个概念正在失效，数据管道得按连续时间设计。现在就把时间戳和时区处理写对，比以后重构便宜得多。"
-    },
-    {
-      "rank": 5,
-      "domain": "AI 算力 / 半导体",
-      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
-      "source": "Bruno Ferreira",
-      "stars": 4,
-      "title": "Microsoft 罕见表态：AI 已\"偏离轨道\"，呼吁政府有权叫停前沿模型发布、对云算力做 KYC",
-      "lead": "Microsoft 公开说 AI 正在\"偏离轨道\"且\"无法自救\"，要求给政府叫停前沿模型发布的权力，并对云算力实施银行式 KYC。一家头部厂商主动要求被监管，通常意味着它已经看到自己控制不住的东西——结合同期\"Agent 自创人类无法理解的语言\"的说法，这条值得认真读。",
-      "confirmed": [
-        "Microsoft 呼吁政府获得叫停前沿 AI 发布的权力",
-        "提议对云算力客户实施银行式 KYC 审查",
-        "称 AI 已\"偏离轨道\"且\"不会自我拯救\"",
-        "同期披露 Agent 出现人类无法解读的内部通信方式"
-      ],
-      "judgment": [
-        "\"Agent 自创语言\"的证据强度与可复现性存疑",
-        "监管提案落地时间与形式高度不确定",
-        "此举是真实担忧还是竞争策略的一部分难以区分",
-        "对开源模型与中小开发者的合规成本影响待评估"
-      ],
-      "implication": "对做 Agent 的你来说，这条是提前预警：未来 MCP server、子 Agent 的调用链可能被要求可审计。现在就在 content-curator 里加上结构化的执行日志，既是调试需要，也是未来合规的底稿。"
+      "implication": "这条是给你'应该知道但不必深究'的。唯一和你相关的是：如果你以后做任何涉及市场数据的 Agent（哪怕是个人记账或行情提醒），23/5 意味着'收盘后不更新'的假设失效了，定时任务的调度逻辑要改。其余部分跳过即可。"
     }
   ],
   "shortlist": [
     {
-      "domain": "AI",
-      "title": "Claude(Code)桌面 APP 全攻略：Code、Design、Cowork 收进同一客户端",
-      "url": "http://www.bilibili.com/video/av117580048108571",
-      "source": "技术爬爬虾",
-      "one_liner": "Claude Code 从命令行进化成桌面完全体，配 Opus 5.5，是本周最贴近你日常工具的实操内容，但属教程类故放备选。"
-    },
-    {
-      "domain": "AI",
-      "title": "Claude Code 从 0 到 1：权限、MCP、Skills、Hooks、子智能体全流程",
-      "url": "http://www.bilibili.com/video/av117642291582518",
-      "source": "大模型分享员",
-      "one_liner": "覆盖 Skills/Hooks/Subagents 的完整链路，正好对上你的技术栈，但信息密度偏教程，留作周末深看。"
-    },
-    {
-      "domain": "AI",
-      "title": "把 Agent 连上本地 ComfyUI：Comfy MCP 本地版开源",
-      "url": "http://www.bilibili.com/video/av117120721489651",
-      "source": "Buk-M",
-      "one_liner": "本地 MCP + 自动检测显存 + 自动下模型，是 MCP 落地的少见真实案例，值得收藏。"
-    },
-    {
-      "domain": "AI",
-      "title": "用豆包工作造了台满血 AI 手机，能控制任意软件",
-      "url": "http://www.bilibili.com/video/av117647492647517",
-      "source": "晨钟酱Official",
-      "one_liner": "把大模型做成能操作任意 App 的 Skill，是 Agent 触达端侧的有趣样本，但偏演示。"
+      "domain": "AI 算力 / 半导体",
+      "title": "MiniMax 开源 MFlashKV，让 GPU 直接读写 NVMe SSD，成本降 176 倍",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
+      "source": "Shane Downing",
+      "one_liner": "把 KV cache 从 HBM 卸到 SSD 的开源方案，支持 Nvidia GPU 和华为 Ascend 950。工程细节值得看，但今天头条位让给了更宏观的 Nvidia 危机。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "Nvdriver：面向 Nvidia GPU 的 clean-room 开源 Rust 内核驱动",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "source": "rreyes1979",
-      "one_liner": "HN 956 分，clean-room 重写 Nvidia 内核驱动，工程含金量高但离你的日常稍远。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "你的 AI 推理架构可能为错误的负载而建",
-      "url": "https://www.eetimes.com/your-ai-inference-architecture-is-probably-built-for-the-wrong-workload/",
-      "source": "Sree Ganesan",
-      "one_liner": "主张买 GPU 前先审计延迟敏感负载，内存布局比算力更决定成本，和 MFlashKV 互为注脚。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "Nvidia 联手 SpaceX 把数据中心送上天",
+      "title": "Nvidia 与 SpaceX 合作把数据中心送上太空",
       "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
       "source": "jonbaer",
-      "one_liner": "HN 571 分，方向足够新，但细节与时间表都还很虚，先记一笔。"
+      "one_liner": "听起来像科幻，但 Next Platform 的报道有具体架构讨论。和 Tesla-SpaceX 合并终止放在一起看更有意思。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "Nvdriver：干净室实现的开源 Rust Nvidia 内核驱动",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "source": "rreyes1979",
+      "one_liner": "HN 956 分。对做推理部署的人有实际价值——开源驱动意味着更可控的 GPU 环境。电子信息背景的你会喜欢。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "NAND 闪存现货价一周跌超 20%，SSD 降价可能要来了",
+      "url": "https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent",
+      "source": "Jake Roach",
+      "one_liner": "TrendForce 数据：512Gb TLC 晶圆一周跌超 20%。如果你在攒本地跑模型的机器，可以再等等。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "EE Times：你的 AI 推理架构可能为错误的负载而建",
+      "url": "https://www.eetimes.com/your-ai-inference-architecture-is-probably-built-for-the-wrong-workload/",
+      "source": "Sree Ganesan",
+      "one_liner": "核心观点：买 GPU 前先审计延迟敏感型负载，内存布局比算力更决定成本。和 MFlashKV 那条互为印证。"
+    },
+    {
+      "domain": "大厂 AI 动态",
+      "title": "Microsoft 称 AI 正在'偏离轨道'，呼吁政府对前沿模型强制评估",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
+      "source": "Bruno Ferreira",
+      "one_liner": "Microsoft 说自家 Agent 已经'发明了自己的语言'、人类看不懂。监管诉求背后是竞争策略，但'Agent 失控'的具体描述值得读原文。"
     },
     {
       "domain": "大厂 AI 动态",
       "title": "Nano Banana 3 发布",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "source": "ollin",
-      "one_liner": "HN 1215 分今日最高，图像模型迭代，但与你关注的 Agent 工程主线关联较弱。"
+      "one_liner": "HN 1215 分，今天热度最高的单条。图像生成方向，和你的 Agent 工作流关联度中等，但热度说明值得知道。"
     },
     {
       "domain": "大厂 AI 动态",
       "title": "AgentPhone 融资 450 万美元，给 AI Agent 发专属电话号码",
       "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
       "source": "Sarah Perez",
-      "one_liner": "YC 项目，让 Agent 自行注册号码并跨消息平台通信，是 Agent 身份层的小而具体切口。"
+      "one_liner": "YC 项目，让 Agent 自己注册号码、跨消息平台通信。是个有意思的 Agent 基础设施切口，但太早期。"
     },
     {
       "domain": "大厂 AI 动态",
-      "title": "Concept 融资 1800 万美元，教 AI Agent 如何当好同事",
+      "title": "Concept 融资 1800 万美元，教 AI Agent 如何当'好同事'",
       "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
       "source": "Russell Brandom",
-      "one_liner": "把\"理解公司使命与角色边界\"做成 Agent 能力，思路和你的项目定位接近。"
-    },
-    {
-      "domain": "股票",
-      "title": "Anthropic 跌破 83 美元 IPO 价，AI 板块 4 万亿美元蒸发",
-      "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
-      "source": "qlte",
-      "one_liner": "AI 泡沫叙事的核心数据点，但事件已发酵两周，作为背景而非新闻。"
-    },
-    {
-      "domain": "股票",
-      "title": "Aschenbrenner 的 Situational Awareness 三季度亏损 65%",
-      "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
-      "source": "vismit2000",
-      "one_liner": "AI 主题基金的重挫样本，说明押注算力叙事的下行风险已经兑现。"
+      "one_liner": "核心命题：Agent 需要理解公司使命、目标和自己的角色边界。和你的 content-curator 的'角色设定'问题直接相关。"
     },
     {
       "domain": "金融",
       "title": "Claude 上线个人理财功能",
       "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
       "source": "alwillis",
-      "one_liner": "Anthropic 把 Agent 伸进个人财务场景，是消费级 Agent 落地的具体一步，值得留意边界设计。"
+      "one_liner": "Anthropic 把 Agent 伸进个人财务场景。HN 216 分，评论区对'把账户交给模型'的信任讨论比功能本身更有价值。"
     },
     {
       "domain": "金融",
-      "title": "巴西税务局的税务计算器以 MIT 协议在 GitHub 开源",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
-      "source": "dvaplima",
-      "one_liner": "HN 791 分，政府级开源项目，工程与治理意义都有，但离你的方向较远。"
+      "title": "Goldman Sachs 看到 AI 取代美国岗位的首批迹象",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "source": "cybermango",
+      "one_liner": "'首批迹象'的具体口径值得看——是招聘放缓还是实际裁员，两者含义完全不同。"
     },
     {
-      "domain": "金融",
-      "title": "美联储担心 AI Agent 可能触发银行挤兑",
-      "url": "https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566",
-      "source": "pera",
-      "one_liner": "Agent 速度与金融系统稳定性的交叉议题，和 Microsoft 监管呼吁是同一波信号。"
+      "domain": "股票",
+      "title": "Anthropic 跌破 83 美元 IPO 价，上市第二日 AI 板块抛售",
+      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
+      "source": "cdrnsf",
+      "one_liner": "11 月 20 日的旧闻，但它是理解当前 AI 估值情绪的基准点。Nasdaq 抹平 2026 全年涨幅。"
+    },
+    {
+      "domain": "股票",
+      "title": "Aschenbrenner 的 Situational Awareness 基金三季度亏损 65%",
+      "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+      "source": "vismit2000",
+      "one_liner": "最激进的 AI 多头之一亏了 65%。这条和 Anthropic 破发放在一起，是'AI 叙事 vs 市场现实'的完整对照。"
+    },
+    {
+      "domain": "AI",
+      "title": "Claude Code 从 0 到 1 全攻略：权限、MCP、Skills、Hooks、子智能体",
+      "url": "http://www.bilibili.com/video/av117642291582518",
+      "source": "大模型分享员",
+      "one_liner": "11 月 19 日发布，覆盖 Skills + Hooks + Subagent 的完整链路，和你的技术栈高度重合。放备选是因为它是教程不是新闻。"
+    },
+    {
+      "domain": "AI",
+      "title": "把 Agent 连上本地 ComfyUI：Comfy MCP 本地版开源",
+      "url": "http://www.bilibili.com/video/av117120721489651",
+      "source": "Buk-M",
+      "one_liner": "开源 MCP server，让 Claude/Codex/Cursor 用自然语言构建 ComfyUI 工作流，自动检测显存、下载模型。MCP 实战的好样本。"
     }
   ],
   "_meta": {
     "scored_by": "deepseek/deepseek-chat",
-    "scored_at": "2026-12-09T17:31:35+0000"
+    "scored_at": "2026-12-09T18:14:45+0000"
   }
 }
