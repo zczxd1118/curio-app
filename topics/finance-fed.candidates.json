@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-08T14:08:48.704777+00:00",
+  "fetched_at": "2026-12-09T16:17:24.890183+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -21,6 +21,23 @@
   "subtopics": [],
   "total": 59,
   "items": [
+    {
+      "id": "rss:https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+      "title": "iOS and AI, The App Inversion, AI Abstraction",
+      "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://stratechery.com/feed/",
+        "name": "Ben Thompson",
+        "feed_title": "Stratechery by Ben Thompson"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-09T11:00:00+00:00",
+      "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
+      "lang": "en"
+    },
     {
       "id": "rss:https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
       "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
@@ -172,23 +189,6 @@
       "views": null,
       "published_at": "2026-11-24T11:00:00+00:00",
       "summary": "Jensen Huang has been granted an exception from managerial oversight; in the age of AI, he won't be the last.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://stratechery.com/2026/amazon-earnings-the-chip-question-about-agents/",
-      "title": "Amazon Earnings, The Chip Question, About Agents",
-      "url": "https://stratechery.com/2026/amazon-earnings-the-chip-question-about-agents/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://stratechery.com/feed/",
-        "name": "Ben Thompson",
-        "feed_title": "Stratechery by Ben Thompson"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-23T11:00:00+00:00",
-      "summary": "Amazon makes the case they are not like other compute providers, even as they signal the willingness to give up margin to serve the frontier.",
       "lang": "en"
     },
     {
@@ -543,8 +543,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50785433"
       },
       "duration_sec": null,
-      "views": 46,
-      "comments": 98,
+      "views": 47,
+      "comments": 100,
       "published_at": "2026-12-06T17:06:56+00:00",
       "summary": "",
       "matched_keyword": "inflation",
@@ -581,8 +581,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50794287"
       },
       "duration_sec": null,
-      "views": 364,
-      "comments": 598,
+      "views": 371,
+      "comments": 618,
       "published_at": "2026-12-07T12:12:10+00:00",
       "summary": "",
       "matched_keyword": "Tesla",
@@ -695,8 +695,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50767641"
       },
       "duration_sec": null,
-      "views": 216,
-      "comments": 188,
+      "views": 217,
+      "comments": 189,
       "published_at": "2026-12-04T22:12:40+00:00",
       "summary": "",
       "matched_keyword": "finance",

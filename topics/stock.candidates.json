@@ -2,14 +2,14 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-08T14:08:40.525900+00:00",
+  "fetched_at": "2026-12-09T16:17:15.197029+00:00",
   "platforms": [
     "hackernews",
     "rss"
   ],
   "source_stats": {
     "华尔街见闻 API": 0,
-    "HN · stock market": 9,
+    "HN · stock market": 6,
     "HN · IPO": 22,
     "HN · earnings": 1,
     "HN · Federal Reserve": 0,
@@ -18,7 +18,7 @@
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 50,
+  "total": 49,
   "items": [
     {
       "id": "hn:50779630",
@@ -52,7 +52,7 @@
       },
       "duration_sec": null,
       "views": 64,
-      "comments": 25,
+      "comments": 26,
       "published_at": "2026-12-02T18:38:42+00:00",
       "summary": "",
       "matched_keyword": "stock",
@@ -73,25 +73,6 @@
       "views": 53,
       "comments": 24,
       "published_at": "2026-12-06T17:07:41+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50635706",
-      "title": "Anthropic CEO Dario Amodei and Sister Daniela Sold $561M in Stock During IPO",
-      "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/anthropic-ceo-dario-amodei-sold-280-million-in-shares-as-part-of-record-ipo/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50635706",
-        "name": "Betelbuddy",
-        "hn_url": "https://news.ycombinator.com/item?id=50635706"
-      },
-      "duration_sec": null,
-      "views": 52,
-      "comments": 15,
-      "published_at": "2026-11-24T22:27:19+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -149,44 +130,6 @@
       "views": 170,
       "comments": 3,
       "published_at": "2026-12-07T12:18:03+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50628932",
-      "title": "Anthropic is below its IPO price",
-      "url": "https://www.msn.com/en-us/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/ar-AA2i7rqa",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50628932",
-        "name": "novaRom",
-        "hn_url": "https://news.ycombinator.com/item?id=50628932"
-      },
-      "duration_sec": null,
-      "views": 130,
-      "comments": 3,
-      "published_at": "2026-11-24T14:41:15+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50634815",
-      "title": "Nasdaq Resumes Selloff as Nvidia, Anthropic Shares Slump",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-24-2026",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50634815",
-        "name": "petethomas",
-        "hn_url": "https://news.ycombinator.com/item?id=50634815"
-      },
-      "duration_sec": null,
-      "views": 29,
-      "comments": 2,
-      "published_at": "2026-11-24T21:14:06+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -268,6 +211,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50628932",
+      "title": "Anthropic is below its IPO price",
+      "url": "https://www.msn.com/en-us/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/ar-AA2i7rqa",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50628932",
+        "name": "novaRom",
+        "hn_url": "https://news.ycombinator.com/item?id=50628932"
+      },
+      "duration_sec": null,
+      "views": 130,
+      "comments": 3,
+      "published_at": "2026-11-24T14:41:15+00:00",
+      "summary": "",
+      "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
       "id": "hn:50582280",
       "title": "Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall Street",
       "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
@@ -320,6 +282,25 @@
       "views": 53,
       "comments": 0,
       "published_at": "2026-11-18T15:59:04+00:00",
+      "summary": "",
+      "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50635706",
+      "title": "Anthropic CEO Dario Amodei and Sister Daniela Sold $561M in Stock During IPO",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/anthropic-ceo-dario-amodei-sold-280-million-in-shares-as-part-of-record-ipo/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50635706",
+        "name": "Betelbuddy",
+        "hn_url": "https://news.ycombinator.com/item?id=50635706"
+      },
+      "duration_sec": null,
+      "views": 52,
+      "comments": 15,
+      "published_at": "2026-11-24T22:27:19+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
@@ -488,7 +469,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50764475"
       },
       "duration_sec": null,
-      "views": 409,
+      "views": 410,
       "comments": 253,
       "published_at": "2026-12-04T18:03:19+00:00",
       "summary": "",
@@ -583,7 +564,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50787125"
       },
       "duration_sec": null,
-      "views": 117,
+      "views": 119,
       "comments": 21,
       "published_at": "2026-12-06T20:02:17+00:00",
       "summary": "",

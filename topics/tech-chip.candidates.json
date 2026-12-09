@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-12-08T14:08:53.723565+00:00",
+  "fetched_at": "2026-12-09T16:17:29.738579+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -11,12 +11,12 @@
     "SemiAnalysis（半导体深度）": 10,
     "EE Times": 10,
     "HN · TSMC": 2,
-    "HN · Nvidia": 24,
+    "HN · Nvidia": 21,
     "HN · semiconductor": 2,
     "HN · 电子信息与芯片": 0
   },
   "subtopics": [],
-  "total": 48,
+  "total": 45,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -189,6 +189,91 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
+      "title": "Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications",
+      "url": "https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "EE Times",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-09T14:59:26+00:00",
+      "summary": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor&#8217;s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/your-ai-inference-architecture-is-probably-built-for-the-wrong-workload/",
+      "title": "Your AI Inference Architecture Is Probably Built for the Wrong Workload",
+      "url": "https://www.eetimes.com/your-ai-inference-architecture-is-probably-built-for-the-wrong-workload/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Sree Ganesan",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-09T13:43:03+00:00",
+      "summary": "Audit latency-sensitive AI workloads before buying GPUs; memory placement can drive faster, cheaper inference. The post Your AI Inference Architecture Is Probably Built for the Wrong Workload appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency/",
+      "title": "Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency",
+      "url": "https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Stephen Las Marias",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-09T08:55:56+00:00",
+      "summary": "Fumihide Esaka’s career in the semiconductor industry has taken him through International Rectifier, Nihon Inter Electronics, Transphorm and Ambiq Micro. At Ambiq, where he serves as CEO, the business has been built around a specific engineering problem: extending battery life while adding more functionality to devices at the edge. The post Ambiq&#8217;s Fumihide Esaka: Building Edge AI Around Energy Efficiency appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/bmo-demonstrates-quantum-utility-in-machine-learning-feature-selection/",
+      "title": "BMO Demonstrates Quantum Utility in Machine Learning Feature Selection",
+      "url": "https://www.eetimes.com/bmo-demonstrates-quantum-utility-in-machine-learning-feature-selection/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Pablo Valerio",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-09T08:40:04+00:00",
+      "summary": "BMO Financial Group reports quantum utility in machine learning, requiring up to 100× fewer samples than classical methods. The post BMO Demonstrates Quantum Utility in Machine Learning Feature Selection appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/",
+      "title": "OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips",
+      "url": "https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Sally Ward-Foxton",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-08T19:00:00+00:00",
+      "summary": "The photonic compute startup claims technical advantages over earlier approaches. The post OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/",
       "title": "Quantum Computers Solve Weird Problems. Can Industry Use the Answers?",
       "url": "https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/",
@@ -274,91 +359,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/opto-triac-operation-and-design-guide/",
-      "title": "Opto-TRIAC Operation and Design Guide",
-      "url": "https://www.eetimes.com/opto-triac-operation-and-design-guide/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Eleazar Falco",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-07T15:00:00+00:00",
-      "summary": "Optocouplers using a photosensitive TRIAC as the output device are popularly known as ‘phototriacs’ or ‘opto-triacs’. They are commonly used as an isolated AC solid-state switch in applications required to control loads fed from domestic or industrial AC-mains voltages, like valves, pumps, heaters, lamps or AC motors in home appliances, HVAC systems as well as [&#8230;] The post Opto-TRIAC Operation and Design Guide appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/2027-semiconductor-predictions-complexity-ai-and-human-ingenuity/",
-      "title": "2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity",
-      "url": "https://www.eetimes.com/2027-semiconductor-predictions-complexity-ai-and-human-ingenuity/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "K. Charles Janac, President and CEO, Arteris",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-07T14:00:00+00:00",
-      "summary": "Explore five semiconductor predictions for 2027, as Arteris CEO Charles Janac examines AI economics, chiplets, data movement, security and human ingenuity. The post 2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/more-power-less-current-why-automakers-are-exploring-48v-architectures/",
-      "title": "More Power, Less Current: Why Automakers Are Exploring 48V Architectures",
-      "url": "https://www.eetimes.com/more-power-less-current-why-automakers-are-exploring-48v-architectures/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Yashasvini Razdan",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-07T13:32:48+00:00",
-      "summary": "Automakers are testing 48V systems to cut current, wiring weight, and losses while keeping 12V for smaller loads. The post More Power, Less Current: Why Automakers Are Exploring 48V Architectures appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
-      "title": "Why SK Hynix Shelved Plan to Build NAND Fab in New York",
-      "url": "https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Majeed Ahmad",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-07T08:52:07+00:00",
-      "summary": "Memory market dynamics and geopolitics seem to have played a vital role in the cancellation of a $45 billion memory fab project. The post Why SK Hynix Shelved Plan to Build NAND Fab in New York appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/teaching-robots-to-read-the-room/",
-      "title": "Teaching Robots to Read the Room",
-      "url": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Rebecca Pool",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-04T23:00:00+00:00",
-      "summary": "From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools. The post Teaching Robots to Read the Room appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
       "id": "hn:50479721",
       "title": "TSMC Hacked",
       "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm",
@@ -427,8 +427,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50787332"
       },
       "duration_sec": null,
-      "views": 757,
-      "comments": 424,
+      "views": 762,
+      "comments": 425,
       "published_at": "2026-12-06T20:21:36+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -446,8 +446,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50730556"
       },
       "duration_sec": null,
-      "views": 570,
-      "comments": 1769,
+      "views": 571,
+      "comments": 1773,
       "published_at": "2026-12-02T15:41:51+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -468,25 +468,6 @@
       "views": 379,
       "comments": 105,
       "published_at": "2026-11-29T16:24:27+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50638503",
-      "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
-      "url": "https://gpu-demo-gallery.pages.dev/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50638503",
-        "name": "arkits",
-        "hn_url": "https://news.ycombinator.com/item?id=50638503"
-      },
-      "duration_sec": null,
-      "views": 358,
-      "comments": 80,
-      "published_at": "2026-11-25T04:31:48+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -541,8 +522,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50767641"
       },
       "duration_sec": null,
-      "views": 216,
-      "comments": 188,
+      "views": 217,
+      "comments": 189,
       "published_at": "2026-12-04T22:12:40+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -568,20 +549,39 @@
       "lang": "en"
     },
     {
-      "id": "hn:50630245",
-      "title": "Ex-Nvidia partner Megaspeed hit with U.S. Commerce Department export ban",
-      "url": "https://www.upi.com/Top_News/US/2026/11/24/NVIDIA-partner-Megaspeed/1701795520063/",
+      "id": "hn:50807583",
+      "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
+      "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50630245",
-        "name": "nephihaha",
-        "hn_url": "https://news.ycombinator.com/item?id=50630245"
+        "id": "50807583",
+        "name": "gwu78",
+        "hn_url": "https://news.ycombinator.com/item?id=50807583"
       },
       "duration_sec": null,
-      "views": 132,
-      "comments": 68,
-      "published_at": "2026-11-24T16:08:29+00:00",
+      "views": 95,
+      "comments": 102,
+      "published_at": "2026-12-08T12:56:20+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50823054",
+      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50823054",
+        "name": "gwu78",
+        "hn_url": "https://news.ycombinator.com/item?id=50823054"
+      },
+      "duration_sec": null,
+      "views": 88,
+      "comments": 112,
+      "published_at": "2026-12-09T14:33:33+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -617,28 +617,9 @@
         "hn_url": "https://news.ycombinator.com/item?id=50797401"
       },
       "duration_sec": null,
-      "views": 47,
+      "views": 50,
       "comments": 7,
       "published_at": "2026-12-07T16:51:16+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50629620",
-      "title": "Nvidia board's Huang reversal raises doubts about independence, critics say",
-      "url": "https://www.reuters.com/legal/transactional/nvidia-boards-huang-reversal-raises-doubts-about-independence-critics-say-2026-11-24/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50629620",
-        "name": "onemoresoop",
-        "hn_url": "https://news.ycombinator.com/item?id=50629620"
-      },
-      "duration_sec": null,
-      "views": 44,
-      "comments": 19,
-      "published_at": "2026-11-24T15:28:23+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -682,25 +663,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50807583",
-      "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
-      "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50807583",
-        "name": "gwu78",
-        "hn_url": "https://news.ycombinator.com/item?id=50807583"
-      },
-      "duration_sec": null,
-      "views": 35,
-      "comments": 17,
-      "published_at": "2026-12-08T12:56:20+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50792257",
       "title": "The Nvidia Trainwreck",
       "url": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
@@ -734,6 +696,25 @@
       "views": 32,
       "comments": 6,
       "published_at": "2026-11-25T23:03:16+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50807710",
+      "title": "Nvidia lawyer contradicted Jensen Huang on Megaspeed sales",
+      "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50807710",
+        "name": "Betelbuddy",
+        "hn_url": "https://news.ycombinator.com/item?id=50807710"
+      },
+      "duration_sec": null,
+      "views": 31,
+      "comments": 4,
+      "published_at": "2026-12-08T13:07:47+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -777,25 +758,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50634815",
-      "title": "Nasdaq Resumes Selloff as Nvidia, Anthropic Shares Slump",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-24-2026",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50634815",
-        "name": "petethomas",
-        "hn_url": "https://news.ycombinator.com/item?id=50634815"
-      },
-      "duration_sec": null,
-      "views": 29,
-      "comments": 2,
-      "published_at": "2026-11-24T21:14:06+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50734049",
       "title": "Tencent, Alibaba, ByteDance shift Nvidia budget to domestic chips after US curbs",
       "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
@@ -829,25 +791,6 @@
       "views": 22,
       "comments": 0,
       "published_at": "2026-11-26T01:13:36+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50632308",
-      "title": "Jensen Huang Disclosed More Affairs to Board Before Reinstatement, Report Says",
-      "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/nvidia-ceo-jensen-huang-disclosed-more-affairs-to-board-before-reinstatement-report-says/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50632308",
-        "name": "realjensenhuang",
-        "hn_url": "https://news.ycombinator.com/item?id=50632308"
-      },
-      "duration_sec": null,
-      "views": 43,
-      "comments": 20,
-      "published_at": "2026-11-24T18:26:29+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
