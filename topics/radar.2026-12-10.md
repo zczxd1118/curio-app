@@ -2,125 +2,117 @@
 
 > 你的私人主编 · 今日跨域精选 5 条头条 + 15 条备选
 
-_今天最重要的信号只有一个：Nvidia 从'AI 叙事发动机'变成了'监管与财务双重风险源'——延迟季报、承认内控重大缺陷、CEO 薪水降到 1 美元、出口管制罚款预警、走私案连环起诉，同时 SpaceX 的 Colossus 3 数据中心却在亚利桑那过关。另一条线是 Google 一周内连发 Nano Banana 3 / Gemini Transcribe 1，模型迭代节奏明显压过 OpenAI。_
+_今天的信号很集中：Nvidia 从'AI 牛市旗手'变成'监管与内控双重风暴中心'——延迟季报、承认内控重大缺陷、CEO 薪水降到 1 美元、出口管制罚款风险、走私案连环起诉，同时 SpaceX 的 6GW Colossus 3 数据中心拿到亚利桑那 7-2 分区投票通过。另一边 Anthropic 的 IPO 叙事已经从'历史性上市'滑向'跌破发行价 + 9000 亿美元承诺债务被华尔街当垃圾债'。对做 Agent 的你，真正可动手的是 Claude 桌面端把 Code/Design/Cowork 收进一个客户端，以及 Gemini 4 系列一周内连发 Transcribe/Live/记忆能力。_
 
 ---
 
 ## 🌟 AI 算力 / 半导体
 
-### 1. Nvidia 首次在财报口径里承认可能因出口管制被罚，并主动承诺自报违规
+### 1. Nvidia 一周内连发多项风险警告：延迟季报、承认内控重大缺陷、CEO 薪水降至 1 美元
 
-**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _Jowi Morales / Tom's Hardware_
+**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _odig_
 
-Nvidia 在最新披露中把'出口管制罚款'写成了 reasonably possible 且 could be material 的风险项，同时承诺对任何违规主动自报。这不是公关措辞，是把法律风险正式搬进财务披露——配合本周延迟季报、承认内控重大缺陷、CEO 薪水降到 1 美元，Nvidia 正在从'AI 牛市旗手'切换到'合规成本中心'的叙事。
+Nvidia 在 12 月 9 日盘后提交的 8-K 中把 Jensen Huang 的薪水降到 1 美元直到本财年结束，同时宣布因'财务报告内部控制存在重大缺陷'延迟提交 12 月季报。叠加此前承认未按政策申报高管亲属关系、以及出口管制可能的罚款，这家公司正在同时应对财务合规与国家安全两条战线。这不是需求端的问题，是治理端的问题。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Nvidia 在监管文件中把出口管制罚款列为'合理可能'且'可能重大'的风险 | 罚款规模与时间点尚无数字，是否影响下一季度指引不明 |
-| 公司承诺对发现的违规行为主动向监管机构自报 | '主动自报'能否换来监管宽大处理，没有先例可参照 |
-| 此前已有多起针对 Nvidia GPU 流向中国/Megaspeed 的刑事起诉 | 内控缺陷是流程问题还是收入确认问题，披露里没说清 |
-| 同期 Nvidia 延迟提交季报，理由是财务报告内控存在重大缺陷 | 若罚款落地，是否传导到下游云厂商的 GPU 采购成本，仍属推测 |
-| CEO 黄仁勋薪水被降至 1 美元，公司承认正在接受更广泛调查 |  |
+| Nvidia 提交 8-K，CEO Jensen Huang 薪水降至 1 美元至本财年末 | 内控缺陷是会计口径问题还是掩盖了更实质的关联交易，目前只有公司自述 |
+| 公司因'财务报告内部控制重大缺陷'延迟提交 12 月季度财报 | 1 美元薪水是姿态性表态还是为后续听证/诉讼做防御铺垫，尚不明朗 |
+| Nvidia 承认未按内部政策申报 Ajay Puri 与 Supermicro 高管的婚姻关系 | 出口管制罚款金额区间未披露，'material'在 Nvidia 体量下可能意味着数十亿美元级 |
+| 公司警告可能因对台湾客户的出货面临出口管制罚款，并称处罚'合理可能且可能重大' | GINS 团队的存在会压制负面报道还是反而激化媒体与监管对抗，待观察 |
+| 总法律顾问 Tim Teter 在国会作证称新设 GINS 情报团队将'抢先拦截'调查报道 |  |
 
 **📖 主编点评**
 
-你如果关注 AI 算力成本，这条比任何模型发布都重要——它决定 2027 年 GPU 供给的合规溢价。建议把 Nvidia 的 10-Q 和 8-K 加进你的监控列表，而不是只看发布会。
+你不需要交易 Nvidia，但需要读懂这条对 AI 算力供给的传导：合规成本上升会推高 GPU 交付的不确定性，进而影响你依赖的推理 API 价格与配额。如果你在做 Agent 的成本模型，别假设明年 token 单价线性下降，把'供给摩擦'当成一个变量写进预算。
 
-📺 [打开原文](https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material)
+📺 [打开原文](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)
 
 ---
 
-### 3. SpaceX 以 7-2 拿下亚利桑那 500 亿美元、6GW 的 Colossus 3 数据中心
+### 2. SpaceX 以 7-2 拿下亚利桑那 6GW、500 亿美元 Colossus 3 数据中心分区批准，听证近 10 小时
 
-**[AI 算力 / 半导体]** · ⭐⭐⭐⭐ · _Ben Stockton / Tom's Hardware_
+**[AI 算力 / 半导体]** · ⭐⭐⭐⭐ · _Ben Stockton_
 
-经过近 10 小时听证、居民现场嘘声，亚利桑那规划委员会仍以 7-2 通过 SpaceX 的 Colossus 3 数据中心用地。500 亿美元、6GW 的体量意味着这不是普通机房，而是接近一座中型电站的算力基础设施。争议集中在用水、电力和野生动物——这类听证会正在成为 AI 基建的常态摩擦点。
+亚利桑那分区委员会以 7-2 通过 SpaceX 使用土地建设 6 吉瓦 AI 数据中心的申请，项目投资 500 亿美元，公众听证持续近 10 小时，居民对水、电与野生动物的担忧被现场嘘声淹没。6GW 是什么概念：约等于 4-5 个大型核电机组的出力，单一站点。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 亚利桑那规划委员会以 7-2 票通过 Colossus 3 用地 | 6GW 的实际供电方案与并网时间表尚未公开 |
-| 项目规模为 500 亿美元、6 吉瓦 | 居民反对是否会转化为后续诉讼，仍不确定 |
-| 听证会持续近 10 小时，居民现场表达反对 | 500 亿美元的分期投入节奏与资金来源未披露 |
-| 争议焦点为水资源、电力供应和野生动物影响 | 太空数据中心与地面 Colossus 3 的算力分工，目前只是概念 |
-| 同期 Nvidia 与 SpaceX 合作把数据中心送上太空的计划也在推进 |  |
+| 分区委员会投票 7-2 通过，项目名 Colossus 3，投资额 500 亿美元 | 6GW 的电力从哪来、何时并网，目前没有公开的供电协议细节 |
+| 规划容量 6 吉瓦，选址亚利桑那 | '太空数据中心'与地面 Colossus 3 是互补还是叙事包装，尚不清楚 |
+| 公众听证持续近 10 小时，居民就水、电力、野生动物提出反对 | 地方反对是否会在后续许可环节形成诉讼拖延，未明朗 |
+| 此前 Nvidia 已宣布与 SpaceX 合作把数据中心送上太空，两条线并行推进 | 500 亿美元的资金结构（债务/股权/客户预付）未披露 |
 
 **📖 主编点评**
 
-AI 基建的瓶颈正从芯片转向电力和土地审批。你做 Agent 项目时如果考虑自建推理，长期成本模型里应该把'区域电力政策'当成变量，而不是只算 GPU 单价。
-
-📺 [打开原文](https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife)
+数据中心选址正在从'离用户近'转向'离电近'，这是你判断未来两年推理成本地理分布的关键变量。如果你关注 Agent 的部署架构，值得开始留意'算力跟着电力走'带来的延迟与合规分区问题——未来你的 Agent 后端可能不在你所在的洲。
 
 ---
 
 ## 🌟 大厂 AI 动态
 
-### 2. Google 发布 Nano Banana 3，图像模型迭代节奏压过 OpenAI
+### 3. 设计 Anthropic 那套古怪公司治理结构的人，亲自讲了 LTBT 怎么运作
 
-**[大厂 AI 动态]** · ⭐⭐⭐⭐⭐ · _ollin / Hacker News_
+**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _Nilay Patel_
 
-Nano Banana 3 在 HN 拿到 1300+ 分，是本周讨论度最高的模型发布。更值得注意的是节奏：Gemini 4 Neon、Hydrogen、Genie 4、CellGemma、Gemini Transcribe 1 在四周内密集落地，Google 明显在用'多线小步快跑'对抗单一旗舰模型叙事。对做 Agent 的人来说，这意味着可调用的能力面在快速变宽。
+The Verge 的 Nilay Patel 对话哈佛法学院教授 Noah Feldman，他是 Anthropic 长期利益信托（LTBT）结构的设计者。这套结构让一个信托能在关键时刻否决董事会决定，是 AI 公司治理里最反常规的实验之一。在 Anthropic 股价跌破 83 美元发行价、9000 亿美元承诺债务被华尔街当垃圾债的当下，这场对话的时间点很关键。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Nano Banana 3 已在 Google 官方博客发布，HN 讨论 1300+ 分 | Nano Banana 3 相对上一代的具体提升幅度，官方博客未给统一 benchmark |
-| 过去四周 Google 还发布了 Gemini 4 Neon、Hydrogen、Genie 4、CellGemma | 多型号并行的策略是否会让开发者选型困难，尚无社区共识 |
-| Gemini Transcribe 1 于 12 月 10 日上线 | Transcribe 1 的定价与延迟数据尚未公开 |
-| Gemini 4 Neon 在第三方 Models Engineering Index 上被列为第一 | 这些模型对 Agent 工具链（MCP/Skills）的原生支持程度，仍需实测 |
-| Gemini for Home 的记忆能力扩展到巴西、印度等更多国家 |  |
+| Noah Feldman 是哈佛法学院教授，参与设计 Anthropic 的 Long-Term Benefit Trust 结构 | LTBT 在 IPO 后是否仍保有实质否决权，还是已被资本市场稀释，访谈中未必给全答案 |
+| LTBT 可在特定情形下对董事会决定行使否决权 | 这套结构是真诚的治理创新还是 IPO 路演的叙事资产，需要看后续实际触发案例 |
+| 对话由 The Verge 的 Nilay Patel 主持，属深度访谈形式 | Feldman 作为设计者的自述天然带辩护立场，需交叉验证 |
+| 背景事实：Anthropic IPO 定价 83 美元，随后跌破发行价 |  |
 
 **📖 主编点评**
 
-你的 content-curator 如果要接图像或转写能力，现在是把 Gemini 系模型纳入候选池的窗口期。建议先跑一遍 Transcribe 1 的 API 延迟，再决定是否替换现有方案。
+这是你偏好清单里'AI 名人深度访谈'的典型样本——不是教程，是制度设计者的一手叙述。做 Agent 产品的人也该看：当你的产品开始涉及'谁有权否决自动化决策'，Anthropic 这套信托结构是目前最完整的现实参照。建议整段听完，别只看摘要。
 
-📺 [打开原文](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+---
+
+## 🌟 AI
+
+### 4. Claude 桌面端把 Code、Design、Cowork 收进同一个客户端，配 Opus 5.5 已成'完全体'
+
+**[AI]** · ⭐⭐⭐⭐ · _技术爬爬虾_
+
+Claude Desktop 经历一轮密集迭代后，把 Claude Code 的编程能力、Claude Design 的设计能力、Claude Cowork 的办公能力合并进同一个桌面客户端。Claude Code 从纯命令行工具进化成桌面形态，搭配 Opus 5.5。这条对重度 Agent 玩家是实操层面的变化，不是发布通稿。
+
+| ✅ 已确认 | ⚖️ 尚属判断 |
+|---|---|
+| Claude Desktop 已整合 Claude Code、Claude Design、Claude Cowork 三项能力 | 桌面端整合后，CLI 工作流（脚本化、CI 集成）是否被削弱，需实测 |
+| Claude Code 从命令行工具扩展为桌面客户端形态 | Cowork 与 Code 共享上下文时的权限边界如何划分，视频未必覆盖 |
+| 当前搭配模型为 Opus 5.5 | Opus 5.5 在长任务上的稳定性，单条视频样本不足以定论 |
+| 视频为保姆级全流程演示，含实际配置步骤 |  |
+
+**📖 主编点评**
+
+你的 content-curator 如果还在纯 CLI 里跑，值得花 20 分钟看这条评估是否迁移到桌面端——尤其是 Skills 与子 Agent 的配置在 GUI 下是否更易调试。但别急着全量迁移：先在一个 side project 上并行跑一周，对比 CLI 与桌面端在长任务中断恢复上的差异。
+
+📺 [打开原文](http://www.bilibili.com/video/av117580048108571)
 
 ---
 
 ## 🌟 金融
 
-### 4. 美国众议院提出 SAFE AI Act，首次为前沿 AI 建立联邦监管框架
+### 5. 美国众议院提出 frontier AI 联邦监管法案草案，首次给出联邦层面的前置监管框架
 
-**[金融]** · ⭐⭐⭐⭐ · _freakynit / Hacker News_
+**[金融]** · ⭐⭐⭐⭐ · _freakynit_
 
-众议员 Sara Jacobs 办公室挂出的 SAFE AI Act 草案，是本周 HN 上票数最高的政策类内容（400+ 分）。它试图给'前沿 AI'建立联邦层面的监管口径——在 Anthropic IPO 破发、AI 泡沫论升温的背景下，这类立法会直接改变头部实验室的合规成本和上市叙事。
+众议员 Sara Jacobs 办公室挂出一份 SAFE AI Act 草案 PDF，目标是建立对前沿 AI 模型的联邦监管。这是在美国各州各自立法、联邦缺位的背景下，第一次有具体条文的前置监管尝试。对做 Agent 的开发者，监管口径一旦落地会直接影响模型选型与部署合规。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| SAFE AI Act 草案已在众议员 Sara Jacobs 官网公开 PDF | 草案能否进入委员会审议、何时表决，目前无时间表 |
-| HN 讨论 400+ 分，是本周政策类最高 | '前沿 AI'的算力或参数门槛定义尚未明确 |
-| 草案针对'前沿 AI'建立联邦监管框架 | 对开源模型的豁免范围不清楚 |
-| 提出时点紧接 Anthropic IPO 破发与 AI 抛售 | 与各州已有 AI 法案的冲突如何解决，仍是空白 |
-| 同期众议院还通过了禁止议员炒股的议案 |  |
+| 法案草案由众议员 Sara Jacobs 办公室发布，文件为 PDF 公开版 | 'frontier AI'的阈值定义（算力/参数/能力）在草案中如何界定，决定谁被管 |
+| 法案名为 SAFE AI Act，针对 frontier AI 建立联邦监管 | 对开源模型与闭源 API 是否区别对待，尚不明确 |
+| 当前状态为草案，尚未进入表决程序 | 在 Nvidia 出口管制风暴同期推出，是否会被加速推进，待观察 |
+|  | 与各州已有立法的冲突如何协调，草案未必处理 |
 
 **📖 主编点评**
 
-如果你未来做 AI 产品要面向美国市场，这类联邦框架比州级法案更值得跟踪。建议把草案 PDF 存一份，等委员会版本出来再对比差异。
+你不需要现在读完全文，但要知道一件事：如果 frontier 阈值按训练算力划线，你用的 API 供应商会被纳入合规成本，最终传导到你的调用价格与可用模型清单。把这条放进'半年后回看'的清单，等它有委员会动作再深读。
 
 📺 [打开原文](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
-
----
-
-## 🌟 股票
-
-### 5. 美股开启 23/5 交易：接近连续交易市场，但争议不小
-
-**[股票]** · ⭐⭐⭐ · _mikhael / Hacker News_
-
-Nasdaq、NYSE、Arca 本周开始 23/5 交易，向'近乎连续'的股票市场迈了一步。NPR 和 Guardian 的报道都提到市场参与者并不都买账——流动性碎片化、隔夜波动放大是主要担忧。对做量化或盯盘的人来说，这是交易基础设施的一次结构性变化。
-
-| ✅ 已确认 | ⚖️ 尚属判断 |
-|---|---|
-| Nasdaq、NYSE、Arca 已开始 23/5 交易 | 隔夜流动性是否足以支撑正常定价，尚无数据 |
-| 交易时段覆盖每周 5 天、每天 23 小时 | 散户与机构的行为差异会如何演化，不明 |
-| NPR 与 Guardian 均报道市场参与者存在不满 | 做市商在低流动性时段的报价策略是否改变，待观察 |
-| 此举被描述为向连续股票市场靠近 | 对 AI 量化策略的影响目前只是推测 |
-| 同期众议院通过禁止议员炒股议案 |  |
-
-**📖 主编点评**
-
-这条对你不是必读，但如果你以后做金融相关的 Agent 或数据管道，交易时段假设要从'盘中/盘后'改成'23 小时'，别再用旧的时间窗口写逻辑。
-
-📺 [打开原文](https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html)
 
 ---
 
@@ -128,45 +120,48 @@ Nasdaq、NYSE、Arca 本周开始 23/5 交易，向'近乎连续'的股票市场
 
 ### AI 算力 / 半导体
 
-- [Nvidia 延迟季报，承认财务报告内控存在重大缺陷](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645) —— 内控缺陷比罚款更伤估值，但细节太少，放备选池等 10-Q 出来再判断。
-  _WSJ / Hacker News_
-- [Nvidia 将黄仁勋薪水降至 1 美元，并承认正在接受更广泛调查](https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779) —— 象征性动作，信号意义大于财务意义，和头条 1 是同一事件链。
-  _NBC News / Hacker News_
-- [Rapidus 联手 Nvidia 挑战 TSMC，主打速度而非产能](https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume) —— 日本代工新势力的差异化路线，值得跟踪但离落地还远。
-  _Jowi Morales / Tom's Hardware_
-- [Google 将于 2028 年在 MIT 部署首台大学量子计算机](https://www.eetimes.com/google-to-install-quantum-computer-at-mit-in-2028/) —— 时间点明确但太远，属于长期信号，放备选池。
-  _Alan Patterson / EE Times_
-- [Ceres（原 OptiCore）融资 6500 万美元做光子计算芯片](https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/) —— 光子计算融资案例，技术路线有意思但商业化未验证。
-  _Sally Ward-Foxton / EE Times_
+- [Nvidia 警告可能因对台湾客户出货面临出口管制罚款](https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material) —— 与头条同源但更聚焦罚款口径，'material'一词在 Nvidia 体量下的含义值得单独追踪。
+  _Jowi Morales_
+- [Rapidus 联手 Nvidia 挑战 TSMC，主打速度而非产能](https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume) —— 日本国家队用数字孪生压缩流片周期，是先进制程竞争里少见的'非产能'路线。
+  _Jowi Morales_
+- [Google 将于 2028 年在 MIT 部署首台高校量子计算机](https://www.eetimes.com/google-to-install-quantum-computer-at-mit-in-2028/) —— 时间点明确但离落地还远，放进备选是因为它标记了量子计算的'机构化'节奏。
+  _Alan Patterson_
+- [Ceres（原 OptiCore）融资 6500 万美元做光子计算芯片](https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/) —— 光子计算又一家拿到钱，但'声称技术优势'尚无第三方验证，先记名字。
+  _Sally Ward-Foxton_
 
 ### 大厂 AI 动态
 
-- [Anthropic 的公司治理结构是怎么被设计出来的（Noah Feldman 访谈）](https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei) —— 契合你'想看 AI 名人深度访谈'的偏好，但主题偏治理而非工程，放备选池。
-  _Nilay Patel / The Verge_
-- [Nscale 为 Anthropic 建的数据中心暂停施工，Nvidia 紧缩传导到下游](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/) —— Nvidia 紧缩的第一个下游受害者，是头条 1 的延伸证据。
-  _Tim De Chant / TechCrunch_
-- [Palantir 系创业者做 AI 代码现代化，估值冲到 13.5 亿美元](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/) —— 'AI 编程工具漏掉的部分'这个切入点对你做 content-curator 有参考价值。
-  _Jagmeet Singh / TechCrunch_
-- [Google 更新购物协议，用户可直接从 YouTube 广告下单](https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/) —— 商业化动作，和你的兴趣关联弱，仅作行业动态记录。
-  _Ivan Mehta / TechCrunch_
+- [Gemini Transcribe 1 发布](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) —— 今天刚发，转录专用模型，对你的会议/播客处理流水线可能直接可用，但细节太少。
+  _acossta_
+- [Gemini for Home 现在能记住你让它记的事](https://www.theverge.com/tech/1053563/google-gemini-for-home-assistant-remember-saved-info) —— 记忆能力下放到家庭助手，是 Agent 长期记忆产品化的一个观察点。
+  _Andrew Liszewski_
+- [Nscale 为 Anthropic 建的数据中心停工，Nvidia 紧缩传导到下游](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites) —— 头条 Nvidia 风暴的第一个下游受害者，算力扩张开始出现'暂停键'。
+  _Tim De Chant_
+- [Palantir 系创业者做 AI 代码现代化，估值 13.5 亿美元](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/) —— 赌的是 AI 编程工具搞不定的遗留系统改造，六个月估值涨 4.5 倍，值得看它补的是哪块空白。
+  _Jagmeet Singh_
 
 ### 金融
 
-- [Anthropic 承诺的 9000 亿美元债务，华尔街按垃圾级定价](https://www.wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d) —— AI 融资结构的关键数据点，但和头条 4 同属金融域，降为备选。
-  _WSJ / Hacker News_
-- [高盛称已看到 AI 取代美国岗位的首批迹象](https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html) —— 宏观就业信号，值得知道但缺工程细节。
-  _cybermango / Hacker News_
-- [美联储担心 AI Agent 可能触发银行挤兑](https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566) —— 和你做 Agent 的方向有间接关联，但报道偏概念，放备选池。
-  _pera / Hacker News_
+- [Anthropic 承诺的 9000 亿美元债务，华尔街按垃圾债定价](https://www.wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d) —— 与头条治理访谈互为镜像：结构再精巧，债务定价说了算。这条是理解 AI 资本周期的硬数据。
+  _mgh2_
+- [高盛称已看到 AI 取代美国岗位的初步迹象](https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html) —— '初步迹象'措辞谨慎，但这是投行口径第一次明确表态，值得存档对比后续数据。
+  _cybermango_
+- [美国众议院通过禁止议员买卖股票的法案](https://text.npr.org/nx-s1-6070728) —— 与 AI 无直接关系，但会改变科技股的信息优势结构，属长尾制度变量。
+  _tocs3_
 
 ### 股票
 
-- [Anthropic 跌破 83 美元 IPO 发行价](https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading) —— AI 泡沫叙事的核心证据，但已是两周前事件，头条让位给 23/5 交易。
-  _Bloomberg / Hacker News_
-- [纳斯达克抹平 2026 年全部涨幅，AI 抛售拖累 Anthropic 上市第二日](https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off) —— 和上一条同事件，作为背景保留。
-  _Guardian / Hacker News_
-- [Tesla 与 SpaceX 叫停合并谈判](https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV) —— 估值分歧导致合并告吹，和 Colossus 3 头条形成对照。
-  _WSJ / Hacker News_
+- [Anthropic 跌破 83 美元 IPO 发行价](https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premium-market-trading) —— 头条治理访谈的股价背景板，发行不到一周即破发，是 AI 估值叙事转向的标志性事件。
+  _Betelbuddy_
+- [美股开始 23/5 交易，接近连续交易市场](https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html) —— 交易时段结构变化，对做量化或盯盘的人是基础设施级改动，对普通读者可跳。
+  _mikhael_
+
+### AI
+
+- [DeepSeek Harness 实测对比 Claude Code：同一模型，工具链差距比想象大](http://www.bilibili.com/video/av117100337236191) —— 用同一 DeepSeek Pro 模型跑两个 harness，直接回答'模型重要还是工具链重要'，契合你的 Agent 工程兴趣。
+  _程序员晓刘_
+- [Claude Code 官方插件 claude-plugins-official 的九个技能/子代理拆解](http://www.bilibili.com/video/av116181012906632) —— skill-creator、hookify、pr-review 等九个官方组件的实操拆解，密度够，适合当工具书看。
+  _AI随风随风_
 
 ---
 
