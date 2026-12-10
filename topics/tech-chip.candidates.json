@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-12-09T16:17:29.738579+00:00",
+  "fetched_at": "2026-12-10T17:56:13.956854+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -11,12 +11,12 @@
     "SemiAnalysis（半导体深度）": 10,
     "EE Times": 10,
     "HN · TSMC": 2,
-    "HN · Nvidia": 21,
+    "HN · Nvidia": 22,
     "HN · semiconductor": 2,
     "HN · 电子信息与芯片": 0
   },
   "subtopics": [],
-  "total": 45,
+  "total": 46,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -189,6 +189,74 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/3c-datalec-merger-drives-americas-expansion-from-canada/",
+      "title": "3C Datalec Merger Drives Americas Expansion from Canada",
+      "url": "https://www.eetimes.com/3c-datalec-merger-drives-americas-expansion-from-canada/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Gary Hilson",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-10T15:18:13+00:00",
+      "summary": "3D Datalec sees skilled labor as the biggest constraint on data center growth, so it plans to train its own engineers in Calgary to serve international customers. The post 3C Datalec Merger Drives Americas Expansion from Canada appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/connector-selection-for-safety-and-security-systems/",
+      "title": "Connector Selection for Safety and Security Systems",
+      "url": "https://www.eetimes.com/connector-selection-for-safety-and-security-systems/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Alan MJ Sundo",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "summary": "Safety and security equipment depends on connections that maintain power, communications, and fault reporting despite moisture, vibration, temperature changes, and physical interference. Engineers must also accommodate compact installation spaces, exposed cable routes, moving doors, and maintenance access. This white paper presents an application-based framework for selecting connectors and cable assemblies for surveillance cameras, video doorbells, [&#8230;] The post Connector Selection for Saf...",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/google-to-install-quantum-computer-at-mit-in-2028/",
+      "title": "Google to Install Quantum Computer at MIT in 2028",
+      "url": "https://www.eetimes.com/google-to-install-quantum-computer-at-mit-in-2028/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Alan Patterson",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-10T09:29:43+00:00",
+      "summary": "Google will install its first university-based quantum computing system in MIT’s new Quantum Systems Laboratory by 2028. The post Google to Install Quantum Computer at MIT in 2028 appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense/",
+      "title": "Tesla & SpaceX: It Made (Almost) Perfect Sense",
+      "url": "https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Moshe Zalcberg",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-09T22:00:00+00:00",
+      "summary": "SpaceX and Tesla called off their merger over valuation. However, from a chip perspective, the case for combining them still holds, and it would not be the first time that industrial logic lost to other considerations. The post Tesla &amp; SpaceX: It Made (Almost) Perfect Sense appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
       "title": "Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications",
       "url": "https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
@@ -291,74 +359,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/the-demographics-of-data-center-accelerators/",
-      "title": "The Demographics of Data Center Accelerators",
-      "url": "https://www.eetimes.com/the-demographics-of-data-center-accelerators/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Ron Honig",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-08T09:00:00+00:00",
-      "summary": "How hardware longevity, architectural productivity, and secondary markets are reshaping semiconductor demand. The post The Demographics of Data Center Accelerators appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/",
-      "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
-      "url": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "EE Times",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-07T20:30:22+00:00",
-      "summary": "See how ADI tackles AI data center power limits with efficient, dense, low-noise Silent Switcher and µModule designs. The post Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026 appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/silicon-100-20-ai-accelerator-startups-to-watch-in-2027/",
-      "title": "Silicon 100: 20 AI Accelerator Startups to Watch in 2027",
-      "url": "https://www.eetimes.com/silicon-100-20-ai-accelerator-startups-to-watch-in-2027/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Sally Ward-Foxton",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-07T19:00:00+00:00",
-      "summary": "Explore EE Times’ Silicon 100 picks for 20 AI accelerator startups shaping data center and edge AI—download the report now. The post Silicon 100: 20 AI Accelerator Startups to Watch in 2027 appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff/",
-      "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
-      "url": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Cadence",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-07T15:00:00+00:00",
-      "summary": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves from stackup to signoff. It shows how to verify the project database and stackup data so every downstream result [&#8230;] The post Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
       "id": "hn:50479721",
       "title": "TSMC Hacked",
       "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm",
@@ -427,8 +427,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50787332"
       },
       "duration_sec": null,
-      "views": 762,
-      "comments": 425,
+      "views": 764,
+      "comments": 428,
       "published_at": "2026-12-06T20:21:36+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -447,7 +447,7 @@
       },
       "duration_sec": null,
       "views": 571,
-      "comments": 1773,
+      "comments": 1775,
       "published_at": "2026-12-02T15:41:51+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -549,20 +549,20 @@
       "lang": "en"
     },
     {
-      "id": "hn:50807583",
-      "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
-      "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
+      "id": "hn:50831621",
+      "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50807583",
-        "name": "gwu78",
-        "hn_url": "https://news.ycombinator.com/item?id=50807583"
+        "id": "50831621",
+        "name": "odig",
+        "hn_url": "https://news.ycombinator.com/item?id=50831621"
       },
       "duration_sec": null,
-      "views": 95,
-      "comments": 102,
-      "published_at": "2026-12-08T12:56:20+00:00",
+      "views": 153,
+      "comments": 76,
+      "published_at": "2026-12-10T00:38:34+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -579,9 +579,47 @@
         "hn_url": "https://news.ycombinator.com/item?id=50823054"
       },
       "duration_sec": null,
-      "views": 88,
-      "comments": 112,
+      "views": 117,
+      "comments": 174,
       "published_at": "2026-12-09T14:33:33+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50807583",
+      "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
+      "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50807583",
+        "name": "gwu78",
+        "hn_url": "https://news.ycombinator.com/item?id=50807583"
+      },
+      "duration_sec": null,
+      "views": 96,
+      "comments": 104,
+      "published_at": "2026-12-08T12:56:20+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50829695",
+      "title": "Nvidia 10Q",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=1045810",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50829695",
+        "name": "irthomasthomas",
+        "hn_url": "https://news.ycombinator.com/item?id=50829695"
+      },
+      "duration_sec": null,
+      "views": 89,
+      "comments": 51,
+      "published_at": "2026-12-09T22:07:02+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -617,7 +655,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50797401"
       },
       "duration_sec": null,
-      "views": 50,
+      "views": 52,
       "comments": 7,
       "published_at": "2026-12-07T16:51:16+00:00",
       "summary": "",
@@ -682,25 +720,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50648903",
-      "title": "S&P warns Nvidia's board may be compromised",
-      "url": "https://www.reuters.com/technology/us-finds-no-evidence-china-directed-executive-spy-nvidia-ceo-wsj-reports-2026-11-25/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50648903",
-        "name": "narmiouh",
-        "hn_url": "https://news.ycombinator.com/item?id=50648903"
-      },
-      "duration_sec": null,
-      "views": 32,
-      "comments": 6,
-      "published_at": "2026-11-25T23:03:16+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50807710",
       "title": "Nvidia lawyer contradicted Jensen Huang on Megaspeed sales",
       "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
@@ -739,20 +758,20 @@
       "lang": "en"
     },
     {
-      "id": "hn:50652248",
-      "title": "Nvidia halts chip shipments to south-East Asia",
-      "url": "https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370",
+      "id": "hn:50833365",
+      "title": "I Love the Nvidia Scandal",
+      "url": "https://karlbode.com/i-love-the-nvidia-scandal/",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50652248",
-        "name": "chirau",
-        "hn_url": "https://news.ycombinator.com/item?id=50652248"
+        "id": "50833365",
+        "name": "HotGarbage",
+        "hn_url": "https://news.ycombinator.com/item?id=50833365"
       },
       "duration_sec": null,
-      "views": 29,
-      "comments": 5,
-      "published_at": "2026-11-26T06:43:42+00:00",
+      "views": 27,
+      "comments": 6,
+      "published_at": "2026-12-10T04:08:17+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -777,20 +796,20 @@
       "lang": "en"
     },
     {
-      "id": "hn:50650099",
-      "title": "Nvidia Replaces Enron On S&P 500 (2001)",
-      "url": "https://www.gamedeveloper.com/game-platforms/nvidia-replaces-enron-on-s-p-500",
+      "id": "hn:50838629",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50650099",
-        "name": "_DeadFred_",
-        "hn_url": "https://news.ycombinator.com/item?id=50650099"
+        "id": "50838629",
+        "name": "jermaustin1",
+        "hn_url": "https://news.ycombinator.com/item?id=50838629"
       },
       "duration_sec": null,
-      "views": 22,
-      "comments": 0,
-      "published_at": "2026-11-26T01:13:36+00:00",
+      "views": 21,
+      "comments": 9,
+      "published_at": "2026-12-10T14:25:32+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"

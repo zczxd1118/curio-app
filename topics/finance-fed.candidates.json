@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-09T16:17:24.890183+00:00",
+  "fetched_at": "2026-12-10T17:56:08.554553+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -14,13 +14,30 @@
     "arXiv q-fin（量化金融论文）": 0,
     "HN · Federal Reserve": 0,
     "HN · inflation": 2,
-    "HN · Tesla": 2,
-    "HN · finance": 13,
-    "HN · fed": 12
+    "HN · Tesla": 3,
+    "HN · finance": 15,
+    "HN · fed": 13
   },
   "subtopics": [],
-  "total": 59,
+  "total": 63,
   "items": [
+    {
+      "id": "rss:https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
+      "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
+      "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://stratechery.com/feed/",
+        "name": "Ben Thompson",
+        "feed_title": "Stratechery by Ben Thompson"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-10T11:00:00+00:00",
+      "summary": "An interview with Mark Gurman about covering Apple, the company's risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him.",
+      "lang": "en"
+    },
     {
       "id": "rss:https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
       "title": "iOS and AI, The App Inversion, AI Abstraction",
@@ -172,23 +189,6 @@
       "views": null,
       "published_at": "2026-11-30T11:00:00+00:00",
       "summary": "Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://stratechery.com/2026/the-individual-exception/",
-      "title": "The Individual Exception",
-      "url": "https://stratechery.com/2026/the-individual-exception/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://stratechery.com/feed/",
-        "name": "Ben Thompson",
-        "feed_title": "Stratechery by Ben Thompson"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-24T11:00:00+00:00",
-      "summary": "Jensen Huang has been granted an exception from managerial oversight; in the age of AI, he won't be the last.",
       "lang": "en"
     },
     {
@@ -581,8 +581,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50794287"
       },
       "duration_sec": null,
-      "views": 371,
-      "comments": 618,
+      "views": 372,
+      "comments": 622,
       "published_at": "2026-12-07T12:12:10+00:00",
       "summary": "",
       "matched_keyword": "Tesla",
@@ -608,6 +608,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50823465",
+      "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
+      "url": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50823465",
+        "name": "ohjeez",
+        "hn_url": "https://news.ycombinator.com/item?id=50823465"
+      },
+      "duration_sec": null,
+      "views": 52,
+      "comments": 11,
+      "published_at": "2026-12-09T15:06:36+00:00",
+      "summary": "",
+      "matched_keyword": "Tesla",
+      "lang": "en"
+    },
+    {
       "id": "hn:50754549",
       "title": "Personal Finance in Claude",
       "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
@@ -619,7 +638,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50754549"
       },
       "duration_sec": null,
-      "views": 216,
+      "views": 217,
       "comments": 213,
       "published_at": "2026-12-04T00:23:05+00:00",
       "summary": "",
@@ -715,7 +734,7 @@
       },
       "duration_sec": null,
       "views": 206,
-      "comments": 95,
+      "comments": 96,
       "published_at": "2026-12-05T21:20:56+00:00",
       "summary": "",
       "matched_keyword": "finance",
@@ -817,25 +836,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50439616",
-      "title": "Anthropic to Seek $1.3T Valuation in IPO",
-      "url": "https://www.wsj.com/finance/stocks/anthropic-to-seek-1-3-trillion-valuation-in-ipo-8337b669",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50439616",
-        "name": "sonabinu",
-        "hn_url": "https://news.ycombinator.com/item?id=50439616"
-      },
-      "duration_sec": null,
-      "views": 60,
-      "comments": 89,
-      "published_at": "2026-11-10T12:49:32+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
       "id": "hn:50605699",
       "title": "'It's greed': Zohran Mamdani blasts Amazon over new $5 fee hike in NYC",
       "url": "https://finance.yahoo.com/economy/policy/articles/greed-zohran-mamdani-blasts-amazon-121000124.html",
@@ -852,6 +852,82 @@
       "published_at": "2026-11-23T00:23:37+00:00",
       "summary": "",
       "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50766296",
+      "title": "AI may not be a bubble. But the way we're financing it might be",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50766296",
+        "name": "cybermango",
+        "hn_url": "https://news.ycombinator.com/item?id=50766296"
+      },
+      "duration_sec": null,
+      "views": 28,
+      "comments": 8,
+      "published_at": "2026-12-04T20:23:20+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50722408",
+      "title": "Warren Buffett, the 'Oracle of Omaha,' Dies at 96",
+      "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50722408",
+        "name": "dcgudeman",
+        "hn_url": "https://news.ycombinator.com/item?id=50722408"
+      },
+      "duration_sec": null,
+      "views": 21,
+      "comments": 1,
+      "published_at": "2026-12-01T23:12:56+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50641373",
+      "title": "Wall Street Expects Anthropic's Committed $900B Debt to Be Junk",
+      "url": "https://www.wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50641373",
+        "name": "mgh2",
+        "hn_url": "https://news.ycombinator.com/item?id=50641373"
+      },
+      "duration_sec": null,
+      "views": 20,
+      "comments": 4,
+      "published_at": "2026-11-25T12:08:31+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50833479",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50833479",
+        "name": "freakynit",
+        "hn_url": "https://news.ycombinator.com/item?id=50833479"
+      },
+      "duration_sec": null,
+      "views": 401,
+      "comments": 315,
+      "published_at": "2026-12-10T04:24:35+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
       "lang": "en"
     },
     {
