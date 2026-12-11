@@ -2,7 +2,7 @@
 
 > 今日 1 条头条 + 2 条备选
 
-_今天最硬的信号是 Nvidia 的处境反转：一边是黄仁勋第三次进国会、公司承认内控存在重大缺陷并延后季报，一边是它打算用「只租不卖」的芯片模式堵住走私——从卖硬件变成卖合规。另一条是 OpenAI 的 GPT-6.3 Astra 原生吃视频和音频，多模态从「外挂工具」变成模型本体能力。AI 资本面则在降温：Anthropic 破发、DeepSeek 传出 2500 亿美元估值 IPO 计划。_
+_今天最重要的信号有两个：一是 Nvidia 的合规危机从"芯片走私"升级成"内控重大缺陷 + 财报延期 + 国会公开质疑 CEO"，黄仁勋改租赁模式是防守而非进攻；二是 OpenAI GPT-6.3 Astra 原生吃视频音频，多模态从"拼工具"变成"模型内生"。这两件事一起说明：AI 的瓶颈正从算力叙事转向治理与产品形态。_
 
 ---
 
@@ -12,18 +12,18 @@ _今天最硬的信号是 Nvidia 的处境反转：一边是黄仁勋第三次�
 
 **[股票]** · ⭐⭐⭐⭐ · _Reuters / Hacker News_
 
-路透消息称 DeepSeek 在权衡 2500 亿美元估值的 IPO，计划 2 月初前递交。这个时点很微妙：Anthropic 刚破发、纳斯达克回吐全年涨幅，DeepSeek 却选择在 AI 资本降温期推进上市——要么是对自身叙事有信心，要么是趁窗口还没完全关上抢跑。
+在 Anthropic 上市后跌破发行价、纳斯达克回吐全年涨幅的背景下，DeepSeek 逆势推进 2500 亿美元估值的 IPO。这个时点很微妙：一边是 AI 泡沫论甚嚣尘上，一边是中国模型公司选择在美股情绪最差的时候递表。要么是对自身叙事有极强信心，要么是融资窗口的压力。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 路透援引知情人士称 DeepSeek 在评估 2500 亿美元估值 | 2500 亿美元是估值区间上限还是目标值，报道未明确 |
-| 计划在明年 2 月初前完成递交 | 在当前 AI 抛售背景下能否定价成功，存在变数 |
-| 消息发布于 12 月 10 日 | 募资用途与业务披露细节均未公开 |
-|  | 与 Anthropic 破发的市场情绪是否冲突，需观察 |
+| 路透社报道 DeepSeek 正评估 2500 亿美元估值的 IPO | 2500 亿美元估值是否被承销商认可，尚无第三方确认 |
+| 计划最早 2027 年 2 月初递交上市文件 | 递表时间"2 月初"可能随市场情绪变化而推迟 |
+| 消息来自知情人士，路透 12 月 10 日发布 | 在 AI 板块抛售期上市，定价可能大幅低于预期 |
+| 同期 Anthropic 已跌破 83 美元发行价，纳斯达克抹平 2026 年涨幅 | DeepSeek 的营收与盈利结构未公开，估值锚点不清晰 |
 
 **📖 主编点评**
 
-你关注大模型发布动态，这条是资本面的对照样本：把它和 Anthropic 破发放一起看，能理解「模型能力」和「资本市场定价」是两套逻辑。如果你在 content-curator 里做公司追踪，建议给 DeepSeek 建一个 IPO 时间线节点，2 月初回来核对是否兑现。
+别把这条当"又一个大新闻"刷过去。DeepSeek 的 IPO 定价会成为中国 AI 公司的估值锚——如果它打折上市，你未来看任何"中国 AI 独角兽"的融资新闻都要自动打个折。作为关注 AI 产品的人，值得记下这个时间点，2 月回来看实际定价与预期的差距。
 
 📺 [打开原文](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
 
@@ -31,10 +31,10 @@ _今天最硬的信号是 Nvidia 的处境反转：一边是黄仁勋第三次�
 
 ## 📋 备选阅读
 
-- [Anthropic 跌破 83 美元 IPO 价，纳斯达克回吐 2026 全年涨幅](https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off) —— AI 资本降温的标志性事件，和 DeepSeek IPO 计划对照看更有意思。
-  _The Guardian / Hacker News_
-- [美国股市开启 23/5 交易，接近连续交易市场](https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html) —— 交易时段结构性变化，对做量化或盯盘的人有影响，普通读者可跳。
-  _CNBC / Hacker News_
+- [Anthropic 联合创始人 Tom Brown 给 2022-2026 年出生的美国孩子送 Anthropic 股份](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/) —— 罕见的创始人财富分配实验，叙事有趣；但对你的工程/产品判断无直接帮助。
+  _TechCrunch_
+- [美股开启 23/5 交易，接近连续交易市场](https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html) —— 交易时段结构性变化，长期影响流动性；短期与你无关，放备选存档。
+  _CNBC / HN_
 
 ---
 
