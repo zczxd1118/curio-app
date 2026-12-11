@@ -2,7 +2,7 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-10T17:56:01.269244+00:00",
+  "fetched_at": "2026-12-11T19:15:23.455082+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -10,7 +10,7 @@
   "source_stats": {
     "华尔街见闻 API": 0,
     "HN · stock market": 7,
-    "HN · IPO": 21,
+    "HN · IPO": 22,
     "HN · earnings": 0,
     "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
@@ -18,7 +18,7 @@
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 48,
+  "total": 49,
   "items": [
     {
       "id": "hn:50779630",
@@ -35,6 +35,25 @@
       "views": 189,
       "comments": 55,
       "published_at": "2026-12-06T00:37:45+00:00",
+      "summary": "",
+      "matched_keyword": "stock",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50838201",
+      "title": "House passes bill that would ban lawmakers from buying stocks",
+      "url": "https://text.npr.org/nx-s1-6070728",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50838201",
+        "name": "tocs3",
+        "hn_url": "https://news.ycombinator.com/item?id=50838201"
+      },
+      "duration_sec": null,
+      "views": 72,
+      "comments": 22,
+      "published_at": "2026-12-10T13:50:06+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -116,25 +135,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50838201",
-      "title": "House passes bill that would ban lawmakers from buying stocks",
-      "url": "https://text.npr.org/nx-s1-6070728",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50838201",
-        "name": "tocs3",
-        "hn_url": "https://news.ycombinator.com/item?id=50838201"
-      },
-      "duration_sec": null,
-      "views": 26,
-      "comments": 8,
-      "published_at": "2026-12-10T13:50:06+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
       "id": "hn:50794338",
       "title": "Tesla, SpaceX Call Off Merger Talks",
       "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
@@ -187,6 +187,44 @@
       "views": 436,
       "comments": 809,
       "published_at": "2026-11-24T13:23:47+00:00",
+      "summary": "",
+      "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50836838",
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50836838",
+        "name": "ftchd",
+        "hn_url": "https://news.ycombinator.com/item?id=50836838"
+      },
+      "duration_sec": null,
+      "views": 394,
+      "comments": 423,
+      "published_at": "2026-12-10T11:40:19+00:00",
+      "summary": "",
+      "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50842707",
+      "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50842707",
+        "name": "theanonymousone",
+        "hn_url": "https://news.ycombinator.com/item?id=50842707"
+      },
+      "duration_sec": null,
+      "views": 348,
+      "comments": 10,
+      "published_at": "2026-12-10T19:11:45+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
@@ -415,25 +453,6 @@
       "views": 17,
       "comments": 27,
       "published_at": "2026-11-18T23:00:26+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50445463",
-      "title": "Anthropic Targets $1.4T Valuation in IPO",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-10/anthropic-targets-1-4-trillion-valuation-in-ipo-video",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50445463",
-        "name": "rndsignals",
-        "hn_url": "https://news.ycombinator.com/item?id=50445463"
-      },
-      "duration_sec": null,
-      "views": 16,
-      "comments": 2,
-      "published_at": "2026-11-10T19:56:11+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"

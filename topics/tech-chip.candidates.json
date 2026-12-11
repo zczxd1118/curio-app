@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-12-10T17:56:13.956854+00:00",
+  "fetched_at": "2026-12-11T19:15:36.667922+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -189,6 +189,74 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/sabi-and-amd-control-ai-with-your-thoughts/",
+      "title": "Sabi and AMD Control AI with Your Thoughts",
+      "url": "https://www.eetimes.com/sabi-and-amd-control-ai-with-your-thoughts/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Sally Ward-Foxton",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-11T15:07:30+00:00",
+      "summary": "Sabi's vision is a direct interface between the user's brain and an AI model. The post Sabi and AMD Control AI with Your Thoughts appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/",
+      "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
+      "url": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "M.K. Mak",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-11T08:41:41+00:00",
+      "summary": "Why demand sensing is a resilience function, not just a sales function—and how to build supply networks that can withstand the next cycle. The post Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book? appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/shenzhen-meishilong-electronic-technology-co-ltd-wins-2026-global-electronic-component-distributor-excellence-award-again/",
+      "title": "Shenzhen Meishilong Electronic Technology Co., Ltd. Wins 2026 Global Electronic Component Distributor Excellence Award Again",
+      "url": "https://www.eetimes.com/shenzhen-meishilong-electronic-technology-co-ltd-wins-2026-global-electronic-component-distributor-excellence-award-again/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Shenzhen Meishilong Electronic Technology Co., Ltd.",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-11T08:36:36+00:00",
+      "summary": "Congratulations to Meishilong Electronics MSL FPGA INC for once again winning the 2026 Global Electronic Component Distributor Excellence Award! The post Shenzhen Meishilong Electronic Technology Co., Ltd. Wins 2026 Global Electronic Component Distributor Excellence Award Again appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/bel-fuse-expands-india-manufacturing-as-it-diversifies-from-china/",
+      "title": "Bel Fuse Expands India Manufacturing as It Diversifies from China",
+      "url": "https://www.eetimes.com/bel-fuse-expands-india-manufacturing-as-it-diversifies-from-china/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Yashasvini Razdan",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-10T23:00:00+00:00",
+      "summary": "Bel Fuse is adding India capacity and a Noida sales hub to diversify from China and attract data center, rail, industrial customers. The post Bel Fuse Expands India Manufacturing as It Diversifies from China appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/3c-datalec-merger-drives-americas-expansion-from-canada/",
       "title": "3C Datalec Merger Drives Americas Expansion from Canada",
       "url": "https://www.eetimes.com/3c-datalec-merger-drives-americas-expansion-from-canada/",
@@ -291,74 +359,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency/",
-      "title": "Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency",
-      "url": "https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Stephen Las Marias",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-09T08:55:56+00:00",
-      "summary": "Fumihide Esaka’s career in the semiconductor industry has taken him through International Rectifier, Nihon Inter Electronics, Transphorm and Ambiq Micro. At Ambiq, where he serves as CEO, the business has been built around a specific engineering problem: extending battery life while adding more functionality to devices at the edge. The post Ambiq&#8217;s Fumihide Esaka: Building Edge AI Around Energy Efficiency appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/bmo-demonstrates-quantum-utility-in-machine-learning-feature-selection/",
-      "title": "BMO Demonstrates Quantum Utility in Machine Learning Feature Selection",
-      "url": "https://www.eetimes.com/bmo-demonstrates-quantum-utility-in-machine-learning-feature-selection/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Pablo Valerio",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-09T08:40:04+00:00",
-      "summary": "BMO Financial Group reports quantum utility in machine learning, requiring up to 100× fewer samples than classical methods. The post BMO Demonstrates Quantum Utility in Machine Learning Feature Selection appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/",
-      "title": "OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips",
-      "url": "https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Sally Ward-Foxton",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-08T19:00:00+00:00",
-      "summary": "The photonic compute startup claims technical advantages over earlier approaches. The post OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/",
-      "title": "Quantum Computers Solve Weird Problems. Can Industry Use the Answers?",
-      "url": "https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Pat Brans",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-08T14:00:00+00:00",
-      "summary": "South Holland researchers Vedran Dunjko and Matthias Möller are investigating what it takes to turn quantum algorithms into useful industrial applications. The post Quantum Computers Solve Weird Problems. Can Industry Use the Answers? appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
       "id": "hn:50479721",
       "title": "TSMC Hacked",
       "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm",
@@ -427,7 +427,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50787332"
       },
       "duration_sec": null,
-      "views": 764,
+      "views": 765,
       "comments": 428,
       "published_at": "2026-12-06T20:21:36+00:00",
       "summary": "",
@@ -447,7 +447,7 @@
       },
       "duration_sec": null,
       "views": 571,
-      "comments": 1775,
+      "comments": 1776,
       "published_at": "2026-12-02T15:41:51+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -530,6 +530,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50831621",
+      "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50831621",
+        "name": "odig",
+        "hn_url": "https://news.ycombinator.com/item?id=50831621"
+      },
+      "duration_sec": null,
+      "views": 161,
+      "comments": 92,
+      "published_at": "2026-12-10T00:38:34+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
       "id": "hn:50731700",
       "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
       "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
@@ -549,25 +568,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50831621",
-      "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50831621",
-        "name": "odig",
-        "hn_url": "https://news.ycombinator.com/item?id=50831621"
-      },
-      "duration_sec": null,
-      "views": 153,
-      "comments": 76,
-      "published_at": "2026-12-10T00:38:34+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50823054",
       "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
       "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
@@ -579,8 +579,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50823054"
       },
       "duration_sec": null,
-      "views": 117,
-      "comments": 174,
+      "views": 118,
+      "comments": 177,
       "published_at": "2026-12-09T14:33:33+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -618,7 +618,7 @@
       },
       "duration_sec": null,
       "views": 89,
-      "comments": 51,
+      "comments": 55,
       "published_at": "2026-12-09T22:07:02+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -663,20 +663,20 @@
       "lang": "en"
     },
     {
-      "id": "hn:50659532",
-      "title": "Nvidia was right to bring back Jensen Huang, writes Sarah Guo",
-      "url": "https://www.economist.com/by-invitation/2026/11/25/nvidia-was-right-to-bring-back-jensen-huang-writes-sarah-guo",
+      "id": "hn:50848000",
+      "title": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
+      "url": "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50659532",
-        "name": "andsoitis",
-        "hn_url": "https://news.ycombinator.com/item?id=50659532"
+        "id": "50848000",
+        "name": "petethomas",
+        "hn_url": "https://news.ycombinator.com/item?id=50848000"
       },
       "duration_sec": null,
-      "views": 43,
-      "comments": 39,
-      "published_at": "2026-11-26T20:39:05+00:00",
+      "views": 46,
+      "comments": 5,
+      "published_at": "2026-12-11T03:02:37+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -720,6 +720,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50838629",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50838629",
+        "name": "jermaustin1",
+        "hn_url": "https://news.ycombinator.com/item?id=50838629"
+      },
+      "duration_sec": null,
+      "views": 32,
+      "comments": 13,
+      "published_at": "2026-12-10T14:25:32+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
       "id": "hn:50807710",
       "title": "Nvidia lawyer contradicted Jensen Huang on Megaspeed sales",
       "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
@@ -734,6 +753,25 @@
       "views": 31,
       "comments": 4,
       "published_at": "2026-12-08T13:07:47+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50833365",
+      "title": "I Love the Nvidia Scandal",
+      "url": "https://karlbode.com/i-love-the-nvidia-scandal/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50833365",
+        "name": "HotGarbage",
+        "hn_url": "https://news.ycombinator.com/item?id=50833365"
+      },
+      "duration_sec": null,
+      "views": 30,
+      "comments": 7,
+      "published_at": "2026-12-10T04:08:17+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -758,25 +796,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50833365",
-      "title": "I Love the Nvidia Scandal",
-      "url": "https://karlbode.com/i-love-the-nvidia-scandal/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50833365",
-        "name": "HotGarbage",
-        "hn_url": "https://news.ycombinator.com/item?id=50833365"
-      },
-      "duration_sec": null,
-      "views": 27,
-      "comments": 6,
-      "published_at": "2026-12-10T04:08:17+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50734049",
       "title": "Tencent, Alibaba, ByteDance shift Nvidia budget to domestic chips after US curbs",
       "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
@@ -791,25 +810,6 @@
       "views": 22,
       "comments": 5,
       "published_at": "2026-12-02T19:02:59+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50838629",
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50838629",
-        "name": "jermaustin1",
-        "hn_url": "https://news.ycombinator.com/item?id=50838629"
-      },
-      "duration_sec": null,
-      "views": 21,
-      "comments": 9,
-      "published_at": "2026-12-10T14:25:32+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -834,20 +834,20 @@
       "lang": "en"
     },
     {
-      "id": "hn:50683380",
-      "title": "TSMC's A14 1.4nm-class node is ready for chip design",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-a14-1-4nm-class-node-is-ready-for-chip-design-boost-cells-promise-14-percent-performance-uplift-or-23-percent-power-cut-over-n2p",
+      "id": "hn:50792353",
+      "title": "The Future of Transistor Wires Is the Topological Conductor",
+      "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50683380",
-        "name": "gmays",
-        "hn_url": "https://news.ycombinator.com/item?id=50683380"
+        "id": "50792353",
+        "name": "girish_r",
+        "hn_url": "https://news.ycombinator.com/item?id=50792353"
       },
       "duration_sec": null,
-      "views": 11,
-      "comments": 5,
-      "published_at": "2026-11-28T23:42:21+00:00",
+      "views": 65,
+      "comments": 9,
+      "published_at": "2026-12-07T07:42:20+00:00",
       "summary": "",
       "matched_keyword": "semiconductor",
       "lang": "en"
