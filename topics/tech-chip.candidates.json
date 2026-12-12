@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-12-11T19:15:36.667922+00:00",
+  "fetched_at": "2026-12-12T17:56:35.826007+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -11,12 +11,12 @@
     "SemiAnalysis（半导体深度）": 10,
     "EE Times": 10,
     "HN · TSMC": 2,
-    "HN · Nvidia": 22,
+    "HN · Nvidia": 23,
     "HN · semiconductor": 2,
     "HN · 电子信息与芯片": 0
   },
   "subtopics": [],
-  "total": 46,
+  "total": 47,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -189,6 +189,74 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders/",
+      "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
+      "url": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Gary Hilson",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-11T23:00:00+00:00",
+      "summary": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/",
+      "title": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare",
+      "url": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "EE Times",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-11T21:11:05+00:00",
+      "summary": "See how Macronix NVM tackles AI, automotive and healthcare storage with secure, high-performance flash, 3D NOR, and sNOVA manufacturing. The post Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/why-materials-will-decide-the-next-chip-era/",
+      "title": "Why Materials Will Decide the Next Chip Era",
+      "url": "https://www.eetimes.com/why-materials-will-decide-the-next-chip-era/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "EE Times",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-11T21:02:24+00:00",
+      "summary": "As AI pushes chips past $1T, atomic-pure materials and advanced packaging define the next era—watch how Merck KGaA is shaping it. The post Why Materials Will Decide the Next Chip Era appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/",
+      "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
+      "url": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "EE Times",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-11T20:53:28+00:00",
+      "summary": "Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics. The post Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/sabi-and-amd-control-ai-with-your-thoughts/",
       "title": "Sabi and AMD Control AI with Your Thoughts",
       "url": "https://www.eetimes.com/sabi-and-amd-control-ai-with-your-thoughts/",
@@ -291,74 +359,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/google-to-install-quantum-computer-at-mit-in-2028/",
-      "title": "Google to Install Quantum Computer at MIT in 2028",
-      "url": "https://www.eetimes.com/google-to-install-quantum-computer-at-mit-in-2028/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Alan Patterson",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-10T09:29:43+00:00",
-      "summary": "Google will install its first university-based quantum computing system in MIT’s new Quantum Systems Laboratory by 2028. The post Google to Install Quantum Computer at MIT in 2028 appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense/",
-      "title": "Tesla & SpaceX: It Made (Almost) Perfect Sense",
-      "url": "https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Moshe Zalcberg",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-09T22:00:00+00:00",
-      "summary": "SpaceX and Tesla called off their merger over valuation. However, from a chip perspective, the case for combining them still holds, and it would not be the first time that industrial logic lost to other considerations. The post Tesla &amp; SpaceX: It Made (Almost) Perfect Sense appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
-      "title": "Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications",
-      "url": "https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "EE Times",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-09T14:59:26+00:00",
-      "summary": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor&#8217;s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/your-ai-inference-architecture-is-probably-built-for-the-wrong-workload/",
-      "title": "Your AI Inference Architecture Is Probably Built for the Wrong Workload",
-      "url": "https://www.eetimes.com/your-ai-inference-architecture-is-probably-built-for-the-wrong-workload/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Sree Ganesan",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-09T13:43:03+00:00",
-      "summary": "Audit latency-sensitive AI workloads before buying GPUs; memory placement can drive faster, cheaper inference. The post Your AI Inference Architecture Is Probably Built for the Wrong Workload appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
       "id": "hn:50479721",
       "title": "TSMC Hacked",
       "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm",
@@ -427,7 +427,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50787332"
       },
       "duration_sec": null,
-      "views": 765,
+      "views": 767,
       "comments": 428,
       "published_at": "2026-12-06T20:21:36+00:00",
       "summary": "",
@@ -447,7 +447,7 @@
       },
       "duration_sec": null,
       "views": 571,
-      "comments": 1776,
+      "comments": 1775,
       "published_at": "2026-12-02T15:41:51+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -542,7 +542,7 @@
       },
       "duration_sec": null,
       "views": 161,
-      "comments": 92,
+      "comments": 93,
       "published_at": "2026-12-10T00:38:34+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -579,7 +579,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50823054"
       },
       "duration_sec": null,
-      "views": 118,
+      "views": 119,
       "comments": 177,
       "published_at": "2026-12-09T14:33:33+00:00",
       "summary": "",
@@ -598,7 +598,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50807583"
       },
       "duration_sec": null,
-      "views": 96,
+      "views": 97,
       "comments": 104,
       "published_at": "2026-12-08T12:56:20+00:00",
       "summary": "",
@@ -655,7 +655,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50797401"
       },
       "duration_sec": null,
-      "views": 52,
+      "views": 53,
       "comments": 7,
       "published_at": "2026-12-07T16:51:16+00:00",
       "summary": "",
@@ -674,7 +674,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50848000"
       },
       "duration_sec": null,
-      "views": 46,
+      "views": 47,
       "comments": 5,
       "published_at": "2026-12-11T03:02:37+00:00",
       "summary": "",
@@ -791,6 +791,25 @@
       "views": 30,
       "comments": 6,
       "published_at": "2026-11-30T19:24:25+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50855516",
+      "title": "Nvidia to stop selling GPUs to some \"regional cloud providers\"",
+      "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50855516",
+        "name": "g0xA52A2A",
+        "hn_url": "https://news.ycombinator.com/item?id=50855516"
+      },
+      "duration_sec": null,
+      "views": 25,
+      "comments": 1,
+      "published_at": "2026-12-11T16:45:43+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"

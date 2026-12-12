@@ -2,7 +2,7 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-11T19:15:23.455082+00:00",
+  "fetched_at": "2026-12-12T17:56:22.977032+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -10,7 +10,7 @@
   "source_stats": {
     "华尔街见闻 API": 0,
     "HN · stock market": 7,
-    "HN · IPO": 22,
+    "HN · IPO": 21,
     "HN · earnings": 0,
     "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
@@ -18,7 +18,7 @@
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 49,
+  "total": 48,
   "items": [
     {
       "id": "hn:50779630",
@@ -51,7 +51,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50838201"
       },
       "duration_sec": null,
-      "views": 72,
+      "views": 75,
       "comments": 22,
       "published_at": "2026-12-10T13:50:06+00:00",
       "summary": "",
@@ -154,20 +154,20 @@
       "lang": "en"
     },
     {
-      "id": "hn:50465829",
-      "title": "Anthropic IPO",
-      "url": "https://ipo.anthropic.com/us/",
+      "id": "hn:50836838",
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50465829",
-        "name": "josephljohnston",
-        "hn_url": "https://news.ycombinator.com/item?id=50465829"
+        "id": "50836838",
+        "name": "ftchd",
+        "hn_url": "https://news.ycombinator.com/item?id=50836838"
       },
       "duration_sec": null,
-      "views": 1009,
-      "comments": 922,
-      "published_at": "2026-11-12T11:46:41+00:00",
+      "views": 473,
+      "comments": 443,
+      "published_at": "2026-12-10T11:40:19+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
@@ -192,25 +192,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50836838",
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50836838",
-        "name": "ftchd",
-        "hn_url": "https://news.ycombinator.com/item?id=50836838"
-      },
-      "duration_sec": null,
-      "views": 394,
-      "comments": 423,
-      "published_at": "2026-12-10T11:40:19+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
       "id": "hn:50842707",
       "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
       "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
@@ -222,7 +203,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50842707"
       },
       "duration_sec": null,
-      "views": 348,
+      "views": 349,
       "comments": 10,
       "published_at": "2026-12-10T19:11:45+00:00",
       "summary": "",
@@ -489,7 +470,7 @@
       },
       "duration_sec": null,
       "views": 410,
-      "comments": 253,
+      "comments": 254,
       "published_at": "2026-12-04T18:03:19+00:00",
       "summary": "",
       "matched_keyword": "IPO",
@@ -569,6 +550,23 @@
       "published_at": "2026-11-17T10:25:11+00:00",
       "summary": "",
       "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.netinterest.co/p/nvidias-unwind",
+      "title": "Nvidia’s Unwind",
+      "url": "https://www.netinterest.co/p/nvidias-unwind",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.netinterest.co/feed",
+        "name": "Marc Rubinstein",
+        "feed_title": "Net Interest"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-12T17:16:04+00:00",
+      "summary": "When AI Financing Goes into Reverse",
       "lang": "en"
     },
     {
@@ -892,23 +890,6 @@
       "views": null,
       "published_at": "2026-07-24T16:33:10+00:00",
       "summary": "Inside the Bid for an Iconic Fintech",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.netinterest.co/p/too-big-to-succeed",
-      "title": "Too Big to Succeed",
-      "url": "https://www.netinterest.co/p/too-big-to-succeed",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.netinterest.co/feed",
-        "name": "Marc Rubinstein",
-        "feed_title": "Net Interest"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-07-17T15:22:26+00:00",
-      "summary": "What it takes to run JPMorgan, and to hand it over",
       "lang": "en"
     }
   ]

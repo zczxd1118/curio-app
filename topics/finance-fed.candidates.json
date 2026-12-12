@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-11T19:15:31.249857+00:00",
+  "fetched_at": "2026-12-12T17:56:30.508360+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -189,6 +189,23 @@
       "views": null,
       "published_at": "2026-12-02T11:00:00+00:00",
       "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.netinterest.co/p/nvidias-unwind",
+      "title": "Nvidia’s Unwind",
+      "url": "https://www.netinterest.co/p/nvidias-unwind",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.netinterest.co/feed",
+        "name": "Marc Rubinstein",
+        "feed_title": "Net Interest"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-12T17:16:04+00:00",
+      "summary": "When AI Financing Goes into Reverse",
       "lang": "en"
     },
     {
@@ -515,23 +532,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.netinterest.co/p/too-big-to-succeed",
-      "title": "Too Big to Succeed",
-      "url": "https://www.netinterest.co/p/too-big-to-succeed",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.netinterest.co/feed",
-        "name": "Marc Rubinstein",
-        "feed_title": "Net Interest"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-07-17T15:22:26+00:00",
-      "summary": "What it takes to run JPMorgan, and to hand it over",
-      "lang": "en"
-    },
-    {
       "id": "hn:50785433",
       "title": "US home prices: record highs in dollars, but not after inflation",
       "url": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
@@ -582,7 +582,7 @@
       },
       "duration_sec": null,
       "views": 373,
-      "comments": 626,
+      "comments": 628,
       "published_at": "2026-12-07T12:12:10+00:00",
       "summary": "",
       "matched_keyword": "Tesla",
@@ -893,6 +893,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50844779",
+      "title": "Is Bitcoin dead, for real this time?",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50844779",
+        "name": "FabHK",
+        "hn_url": "https://news.ycombinator.com/item?id=50844779"
+      },
+      "duration_sec": null,
+      "views": 20,
+      "comments": 16,
+      "published_at": "2026-12-10T21:26:55+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
       "id": "hn:50641373",
       "title": "Wall Street Expects Anthropic's Committed $900B Debt to Be Junk",
       "url": "https://www.wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d",
@@ -912,25 +931,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50844779",
-      "title": "Is Bitcoin dead, for real this time?",
-      "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50844779",
-        "name": "FabHK",
-        "hn_url": "https://news.ycombinator.com/item?id=50844779"
-      },
-      "duration_sec": null,
-      "views": 19,
-      "comments": 16,
-      "published_at": "2026-12-10T21:26:55+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
       "id": "hn:50833479",
       "title": "A bill to provide for federal oversight of frontier AI [pdf]",
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
@@ -942,8 +942,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50833479"
       },
       "duration_sec": null,
-      "views": 444,
-      "comments": 347,
+      "views": 448,
+      "comments": 353,
       "published_at": "2026-12-10T04:24:35+00:00",
       "summary": "",
       "matched_keyword": "fed",
@@ -1026,6 +1026,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50856026",
+      "title": "US federal and state law, in Lean 4",
+      "url": "https://github.com/lexifina/lean-us-law",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50856026",
+        "name": "ptrhvns",
+        "hn_url": "https://news.ycombinator.com/item?id=50856026"
+      },
+      "duration_sec": null,
+      "views": 25,
+      "comments": 6,
+      "published_at": "2026-12-11T17:16:47+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
       "id": "hn:50603397",
       "title": "SFO will flood this week from tides, federal expert says",
       "url": "https://www.sfchronicle.com/travel/article/sfo-airport-flood-weather-22543280.php",
@@ -1059,25 +1078,6 @@
       "views": 20,
       "comments": 1,
       "published_at": "2026-11-13T03:13:21+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50856026",
-      "title": "US federal and state law, in Lean 4",
-      "url": "https://github.com/lexifina/lean-us-law",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50856026",
-        "name": "ptrhvns",
-        "hn_url": "https://news.ycombinator.com/item?id=50856026"
-      },
-      "duration_sec": null,
-      "views": 18,
-      "comments": 3,
-      "published_at": "2026-12-11T17:16:47+00:00",
       "summary": "",
       "matched_keyword": "fed",
       "lang": "en"
