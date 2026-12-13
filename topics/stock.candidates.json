@@ -2,7 +2,7 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-12T17:56:22.977032+00:00",
+  "fetched_at": "2026-12-13T17:18:26.003466+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -10,8 +10,8 @@
   "source_stats": {
     "华尔街见闻 API": 0,
     "HN · stock market": 7,
-    "HN · IPO": 21,
-    "HN · earnings": 0,
+    "HN · IPO": 20,
+    "HN · earnings": 1,
     "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
     "Bilibili · A股": 0,
@@ -165,8 +165,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50836838"
       },
       "duration_sec": null,
-      "views": 473,
-      "comments": 443,
+      "views": 481,
+      "comments": 449,
       "published_at": "2026-12-10T11:40:19+00:00",
       "summary": "",
       "matched_keyword": "IPO",
@@ -515,25 +515,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50484110",
-      "title": "Amodei Says AI Will Cure Cancer in a Decade. Doctors Are Skeptical",
-      "url": "https://www.businessinsider.com/dario-amodei-anthropic-cancer-cure-ipo-roadshow-backlash-doctors-2026-11",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50484110",
-        "name": "robin_reala",
-        "hn_url": "https://news.ycombinator.com/item?id=50484110"
-      },
-      "duration_sec": null,
-      "views": 34,
-      "comments": 76,
-      "published_at": "2026-11-13T14:34:13+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
       "id": "hn:50529644",
       "title": "Who Is Anthropic Kidding?",
       "url": "https://www.theatlantic.com/economy/2026/11/anthropic-ipo-ai-safety/689440/",
@@ -550,6 +531,25 @@
       "published_at": "2026-11-17T10:25:11+00:00",
       "summary": "",
       "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50787125",
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50787125",
+        "name": "konnora",
+        "hn_url": "https://news.ycombinator.com/item?id=50787125"
+      },
+      "duration_sec": null,
+      "views": 120,
+      "comments": 21,
+      "published_at": "2026-12-06T20:02:17+00:00",
+      "summary": "",
+      "matched_keyword": "earnings",
       "lang": "en"
     },
     {

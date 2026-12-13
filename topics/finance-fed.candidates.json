@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-12T17:56:30.508360+00:00",
+  "fetched_at": "2026-12-13T17:18:34.142428+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -16,10 +16,10 @@
     "HN · inflation": 2,
     "HN · Tesla": 3,
     "HN · finance": 16,
-    "HN · fed": 14
+    "HN · fed": 13
   },
   "subtopics": [],
-  "total": 65,
+  "total": 64,
   "items": [
     {
       "id": "rss:https://stratechery.com/2026/apple-apps-and-ai/",
@@ -943,7 +943,7 @@
       },
       "duration_sec": null,
       "views": 448,
-      "comments": 353,
+      "comments": 355,
       "published_at": "2026-12-10T04:24:35+00:00",
       "summary": "",
       "matched_keyword": "fed",
@@ -1007,6 +1007,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50868864",
+      "title": "Verifying All Swiss Federal and Cantonal Law with Lean",
+      "url": "https://mancap314.github.io/swiss-law-audit.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50868864",
+        "name": "at_krakens_behe",
+        "hn_url": "https://news.ycombinator.com/item?id=50868864"
+      },
+      "duration_sec": null,
+      "views": 32,
+      "comments": 3,
+      "published_at": "2026-12-12T19:47:18+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
       "id": "hn:50523346",
       "title": "The Fed Is Worried AI Agents Could Trigger a Bank Run",
       "url": "https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566",
@@ -1064,25 +1083,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50477699",
-      "title": "Waymo robotaxis kept illegally passing school buses after software fix, feds say",
-      "url": "https://techcrunch.com/2026/11/09/waymo-robotaxis-kept-illegally-passing-school-buses-after-software-fix-feds-say/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50477699",
-        "name": "gmays",
-        "hn_url": "https://news.ycombinator.com/item?id=50477699"
-      },
-      "duration_sec": null,
-      "views": 20,
-      "comments": 1,
-      "published_at": "2026-11-13T03:13:21+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
       "id": "hn:50606872",
       "title": "H-1B Visa Workers Are Fed Up and Abandoning American Tech Jobs",
       "url": "https://www.bloomberg.com/news/articles/2026-11-20/h-1b-visa-delays-and-trump-rules-force-tech-workers-to-leave-us",
@@ -1135,25 +1135,6 @@
       "views": 791,
       "comments": 266,
       "published_at": "2026-11-17T15:22:57+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50475829",
-      "title": "Richard Posner has died",
-      "url": "https://www.law.uchicago.edu/news/senior-lecturer-richard-posner-law-and-economics-pioneer-and-former-federal-appellate-judge",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50475829",
-        "name": "sebg",
-        "hn_url": "https://news.ycombinator.com/item?id=50475829"
-      },
-      "duration_sec": null,
-      "views": 52,
-      "comments": 10,
-      "published_at": "2026-11-12T23:19:53+00:00",
       "summary": "",
       "matched_keyword": "fed",
       "lang": "en"
