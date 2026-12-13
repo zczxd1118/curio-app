@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-12",
-  "intro": "今天最重要的信号是 AI 资本叙事开始反向：OpenAI 11 月营收大幅低于目标、Nvidia 因内控重大缺陷推迟季报、DeepSeek 传出 2500 亿美元估值 IPO 计划，三件事指向同一件事——钱和信任都在重新定价。另一条线是工程侧：Nvidia 改用「只租不卖」的区域云模式堵走私，AI Agent 已经能攻破 HDCP 2.x 抓 4K 流媒体，能力边界在快速外扩。",
+  "date": "2026-12-13",
+  "intro": "今天最值得盯的两条线：一是 Nvidia 从卖芯片转向「只租不卖」以堵走私，商业模式被合规倒逼重构；二是 DeepSeek 传 2500 亿美元估值、2 月前递表 IPO，中国大模型第一次要接受公开市场定价。另外 Claude Code 的实战产出开始出现可量化的极端案例（25 天写完 20 万行代码的游戏），值得你当作 side project 的参照系。",
   "headlines": [
     {
       "rank": 1,
-      "domain": "大厂 AI 动态",
-      "id": "rss:https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch",
+      "domain": "AI 算力 / 半导体",
+      "id": "rss:https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
+      "source": "Tom's Hardware",
       "stars": 5,
-      "title": "OpenAI 11 月营收大幅低于目标，AI 需求侧的「无限增长」假设第一次被数据打脸",
-      "lead": "TechCrunch 报道 OpenAI 11 月多数营收目标未达成，这是其商业化以来少见的公开失速信号。结合 Nasdaq 抹平 2026 全年涨幅、Anthropic 上市后跌破 83 美元发行价，市场正在从「AI 一定赢」切换到「谁先证明单位经济」。对做 AI 产品的人来说，这不是坏消息，而是筛选器开始工作。",
+      "title": "Nvidia 改卖为租：先进 AI 芯片只租给区域云厂商，从 Vera Rubin 起保留全生命周期所有权",
+      "lead": "黄仁勋给出的理由很直接——芯片一旦卖出去就可能被转手到中国，那就干脆不卖。新模式是 Nvidia 保留芯片所有权、租给区域云服务商，把合规做成产品的一部分。这不只是反走私手段，而是把 GPU 从一次性硬件生意改造成带持续收入的资产运营，毛利结构和资产负债表都会跟着变。",
       "confirmed": [
-        "TechCrunch 援引消息称 OpenAI 11 月未达成大部分营收目标",
-        "Anthropic 11 月 IPO 定价 83 美元、估值 1.5 万亿美元，随后跌破发行价",
-        "Nasdaq 已抹平 2026 年全部涨幅，AI 板块领跌",
-        "Nvidia 因内控重大缺陷推迟季报，股价回吐 Huang 行情全部涨幅"
+        "Nvidia 将对区域云厂商采用租赁而非销售模式，首批覆盖 Vera Rubin 世代",
+        "Nvidia 在芯片整个有效寿命内保留所有权，以阻止转售至中国",
+        "该模式被官方定位为「端到端合规」的商业模式，而非单纯法律应对",
+        "背景是四起联邦案件已追踪到约 9.74 亿美元 Nvidia 芯片与服务器流向中国"
       ],
       "judgment": [
-        "营收缺口的具体幅度与是否来自企业客户砍单，尚无官方口径",
-        "是否为单月波动还是趋势拐点，需要看 12 月与 Q4 数据",
-        "OpenAI 是否会因此调整 API 定价或企业合同条款，未明朗",
-        "对下游 Agent 创业公司的融资环境影响，尚待观察"
+        "租赁模式能否真正堵住走私，取决于区域云厂商的转租与算力二次分销是否可审计",
+        "对 Nvidia 收入确认节奏的影响尚不明朗——租赁收入摊销会拉长回款周期",
+        "是否会被 AMD、华为等竞争者拿来打「客户失去资产所有权」的价格战",
+        "中小云厂商的融资能力能否支撑租赁押金，可能反而加速算力向头部集中"
       ],
-      "implication": "你应该把这条当成一次压力测试提醒：如果你的 content-curator 未来想接付费或依赖某家 API 的免费额度，先假设「补贴会收紧、价格会涨」。今天就把模型调用层做成可切换的抽象（一个 config 换 provider），比追任何新模型都值钱。"
+      "implication": "你如果关注 AI 基础设施的成本结构，这条是本周最该读的：算力正在从「买卡」变成「租算力+租合规」。做 Agent 产品时把推理成本按「可迁移的云租赁价」建模，比按自购 GPU 摊销更贴近明年的真实账单。"
     },
     {
       "rank": 2,
@@ -32,201 +32,194 @@
       "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
       "source": "Reuters / Hacker News",
       "stars": 5,
-      "title": "DeepSeek 考虑 2500 亿美元估值 IPO，最早明年 2 月初递交文件",
-      "lead": "Reuters 援引知情人士称 DeepSeek 正评估 2500 亿美元估值上市，计划 2 月初前完成 filing。这个数字放在 OpenAI 营收失速、Anthropic 破发的同一周出现，意味深长：中国模型公司选择在美股 AI 情绪低点抢窗口，赌的是「开源 + 低成本推理」这条叙事还没被定价。",
+      "title": "DeepSeek 考虑 2500 亿美元估值 IPO，最早 2 月初递表",
+      "lead": "路透消息称 DeepSeek 正在评估 2500 亿美元估值的上市方案，目标 2 月初提交文件。对照 Anthropic 上市后跌破 83 美元发行价、纳斯达克回吐全年涨幅的背景，这个时间点选得很微妙——AI 资产正在被重新定价，而 DeepSeek 想在这个窗口里拿到中国大模型的第一张公开市场门票。",
       "confirmed": [
-        "Reuters 报道 DeepSeek 在评估约 2500 亿美元估值的 IPO",
-        "计划在 2027 年 2 月初之前递交上市文件",
-        "消息源为知情人士，非公司官方公告",
-        "同期 Anthropic 已上市并跌破发行价，AI 板块整体承压"
+        "路透援引知情人士称 DeepSeek 评估约 2500 亿美元估值",
+        "计划最早 2027 年 2 月初提交 IPO 文件",
+        "同期 Anthropic 已跌破 83 美元 IPO 价，纳斯达克抹平 2026 年全部涨幅",
+        "Anthropic 上市后华尔街对其 9000 亿美元承诺支出对应的债务给出垃圾级预期"
       ],
       "judgment": [
-        "2500 亿美元估值是否有承销方背书，未确认",
-        "上市地点（港股/A 股/美股）尚未披露",
-        "DeepSeek 的营收与毛利结构从未公开，估值锚点存疑",
-        "是否会影响国内其他模型公司的融资节奏，尚属推测"
+        "2500 亿美元估值相对其收入规模是否成立，目前没有公开财务数据支撑",
+        "递表时间「最早 2 月初」仍属消息人士口径，存在推迟可能",
+        "中国监管对大模型公司境外/境内上市路径的选择尚未明确",
+        "若 Anthropic 持续破发，DeepSeek 的定价锚会被显著压低"
       ],
-      "implication": "别急着把这条当概念股新闻跳过。DeepSeek 若真上市，会是第一个有公开财报的中国大模型公司——那意味着你终于能看到「推理成本 / token 收入」的真实比例。到时候拿它对照你项目里的 API 账单，会比任何评测榜都有说服力。"
+      "implication": "别把这条当概念股消息看。真正有价值的是观察「AI 公司如何被公开市场定价」这件事本身——Anthropic 破发 + DeepSeek 递表，构成一组对照实验。你做 content-curator 时可以把这类「估值 vs 实际收入」的对照做成长期跟踪维度。"
     },
     {
       "rank": 3,
-      "domain": "AI 算力 / 半导体",
-      "id": "rss:https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
-      "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
-      "source": "Tom's Hardware",
+      "domain": "大厂 AI 动态",
+      "id": "rss:https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
       "stars": 4,
-      "title": "Nvidia 对区域云厂商改为「只租不卖」，从 Vera Rubin 起保留芯片全生命周期所有权",
-      "lead": "面对 9.74 亿美元芯片走私到中国的四起联邦案件，Nvidia 换了打法：不再把先进 AI 芯片卖给区域云厂商，而是保留所有权、以租赁方式交付算力，从 Vera Rubin 一代开始执行。这是把合规成本转成商业模式，也顺手把客户锁进了自己的资产表。",
+      "title": "OpenAI 据报 11 月大幅miss收入目标，同时公布被批「避重就轻」的能耗数据",
+      "lead": "TechCrunch 报道 OpenAI 11 月多数收入目标未达成。同一周它发布的水与电力技术报告被 The Verge 批评用「芝麻籽和看电视秒数」做换算，回避数据中心对社区的真实负担。两件事放一起看：增长叙事和 ESG 叙事同时出现裂缝。",
       "confirmed": [
-        "Huang 表示 Nvidia 将「保留 AI 系统所有权」以防转售中国",
-        "新模式从 Vera Rubin 一代开始，面向区域云提供商",
-        "背景是四起联邦案件追踪到 9.74 亿美元 Nvidia 芯片与服务器流向中国",
-        "美国已起诉 3 人将 GPU 转卖给 Megaspeed"
+        "OpenAI 据报 11 月未达成大部分收入目标",
+        "OpenAI 本周发布水耗与电力技术报告及博客",
+        "The Verge 指出该报告用类比单位换算，未披露数据中心对当地社区的实际影响",
+        "同期 Google 将 Gemini 4 价格上调 25%"
       ],
       "judgment": [
-        "租赁模式对区域云厂商的现金流影响多大，未量化",
-        "Nvidia 如何远程验证芯片位置与用途，技术细节未公开",
-        "是否会被解读为变相锁定客户、引发反垄断关注，尚不明朗",
-        "对二手 GPU 市场与算力租赁价格的传导，待观察"
+        "「miss 收入目标」来自单一媒体报道，OpenAI 未公开确认具体数字",
+        "收入放缓是季节性还是结构性，需要看 Q4 完整数据",
+        "能耗披露的批评是否会引来监管层面的强制披露要求",
+        "Gemini 涨价与 OpenAI 收入承压是否构成同一场价格战的两面"
       ],
-      "implication": "如果你以后要租算力跑本地模型或 Agent 评测，注意供给结构在变：区域云从「买卡」变成「租卡」，价格弹性和可用性都会受影响。建议现在就把评测脚本写成 provider 无关的形式，别绑死在某一家区域云的实例规格上。"
+      "implication": "对你做 AI 产品有直接含义：上游模型价格不再单向下行，Gemini 已涨 25%。给 content-curator 这类个人项目选模型时，把「未来 6 个月可能涨价」写进成本假设，别按当前最低价做长期规划。"
     },
     {
       "rank": 4,
-      "domain": "AI 算力 / 半导体",
-      "id": "rss:https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "domain": "AI",
+      "id": "rss:https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
       "source": "Tom's Hardware",
       "stars": 4,
-      "title": "AI Agent 从 303 款显示器固件里挖出 12 个私钥，攻破 HDCP 2.x 并录下 4K Netflix",
-      "lead": "研究者 Xusheng Li 用 AI Agent 批量扫描公开固件，从 303 款显示器（含 Samsung、LG）中提取 12 个 HDCP 2.x 私钥，成功解密并录制 4K Netflix 内容。这是 Agent 做「大规模重复性逆向」的典型样本——不是它更聪明，而是它不累。",
+      "title": "乌克兰开发者用 Claude Code 25 天做出 1:1 基辅防空游戏，约 20 万行代码",
+      "lead": "一个开发者用 Claude Code 在不到 25 天内做出还原基辅的防空游戏 Kyiv 2027，代码量约 20 万行——按作者说法手工写要 8 年。这是目前少见的、带具体数字的 vibe coding 极端案例，比任何「10 个最强工具」合集都更能说明当前 Agent 编程的真实上限和边界。",
       "confirmed": [
-        "共提取 12 个私钥，来自 303 款显示器的公开固件",
-        "受影响品牌包括 Samsung 与 LG",
-        "可拦截并录制 HDCP 2.x 保护的 4K 视频",
-        "吊销这些密钥可能导致最多 303 款显示器用户无法播放受保护内容"
+        "项目名 Kyiv 2027，计划 2027 年底发布",
+        "开发周期不到 25 天，使用 Claude Code",
+        "代码量约 20 万行，作者估算手工编写需约 8 年",
+        "游戏为 1:1 还原基辅的城防题材"
       ],
       "judgment": [
-        "具体哪些型号受影响，完整清单未公开",
-        "HDCP 联盟是否会真的吊销密钥、代价如何权衡，未定",
-        "Agent 在其中承担的是扫描还是推理环节，报道未细说",
-        "是否已有在野利用，尚无证据"
+        "20 万行代码的「有效信息密度」未知，AI 生成代码常有大量重复与脚手架",
+        "25 天周期是否包含美术、素材、测试等非代码工作未说明",
+        "单人 + AI 的产出能否支撑后续维护与迭代，是这类项目的通病",
+        "「8 年」是线性外推的估算，参考价值有限"
       ],
-      "implication": "这条对你的价值不在版权八卦，而在方法论：Agent 最擅长的活是「把一件确定但枯燥的事重复 300 次」。你的 content-curator 里那些手工做的重复环节（抓取、去重、格式校验）都该交给子 Agent，你只保留判断。"
+      "implication": "这条对你的 side project 最有实操价值：把它当作 vibe coding 产能的参照基线——单人 25 天可到 20 万行量级。但注意作者没说的是维护成本。你做 content-curator 时，前期用 Claude Code 冲功能没问题，但要留出重构预算，别让 AI 生成的脚手架变成技术债。"
     },
     {
       "rank": 5,
-      "domain": "AI",
-      "id": "bvid:BV1h3W76wEem",
-      "url": "http://www.bilibili.com/video/av117580048108571",
-      "source": "技术爬爬虾 / Bilibili",
+      "domain": "金融",
+      "id": "hn:50833479",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "source": "Hacker News",
       "stars": 4,
-      "title": "Claude 桌面端把 Code、Design、Cowork 收进同一个客户端，Agent 软件形态开始收敛",
-      "lead": "技术爬爬虾这期拆解了 Claude Desktop 的一波更新：Claude Code 从黑乎乎的命令行进化成桌面客户端完整体，Design 与 Cowork 能力并入同一入口，搭配 Opus 5.5。这条值得看的原因不是「又一个教程」，而是它展示了 Agent 产品的形态收敛方向——从工具集合变成单一工作台。",
+      "title": "美国众议院提出《Safe AI Act》草案，拟对前沿 AI 建立联邦监管",
+      "lead": "众议员 Sara Jacobs 办公室挂出的法案草案，要给前沿 AI 建立联邦层面的监管框架。同一周，前 OpenAI 与 Anthropic 的安全员工公开游说国会立法放缓前沿模型开发。产业侧的 Nvidia、Microsoft 则在反方向游说反对 open-weight 限制——监管战线的三方拉扯已经成型。",
       "confirmed": [
-        "Claude Desktop 已整合 Claude Code、Claude Design、Claude Cowork 三类能力",
-        "Claude Code 从 CLI 形态扩展为桌面客户端形态",
-        "当前搭配 Opus 5.5 模型",
-        "视频为 2026-11-08 发布，属近期实操演示"
+        "法案草案 PDF 挂在众议员 Sara Jacobs 官网，名为 Safe AI Act",
+        "前 OpenAI 与 Anthropic 安全员工正推动立法放缓前沿 AI 开发",
+        "Nvidia 与 Microsoft 高管在游说反对新的 open-weight AI 规则",
+        "Nvidia 因芯片走私问题正接受国会听证，被指「刻意无视」国家安全"
       ],
       "judgment": [
-        "桌面端与 CLI 在权限模型、MCP 配置上的差异，视频未完全覆盖",
-        "Cowork 的实际能力边界（是否真能接管办公流）需自行验证",
-        "是否为灰度发布、国内可用性如何，未确认",
-        "对 Cursor 等 IDE 型产品的替代程度，尚属判断"
+        "草案处于提案阶段，距离成法还有很长路径，内容可能大幅修改",
+        "「前沿 AI」的界定标准尚未明确，直接影响开源模型是否被覆盖",
+        "open-weight 阵营与安全派的对立会不会导致法案被稀释",
+        "对非美国公司（DeepSeek 等）的适用性完全未明"
       ],
-      "implication": "你正在做 content-curator，这条直接相关：Agent 产品的竞争点已经从「模型多强」转到「工作台是否统一」。建议你花 20 分钟看它的权限与 MCP 配置部分，对照自己的项目想想——你的 Agent 是不是也该有一个单一入口，而不是散在几个脚本里。"
+      "implication": "如果你未来想把 Agent 项目做成产品，这条是提前量：open-weight 监管一旦落地，你选开源模型做本地推理的合规成本会变。现在就把「模型来源可替换」写进架构，别把业务逻辑焊死在某一个开源权重上。"
     }
   ],
   "shortlist": [
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "SMIC 联合创始人：中国芯片制造已落后 TSMC 五到六年",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+      "source": "Tom's Hardware",
+      "one_liner": "谢志峰承认差距从最好时的 1 年拉大到 5-6 年，归因设备限制。是理解国产替代真实进度的硬数据点，但属行业共识范畴，未上头条。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "华为将在 ISSCC 2027 详解 64 通道 4096-bit 定制 HBM",
+      "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+      "source": "Tom's Hardware",
+      "one_liner": "5 层混合键合、把 HBM4 位宽翻倍来绕过制程限制。技术路线有意思，但细节要等 ISSCC 论文，现在只有预告。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "百度被指用 6144 张禁售 Nvidia B300 训练模型，伪装成 B30Z 集群",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+      "source": "Tom's Hardware",
+      "one_liner": "依据是已删除的 GitHub issue，证据链偏弱，但 6144 张卡是 DeepSeek V3 用量的 3 倍这个数字值得记。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "德州三分之二规划中的数据中心尚无客户，「幽灵 AI 项目」推高电价",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase",
+      "source": "Tom's Hardware",
+      "one_liner": "ERCOT 审计：429 个大负荷申请里只有 143 个有真实客户。是 AI 基建泡沫最硬的一个反证数字。"
+    },
     {
       "domain": "大厂 AI 动态",
       "title": "Google 将 Gemini 4 价格上调 25%",
       "url": "https://aistudio.google.com/docs/changelog",
       "source": "Hacker News",
-      "one_liner": "和 OpenAI 营收失速同周出现，补贴退潮的另一个证据；放备选是因为只有 changelog 一行，缺细节。"
+      "one_liner": "模型 API 涨价信号，直接影响个人项目成本模型。信息量偏小（仅 changelog），放备选。"
     },
     {
       "domain": "大厂 AI 动态",
       "title": "Nano Banana 3 发布",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "source": "Hacker News",
-      "one_liner": "HN 1314 分，图像模型迭代；但你当前重心在 Agent 工程，优先级排后。"
+      "source": "Google Blog / HN",
+      "one_liner": "HN 1315 分，热度极高，但属图像生成模型发布，与你的 Agent 工程主线关联较弱。"
     },
     {
       "domain": "大厂 AI 动态",
-      "title": "Google 的 SynthID Detector 开始识别 C2PA 元数据",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "source": "The Verge",
-      "one_liner": "AI 内容溯源走向标准化，做内容聚合项目迟早要处理来源可信度，先记一笔。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "Nvidia 与 SpaceX 合作把数据中心送上太空",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "source": "The Next Platform",
-      "one_liner": "HN 571 分，话题性强但落地遥远；当行业风向标看，不影响近期决策。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "都柏林数据中心吃掉全市 50% 电力，爱尔兰电价升至欧洲最高",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/data-centers-consume-50-percent-of-dublins-power-as-ireland-hits-europes-highest-household-electricity-rates-thousands-march-to-protest-being-held-to-ransom-as-rates-are-28-percent-higher-than-european-median-un-calls-grid-strain-a-cautionary-example",
-      "source": "Tom's Hardware",
-      "one_liner": "AI 算力的外部性第一次以「居民电价涨 28%」的形式具象化，是理解算力约束的好素材。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "Intel 首款大 L3 缓存游戏芯片 Core Ultra 9 4970K 现身 Geekbench",
-      "url": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
-      "source": "Tom's Hardware",
-      "one_liner": "单核领先 9950X3D、多核落后；你是电子信息背景，硬件侧留个眼。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "TSMC 与 Musk 的 TeraFab 挖 Samsung 德州厂工程师，20 万美元 + 期权",
-      "url": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
-      "source": "Tom's Hardware",
-      "one_liner": "2nm 人才战的具体价码，比任何「缺人」论调都实在。"
+      "title": "Anthropic 联创 Tom Brown 给 2022-2026 年出生的美国孩子每人一份 Anthropic 股份",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "source": "TechCrunch",
+      "one_liner": "罕见的创始人财富分配实验，话题性强但对你无行动价值，备选留档。"
     },
     {
       "domain": "股票",
-      "title": "Nvidia 的回撤：当 AI 融资开始反向",
+      "title": "Nvidia 的 Unwind：当 AI 融资开始反向",
       "url": "https://www.netinterest.co/p/nvidias-unwind",
-      "source": "Net Interest",
-      "one_liner": "Marc Rubinstein 的深度长文，讲 AI 融资链条逆转；和头条 1 互为注脚，周末读。"
+      "source": "Net Interest / Marc Rubinstein",
+      "one_liner": "Marc Rubinstein 拆解 AI 融资链条逆转的机制，长文深度内容，适合周末读，但今日头条位让给了更硬的事实新闻。"
     },
     {
       "domain": "股票",
-      "title": "美股 23/5 交易正式启动，接近连续市场",
+      "title": "美国股市 23/5 交易正式启动，接近连续交易市场",
       "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-      "source": "CNBC",
-      "one_liner": "交易时段结构变化，长期影响流动性分布；今天不紧急。"
+      "source": "CNBC / HN",
+      "one_liner": "交易时段结构性变化，长期影响流动性分布，但短期与你无关，备选。"
     },
     {
       "domain": "金融",
-      "title": "Claude 上线个人理财功能",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "title": "巴西税务局在 GitHub 以 MIT 协议开源其税务计算器",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
       "source": "Hacker News",
-      "one_liner": "Agent 进入个人财务场景，是「Agent 接管真实账户」的前哨，值得留意权限设计。"
-    },
-    {
-      "domain": "金融",
-      "title": "美国众议院通过禁止议员买卖股票的法案",
-      "url": "https://text.npr.org/nx-s1-6070728",
-      "source": "NPR",
-      "one_liner": "制度性变化，短期对市场无直接影响，但会影响内幕交易监管讨论。"
+      "one_liner": "政府级开源案例，791 分。工程上值得一看的公共代码库，但非 AI 主线。"
     },
     {
       "domain": "金融",
       "title": "美联储担心 AI Agent 可能触发银行挤兑",
       "url": "https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566",
-      "source": "Gizmodo",
-      "one_liner": "和头条 4 同一条逻辑：Agent 的规模化执行能力正在被监管正视。"
+      "source": "Gizmodo / HN",
+      "one_liner": "Agent 与金融系统交互的风险讨论，和你的 Agent 兴趣相关，但报道偏二手转述，深度不足。"
+    },
+    {
+      "domain": "金融",
+      "title": "高盛称已看到 AI 取代美国岗位的最初迹象",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "source": "Yahoo Finance / HN",
+      "one_liner": "就业影响的早期信号，属趋势确认类信息，增量有限。"
     },
     {
       "domain": "AI",
-      "title": "Claude Code 从 0 到 1 全攻略：权限、MCP、Skills、子智能体、Hooks 一次讲透",
-      "url": "http://www.bilibili.com/video/av117642291582518",
-      "source": "大模型分享员 / Bilibili",
-      "one_liner": "结构最贴近你项目需求的一条教程（Skills + Hooks + 子 Agent），但属教程类，放备选。"
+      "title": "Claude Code 从 0 到 1 全攻略：MCP / SubAgent / Agent Skill / Hook / 图片 / 上下文处理",
+      "url": "http://www.bilibili.com/video/av115954889596221",
+      "source": "马克的技术工作坊",
+      "one_liner": "候选池里少数带完整时间戳、覆盖 MCP+SubAgent+Skill+Hook 全链路的教程，但发布于 1 月，新颖度不足，作为工具书备选。"
     },
     {
       "domain": "AI",
-      "title": "用 cc-kaiti 让 Claude Code 接管科研全流程：从开题到答辩 PPT",
-      "url": "http://www.bilibili.com/video/av116866278233889",
-      "source": "做科研的大师兄 / Bilibili",
-      "one_liner": "Skill 封装垂直工作流的真实案例，思路可迁移到 content-curator 的选题环节。"
-    },
-    {
-      "domain": "AI",
-      "title": "把 Agent 连上本地 ComfyUI：Comfy MCP 开源",
+      "title": "把 Agent 连上本地 ComfyUI：Comfy MCP 本地版开源",
       "url": "http://www.bilibili.com/video/av117120721489651",
-      "source": "Buk-M / Bilibili",
-      "one_liner": "MCP 接本地工具链的干净样本，自动检测显存、自动下模型，工程细节够。"
+      "source": "Buk-M",
+      "one_liner": "开源 MCP 让 Agent 用自然语言构建 ComfyUI 工作流，工程细节具体，但播放量低、社区验证少，先观察。"
     }
   ],
   "_meta": {
     "scored_by": "deepseek/deepseek-chat",
-    "scored_at": "2026-12-12T20:30:28+0000"
+    "scored_at": "2026-12-13T18:42:07+0000"
   }
 }
