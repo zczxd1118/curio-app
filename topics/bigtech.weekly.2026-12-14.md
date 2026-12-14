@@ -1,29 +1,30 @@
 # Curio · 大厂 AI 动态 · 2026-12-14
 
-> 今日 1 条头条 + 3 条备选
+> 今日 1 条头条 + 4 条备选
 
-_今天最重要的信号是 AI 叙事从“模型能力”转向“系统与资本”：Google 把 Gemini 改造成 Agent 形态，Anthropic 的 IPO 后遗症与 Nvidia 的财务/监管麻烦同时发酵。对工程人来说，值得盯的是 agent 运行时与工具链的收敛，而不是又一轮模型跑分。_
+_今天最重要的信号是 Gemini 正式 Agent 化，以及 Nvidia 内控问题引发的连锁反应。前者意味着大厂 Agent 产品进入正面竞争，后者让 AI 算力叙事从「缺卡」转向「缺信任」。另外，TSMC 的 830 倍带宽路线图和 DeepSeek 2500 亿美元 IPO 传闻，分别代表硬件与资本两端的新变量。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Google 把 Gemini 改造成 Agent 形态，正面迎战 Meta Muse 与 Instinct
+### 1. Google 把 Gemini 改造成 Agent 产品，正面迎战 Meta Muse 和 Instinct
 
 **[大厂 AI 动态]** · ⭐⭐⭐⭐⭐ · _Ivan Mehta_
 
-Google 今天上线新版 Gemini Agent，首批开放美国、加拿大、澳大利亚、韩国。The Verge 的报道直接点出这是“catch-up”动作——Meta 的 Muse 先一步把 agent 做成了产品形态。对做 content-curator 这类个人 Agent 的人来说，这是主流厂商第一次把“agent 运行时”当主界面，而不是聊天框的附属功能。
+Google 今天在美国、加拿大、澳大利亚和韩国上线新版 Gemini Agent，界面和交互向 Meta 的 Muse 靠拢。Google 在 Agent 产品化上落后于 Meta，这次改版是补课而非领先。对做 Agent 工具的人来说，大厂开始把「Agent」当默认形态，而不是附加功能。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 新版 Gemini Agent 今日上线，首批开放美、加、澳、韩四国 | 是否支持自定义工具/MCP 式扩展，官方文档尚未给出细节 |
-| The Verge 与 TechCrunch 同日报道，产品形态向 Meta Muse 靠拢 | 四国之外的开放时间表未公布，国内可用性存疑 |
-| Google 官方页面 gemini.google/overview/agent/ 已上线 | 与 Gemini 4 的定价关系（此前已涨价 25%）是否同步调整不明 |
-| HN 上 Gemini Agent 条目今日发布，讨论量尚在爬升 | “Agent 形态”是界面重排还是真正的多步执行，需要实测验证 |
+| 新版 Gemini Agent 已在美国、加拿大、澳大利亚、韩国上线 | Google 是否会把 Agent 能力开放给第三方开发者，目前未公布 |
+| Google 官方称 Gemini 将「看起来和用起来更像 Agent」 | Muse 和 Instinct 的实际用户规模未知，竞争格局尚不明朗 |
+| The Verge 指出 Google 在 Agent 产品化上落后于 Meta 的 Muse | 25% 涨价是否会影响开发者迁移，需要观察后续用量数据 |
+| Gemini Agent 有独立产品页 gemini.google/overview/agent/ | Agent 形态是否真能提升留存，还是只是 UI 换皮，尚无数据 |
+| 同日 Gemini 4 价格上调 25%，AI Studio 文档已更新 |  |
 
 **📖 主编点评**
 
-你应该把这条当成竞品形态参考，而不是立刻迁移。重点看它怎么组织任务状态、怎么暴露工具调用——这正好是 content-curator 下一步要抄的设计。等一周看社区实测，再决定要不要在项目里加一个 Gemini Agent 适配层。
+你正在做 content-curator，Gemini Agent 的交互模式值得直接拆解：它怎么组织多步任务、怎么展示中间状态。大厂把 Agent 做成默认入口后，个人 Agent 项目的差异化会落在「垂直场景 + 本地数据」上，而不是通用能力。
 
 📺 [打开原文](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/)
 
@@ -31,12 +32,14 @@ Google 今天上线新版 Gemini Agent，首批开放美国、加拿大、澳大
 
 ## 📋 备选阅读
 
-- [Stack Overflow CEO 访谈：AI 编程 Agent 时代，Stack Overflow 为什么没死](https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex) —— The Verge Decoder 长访谈，聊 Claude Code/Codex 时代问答社区的价值迁移，符合你“名人访谈”偏好，但非本周首发。
+- [Apple iOS 27.3 扩展 Siri AI 能力](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability) —— Siri AI 能力扩展，但同日 Apple 又推迟了 Siri Recap 和 Live Rewind，节奏仍然不稳。
+  _Jess Weatherbed_
+- [Stack Overflow CEO 坚称平台没死](https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex) —— 访谈里 CEO 回应 Claude Code 和 Codex 对问答社区的冲击，适合想听行业 KOL 深度对话的你。
   _Nilay Patel_
-- [Claude 用户最大诉求是 AI 安全：Anthropic 调研 490,074 名用户](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) —— 49 万份问卷里安全排第一，是理解 Anthropic 产品路线与监管姿态的一手数据，但结论偏软。
-  _Anthony Ha_
-- [Meta 被曝计划扫描数百万本实体书训练 AI（Project Vellum）](https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning) —— 买实体书、工业扫描、可能销毁原件，出版商已发声，是训练数据合规争议的新案例。
+- [Meta 被曝计划扫描数百万本书训练 AI](https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning) —— Project Vellum 买实体书用工业扫描仪数字化，可能直接销毁原书，版权争议会持续发酵。
   _Emma Roth_
+- [Kara 融资 820 万美元用实验室钻石给 AI 芯片散热](https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/) —— 钻石导热是铜的 5 倍，Kara 想解决 AI 芯片散热瓶颈，早期但方向具体。
+  _Aditya Mehta_
 
 ---
 

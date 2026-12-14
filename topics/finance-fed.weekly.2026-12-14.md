@@ -2,38 +2,39 @@
 
 > 今日 1 条头条 + 2 条备选
 
-_今天最重要的信号是 AI 叙事从“模型能力”转向“系统与资本”：Google 把 Gemini 改造成 Agent 形态，Anthropic 的 IPO 后遗症与 Nvidia 的财务/监管麻烦同时发酵。对工程人来说，值得盯的是 agent 运行时与工具链的收敛，而不是又一轮模型跑分。_
+_今天最重要的信号是 Gemini 正式 Agent 化，以及 Nvidia 内控问题引发的连锁反应。前者意味着大厂 Agent 产品进入正面竞争，后者让 AI 算力叙事从「缺卡」转向「缺信任」。另外，TSMC 的 830 倍带宽路线图和 DeepSeek 2500 亿美元 IPO 传闻，分别代表硬件与资本两端的新变量。_
 
 ---
 
 ## 🌟 今日精选
 
-### 5. “AI 不是泡沫，但融资方式可能是”：Anthropic 900B 债务被华尔街当垃圾债
+### 5. Claude 上线个人财务功能，Anthropic 把 Agent 推进到金融场景
 
-**[金融]** · ⭐⭐⭐⭐ · _cybermango_
+**[金融]** · ⭐⭐⭐⭐ · _alwillis_
 
-Yahoo Finance 这篇把 AI 资本结构的风险讲清楚了：模型能力本身没问题，问题在于用债务和循环交易撑起来的融资结构。配合 WSJ 报道 Anthropic 承诺 9000 亿美元支出、华尔街预期其债务为 junk，以及 Nasdaq 抹平 2026 全年涨幅，这是一条需要连起来看的线。
+Anthropic 在 Claude 里推出 Personal Finance 功能，让用户用对话方式管理个人财务。这是 Claude 从编程工具向通用 Agent 扩展的一步。金融场景对准确性和权限控制要求极高，Anthropic 敢在这里落地，说明它对 Agent 的可靠性有把握。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Anthropic 承诺约 900B 美元支出，WSJ 报道其债务被预期为 junk 级 | 融资结构问题是否会传导到模型 API 定价，尚无证据 |
-| Nasdaq 已抹平 2026 年全部涨幅，AI 抛售是主因 | “AI 不是泡沫”的判断本身是作者观点，不是事实 |
-| Anthropic IPO 定价 83 美元/股，估值 1.5T，随后跌破发行价 | 900B 承诺支出的具体构成（算力/电力/土地）未拆解 |
-| Aschenbrenner 的 Situational Awareness 基金 Q3 亏损 65% | 若融资收紧，中小 AI 公司的算力获取会先受影响，时间点不明 |
+| Anthropic 官方发布 Personal Finance in Claude 功能 | Personal Finance 是否接入真实银行账户，官方未说明 |
+| 功能入口在 claude.com/resources/articles 页面 | 数据隐私和合规如何处理，目前没有细节 |
+| Hacker News 上获得 217 点讨论 | 该功能是否只对美国用户开放，未知 |
+| 这是 Claude 在编程之外扩展的又一个垂直场景 | 金融场景的幻觉风险如何控制，Anthropic 未公布评测数据 |
+| 同期 Anthropic 调查了 490,074 名 Claude 用户，最大诉求是 AI 安全 |  |
 
 **📖 主编点评**
 
-你不需要关心股价，但要关心一件事：如果 2027 年算力融资收紧，API 价格和免费额度会先变。现在做 content-curator 时，尽量把模型调用做成可替换的抽象层——别把某一家 API 写死在代码里。
+你做个人 Agent 项目时，金融是一个「高价值但高风险」的垂直场景。Claude 的做法值得观察：它怎么处理权限边界、怎么展示不确定性。如果你要做类似功能，先想清楚「出错时用户怎么发现」比「功能多强」更重要。
 
-📺 [打开原文](https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html)
+📺 [打开原文](https://claude.com/resources/articles/introducing-personal-finance-in-claude)
 
 ---
 
 ## 📋 备选阅读
 
-- [Claude 上线个人理财功能（Personal Finance in Claude）](https://claude.com/resources/articles/introducing-personal-finance-in-claude) —— Anthropic 把 Claude 接进个人财务场景，是 agent 落地消费金融的早期样本，值得看它怎么处理权限与数据边界。
-  _alwillis_
-- [四起联邦案件追出 9.74 亿美元 Nvidia 芯片与服务器流向中国](https://ailately.com/articles/chip-smuggling-route-to-china) —— 芯片走私的司法细节，与半导体域的百度 B300 报道互为印证，但属于合规新闻而非工程内容。
+- [SAFE AI Act 法案：联邦层面前沿 AI 监管](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) —— 众议院法案 PDF 原文，涉及开发者责任和开源权重下载限制，做 Agent 工具的人应该知道边界。
+  _freakynit_
+- [四起联邦案件追踪 9.74 亿美元 Nvidia 芯片流向中国](https://ailately.com/articles/chip-smuggling-route-to-china) —— 芯片走私的司法细节，和百度 B300 事件互为印证，说明管制在执行层有大量漏洞。
   _ryanedennis_
 
 ---
