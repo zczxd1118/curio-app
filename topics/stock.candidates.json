@@ -2,23 +2,23 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-13T17:18:26.003466+00:00",
+  "fetched_at": "2026-12-14T18:53:56.328055+00:00",
   "platforms": [
     "hackernews",
     "rss"
   ],
   "source_stats": {
     "华尔街见闻 API": 0,
-    "HN · stock market": 7,
+    "HN · stock market": 10,
     "HN · IPO": 20,
-    "HN · earnings": 1,
+    "HN · earnings": 0,
     "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
     "Bilibili · A股": 0,
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 48,
+  "total": 50,
   "items": [
     {
       "id": "hn:50779630",
@@ -135,6 +135,44 @@
       "lang": "en"
     },
     {
+      "id": "hn:50809249",
+      "title": "Trump faced up to $104M in stock losses before reinstating Jensen Huang",
+      "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50809249",
+        "name": "lilerjee",
+        "hn_url": "https://news.ycombinator.com/item?id=50809249"
+      },
+      "duration_sec": null,
+      "views": 17,
+      "comments": 0,
+      "published_at": "2026-12-08T15:03:28+00:00",
+      "summary": "",
+      "matched_keyword": "stock",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50832994",
+      "title": "House passes bill to curb stock trading by government officials",
+      "url": "https://abcnews.com/Business/wireStory/house-passes-bill-curb-stock-trading-government-officials-138802825",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50832994",
+        "name": "nreece",
+        "hn_url": "https://news.ycombinator.com/item?id=50832994"
+      },
+      "duration_sec": null,
+      "views": 15,
+      "comments": 1,
+      "published_at": "2026-12-10T03:10:37+00:00",
+      "summary": "",
+      "matched_keyword": "stock",
+      "lang": "en"
+    },
+    {
       "id": "hn:50794338",
       "title": "Tesla, SpaceX Call Off Merger Talks",
       "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
@@ -154,6 +192,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50770557",
+      "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+      "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50770557",
+        "name": "jonbaer",
+        "hn_url": "https://news.ycombinator.com/item?id=50770557"
+      },
+      "duration_sec": null,
+      "views": 17,
+      "comments": 0,
+      "published_at": "2026-12-05T05:18:06+00:00",
+      "summary": "",
+      "matched_keyword": "stock",
+      "lang": "en"
+    },
+    {
       "id": "hn:50836838",
       "title": "DeepSeek weighs $250B IPO, filing by February",
       "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
@@ -165,8 +222,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50836838"
       },
       "duration_sec": null,
-      "views": 481,
-      "comments": 449,
+      "views": 482,
+      "comments": 455,
       "published_at": "2026-12-10T11:40:19+00:00",
       "summary": "",
       "matched_keyword": "IPO",
@@ -203,7 +260,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50842707"
       },
       "duration_sec": null,
-      "views": 349,
+      "views": 350,
       "comments": 10,
       "published_at": "2026-12-10T19:11:45+00:00",
       "summary": "",
@@ -531,25 +588,6 @@
       "published_at": "2026-11-17T10:25:11+00:00",
       "summary": "",
       "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50787125",
-      "title": "Learnings from running an LLM honeypot network",
-      "url": "https://vectoral.com/blog/llm-honeypot-network",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50787125",
-        "name": "konnora",
-        "hn_url": "https://news.ycombinator.com/item?id=50787125"
-      },
-      "duration_sec": null,
-      "views": 120,
-      "comments": 21,
-      "published_at": "2026-12-06T20:02:17+00:00",
-      "summary": "",
-      "matched_keyword": "earnings",
       "lang": "en"
     },
     {

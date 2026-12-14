@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-13T17:18:34.142428+00:00",
+  "fetched_at": "2026-12-14T18:54:04.042001+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -21,6 +21,23 @@
   "subtopics": [],
   "total": 64,
   "items": [
+    {
+      "id": "rss:https://stratechery.com/2026/ai-computers/",
+      "title": "AI Computers",
+      "url": "https://stratechery.com/2026/ai-computers/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://stratechery.com/feed/",
+        "name": "Ben Thompson",
+        "feed_title": "Stratechery by Ben Thompson"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-14T11:45:43+00:00",
+      "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
+      "lang": "en"
+    },
     {
       "id": "rss:https://stratechery.com/2026/apple-apps-and-ai/",
       "title": "2026.50: Apple, Apps, and AI",
@@ -172,23 +189,6 @@
       "views": null,
       "published_at": "2026-12-03T11:00:00+00:00",
       "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
-      "title": "AWS re:Invent, Structural Security, Ergo",
-      "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://stratechery.com/feed/",
-        "name": "Ben Thompson",
-        "feed_title": "Stratechery by Ben Thompson"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-02T11:00:00+00:00",
-      "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
       "lang": "en"
     },
     {
@@ -581,7 +581,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50794287"
       },
       "duration_sec": null,
-      "views": 373,
+      "views": 374,
       "comments": 628,
       "published_at": "2026-12-07T12:12:10+00:00",
       "summary": "",
@@ -620,7 +620,7 @@
       },
       "duration_sec": null,
       "views": 53,
-      "comments": 11,
+      "comments": 12,
       "published_at": "2026-12-09T15:06:36+00:00",
       "summary": "",
       "matched_keyword": "Tesla",
@@ -679,25 +679,6 @@
       "views": 1148,
       "comments": 2344,
       "published_at": "2026-11-19T17:02:40+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50492993",
-      "title": "Nvidia director sold nearly $1B in stock weeks before the Jensen Huang scandal",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-director-sold-nearly-1b-160000846.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50492993",
-        "name": "LopRabbit",
-        "hn_url": "https://news.ycombinator.com/item?id=50492993"
-      },
-      "duration_sec": null,
-      "views": 218,
-      "comments": 58,
-      "published_at": "2026-11-14T02:21:36+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -850,6 +831,25 @@
       "views": 59,
       "comments": 66,
       "published_at": "2026-11-23T00:23:37+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50884641",
+      "title": "Bloomberg: The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50884641",
+        "name": "MilnerRoute",
+        "hn_url": "https://news.ycombinator.com/item?id=50884641"
+      },
+      "duration_sec": null,
+      "views": 32,
+      "comments": 24,
+      "published_at": "2026-12-14T03:14:37+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -1018,8 +1018,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50868864"
       },
       "duration_sec": null,
-      "views": 32,
-      "comments": 3,
+      "views": 37,
+      "comments": 6,
       "published_at": "2026-12-12T19:47:18+00:00",
       "summary": "",
       "matched_keyword": "fed",
@@ -1056,7 +1056,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50856026"
       },
       "duration_sec": null,
-      "views": 25,
+      "views": 27,
       "comments": 6,
       "published_at": "2026-12-11T17:16:47+00:00",
       "summary": "",
