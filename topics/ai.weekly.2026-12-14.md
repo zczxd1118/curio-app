@@ -1,30 +1,29 @@
 # Curio · AI · 2026-12-14
 
-> 今日 1 条头条 + 2 条备选
+> 今日 1 条头条 + 3 条备选
 
-_今天最重要的信号是 Gemini 正式 Agent 化，以及 Nvidia 内控问题引发的连锁反应。前者意味着大厂 Agent 产品进入正面竞争，后者让 AI 算力叙事从「缺卡」转向「缺信任」。另外，TSMC 的 830 倍带宽路线图和 DeepSeek 2500 亿美元 IPO 传闻，分别代表硬件与资本两端的新变量。_
+_今天最重要的信号有两个：一是 Google 把 Gemini 升级成 Agent 形态，直接对标 Meta Muse 和 Instinct，大厂 Agent 入口战正式开打；二是 Nvidia 内控爆雷、TSMC 抛出 830 倍带宽路线图，算力供应链的叙事从「缺卡」转向「缺可信度」。对你来说，Agent 产品形态和算力成本这两条线，接下来半年会反复出现。_
 
 ---
 
 ## 🌟 今日精选
 
-### 4. 多 Agent 协作实战：主 Agent 把别家官方工具当 sub-agent 用
+### 3. 多 Agent 协作实战：把别家官方工具当 sub-agent 派活，附可下载 Skill 仓库
 
 **[AI]** · ⭐⭐⭐⭐ · _卡普迪姆_
 
-这期视频演示了让一个主 Agent 把其他厂商的官方工具当成 sub-agent 调用，用 /team 和 /setup-teams 两个 Skill 派活。配套 Skill 仓库已开源在 GitHub。这是少数讲清楚「多 Agent 怎么分工」而不是只讲概念的实操内容。
+这条 12 月 5 日发布的视频讲了一个具体做法：让主 Agent 把其他厂商的官方工具当成 sub-agent 调用，用 /team 和 /setup-teams 两个 Skill 做任务分派。作者把 Skill 放在 GitHub 仓库 nagi-studio/skills，可直接下载改写。相比泛泛而谈「多 Agent 协作」，这条给了可复现的配置路径。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 视频 12 月 5 日发布，演示主 Agent 调用外部工具作为 sub-agent | 多 Agent 协作的实际稳定性如何，视频未给出失败率数据 |
-| 使用 /team 和 /setup-teams 两个 Skill 进行任务派发 | 这套 Skill 是否依赖特定模型，跨模型可用性未知 |
-| 配套 Skill 仓库开源在 github.com/nagi-studio/skills | sub-agent 调用的 token 成本是否可控，没有量化 |
-| 作者称可大幅提升效率和可玩性 | 开源仓库的维护活跃度未知，可能只是演示代码 |
-| 视频中出现的平台信息被部分打码 |  |
+| 视频演示主 Agent 调用外部官方工具作为 sub-agent 的协作模式 | 跨厂商工具作为 sub-agent 的稳定性未做长期验证 |
+| 提供 /team 与 /setup-teams 两个 Skill，源码在 github.com/nagi-studio/skills | Skill 仓库的维护活跃度与 issue 响应情况未知 |
+| 发布时间为 2026-12-05，属于近期内容 | 这种派活模式在 token 成本上是否划算，视频未给数据 |
+| 作者明确提示视频中出现的平台需自行替换 | 是否兼容 Claude Code 之外的 harness 未说明 |
 
 **📖 主编点评**
 
-你的 content-curator 如果要做多 Agent 分工（比如抓取、筛选、写作各一个），这个仓库的 /team 设计可以直接参考。重点看它怎么定义子 Agent 的输入输出边界，这比模型选择更影响稳定性。
+你的 content-curator 如果要做多 Agent 编排，这个仓库值得先 clone 下来读一遍 /team 的实现。重点看它怎么定义子任务边界和回传格式——这是多 Agent 最容易翻车的地方。
 
 📺 [打开原文](http://www.bilibili.com/video/av117734264342040)
 
@@ -32,10 +31,12 @@ _今天最重要的信号是 Gemini 正式 Agent 化，以及 Nvidia 内控问�
 
 ## 📋 备选阅读
 
-- [Claude Code 从 0 到 1 全攻略：MCP、Skill、Hooks、子智能体](http://www.bilibili.com/video/av117642291582518) —— 覆盖装环境到拆子智能体的完整流程，适合当 Claude Code 的参考手册，但内容偏教程而非新进展。
+- [Claude Code 从 0 到 1 全攻略：装环境、接 MCP、写 Skill、拆子智能体、配 Hooks](http://www.bilibili.com/video/av117642291582518) —— 11 月 19 日发布，把 Claude Code 全链路讲了一遍，适合当配置手册查，但信息密度不如直接读官方文档。
   _大模型分享员_
-- [用 Claude Code 25 天做出 1:1 基辅防空游戏](https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually) —— 20 万行代码、25 天完成，是 vibe coding 产能的极端案例，但游戏本身尚未发布。
-  _Mark Tyson_
+- [认真用 Claude Code 的人，迟早会遇见 Everything Claude Code](http://www.bilibili.com/video/av116319122885806) —— 讲 GitHub 上 116K star 的 Claude Code 配置项目，斜杠命令到 Hooks 都覆盖，但发布已 8 个月，部分内容可能过时。
+  _极客魔导师_
+- [从 0 到 1 上手多 Agent 协作工具 Orca](http://www.bilibili.com/video/av117728140597336) —— 12 月 4 日的新工具上手，Orca 知名度还低，先放备选观察，等社区反馈再决定是否深读。
+  _oil欧呦_
 
 ---
 

@@ -2,29 +2,28 @@
 
 > 今日 1 条头条 + 4 条备选
 
-_今天最重要的信号是 Gemini 正式 Agent 化，以及 Nvidia 内控问题引发的连锁反应。前者意味着大厂 Agent 产品进入正面竞争，后者让 AI 算力叙事从「缺卡」转向「缺信任」。另外，TSMC 的 830 倍带宽路线图和 DeepSeek 2500 亿美元 IPO 传闻，分别代表硬件与资本两端的新变量。_
+_今天最重要的信号有两个：一是 Google 把 Gemini 升级成 Agent 形态，直接对标 Meta Muse 和 Instinct，大厂 Agent 入口战正式开打；二是 Nvidia 内控爆雷、TSMC 抛出 830 倍带宽路线图，算力供应链的叙事从「缺卡」转向「缺可信度」。对你来说，Agent 产品形态和算力成本这两条线，接下来半年会反复出现。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Google 把 Gemini 改造成 Agent 产品，正面迎战 Meta Muse 和 Instinct
+### 1. Google 把 Gemini 改造成 Agent 形态，正面迎战 Meta Muse 与 Instinct
 
 **[大厂 AI 动态]** · ⭐⭐⭐⭐⭐ · _Ivan Mehta_
 
-Google 今天在美国、加拿大、澳大利亚和韩国上线新版 Gemini Agent，界面和交互向 Meta 的 Muse 靠拢。Google 在 Agent 产品化上落后于 Meta，这次改版是补课而非领先。对做 Agent 工具的人来说，大厂开始把「Agent」当默认形态，而不是附加功能。
+Google 今天上线新版 Gemini Agent，首批开放美国、加拿大、澳大利亚、韩国。The Verge 的报道直言这是「追赶」：Google 在 Agent 概念上并不落后，但产品化节奏被 Meta 的 Muse 抢了先。这意味着大厂 Agent 的竞争从模型能力转向入口与任务编排，Gemini 的形态变化值得你拆开看一遍。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 新版 Gemini Agent 已在美国、加拿大、澳大利亚、韩国上线 | Google 是否会把 Agent 能力开放给第三方开发者，目前未公布 |
-| Google 官方称 Gemini 将「看起来和用起来更像 Agent」 | Muse 和 Instinct 的实际用户规模未知，竞争格局尚不明朗 |
-| The Verge 指出 Google 在 Agent 产品化上落后于 Meta 的 Muse | 25% 涨价是否会影响开发者迁移，需要观察后续用量数据 |
-| Gemini Agent 有独立产品页 gemini.google/overview/agent/ | Agent 形态是否真能提升留存，还是只是 UI 换皮，尚无数据 |
-| 同日 Gemini 4 价格上调 25%，AI Studio 文档已更新 |  |
+| 新版 Gemini Agent 今日上线，首批覆盖美、加、澳、韩四国 | 尚不清楚 Agent 是否调用 Gemini 4 Neon 还是独立微调模型 |
+| The Verge 称其界面与交互向 Meta Muse 靠拢，Google 处于追赶位置 | 四国之外的上线时间表未公布，中国区大概率不在首批 |
+| TechCrunch 确认这是 Gemini 的一次「agentic makeover」，而非小版本更新 | 与 Muse、Instinct 的实际任务完成率对比尚无第三方评测 |
+| Google 官方页面 gemini.google/overview/agent/ 同步上线 | 是否开放第三方工具接入（类似 MCP）未在发布材料中说明 |
 
 **📖 主编点评**
 
-你正在做 content-curator，Gemini Agent 的交互模式值得直接拆解：它怎么组织多步任务、怎么展示中间状态。大厂把 Agent 做成默认入口后，个人 Agent 项目的差异化会落在「垂直场景 + 本地数据」上，而不是通用能力。
+你正在做 content-curator，这类大厂 Agent 的交互范式是最直接的产品参考。建议今天就把 Gemini Agent 的入口流程截图存档，重点看它如何做任务分解和确认环节——这比读十篇综述有用。
 
 📺 [打开原文](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/)
 
@@ -32,14 +31,14 @@ Google 今天在美国、加拿大、澳大利亚和韩国上线新版 Gemini Ag
 
 ## 📋 备选阅读
 
-- [Apple iOS 27.3 扩展 Siri AI 能力](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability) —— Siri AI 能力扩展，但同日 Apple 又推迟了 Siri Recap 和 Live Rewind，节奏仍然不稳。
-  _Jess Weatherbed_
-- [Stack Overflow CEO 坚称平台没死](https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex) —— 访谈里 CEO 回应 Claude Code 和 Codex 对问答社区的冲击，适合想听行业 KOL 深度对话的你。
+- [Stack Overflow CEO 访谈：坚持自己没在死，谈 AI 编程 Agent 与 Claude Code、Codex](https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex) —— The Verge Decoder 长访谈，CEO 第三次上节目，正面回应 AI 编程 Agent 对问答社区的冲击，契合你的访谈偏好。
   _Nilay Patel_
-- [Meta 被曝计划扫描数百万本书训练 AI](https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning) —— Project Vellum 买实体书用工业扫描仪数字化，可能直接销毁原书，版权争议会持续发酵。
-  _Emma Roth_
-- [Kara 融资 820 万美元用实验室钻石给 AI 芯片散热](https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/) —— 钻石导热是铜的 5 倍，Kara 想解决 AI 芯片散热瓶颈，早期但方向具体。
-  _Aditya Mehta_
+- [Apple 的 iOS 27.3 更新扩展 Siri AI 能力](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability) —— Siri AI 能力扩展，同时 Safari、Health、Apple TV 也有更新，属于常规版本迭代，增量信息有限。
+  _Jess Weatherbed_
+- [Google 把 Gemini 4 价格上调 25%](https://aistudio.google.com/docs/changelog) —— AI Studio changelog 里的价格调整，对做 Agent 成本测算的人有直接影响，但 HN 仅 39 分，讨论度低。
+  _xpl_
+- [Anthropic 调研 49 万 Claude 用户：最大诉求是 AI 安全](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) —— 49 万份问卷里用户最关心安全，样本量大，但结论偏宏观，缺少可操作细节。
+  _Anthony Ha_
 
 ---
 
