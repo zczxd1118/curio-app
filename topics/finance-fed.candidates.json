@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-14T18:54:04.042001+00:00",
+  "fetched_at": "2026-12-15T22:53:10.432653+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -16,11 +16,28 @@
     "HN · inflation": 2,
     "HN · Tesla": 3,
     "HN · finance": 16,
-    "HN · fed": 13
+    "HN · fed": 12
   },
   "subtopics": [],
-  "total": 64,
+  "total": 63,
   "items": [
+    {
+      "id": "rss:https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/",
+      "title": "The Lakers RSN Deal, The MLB Lockout",
+      "url": "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://stratechery.com/feed/",
+        "name": "Ben Thompson",
+        "feed_title": "Stratechery by Ben Thompson"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-15T11:00:00+00:00",
+      "summary": "The Lakers might lose their RSN deal; the reasons explain another big sports story: the MLB lockout. Free distribution changes everything.",
+      "lang": "en"
+    },
     {
       "id": "rss:https://stratechery.com/2026/ai-computers/",
       "title": "AI Computers",
@@ -172,23 +189,6 @@
       "views": null,
       "published_at": "2026-12-04T11:34:51+00:00",
       "summary": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
-      "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
-      "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://stratechery.com/feed/",
-        "name": "Ben Thompson",
-        "feed_title": "Stratechery by Ben Thompson"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T11:00:00+00:00",
-      "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
       "lang": "en"
     },
     {
@@ -627,6 +627,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50897197",
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50897197",
+        "name": "LelouBil",
+        "hn_url": "https://news.ycombinator.com/item?id=50897197"
+      },
+      "duration_sec": null,
+      "views": 306,
+      "comments": 77,
+      "published_at": "2026-12-14T21:12:33+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
       "id": "hn:50754549",
       "title": "Personal Finance in Claude",
       "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
@@ -715,7 +734,7 @@
       },
       "duration_sec": null,
       "views": 206,
-      "comments": 97,
+      "comments": 98,
       "published_at": "2026-12-05T21:20:56+00:00",
       "summary": "",
       "matched_keyword": "finance",
@@ -798,25 +817,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50505905",
-      "title": "Jensen Huang allegedly manufactured the GPU shortage",
-      "url": "https://wccftech.com/jensen-huang-financed-ai-startups-absorb-excess-silicon/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50505905",
-        "name": "bobsoap",
-        "hn_url": "https://news.ycombinator.com/item?id=50505905"
-      },
-      "duration_sec": null,
-      "views": 66,
-      "comments": 62,
-      "published_at": "2026-11-15T10:53:50+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
       "id": "hn:50605699",
       "title": "'It's greed': Zohran Mamdani blasts Amazon over new $5 fee hike in NYC",
       "url": "https://finance.yahoo.com/economy/policy/articles/greed-zohran-mamdani-blasts-amazon-121000124.html",
@@ -848,7 +848,7 @@
       },
       "duration_sec": null,
       "views": 32,
-      "comments": 24,
+      "comments": 27,
       "published_at": "2026-12-14T03:14:37+00:00",
       "summary": "",
       "matched_keyword": "finance",
@@ -943,7 +943,7 @@
       },
       "duration_sec": null,
       "views": 448,
-      "comments": 355,
+      "comments": 356,
       "published_at": "2026-12-10T04:24:35+00:00",
       "summary": "",
       "matched_keyword": "fed",
@@ -1007,6 +1007,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50867840",
+      "title": "An offline computer fed through a webcam data diode",
+      "url": "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50867840",
+        "name": "dverlaeckt80",
+        "hn_url": "https://news.ycombinator.com/item?id=50867840"
+      },
+      "duration_sec": null,
+      "views": 62,
+      "comments": 23,
+      "published_at": "2026-12-12T18:08:10+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
       "id": "hn:50868864",
       "title": "Verifying All Swiss Federal and Cantonal Law with Lean",
       "url": "https://mancap314.github.io/swiss-law-audit.html",
@@ -1018,7 +1037,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50868864"
       },
       "duration_sec": null,
-      "views": 37,
+      "views": 38,
       "comments": 6,
       "published_at": "2026-12-12T19:47:18+00:00",
       "summary": "",
@@ -1078,44 +1097,6 @@
       "views": 20,
       "comments": 1,
       "published_at": "2026-11-22T20:09:16+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50606872",
-      "title": "H-1B Visa Workers Are Fed Up and Abandoning American Tech Jobs",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-20/h-1b-visa-delays-and-trump-rules-force-tech-workers-to-leave-us",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50606872",
-        "name": "nreece",
-        "hn_url": "https://news.ycombinator.com/item?id=50606872"
-      },
-      "duration_sec": null,
-      "views": 14,
-      "comments": 2,
-      "published_at": "2026-11-23T02:39:48+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50685251",
-      "title": "Feds shut $6B Indiana lender in biggest bank failure in over two years",
-      "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50685251",
-        "name": "panny",
-        "hn_url": "https://news.ycombinator.com/item?id=50685251"
-      },
-      "duration_sec": null,
-      "views": 14,
-      "comments": 1,
-      "published_at": "2026-11-29T05:23:51+00:00",
       "summary": "",
       "matched_keyword": "fed",
       "lang": "en"

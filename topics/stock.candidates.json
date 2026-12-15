@@ -2,7 +2,7 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-14T18:53:56.328055+00:00",
+  "fetched_at": "2026-12-15T22:53:02.571965+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -10,7 +10,7 @@
   "source_stats": {
     "华尔街见闻 API": 0,
     "HN · stock market": 10,
-    "HN · IPO": 20,
+    "HN · IPO": 19,
     "HN · earnings": 0,
     "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
@@ -18,7 +18,7 @@
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 50,
+  "total": 49,
   "items": [
     {
       "id": "hn:50779630",
@@ -222,7 +222,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50836838"
       },
       "duration_sec": null,
-      "views": 482,
+      "views": 483,
       "comments": 455,
       "published_at": "2026-12-10T11:40:19+00:00",
       "summary": "",
@@ -434,25 +434,6 @@
       "views": 25,
       "comments": 10,
       "published_at": "2026-11-18T17:54:16+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50507517",
-      "title": "A Human Reads the Anthropic IPO Filing",
-      "url": "https://www.nytimes.com/2026/11/15/business/anthropic-ipo-filing-prospectus.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50507517",
-        "name": "saikatsg",
-        "hn_url": "https://news.ycombinator.com/item?id=50507517"
-      },
-      "duration_sec": null,
-      "views": 23,
-      "comments": 10,
-      "published_at": "2026-11-15T15:18:06+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
