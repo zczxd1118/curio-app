@@ -2,7 +2,7 @@
 
 > 今日 1 条头条 + 3 条备选
 
-_今天最重要的信号有两个：一是 Anthropic 内部 AI Agent 数量已达员工 8 倍（43,000 个），Agent 规模化从概念进入生产；二是 Nvidia 因内控重大缺陷推迟季报、同时暂停对华 AI 芯片出货，AI 算力叙事进入监管与财务双重压力测试。对做 Agent 项目的你，前者是直接可借鉴的工程范式，后者是必须理解的产业背景。_
+_今天最重要的信号是 Anthropic 内部 AI Agent 数量已达员工的 8 倍（43,000 个），且 99% 内部消息由 Agent 生成——Agent 规模化不再是概念，而是正在发生的组织形态。另一条线是 Nvidia 在监管压力下主动暂停对华 AI 芯片出货，同时 DeepSeek 被曝考虑 2500 亿美元 IPO，算力地缘与资本叙事正在重新定价。_
 
 ---
 
@@ -12,7 +12,7 @@ _今天最重要的信号有两个：一是 Anthropic 内部 AI Agent 数量已�
 
 **[AI]** · ⭐⭐⭐ · _大模型分享员_
 
-目前最贴近你技术栈的 Claude Code 全流程教程，覆盖 MCP/Skill/Hooks/子 Agent，但发布时间较早、非本周首发，放备选。
+覆盖 Claude Code 全链路的中文教程，含 MCP/Skill/Hooks/子 Agent，工程细节密度高，但发布时间稍早（11-19）。
 
 📺 [打开原文](http://www.bilibili.com/video/av117642291582518)
 
@@ -20,12 +20,12 @@ _今天最重要的信号有两个：一是 Anthropic 内部 AI Agent 数量已�
 
 ## 📋 备选阅读
 
-- [DeepSeek Harness 实测对比 Claude Code：同一模型，工具链差距比想象大](http://www.bilibili.com/video/av117100337236191) —— 用同一 DeepSeek 模型对比两套 Harness，讨论插件化、缓存命中与流程记录，工程细节够，但播放量低、非首发。
+- [DeepSeek Harness 实测 vs Claude Code：同一模型下工具链差距有多大](http://www.bilibili.com/video/av117100337236191) —— 用同一 DeepSeek Pro 模型对比两个 harness，直接回答“模型重要还是工具链重要”，实测向内容，值得看。
   _程序员晓刘_
-- [从零实现自己的 Agent 第十一期：多 Agent 协作（附 GitHub 源码）](http://www.bilibili.com/video/av117496514418485) —— 带教学仓库的多 Agent 协作实战，和今天 Anthropic 43,000 Agent 头条呼应，但系列课非本周新事。
+- [从零实现自己的 agent 第十一期：多 agent 协作（附教学仓库）](http://www.bilibili.com/video/av117496514418485) —— 有 GitHub 教学仓库的多 Agent 协作实战，和今天头条 Anthropic 43,000 Agent 的叙事直接呼应。
   _小单说AI_
-- [Claude Code 接入微信：cc-connect 一行命令实现手机远程开发](http://www.bilibili.com/video/av116350093694897) —— cc-connect 把 Claude Code 接进即时通讯做远程调用，玩法新颖但偏工具技巧，非本周进展。
-  _下班学AI_
+- [Cursor 助手｜本地实现 Cursor 官方服务，BYOK 永久免费](http://www.bilibili.com/video/av116415373778266) —— 本地实现 Cursor 的 bidi+runSSE gRPC 服务，支持 OpenAI/Anthropic 接口，local-first 思路有工程参考价值。
+  _leookun_
 
 ---
 
