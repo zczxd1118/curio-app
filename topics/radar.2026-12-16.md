@@ -1,73 +1,74 @@
 # Curio 趋势雷达 · 2026-12-16
 
-> 你的私人主编 · 今日跨域精选 5 条头条 + 16 条备选
+> 你的私人主编 · 今日跨域精选 5 条头条 + 17 条备选
 
-_今天最重要的信号是“AI 基础设施的财务与政治风险”同时升温：Nvidia 因内部控制缺陷推迟季报、对华出货暂停，TSMC 宣布 220 亿美元德州扩产；同时 Anthropic 内部 Agent 数量达到员工的 8 倍，AI Agent 从演示走向大规模生产。对做 Agent 项目的你，今天该看的是“Agent 工程化”和“算力供应链的裂缝”。_
+_今天最重要的信号有两个：一是 Anthropic 内部 AI Agent 数量达到员工 8 倍（43,000 个），Agent 规模化协作从概念变成可量化事实；二是 Nvidia 因内部控制重大缺陷推迟季报，叠加对华芯片出口暂停，AI 算力叙事进入财务与合规双重压力测试期。_
 
 ---
 
 ## 🌟 AI 算力 / 半导体
 
-### 1. Anthropic 内部 Agent 数量达到员工的 8 倍：43,000 个 Agent 承担 99% 内部消息
+### 1. Anthropic 内部 AI Agent 数量达员工 8 倍：43,000 个 Agent 完成多年期项目，生成 99% 内部消息
 
-**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _Andrew Heinzman / Tom's Hardware_
+**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _Andrew Heinzman_
 
-Anthropic 披露其内部运行着约 43,000 个 AI Agent，是员工数量的 8 倍，这些 Agent 生成了公司 99% 的内部消息，并把原本需要数年的项目压缩到几个月完成。这不是产品发布，而是一个“Agent 原生公司”的运营样本——它说明多 Agent 协作的瓶颈已经从模型能力转向编排、权限与审计。
+Anthropic 披露其内部 Agent 工作力已达 43,000 个，是员工数的 8 倍，且这些 Agent 生成了公司 99% 的内部消息。多年期项目被压缩到数月完成，说明多 Agent 协作的工程范式已经从实验走向生产。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Anthropic 内部 Agent 数量约 43,000 个，员工数约 5,000 余人，比例约 8:1 | “8:1”是否包含测试/临时 Agent，口径未完全公开 |
-| 这些 Agent 生成公司 99% 的内部消息，并参与多年度项目的执行 | 99% 内部消息是否意味着人类决策被边缘化，尚无独立审计 |
-| 多 Agent 协作使部分多年期项目在数月内完成 | 多 Agent 协作的失败率与回滚机制未披露 |
-| 该数据来自 Tom's Hardware 对 Anthropic 内部实践的报道 | 该模式能否复制到非 AI 公司，仍属未知 |
+| Anthropic 内部运行 43,000 个 AI Agent，员工数约 5,400，比例 8:1 | 43,000 这个数字是否包含测试/临时 Agent，口径未披露 |
+| Agent 生成公司 99% 的内部消息 | 99% 内部消息是否意味着人类沟通被大幅压缩，组织形态变化尚不明朗 |
+| 多年期项目在数月内完成，速度与准确率均有提升 | 多 Agent 协作的可靠性在外部客户场景能否复现，尚无第三方验证 |
+| 改进来自 Agent 群体协作机制的新理解，而非单纯模型升级 | 这种密度是否可持续，还是 Anthropic 特有的高算力投入结果 |
 
 **📖 主编点评**
 
-你应该把 content-curator 的 Agent 编排从“单 Agent + 工具”升级为“主 Agent + 子 Agent + 审计日志”的结构，并记录每次 Agent 调用的输入输出。Anthropic 的样本说明：Agent 数量不是问题，权限边界和可追溯性才是。
+你正在做 content-curator 这个个人 Agent 项目，Anthropic 的 8:1 比例是一个可引用的标杆数字。建议你拆解它的多 Agent 协作机制（分工、消息路由、结果校验），对照自己的子 Agent 设计，看哪些模式可以低成本复刻。
 
 📺 [打开原文](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages)
 
 ---
 
-### 2. Nvidia 暂停对华 AI 芯片出货并取消 RTX Pro 5500 服务器计划，同时因内控缺陷推迟季报
+### 2. Nvidia 因内部控制重大缺陷推迟季报，叠加对华芯片出口暂停，算力叙事进入压力测试
 
-**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _Jowi Morales / Tom's Hardware_
+**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _recsv-heredoc_
 
-Nvidia 悄悄暂停了 L20、RTX Pro 5000 和 RTX Pro 6000D 对华出货，并通知客户取消原定的 RTX Pro 5500 服务器；同期公司因“内部控制重大缺陷”推迟季报。两件事叠加，说明 Nvidia 的中国业务与财务披露同时进入高压期，算力供应链的“合规折价”正在显性化。
+Nvidia 推迟季度财报，理由是内部控制存在重大缺陷（material weaknesses）。同一周内，公司还暂停了 L20、RTX Pro 5000、RTX Pro 6000D 的对华出货，并取消 RTX Pro 5500 服务器计划。财务合规与地缘政治两条线同时收紧。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Nvidia 暂停 L20、RTX Pro 5000、RTX Pro 6000D 对华出货，未发公告 | 暂停出货是临时合规审查还是长期战略收缩，未明确 |
-| 公司通知客户取消原计划的 RTX Pro 5500 服务器 | 内控缺陷是否影响后续财报可信度，尚待审计结论 |
-| Nvidia 因内部控制重大缺陷推迟季度报告 | 中国客户是否会加速转向华为 Ascend 等替代方案，需观察 |
-| 美国国会就 Nvidia 对华业务与国家安全举行听证 | RTX Pro 5500 取消是否波及其他区域产品线，未知 |
+| Nvidia 因内部控制重大缺陷推迟季报，已向 SEC 提交 10-Q 相关文件 | 内部控制缺陷的具体范围未披露，是否影响历史财报数字尚不明确 |
+| 公司暂停对华出口 L20、RTX Pro 5000、RTX Pro 6000D，未发公告 | 对华出口暂停是临时合规动作还是长期战略收缩，公司未表态 |
+| 取消原计划的 RTX Pro 5500 服务器产品线 | 黄仁勋个人争议是否会影响 Nvidia 的政府关系与出口许可审批 |
+| 美国国会就黄仁勋国家安全问题举行听证，议员称其“故意视而不见” | 算力需求端是否因此转向 Broadcom 等定制芯片厂商，尚待订单数据验证 |
+| Reuters/Ipsos 民调显示美国民众对黄仁勋与 AI 态度转冷 |  |
 
 **📖 主编点评**
 
-如果你在 content-curator 里接入了任何依赖 Nvidia 云 API 或国内可购 GPU 的推理服务，今天应该检查供应商的合规声明与备选算力。Nvidia 的“合规折价”会传导到所有下游 AI 产品的成本与可用性。
+如果你在跟踪 AI 算力产业链，Nvidia 的季报推迟是一个需要盯住的信号：它可能改变市场对“算力无限需求”的定价假设。建议你把 Broadcom 定制 AI 芯片和 DeepSeek 用华为 Ascend 训练这两条线放在一起看，判断算力供给是否在去 Nvidia 化。
 
-📺 [打开原文](https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business)
+📺 [打开原文](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)
 
 ---
 
 ## 🌟 大厂 AI 动态
 
-### 3. 新型网络攻击瞄准编码 Agent：通过篡改配置文件在每次会话启动时注入
+### 3. 新型网络攻击瞄准编码 Agent：通过篡改配置文件，在每次会话启动时注入恶意指令
 
-**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _Russell Brandom / TechCrunch_
+**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _Russell Brandom_
 
-一种新的攻击方式正在针对编码 Agent：恶意代码修改目标项目的配置文件，而 Agent 每次启动会话都会读取这些配置，从而在无感知的情况下执行攻击者指令。这标志着 Agent 安全从“模型越狱”转向“工作区投毒”，对任何用 Claude Code、Cursor 或自建 Agent 的开发者都是直接风险。
+一种新的攻击方式正在针对编码 Agent：攻击者修改目标项目的配置文件，而 Agent 每次启动会话都会读取这些文件，从而被注入恶意指令。这暴露了 Agent 工作流中一个被忽视的攻击面——配置即代码，也即攻击入口。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 攻击通过修改目标项目的配置文件实现 | 受影响的具体 Agent 产品与版本尚未完全披露 |
-| 编码 Agent 每次启动会话都会读取这些配置文件 | 攻击是否已在实际项目中造成数据泄露，未知 |
-| 该攻击模式由 TechCrunch 报道，针对编码 Agent 生态 | 配置文件签名或只读挂载能否完全防御，待验证 |
-| 攻击不依赖模型漏洞，而是利用 Agent 的配置读取机制 | 该攻击是否与近期 AI 驱动的网络攻击潮有关，尚无定论 |
+| 攻击通过篡改配置文件实现，Agent 每次会话启动时读取 | 受影响的具体 Agent 产品（Claude Code / Cursor / Codex）未点名 |
+| 目标包括使用编码 Agent 的开发者环境 | 攻击是否已被实际利用、影响范围多大，尚无数据 |
+| 攻击方式不依赖模型漏洞，而是利用 Agent 的配置加载机制 | 配置文件签名校验或权限隔离能否根治，尚无厂商回应 |
+| TechCrunch 报道称这是一种“新型”攻击，尚未大规模扩散 | 个人开发者项目是否属于高价值目标，风险等级待评估 |
 
 **📖 主编点评**
 
-你应该立刻检查 content-curator 的 Agent 配置目录：把敏感配置设为只读、对配置文件做哈希校验、并在每次会话启动时打印配置摘要。Agent 的便利来自“自动读取配置”，风险也来自同一处。
+你的 content-curator 项目如果让 Agent 读取本地配置文件或环境变量，这就是一个需要立刻检查的攻击面。建议你给 Agent 的配置加载加一层校验（比如只允许白名单路径、对关键配置做哈希校验），并在项目 README 里写清楚信任边界。
 
 📺 [打开原文](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
 
@@ -77,20 +78,20 @@ Nvidia 悄悄暂停了 L20、RTX Pro 5000 和 RTX Pro 6000D 对华出货，并�
 
 ### 4. DeepSeek 考虑 2500 亿美元估值 IPO，计划 2 月初提交文件
 
-**[股票]** · ⭐⭐⭐⭐ · _Reuters / Hacker News_
+**[股票]** · ⭐⭐⭐⭐ · _ftchd_
 
-Reuters 报道 DeepSeek 正在评估以约 2500 亿美元估值进行 IPO，并计划在 2 月初提交文件。若成真，这将是继 Anthropic 之后 AI 模型公司最大规模的公开市场动作，也会把“中国 AI 资产”的定价权第一次放到全球投资者面前。
+Reuters 报道 DeepSeek 正在权衡以 2500 亿美元估值 IPO，计划在 2 月初提交文件。这是中国 AI 公司迄今最大规模的上市动作，也发生在 Anthropic IPO 破发、纳斯达克回吐全年涨幅的背景下。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| DeepSeek 正在评估约 2500 亿美元估值的 IPO | 2500 亿美元估值是否包含政府背景资金，未披露 |
-| 计划在 2 月初提交上市文件 | 上市地（港股/美股/科创板）尚未确定 |
-| 消息来自 Reuters 援引知情人士 | Anthropic 破发后，市场是否愿意给中国 AI 公司同等溢价，存疑 |
-| DeepSeek 近期刚发布 V4.1-Flash，并混合使用 Nvidia 与华为 Ascend 训练 | IPO 时间表可能因监管审查而推迟 |
+| DeepSeek 考虑 2500 亿美元估值 IPO，计划 2 月初提交文件 | 2500 亿美元估值是否已与承销商敲定，还是早期意向 |
+| 消息来自 Reuters 援引知情人士 | 在 AI 板块抛售背景下，IPO 窗口是否仍然开放 |
+| DeepSeek 最新模型 V4.1-Flash 在 Nvidia 与华为 Ascend 950DT 上联合训练 | DeepSeek 的华为 Ascend 训练比例是否会影响其估值叙事 |
+| Anthropic IPO 后股价跌破 83 美元发行价，纳斯达克回吐 2026 年全部涨幅 | 中国监管对 AI 公司境外上市的审批节奏尚不明确 |
 
 **📖 主编点评**
 
-你不需要交易，但应该把 DeepSeek 的 IPO 文件当作一份“中国 AI 公司成本结构”的公开教材：训练算力来源、推理定价、Agent 产品收入都会在里面。2 月文件出来时，值得花 30 分钟读招股书的风险因素章节。
+如果你关注 AI 公司的资本周期，DeepSeek 的 IPO 时间表是一个关键节点：它会是“中国 AI 资产定价”的第一个公开市场锚。建议你把 Anthropic 破发和 DeepSeek 递表放在同一条时间线上看，判断 AI 估值是在挤泡沫还是在换叙事。
 
 📺 [打开原文](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
 
@@ -98,24 +99,24 @@ Reuters 报道 DeepSeek 正在评估以约 2500 亿美元估值进行 IPO，并�
 
 ## 🌟 金融
 
-### 5. Claude 上线个人财务功能：Agent 开始接管你的账单与预算
+### 5. 美国众议院提出《Safe AI Act》草案：拟对前沿 AI 模型实施联邦级监管
 
-**[金融]** · ⭐⭐⭐⭐ · _Anthropic / Hacker News_
+**[金融]** · ⭐⭐⭐⭐ · _freakynit_
 
-Anthropic 在 Claude 中推出 Personal Finance 功能，让用户把账单、预算和账户数据交给 Claude 处理。这是大模型公司第一次把“个人财务 Agent”做成官方功能，也意味着 Agent 的权限边界从代码工作区扩展到真实资产。
+众议员 Sara Jacobs 办公室发布《Safe AI Act》草案 PDF，拟对前沿 AI 模型建立联邦监管框架。这是继四州联合起诉 AI 公司之后，联邦层面的立法动作，监管路径从州级诉讼向联邦立法迁移。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Claude 上线 Personal Finance 功能 | 财务数据的存储与加密方式未详细披露 |
-| 功能面向个人用户，处理账单、预算等财务数据 | 是否接入银行 API 或仅支持手动导入，尚不明确 |
-| 由 Anthropic 官方发布，非第三方插件 | Agent 执行支付或转账的权限边界未说明 |
-| 该功能在 Hacker News 获得 217 点讨论 | 该功能是否会在欧盟等监管严格地区上线，未知 |
+| 《Safe AI Act》草案 PDF 已发布在众议员 Sara Jacobs 官网 | 草案是否进入委员会审议、能否通过，尚无时间表 |
+| 草案拟对前沿 AI 模型实施联邦级监管 | “前沿模型”的界定标准与合规成本尚未明确 |
+| 同一周内，四个州起诉 OpenAI、Anthropic、Google、Meta、SpaceX，称 AI 开发属“超危险活动” | 州级诉讼与联邦立法是否会形成监管冲突 |
+| HN 上该草案获得 448 点讨论 | 对开源模型与闭源模型是否区别对待，草案细节待读 |
 
 **📖 主编点评**
 
-你可以把 Personal Finance 当作一个“Agent 权限设计”的参考案例：它如何展示数据来源、如何确认操作、如何回滚。做 content-curator 时，任何涉及用户数据的 Agent 动作都应该有类似的确认层。
+你在做个人 Agent 项目，短期不受联邦监管影响，但《Safe AI Act》的“前沿模型”定义值得你读一遍原文：如果未来个人开发者调用前沿模型需要额外合规声明，你的产品设计要提前留出接口。建议你把草案 PDF 存下来，周末花 20 分钟扫一遍关键条款。
 
-📺 [打开原文](https://claude.com/resources/articles/introducing-personal-finance-in-claude)
+📺 [打开原文](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
 
 ---
 
@@ -123,53 +124,55 @@ Anthropic 在 Claude 中推出 Personal Finance 功能，让用户把账单、�
 
 ### AI
 
-- [Claude Code 从 0 到 1 全攻略：MCP / SubAgent / Agent Skill / Hook / 上下文处理](http://www.bilibili.com/video/av115954889596221) —— B 站最系统的 Claude Code 工程化教程，含 MCP、SubAgent、Hook 的时间戳，适合当工具书而非头条。
+- [Claude Code 从 0 到 1 全攻略：MCP / SubAgent / Agent Skill / Hook / 图片 / 上下文处理 / 后台任务](http://www.bilibili.com/video/av115954889596221) —— 时间戳详细、覆盖 MCP/SubAgent/Skill/Hook 全链路，但发布于 1 月，时效性偏旧，放备选池供你查漏补缺。
   _马克的技术工作坊_
-- [Claude(Code)桌面 APP 全攻略：顶级 Agent 软件长什么样](http://www.bilibili.com/video/av117580048108571) —— Claude 桌面端把 Code、Design、Cowork 收进一个客户端，适合看 Agent 产品的形态演进。
+- [Claude Code 从 0 到 1 全攻略：装环境、设权限、接 MCP、写可复用技能、拆子智能体、配自动钩子](http://www.bilibili.com/video/av117642291582518) —— 11 月新发，按真实操作演示 MCP/Skill/Hooks/子智能体，比 1 月版更新，但标题与上一条高度重叠，暂列备选。
+  _大模型分享员_
+- [Claude(Code) 桌面 APP 保姆级全攻略：Claude Code 已进化为桌面客户端完全体](http://www.bilibili.com/video/av117580048108571) —— 11 月新发，讲 Claude Desktop 整合 Claude Code/Design/Cowork 后的形态，适合你评估桌面端 Agent 工作流。
   _技术爬爬虾_
-- [从零实现自己的 Agent 第十一期：多 Agent 协作](http://www.bilibili.com/video/av117496514418485) —— 带 GitHub 源码的多 Agent 协作教学，和今天 Anthropic 的 8:1 数据形成对照。
-  _小单说 AI_
-- [DeepSeek Harness 实测 vs Claude Code：工具链对最终效果的影响](http://www.bilibili.com/video/av117100337236191) —— 同一模型在不同 Harness 下的对比，回答“模型重要还是工具链重要”。
-  _程序员晓刘_
+- [从零实现自己的 agent 第十一期：多 agent 协作](http://www.bilibili.com/video/av117496514418485) —— 带 GitHub 源码的多 Agent 协作教学，与今日头条 Anthropic 8:1 话题直接相关，但播放量低、系列第 11 期，放备选。
+  _小单说AI_
+- [【AI 时代的 STM32 教程】AI Agent 初体验：用 STM32C5DevSkills 让 AI 完成工程创建、配置、编译烧录](http://www.bilibili.com/video/av117529699682124) —— 电子信息工程背景的你能直接对上：Agent 操作嵌入式工具链的真实案例，10 月发布，放备选池。
+  _keysking_
 
 ### AI 算力 / 半导体
 
-- [TSMC 宣布 220 亿美元德州 Brazos County 扩产](https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county) —— 州政府官方公告，220 亿美元扩产，是今天最硬的半导体产能事实。
-  _Texas Governor's Office / HN_
-- [DeepSeek V4.1-Flash 在华为 Ascend 950DT 与 Nvidia GPU 上联合训练](https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor) —— 国产算力混合训练的实证，模型自己写 Ascend kernel 提速 3.57 倍。
-  _Shane Downing / Tom's Hardware_
-- [Google Antigravity 被曝 3.5 小时写 287GB 到 SSD，吃掉 20% 寿命](https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking) —— Agent 后台任务写放大问题的真实案例，已打补丁，值得检查你的本地 Agent。
-  _Andrew Heinzman / Tom's Hardware_
-- [SK Hynix 拟投 31 亿美元在日本建首个封装厂与研发中心](https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns) —— HBM 封装产能的全球再布局，31 亿美元、放弃全晶圆厂只做后端。
-  _Anton Shilov / Tom's Hardware_
+- [DeepSeek 最新 V4.1-Flash 在华为 Ascend 950DT 与 Nvidia GPU 上联合训练，模型可写 Ascend kernel 提速 3.57 倍](https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor) —— 中国模型去 Nvidia 化的硬证据，3.57 倍 kernel 提速有数字，但属于头条 Nvidia 压力测试的配套线，放备选。
+  _Shane Downing_
+- [Google Antigravity AI 工具被曝 3.5 小时写 287GB 到 SSD，吃掉 20% 硬盘寿命，已打补丁](https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking) —— Agent 后台任务写放大到伤硬盘，工程细节足，但属于单一工具 bug，放备选提醒你检查本地 Agent 的磁盘写入。
+  _Andrew Heinzman_
+- [SK Hynix 拟投 31 亿美元在日本建首个芯片封装厂与研发中心](https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns) —— 先进封装产能继续向日本集中，31 亿美元数字明确，但属产业布局增量，放备选。
+  _Anton Shilov_
+- [Samsung 据报将 48GB HBM4E 量产提前至 2027 年 3 月，比原计划早三个月](https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts) —— HBM4E 竞赛提前，但“据报”性质强、影响在 2027，放备选池跟踪。
+  _Shane Downing_
 
 ### 大厂 AI 动态
 
-- [Gemini 的 computer use 在 Mac 上免费开放](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free) —— 桌面 Agent 的免费化信号，后台窗口运行并带实时预览。
-  _Stevie Bonifield / The Verge_
-- [四州起诉 OpenAI、Anthropic、Google、Meta 等，要求停止“超危险”AI 开发](https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity) —— 用“超危险活动”侵权理论起诉 AI 公司，监管路径的新尝试。
-  _Robert Hart / The Verge_
-- [Adobe 允许 Photoshop / Lightroom 用户关闭生成式 AI](https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/) —— 摄影师抗议后的产品让步，AI 功能“可关闭”可能成为默认要求。
-  _Ivan Mehta / TechCrunch_
+- [Gemini 的 computer use 在 Mac 上免费开放：后台窗口运行，带实时预览](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free) —— 桌面 Agent 能力免费化，对个人 Agent 项目有参考价值，但属产品更新而非产业级信号，放备选。
+  _Stevie Bonifield_
+- [ChatGPT 的 Skydive 语音控制模式上手：AI 电脑未来的一次狂野预演](https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on) —— 语音控制 Agent 的实测评测，体验细节多，但属 hands-on 而非发布，放备选。
+  _Allison Johnson_
+- [四州起诉 OpenAI、Anthropic、Google、Meta、SpaceX，要求叫停“超危险”AI 开发](https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity) —— 与头条《Safe AI Act》同属监管线，州级诉讼是联邦立法的前奏，放备选避免同题重复。
+  _Robert Hart_
 
 ### 股票
 
-- [Nvidia 的 Unwind：当 AI 融资开始反向](https://www.netinterest.co/p/nvidias-unwind) —— 把 Nvidia 的财务与供应链变化放进信贷周期里看，长文，适合周末读。
-  _Marc Rubinstein / Net Interest_
-- [Anthropic 破发后，华尔街预计其 9000 亿美元承诺债务为垃圾级](https://www.wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d) —— AI 公司的债务融资成本开始显性化，和 DeepSeek IPO 对照看。
-  _WSJ / Hacker News_
+- [Nvidia's Unwind：当 AI 融资开始反向](https://www.netinterest.co/p/nvidias-unwind) —— Net Interest 深度长文，讲 AI 融资从顺风转逆风，与头条 Nvidia 季报推迟互补，放备选供周末深读。
+  _Marc Rubinstein_
+- [Anthropic IPO 后跌破 83 美元发行价，华尔街 4 万亿美元 AI 市值蒸发](https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90) —— AI 估值回调的核心事实，但发生在 11 月、已多次出现，放备选作为 DeepSeek IPO 的背景参照。
+  _qlte_
 
 ### 金融
 
-- [美联储担心 AI Agent 可能触发银行挤兑](https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566) —— Agent 集体行动的系统性风险，监管视角的早期信号。
-  _Gizmodo / Hacker News_
-- [法国财政部信息系统遭未授权访问](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/) —— 政府金融系统的安全事件，官方公告，细节有限但值得记录。
-  _French Ministry of Finance / Hacker News_
+- [法国财政部信息系统遭未授权访问](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/) —— 主权级金融系统被入侵，官方公告原文，但细节有限，放备选跟踪后续。
+  _LelouBil_
+- [Claude 上线 Personal Finance：在对话里管个人财务](https://claude.com/resources/articles/introducing-personal-finance-in-claude) —— Anthropic 把 Agent 伸向个人金融场景，与你的个人 Agent 项目方向相关，但属产品公告，放备选。
+  _alwillis_
 
 ### 电子信息与芯片
 
-- [Jensen Huang 在情报委员会听证中承认更多涉外关系，引发安全许可担忧](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html) —— Nvidia CEO 的政治风险升级，和 Nvidia 推迟季报、暂停对华出货同一条线。
-  _NYT / Hacker News_
+- [黄仁勋在情报委员会听证中承认与更多外国女性有染，引发安全许可担忧](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html) —— Nvidia 政治风险的个人线，与头条季报推迟同源，但属八卦性事实，放备选不占头条位。
+  _jbegley_
 
 ---
 

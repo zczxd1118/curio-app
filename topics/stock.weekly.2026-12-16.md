@@ -2,7 +2,7 @@
 
 > 今日 1 条头条 + 2 条备选
 
-_今天最重要的信号是“AI 基础设施的财务与政治风险”同时升温：Nvidia 因内部控制缺陷推迟季报、对华出货暂停，TSMC 宣布 220 亿美元德州扩产；同时 Anthropic 内部 Agent 数量达到员工的 8 倍，AI Agent 从演示走向大规模生产。对做 Agent 项目的你，今天该看的是“Agent 工程化”和“算力供应链的裂缝”。_
+_今天最重要的信号有两个：一是 Anthropic 内部 AI Agent 数量达到员工 8 倍（43,000 个），Agent 规模化协作从概念变成可量化事实；二是 Nvidia 因内部控制重大缺陷推迟季报，叠加对华芯片出口暂停，AI 算力叙事进入财务与合规双重压力测试期。_
 
 ---
 
@@ -10,20 +10,20 @@ _今天最重要的信号是“AI 基础设施的财务与政治风险”同时�
 
 ### 4. DeepSeek 考虑 2500 亿美元估值 IPO，计划 2 月初提交文件
 
-**[股票]** · ⭐⭐⭐⭐ · _Reuters / Hacker News_
+**[股票]** · ⭐⭐⭐⭐ · _ftchd_
 
-Reuters 报道 DeepSeek 正在评估以约 2500 亿美元估值进行 IPO，并计划在 2 月初提交文件。若成真，这将是继 Anthropic 之后 AI 模型公司最大规模的公开市场动作，也会把“中国 AI 资产”的定价权第一次放到全球投资者面前。
+Reuters 报道 DeepSeek 正在权衡以 2500 亿美元估值 IPO，计划在 2 月初提交文件。这是中国 AI 公司迄今最大规模的上市动作，也发生在 Anthropic IPO 破发、纳斯达克回吐全年涨幅的背景下。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| DeepSeek 正在评估约 2500 亿美元估值的 IPO | 2500 亿美元估值是否包含政府背景资金，未披露 |
-| 计划在 2 月初提交上市文件 | 上市地（港股/美股/科创板）尚未确定 |
-| 消息来自 Reuters 援引知情人士 | Anthropic 破发后，市场是否愿意给中国 AI 公司同等溢价，存疑 |
-| DeepSeek 近期刚发布 V4.1-Flash，并混合使用 Nvidia 与华为 Ascend 训练 | IPO 时间表可能因监管审查而推迟 |
+| DeepSeek 考虑 2500 亿美元估值 IPO，计划 2 月初提交文件 | 2500 亿美元估值是否已与承销商敲定，还是早期意向 |
+| 消息来自 Reuters 援引知情人士 | 在 AI 板块抛售背景下，IPO 窗口是否仍然开放 |
+| DeepSeek 最新模型 V4.1-Flash 在 Nvidia 与华为 Ascend 950DT 上联合训练 | DeepSeek 的华为 Ascend 训练比例是否会影响其估值叙事 |
+| Anthropic IPO 后股价跌破 83 美元发行价，纳斯达克回吐 2026 年全部涨幅 | 中国监管对 AI 公司境外上市的审批节奏尚不明确 |
 
 **📖 主编点评**
 
-你不需要交易，但应该把 DeepSeek 的 IPO 文件当作一份“中国 AI 公司成本结构”的公开教材：训练算力来源、推理定价、Agent 产品收入都会在里面。2 月文件出来时，值得花 30 分钟读招股书的风险因素章节。
+如果你关注 AI 公司的资本周期，DeepSeek 的 IPO 时间表是一个关键节点：它会是“中国 AI 资产定价”的第一个公开市场锚。建议你把 Anthropic 破发和 DeepSeek 递表放在同一条时间线上看，判断 AI 估值是在挤泡沫还是在换叙事。
 
 📺 [打开原文](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
 
@@ -31,10 +31,10 @@ Reuters 报道 DeepSeek 正在评估以约 2500 亿美元估值进行 IPO，并�
 
 ## 📋 备选阅读
 
-- [Nvidia 的 Unwind：当 AI 融资开始反向](https://www.netinterest.co/p/nvidias-unwind) —— 把 Nvidia 的财务与供应链变化放进信贷周期里看，长文，适合周末读。
-  _Marc Rubinstein / Net Interest_
-- [Anthropic 破发后，华尔街预计其 9000 亿美元承诺债务为垃圾级](https://www.wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d) —— AI 公司的债务融资成本开始显性化，和 DeepSeek IPO 对照看。
-  _WSJ / Hacker News_
+- [Nvidia's Unwind：当 AI 融资开始反向](https://www.netinterest.co/p/nvidias-unwind) —— Net Interest 深度长文，讲 AI 融资从顺风转逆风，与头条 Nvidia 季报推迟互补，放备选供周末深读。
+  _Marc Rubinstein_
+- [Anthropic IPO 后跌破 83 美元发行价，华尔街 4 万亿美元 AI 市值蒸发](https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90) —— AI 估值回调的核心事实，但发生在 11 月、已多次出现，放备选作为 DeepSeek IPO 的背景参照。
+  _qlte_
 
 ---
 
