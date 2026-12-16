@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-12-15T22:53:15.419497+00:00",
+  "fetched_at": "2026-12-16T14:08:41.334395+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -10,13 +10,13 @@
   "source_stats": {
     "SemiAnalysis（半导体深度）": 10,
     "EE Times": 10,
-    "HN · TSMC": 1,
-    "HN · Nvidia": 18,
+    "HN · TSMC": 2,
+    "HN · Nvidia": 19,
     "HN · semiconductor": 2,
     "HN · 电子信息与芯片": 0
   },
   "subtopics": [],
-  "total": 41,
+  "total": 43,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -189,6 +189,74 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/sgs-wins-top-security-platform-award/",
+      "title": "SGS Wins Top Security Platform Award",
+      "url": "https://www.eetimes.com/sgs-wins-top-security-platform-award/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "EE Times Taiwan",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-16T10:04:59+00:00",
+      "summary": "SGS combines global cybersecurity resources with local testing expertise to help Taiwanese companies meet evolving international product security requirements. The post SGS Wins Top Security Platform Award appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/dutch-photonic-memory-startup-raises-pre-seed/",
+      "title": "Dutch Photonic Memory Startup Raises Pre-Seed",
+      "url": "https://www.eetimes.com/dutch-photonic-memory-startup-raises-pre-seed/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Sally Ward-Foxton",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-16T09:00:00+00:00",
+      "summary": "The potential for a photonic memory is huge, especially when combined with photonic compute platforms for AI. The post Dutch Photonic Memory Startup Raises Pre-Seed appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/where-battery-free-edge-vision-works-and-where-the-physics-fails/",
+      "title": "Where Battery-Free Edge Vision Works and Where the Physics Fails",
+      "url": "https://www.eetimes.com/where-battery-free-edge-vision-works-and-where-the-physics-fails/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Joshua Wright, Founder at jMachina and Technical Advisor to Yanhe Technology",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-16T06:40:19+00:00",
+      "summary": "Autonomy Over Streaming: Battery Maintenance-Free Edge Vision On a lab bench, photovoltaic-powered edge vision looks viable. Modern battery-powered vision nodes pair a low-power wireless MCU with a high-efficiency NPU to classify frames in tens of milliseconds for millijoules of compute. Put that AI camera in a real building, and inference compute isn&#8217;t what drains the [&#8230;] The post Where Battery-Free Edge Vision Works and Where the Physics Fails appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/broadcom-bets-on-a-bigger-market-for-custom-ai-chips/",
+      "title": "Broadcom Bets on a Bigger Market for Custom AI Chips",
+      "url": "https://www.eetimes.com/broadcom-bets-on-a-bigger-market-for-custom-ai-chips/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Pat Brans",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-15T23:00:00+00:00",
+      "summary": "OpenAI’s Jalapeño shows why inference could drive growth in Broadcom’s custom accelerator business. The post Broadcom Bets on a Bigger Market for Custom AI Chips appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts/",
       "title": "Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs",
       "url": "https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts/",
@@ -291,71 +359,22 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design/",
-      "title": "PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design",
-      "url": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design/",
-      "platform": "rss",
+      "id": "hn:50913795",
+      "title": "Governor Abbott Announces $22B TSMC Expansion in Texas",
+      "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county",
+      "platform": "hackernews",
       "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Yashasvini Razdan",
-        "feed_title": "EE Times"
+        "type": "hackernews",
+        "id": "50913795",
+        "name": "osnium123",
+        "hn_url": "https://news.ycombinator.com/item?id=50913795"
       },
       "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-14T23:00:00+00:00",
-      "summary": "AI data centers are pushing SiC, GaN, and 800 V architectures into India’s power electronics race. The post PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/vision-and-connectivity-for-autonomous-agricultural-machinery/",
-      "title": "Vision and Connectivity for Autonomous Agricultural Machinery",
-      "url": "https://www.eetimes.com/vision-and-connectivity-for-autonomous-agricultural-machinery/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Analog Devices",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-14T15:00:00+00:00",
-      "summary": "Autonomous farm machinery depends on cameras, but long cable runs, harsh field conditions and tight latency limits make reliable video transport difficult. This paper explains how Analog Devices&#8217; GMSL technology meets those demands with a single-cable link for video, control and power. It covers adaptive equalization, data integrity and functional safety, 4K resolution and multi-camera [&#8230;] The post Vision and Connectivity for Autonomous Agricultural Machinery appeared first on EE Tim...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/ces-2027-emass-shows-always-on-edge-ai-for-battery-powered-devices/",
-      "title": "CES 2027: EMASS Shows Always-On Edge AI for Battery-Powered Devices",
-      "url": "https://www.eetimes.com/ces-2027-emass-shows-always-on-edge-ai-for-battery-powered-devices/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Scott Smyser, Vice President of Sales and Marketing, EMASS",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-14T14:00:00+00:00",
-      "summary": "Battery-powered devices are now expected to see, hear, and sense their surroundings all the time. Smart glasses should respond to a spoken command, a door lock should notice someone approaching, an asset tracker should know the moment a pallet is dropped, and a motor should flag a failing bearing before it stops. For the engineers [&#8230;] The post CES 2027: EMASS Shows Always-On Edge AI for Battery-Powered Devices appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/arm-challenges-x86-cpu-dominance-in-the-agentic-ai-era/",
-      "title": "Arm Challenges x86’s CPU Dominance in the Agentic AI Era",
-      "url": "https://www.eetimes.com/arm-challenges-x86-cpu-dominance-in-the-agentic-ai-era/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Prakash Sangam",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-14T13:47:25+00:00",
-      "summary": "Agentic AI is reviving CPU demand in data centers, giving Arm new opportunities to challenge x86 through power efficiency and licensing flexibility. The post Arm Challenges x86’s CPU Dominance in the Agentic AI Era appeared first on EE Times.",
+      "views": 13,
+      "comments": 0,
+      "published_at": "2026-12-16T01:59:48+00:00",
+      "summary": "",
+      "matched_keyword": "TSMC",
       "lang": "en"
     },
     {
@@ -715,6 +734,25 @@
       "views": 21,
       "comments": 8,
       "published_at": "2026-12-10T05:53:06+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50912915",
+      "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50912915",
+        "name": "jbegley",
+        "hn_url": "https://news.ycombinator.com/item?id=50912915"
+      },
+      "duration_sec": null,
+      "views": 110,
+      "comments": 77,
+      "published_at": "2026-12-16T00:22:37+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"

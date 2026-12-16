@@ -2,7 +2,7 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-15T22:53:02.571965+00:00",
+  "fetched_at": "2026-12-16T14:08:29.173666+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -11,14 +11,14 @@
     "华尔街见闻 API": 0,
     "HN · stock market": 10,
     "HN · IPO": 19,
-    "HN · earnings": 0,
+    "HN · earnings": 1,
     "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
     "Bilibili · A股": 0,
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 49,
+  "total": 50,
   "items": [
     {
       "id": "hn:50779630",
@@ -52,7 +52,7 @@
       },
       "duration_sec": null,
       "views": 75,
-      "comments": 22,
+      "comments": 23,
       "published_at": "2026-12-10T13:50:06+00:00",
       "summary": "",
       "matched_keyword": "stock",
@@ -569,6 +569,25 @@
       "published_at": "2026-11-17T10:25:11+00:00",
       "summary": "",
       "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50787125",
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50787125",
+        "name": "konnora",
+        "hn_url": "https://news.ycombinator.com/item?id=50787125"
+      },
+      "duration_sec": null,
+      "views": 120,
+      "comments": 21,
+      "published_at": "2026-12-06T20:02:17+00:00",
+      "summary": "",
+      "matched_keyword": "earnings",
       "lang": "en"
     },
     {

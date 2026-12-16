@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-15T22:53:10.432653+00:00",
+  "fetched_at": "2026-12-16T14:08:36.600615+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -16,11 +16,28 @@
     "HN · inflation": 2,
     "HN · Tesla": 3,
     "HN · finance": 16,
-    "HN · fed": 12
+    "HN · fed": 13
   },
   "subtopics": [],
-  "total": 63,
+  "total": 64,
   "items": [
+    {
+      "id": "rss:https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
+      "title": "Skydive, The Transition Period, Claude Widgets",
+      "url": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://stratechery.com/feed/",
+        "name": "Ben Thompson",
+        "feed_title": "Stratechery by Ben Thompson"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-16T11:00:00+00:00",
+      "summary": "Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategically, and an embarrassment for Apple.",
+      "lang": "en"
+    },
     {
       "id": "rss:https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/",
       "title": "The Lakers RSN Deal, The MLB Lockout",
@@ -172,23 +189,6 @@
       "views": null,
       "published_at": "2026-12-04T18:00:00+00:00",
       "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
-      "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
-      "url": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://stratechery.com/feed/",
-        "name": "Ben Thompson",
-        "feed_title": "Stratechery by Ben Thompson"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-04T11:34:51+00:00",
-      "summary": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
       "lang": "en"
     },
     {
@@ -638,7 +638,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50897197"
       },
       "duration_sec": null,
-      "views": 306,
+      "views": 310,
       "comments": 77,
       "published_at": "2026-12-14T21:12:33+00:00",
       "summary": "",
@@ -1007,6 +1007,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50913292",
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50913292",
+        "name": "jonbaer",
+        "hn_url": "https://news.ycombinator.com/item?id=50913292"
+      },
+      "duration_sec": null,
+      "views": 80,
+      "comments": 95,
+      "published_at": "2026-12-16T01:02:34+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
       "id": "hn:50867840",
       "title": "An offline computer fed through a webcam data diode",
       "url": "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html",
@@ -1018,7 +1037,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50867840"
       },
       "duration_sec": null,
-      "views": 62,
+      "views": 63,
       "comments": 23,
       "published_at": "2026-12-12T18:08:10+00:00",
       "summary": "",
