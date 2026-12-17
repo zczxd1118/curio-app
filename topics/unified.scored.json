@@ -1,76 +1,78 @@
 {
-  "date": "2026-12-16",
-  "intro": "今天最重要的信号有两个：一是 Anthropic 内部 AI Agent 数量达到员工 8 倍（43,000 个），Agent 规模化协作从概念变成可量化事实；二是 Nvidia 因内部控制重大缺陷推迟季报，叠加对华芯片出口暂停，AI 算力叙事进入财务与合规双重压力测试期。",
+  "date": "2026-12-17",
+  "intro": "今天最重要的信号有两个：一是 Nvidia 因内控缺陷推迟季报、纽约总检察长立案调查，加上 CEO 黄仁勋在国会听证中承认更多涉外关系，AI 算力龙头的治理风险从八卦升级为财务与法律事件；二是 Anthropic 内部 AI Agent 数量已达员工 8 倍（43,000 个），同时 Google 发布首个前沿网络安全模型 Titanium。前者说明 Agent 规模化已进入「组织重构」阶段，后者说明大厂正把 Agent 能力塞进安全攻防。",
   "headlines": [
     {
       "rank": 1,
-      "domain": "AI 算力 / 半导体",
-      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
-      "source": "Andrew Heinzman",
-      "stars": 5,
-      "title": "Anthropic 内部 AI Agent 数量达员工 8 倍：43,000 个 Agent 完成多年期项目，生成 99% 内部消息",
-      "lead": "Anthropic 披露其内部 Agent 工作力已达 43,000 个，是员工数的 8 倍，且这些 Agent 生成了公司 99% 的内部消息。多年期项目被压缩到数月完成，说明多 Agent 协作的工程范式已经从实验走向生产。",
-      "confirmed": [
-        "Anthropic 内部运行 43,000 个 AI Agent，员工数约 5,400，比例 8:1",
-        "Agent 生成公司 99% 的内部消息",
-        "多年期项目在数月内完成，速度与准确率均有提升",
-        "改进来自 Agent 群体协作机制的新理解，而非单纯模型升级"
-      ],
-      "judgment": [
-        "43,000 这个数字是否包含测试/临时 Agent，口径未披露",
-        "99% 内部消息是否意味着人类沟通被大幅压缩，组织形态变化尚不明朗",
-        "多 Agent 协作的可靠性在外部客户场景能否复现，尚无第三方验证",
-        "这种密度是否可持续，还是 Anthropic 特有的高算力投入结果"
-      ],
-      "implication": "你正在做 content-curator 这个个人 Agent 项目，Anthropic 的 8:1 比例是一个可引用的标杆数字。建议你拆解它的多 Agent 协作机制（分工、消息路由、结果校验），对照自己的子 Agent 设计，看哪些模式可以低成本复刻。"
-    },
-    {
-      "rank": 2,
       "domain": "AI 算力 / 半导体",
       "id": "hn:50767641",
       "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
       "source": "recsv-heredoc",
       "stars": 5,
-      "title": "Nvidia 因内部控制重大缺陷推迟季报，叠加对华芯片出口暂停，算力叙事进入压力测试",
-      "lead": "Nvidia 推迟季度财报，理由是内部控制存在重大缺陷（material weaknesses）。同一周内，公司还暂停了 L20、RTX Pro 5000、RTX Pro 6000D 的对华出货，并取消 RTX Pro 5500 服务器计划。财务合规与地缘政治两条线同时收紧。",
+      "title": "Nvidia 因内控重大缺陷推迟季报，纽约总检察长同步立案调查",
+      "lead": "Nvidia 本周向 SEC 提交文件称因财务报告内部控制存在「重大缺陷」而推迟季度报告，同日纽约州总检察长宣布对该公司展开调查。叠加 CEO 黄仁勋在国会情报委员会听证中承认与更多外国公民存在私人关系，这家 AI 算力龙头正同时面对财务合规与国家安全两条线的审查。",
       "confirmed": [
-        "Nvidia 因内部控制重大缺陷推迟季报，已向 SEC 提交 10-Q 相关文件",
-        "公司暂停对华出口 L20、RTX Pro 5000、RTX Pro 6000D，未发公告",
-        "取消原计划的 RTX Pro 5500 服务器产品线",
-        "美国国会就黄仁勋国家安全问题举行听证，议员称其“故意视而不见”",
-        "Reuters/Ipsos 民调显示美国民众对黄仁勋与 AI 态度转冷"
+        "Nvidia 向 SEC 提交文件，因内控重大缺陷推迟季度报告",
+        "纽约州总检察长办公室宣布对 Nvidia 展开调查",
+        "黄仁勋在国会情报委员会听证中承认与更多外国公民存在私人关系",
+        "路透/Ipsos 民调显示美国公众对黄仁勋与 AI 的看法转负",
+        "加州警方查获价值超 2 亿美元的被盗 Nvidia 芯片"
       ],
       "judgment": [
-        "内部控制缺陷的具体范围未披露，是否影响历史财报数字尚不明确",
-        "对华出口暂停是临时合规动作还是长期战略收缩，公司未表态",
-        "黄仁勋个人争议是否会影响 Nvidia 的政府关系与出口许可审批",
-        "算力需求端是否因此转向 Broadcom 等定制芯片厂商，尚待订单数据验证"
+        "内控缺陷是否涉及收入确认或关联交易，目前未披露具体科目",
+        "纽约总检察长调查是否与芯片走私或出口管制规避有关，尚不明确",
+        "黄仁勋的私人关系是否影响其安全许可与公司政府合同，待国会后续动作",
+        "推迟季报是否会触发 SEC 正式调查或股东集体诉讼，尚属判断",
+        "芯片被盗案与走私案是否指向同一供应链漏洞，待执法部门披露"
       ],
-      "implication": "如果你在跟踪 AI 算力产业链，Nvidia 的季报推迟是一个需要盯住的信号：它可能改变市场对“算力无限需求”的定价假设。建议你把 Broadcom 定制 AI 芯片和 DeepSeek 用华为 Ascend 训练这两条线放在一起看，判断算力供给是否在去 Nvidia 化。"
+      "implication": "如果你在跟踪 AI 算力供应链，Nvidia 的治理风险已经从「CEO 八卦」升级为「财务合规 + 国家安全」双线事件。短期看，任何涉及 Nvidia 的采购、云合约或二级市场仓位都应把「季报延迟」当作独立风险因子；中期看，出口管制与内控审查可能拖慢 GB300 等下一代产品的交付节奏，值得在项目排期里留缓冲。"
+    },
+    {
+      "rank": 2,
+      "domain": "大厂 AI 动态",
+      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
+      "source": "Andrew Heinzman",
+      "stars": 5,
+      "title": "Anthropic 内部 AI Agent 数量达员工 8 倍：43,000 个 Agent 生成 99% 内部消息",
+      "lead": "Anthropic 披露其内部 AI Agent 数量已达 43,000 个，是员工数的 8 倍，这些 Agent 生成了公司 99% 的内部消息，并把多年期项目压缩到数月完成。这是目前最具体的「Agent 规模化」组织样本——不是 demo，是日常运营。",
+      "confirmed": [
+        "Anthropic 内部 AI Agent 数量为 43,000 个，员工数的 8 倍",
+        "这些 Agent 生成公司 99% 的内部消息",
+        "Agent 群体协作把多年期项目压缩到数月完成",
+        "公司称 Agent 性能提升与对群体协作的新理解是主因"
+      ],
+      "judgment": [
+        "43,000 个 Agent 的统计口径（是否含定时任务、子 Agent）未公开",
+        "99% 内部消息是否包含低价值通知，尚无法判断信息密度",
+        "「多年期项目压缩到数月」缺少具体项目类型与质量评估",
+        "这种 Agent 密度是否可复制到非 AI 公司，尚属判断",
+        "Agent 生成 99% 消息后，人类员工的实际决策角色如何变化，未披露"
+      ],
+      "implication": "你在做 content-curator 这个个人 Agent 项目，Anthropic 的样本说明「Agent 数量 > 人类数量」在组织层面已经跑通。值得你拆解的是：他们如何做 Agent 间的消息路由与权限隔离——这比单个 Agent 的 prompt 更接近你项目下一阶段的瓶颈。建议把「多 Agent 协作的消息协议」列入你的技术调研清单。"
     },
     {
       "rank": 3,
       "domain": "大厂 AI 动态",
-      "id": "rss:https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "source": "Russell Brandom",
+      "id": "rss:https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source": "Lucas Ropek",
       "stars": 4,
-      "title": "新型网络攻击瞄准编码 Agent：通过篡改配置文件，在每次会话启动时注入恶意指令",
-      "lead": "一种新的攻击方式正在针对编码 Agent：攻击者修改目标项目的配置文件，而 Agent 每次启动会话都会读取这些文件，从而被注入恶意指令。这暴露了 Agent 工作流中一个被忽视的攻击面——配置即代码，也即攻击入口。",
+      "title": "Google 发布首个前沿网络安全专用模型 Titanium，已用于挖出关键系统零日漏洞",
+      "lead": "Google 发布 Titanium，这是其首个专门面向网络安全的 frontier 模型，公司称已用它帮助研究人员在关键系统中发现零日漏洞。同一天，四位州总检察长表示不需要新立法就能用现有过失与公共妨害法约束前沿 AI。",
       "confirmed": [
-        "攻击通过篡改配置文件实现，Agent 每次会话启动时读取",
-        "目标包括使用编码 Agent 的开发者环境",
-        "攻击方式不依赖模型漏洞，而是利用 Agent 的配置加载机制",
-        "TechCrunch 报道称这是一种“新型”攻击，尚未大规模扩散"
+        "Google 发布 Titanium，首个专用前沿网络安全模型",
+        "Google 称该模型已用于发现关键系统零日漏洞",
+        "四位州总检察长表示可用现有法律约束前沿 AI 开发",
+        "Google 同日宣布 Gemini Live 1 与 Gemini Live Duplex 1"
       ],
       "judgment": [
-        "受影响的具体 Agent 产品（Claude Code / Cursor / Codex）未点名",
-        "攻击是否已被实际利用、影响范围多大，尚无数据",
-        "配置文件签名校验或权限隔离能否根治，尚无厂商回应",
-        "个人开发者项目是否属于高价值目标，风险等级待评估"
+        "Titanium 的漏洞发现能力是否经过独立第三方验证，尚未披露",
+        "该模型是否对外开放 API 或仅限内部/政府使用，未明确",
+        "州总检察长援引现有法律的实际执法路径与判例支撑，尚属判断",
+        "网络安全专用模型是否会成为大厂新的合规护城河，待观察"
       ],
-      "implication": "你的 content-curator 项目如果让 Agent 读取本地配置文件或环境变量，这就是一个需要立刻检查的攻击面。建议你给 Agent 的配置加载加一层校验（比如只允许白名单路径、对关键配置做哈希校验），并在项目 README 里写清楚信任边界。"
+      "implication": "如果你在关注 Agent 的安全边界，Titanium 释放的信号是：大厂开始把「攻防能力」做成专用模型，而不是通用模型的附属功能。这对你的 content-curator 项目有直接参考——Agent 的权限控制与审计日志，未来可能比模型本身更值钱。建议留意 Titanium 是否开放 API，那会是安全 Agent 工具链的新入口。"
     },
     {
       "rank": 4,
@@ -79,169 +81,149 @@
       "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
       "source": "ftchd",
       "stars": 4,
-      "title": "DeepSeek 考虑 2500 亿美元估值 IPO，计划 2 月初提交文件",
-      "lead": "Reuters 报道 DeepSeek 正在权衡以 2500 亿美元估值 IPO，计划在 2 月初提交文件。这是中国 AI 公司迄今最大规模的上市动作，也发生在 Anthropic IPO 破发、纳斯达克回吐全年涨幅的背景下。",
+      "title": "DeepSeek 考虑 2500 亿美元估值 IPO，最早 2 月初递交文件",
+      "lead": "路透报道 DeepSeek 正在权衡以 2500 亿美元估值进行 IPO，最早 2 月初递交文件。这是中国大模型公司迄今最大规模的上市动作，也发生在 Anthropic IPO 破发、纳斯达克回吐全年涨幅的背景下。",
       "confirmed": [
-        "DeepSeek 考虑 2500 亿美元估值 IPO，计划 2 月初提交文件",
-        "消息来自 Reuters 援引知情人士",
-        "DeepSeek 最新模型 V4.1-Flash 在 Nvidia 与华为 Ascend 950DT 上联合训练",
-        "Anthropic IPO 后股价跌破 83 美元发行价，纳斯达克回吐 2026 年全部涨幅"
+        "DeepSeek 考虑以 2500 亿美元估值 IPO",
+        "最早 2 月初递交上市文件",
+        "消息来自路透社援引知情人士",
+        "Anthropic IPO 后股价已跌破 83 美元发行价",
+        "纳斯达克因 AI 抛售回吐 2026 年全部涨幅"
       ],
       "judgment": [
-        "2500 亿美元估值是否已与承销商敲定，还是早期意向",
-        "在 AI 板块抛售背景下，IPO 窗口是否仍然开放",
-        "DeepSeek 的华为 Ascend 训练比例是否会影响其估值叙事",
-        "中国监管对 AI 公司境外上市的审批节奏尚不明确"
+        "2500 亿美元估值是否有基石投资者或承销商背书，未披露",
+        "DeepSeek 的营收与利润结构能否支撑该估值，尚属判断",
+        "在中概股监管环境下，上市地点与架构选择未明确",
+        "Anthropic 破发是否会影响 DeepSeek 的定价与发行窗口，待观察"
       ],
-      "implication": "如果你关注 AI 公司的资本周期，DeepSeek 的 IPO 时间表是一个关键节点：它会是“中国 AI 资产定价”的第一个公开市场锚。建议你把 Anthropic 破发和 DeepSeek 递表放在同一条时间线上看，判断 AI 估值是在挤泡沫还是在换叙事。"
+      "implication": "如果你在跟踪大模型公司的资本节奏，DeepSeek 的 IPO 时间点（2 月初）正好卡在 Anthropic 破发之后，定价会被拿来和 Anthropic 做直接对比。对个人项目而言，更值得关注的是 DeepSeek 招股书里披露的推理成本与 API 收入结构——那会是你评估「Agent 项目该用哪家模型」的硬数据。"
     },
     {
       "rank": 5,
-      "domain": "金融",
-      "id": "hn:50833479",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "source": "freakynit",
+      "domain": "AI",
+      "id": "bvid:BV1h3W76wEem",
+      "url": "http://www.bilibili.com/video/av117580048108571",
+      "source": "技术爬爬虾",
       "stars": 4,
-      "title": "美国众议院提出《Safe AI Act》草案：拟对前沿 AI 模型实施联邦级监管",
-      "lead": "众议员 Sara Jacobs 办公室发布《Safe AI Act》草案 PDF，拟对前沿 AI 模型建立联邦监管框架。这是继四州联合起诉 AI 公司之后，联邦层面的立法动作，监管路径从州级诉讼向联邦立法迁移。",
+      "title": "Claude 桌面端把 Claude Code、Design、Cowork 收进同一客户端，配 Opus 5.5 成「地表顶级 Agent 软件」",
+      "lead": "Claude 桌面端近期大更新，把 Claude Code 的编程、Claude Design 的设计、Claude Cowork 的办公能力全部收进同一个桌面客户端，Claude Code 从命令行工具进化为桌面完全体，搭配 Opus 5.5 模型。这是 Anthropic 把 Agent 能力从终端推向 GUI 的关键一步。",
       "confirmed": [
-        "《Safe AI Act》草案 PDF 已发布在众议员 Sara Jacobs 官网",
-        "草案拟对前沿 AI 模型实施联邦级监管",
-        "同一周内，四个州起诉 OpenAI、Anthropic、Google、Meta、SpaceX，称 AI 开发属“超危险活动”",
-        "HN 上该草案获得 448 点讨论"
+        "Claude 桌面端整合 Claude Code、Claude Design、Claude Cowork 三大能力",
+        "Claude Code 从命令行工具进化为桌面客户端形态",
+        "桌面端搭配 Opus 5.5 模型",
+        "视频发布于 2026-11-08，演示完整功能"
       ],
       "judgment": [
-        "草案是否进入委员会审议、能否通过，尚无时间表",
-        "“前沿模型”的界定标准与合规成本尚未明确",
-        "州级诉讼与联邦立法是否会形成监管冲突",
-        "对开源模型与闭源模型是否区别对待，草案细节待读"
+        "桌面端是否支持多 Agent 并行与子 Agent 调度，视频未完整覆盖",
+        "Claude Cowork 的办公场景是否依赖特定企业权限，尚属判断",
+        "Opus 5.5 在桌面端的实际延迟与成本表现，缺少基准数据",
+        "桌面端是否会取代 CLI 成为主入口，待 Anthropic 官方路线图"
       ],
-      "implication": "你在做个人 Agent 项目，短期不受联邦监管影响，但《Safe AI Act》的“前沿模型”定义值得你读一遍原文：如果未来个人开发者调用前沿模型需要额外合规声明，你的产品设计要提前留出接口。建议你把草案 PDF 存下来，周末花 20 分钟扫一遍关键条款。"
+      "implication": "你在做 content-curator，Claude 桌面端把 Code/Design/Cowork 收进一个客户端，意味着你的 Agent 工作流可以少维护一套 CLI 胶水。建议你实测桌面端的 Skill 与 MCP 接入方式——如果它支持本地 Skill 复用，你的 content-curator 可以直接挂进去，省掉一层调度代码。"
     }
   ],
   "shortlist": [
     {
-      "domain": "AI",
-      "title": "Claude Code 从 0 到 1 全攻略：MCP / SubAgent / Agent Skill / Hook / 图片 / 上下文处理 / 后台任务",
-      "url": "http://www.bilibili.com/video/av115954889596221",
-      "source": "马克的技术工作坊",
-      "one_liner": "时间戳详细、覆盖 MCP/SubAgent/Skill/Hook 全链路，但发布于 1 月，时效性偏旧，放备选池供你查漏补缺。"
-    },
-    {
-      "domain": "AI",
-      "title": "Claude Code 从 0 到 1 全攻略：装环境、设权限、接 MCP、写可复用技能、拆子智能体、配自动钩子",
-      "url": "http://www.bilibili.com/video/av117642291582518",
-      "source": "大模型分享员",
-      "one_liner": "11 月新发，按真实操作演示 MCP/Skill/Hooks/子智能体，比 1 月版更新，但标题与上一条高度重叠，暂列备选。"
-    },
-    {
-      "domain": "AI",
-      "title": "Claude(Code) 桌面 APP 保姆级全攻略：Claude Code 已进化为桌面客户端完全体",
-      "url": "http://www.bilibili.com/video/av117580048108571",
-      "source": "技术爬爬虾",
-      "one_liner": "11 月新发，讲 Claude Desktop 整合 Claude Code/Design/Cowork 后的形态，适合你评估桌面端 Agent 工作流。"
-    },
-    {
-      "domain": "AI",
-      "title": "从零实现自己的 agent 第十一期：多 agent 协作",
-      "url": "http://www.bilibili.com/video/av117496514418485",
-      "source": "小单说AI",
-      "one_liner": "带 GitHub 源码的多 Agent 协作教学，与今日头条 Anthropic 8:1 话题直接相关，但播放量低、系列第 11 期，放备选。"
-    },
-    {
-      "domain": "AI",
-      "title": "【AI 时代的 STM32 教程】AI Agent 初体验：用 STM32C5DevSkills 让 AI 完成工程创建、配置、编译烧录",
-      "url": "http://www.bilibili.com/video/av117529699682124",
-      "source": "keysking",
-      "one_liner": "电子信息工程背景的你能直接对上：Agent 操作嵌入式工具链的真实案例，10 月发布，放备选池。"
+      "domain": "AI 算力 / 半导体",
+      "title": "TSMC 将在德州建 226 亿美元晶圆厂",
+      "url": "https://www.eetimes.com/tsmc-to-build-22-6b-fab-in-texas/",
+      "source": "Alan Patterson",
+      "one_liner": "台积电美国扩产再落一子，226 亿美元投资，与三星、SpaceX 同框，值得跟踪产能落地节奏。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "DeepSeek 最新 V4.1-Flash 在华为 Ascend 950DT 与 Nvidia GPU 上联合训练，模型可写 Ascend kernel 提速 3.57 倍",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor",
-      "source": "Shane Downing",
-      "one_liner": "中国模型去 Nvidia 化的硬证据，3.57 倍 kernel 提速有数字，但属于头条 Nvidia 压力测试的配套线，放备选。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "Google Antigravity AI 工具被曝 3.5 小时写 287GB 到 SSD，吃掉 20% 硬盘寿命，已打补丁",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking",
-      "source": "Andrew Heinzman",
-      "one_liner": "Agent 后台任务写放大到伤硬盘，工程细节足，但属于单一工具 bug，放备选提醒你检查本地 Agent 的磁盘写入。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "SK Hynix 拟投 31 亿美元在日本建首个芯片封装厂与研发中心",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
+      "title": "Hygon 发布 2900 亿晶体管 AI 加速器，称达 GB300 性能 70% 但功耗 3000W",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
       "source": "Anton Shilov",
-      "one_liner": "先进封装产能继续向日本集中，31 亿美元数字明确，但属产业布局增量，放备选。"
+      "one_liner": "国产加速器性能追到 GB300 的 60-70%，但能效差 6.49 倍，是判断国产替代进度的硬数字。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "Samsung 据报将 48GB HBM4E 量产提前至 2027 年 3 月，比原计划早三个月",
-      "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts",
+      "title": "开发者做出开源 OS，把 AI Agent 跑在 Nvidia GPU 的 VRAM 里",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
       "source": "Shane Downing",
-      "one_liner": "HBM4E 竞赛提前，但“据报”性质强、影响在 2027，放备选池跟踪。"
+      "one_liner": "GCPU 把 Agent 的 bash/git/python 塞进 GPU 显存，声称沙箱比 CPU 快 130 倍，工程细节值得追。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "多伦多通过为期一年的 AI 数据中心禁令",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
+      "source": "Jowi Morales",
+      "one_liner": "加拿大最大城市以 22:2 通过暂停令，AI 数据中心的电力与噪音开始变成地方政治议题。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "OpenAI GPT-6.3 Astra 能通过看视频猜出手机密码，5 次测试成功 4 次",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam",
+      "source": "Andrew Heinzman",
+      "one_liner": "多模态模型的安全边界再被突破，视频输入直接变成攻击面，做 Agent 权限设计的人该看。"
     },
     {
       "domain": "大厂 AI 动态",
-      "title": "Gemini 的 computer use 在 Mac 上免费开放：后台窗口运行，带实时预览",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "source": "Stevie Bonifield",
-      "one_liner": "桌面 Agent 能力免费化，对个人 Agent 项目有参考价值，但属产品更新而非产业级信号，放备选。"
+      "title": "OpenAI 认为 AI Agent 需要变得更简单",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "Hayden Field",
+      "one_liner": "OpenAI Agent 负责人访谈，讲 Agent 从「实验年」到「部署年」的转向，契合你偏好的名人访谈。"
     },
     {
       "domain": "大厂 AI 动态",
-      "title": "ChatGPT 的 Skydive 语音控制模式上手：AI 电脑未来的一次狂野预演",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "source": "Allison Johnson",
-      "one_liner": "语音控制 Agent 的实测评测，体验细节多，但属 hands-on 而非发布，放备选。"
+      "title": "前 OpenAI/Anthropic 研究员指控两家公司为竞争压低安全标准",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "Rebecca Bellan",
+      "one_liner": "宣誓证词指向商业压力与员工激励如何影响安全决策，是理解大厂安全叙事的关键材料。"
     },
     {
       "domain": "大厂 AI 动态",
-      "title": "四州起诉 OpenAI、Anthropic、Google、Meta、SpaceX，要求叫停“超危险”AI 开发",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "source": "Robert Hart",
-      "one_liner": "与头条《Safe AI Act》同属监管线，州级诉讼是联邦立法的前奏，放备选避免同题重复。"
+      "title": "Cyera 融资 10 亿美元，专做 Agent 安全监控，估值 200 亿",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "Lucas Ropek",
+      "one_liner": "Agent 安全赛道单笔 10 亿美元融资，说明「监控 Agent 行为」正在变成独立品类。"
+    },
+    {
+      "domain": "大厂 AI 动态",
+      "title": "Meta 的 Muse 登陆美国 AI 眼镜，支持自定义唤醒词与跨设备对话",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "source": "Sarah Perez",
+      "one_liner": "Muse 从手机 Agent 延伸到眼镜，跨设备上下文延续是 Agent 产品化的新样本。"
     },
     {
       "domain": "股票",
-      "title": "Nvidia's Unwind：当 AI 融资开始反向",
+      "title": "Nvidia 的「反向 unwind」：当 AI 融资开始逆转",
       "url": "https://www.netinterest.co/p/nvidias-unwind",
       "source": "Marc Rubinstein",
-      "one_liner": "Net Interest 深度长文，讲 AI 融资从顺风转逆风，与头条 Nvidia 季报推迟互补，放备选供周末深读。"
+      "one_liner": "Net Interest 深度分析 AI 融资链条逆转，比新闻稿更能解释 Nvidia 当前处境。"
     },
     {
       "domain": "股票",
-      "title": "Anthropic IPO 后跌破 83 美元发行价，华尔街 4 万亿美元 AI 市值蒸发",
-      "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
-      "source": "qlte",
-      "one_liner": "AI 估值回调的核心事实，但发生在 11 月、已多次出现，放备选作为 DeepSeek IPO 的背景参照。"
+      "title": "Anthropic IPO 破发，华尔街预计其 9000 亿美元承诺债务为垃圾级",
+      "url": "https://www.wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d",
+      "source": "mgh2",
+      "one_liner": "Anthropic 的 9000 亿美元承诺支出被华尔街按垃圾债定价，是 AI 资本开支风险的硬信号。"
     },
     {
       "domain": "金融",
-      "title": "法国财政部信息系统遭未授权访问",
-      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-      "source": "LelouBil",
-      "one_liner": "主权级金融系统被入侵，官方公告原文，但细节有限，放备选跟踪后续。"
-    },
-    {
-      "domain": "金融",
-      "title": "Claude 上线 Personal Finance：在对话里管个人财务",
+      "title": "Claude 推出个人理财功能",
       "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
       "source": "alwillis",
-      "one_liner": "Anthropic 把 Agent 伸向个人金融场景，与你的个人 Agent 项目方向相关，但属产品公告，放备选。"
+      "one_liner": "Anthropic 把 Agent 能力伸进个人金融场景，值得看它如何做权限与数据边界。"
+    },
+    {
+      "domain": "金融",
+      "title": "高盛看到 AI 取代美国就业的首批迹象",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "source": "cybermango",
+      "one_liner": "高盛报告给出 AI 影响就业的早期数据，比宏观叙事更具体。"
     },
     {
       "domain": "电子信息与芯片",
-      "title": "黄仁勋在情报委员会听证中承认与更多外国女性有染，引发安全许可担忧",
-      "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-      "source": "jbegley",
-      "one_liner": "Nvidia 政治风险的个人线，与头条季报推迟同源，但属八卦性事实，放备选不占头条位。"
+      "title": "黄仁勋被曝承认与更多外国公民存在私人关系",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+      "source": "Betelbuddy",
+      "one_liner": "与头条 Nvidia 治理事件同源，单列供芯片域读者快速定位。"
     }
   ],
   "_meta": {
     "scored_by": "deepseek/deepseek-chat",
-    "scored_at": "2026-12-16T15:33:05+0000"
+    "scored_at": "2026-12-17T10:42:49+0000"
   }
 }
