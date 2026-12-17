@@ -2,23 +2,23 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-16T14:08:29.173666+00:00",
+  "fetched_at": "2026-12-17T09:31:41.238548+00:00",
   "platforms": [
     "hackernews",
     "rss"
   ],
   "source_stats": {
     "华尔街见闻 API": 0,
-    "HN · stock market": 10,
-    "HN · IPO": 19,
-    "HN · earnings": 1,
+    "HN · stock market": 9,
+    "HN · IPO": 16,
+    "HN · earnings": 0,
     "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
     "Bilibili · A股": 0,
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 50,
+  "total": 45,
   "items": [
     {
       "id": "hn:50779630",
@@ -51,28 +51,9 @@
         "hn_url": "https://news.ycombinator.com/item?id=50838201"
       },
       "duration_sec": null,
-      "views": 75,
+      "views": 76,
       "comments": 23,
       "published_at": "2026-12-10T13:50:06+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50733554",
-      "title": "US emergency oil stockpile plunges to lows not seen since 1982",
-      "url": "https://www.cnn.com/2026/12/02/economy/oil-reserves-trump-iran-war",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50733554",
-        "name": "everybodyknows",
-        "hn_url": "https://news.ycombinator.com/item?id=50733554"
-      },
-      "duration_sec": null,
-      "views": 64,
-      "comments": 26,
-      "published_at": "2026-12-02T18:38:42+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -439,44 +420,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50629413",
-      "title": "Anthropic falls below $83 IPO price in Swift reversal after record listing",
-      "url": "https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50629413",
-        "name": "thm",
-        "hn_url": "https://news.ycombinator.com/item?id=50629413"
-      },
-      "duration_sec": null,
-      "views": 23,
-      "comments": 1,
-      "published_at": "2026-11-24T15:15:50+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50553581",
-      "title": "Anthropic reportedly prices its IPO at $83 per share, valuing at $1.5T",
-      "url": "https://apnews.com/article/anthropic-ipo-pricing-70b660ddf900d90bbf484ecdf1fb441c",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50553581",
-        "name": "6thbit",
-        "hn_url": "https://news.ycombinator.com/item?id=50553581"
-      },
-      "duration_sec": null,
-      "views": 17,
-      "comments": 27,
-      "published_at": "2026-11-18T23:00:26+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
       "id": "hn:50574383",
       "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
       "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
@@ -550,44 +493,6 @@
       "published_at": "2026-12-04T11:26:34+00:00",
       "summary": "",
       "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50529644",
-      "title": "Who Is Anthropic Kidding?",
-      "url": "https://www.theatlantic.com/economy/2026/11/anthropic-ipo-ai-safety/689440/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50529644",
-        "name": "nothrowaways",
-        "hn_url": "https://news.ycombinator.com/item?id=50529644"
-      },
-      "duration_sec": null,
-      "views": 20,
-      "comments": 9,
-      "published_at": "2026-11-17T10:25:11+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50787125",
-      "title": "Learnings from running an LLM honeypot network",
-      "url": "https://vectoral.com/blog/llm-honeypot-network",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50787125",
-        "name": "konnora",
-        "hn_url": "https://news.ycombinator.com/item?id=50787125"
-      },
-      "duration_sec": null,
-      "views": 120,
-      "comments": 21,
-      "published_at": "2026-12-06T20:02:17+00:00",
-      "summary": "",
-      "matched_keyword": "earnings",
       "lang": "en"
     },
     {

@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-16T14:08:36.600615+00:00",
+  "fetched_at": "2026-12-17T09:31:52.067782+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -15,11 +15,11 @@
     "HN · Federal Reserve": 0,
     "HN · inflation": 2,
     "HN · Tesla": 3,
-    "HN · finance": 16,
-    "HN · fed": 13
+    "HN · finance": 15,
+    "HN · fed": 12
   },
   "subtopics": [],
-  "total": 64,
+  "total": 62,
   "items": [
     {
       "id": "rss:https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
@@ -657,28 +657,9 @@
         "hn_url": "https://news.ycombinator.com/item?id=50754549"
       },
       "duration_sec": null,
-      "views": 217,
+      "views": 218,
       "comments": 214,
       "published_at": "2026-12-04T00:23:05+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50525658",
-      "title": "Pentagon fails ninth straight audit despite progress in organizing finances",
-      "url": "https://www.reuters.com/business/aerospace-defense/pentagon-fails-ninth-straight-audit-despite-progress-organizing-finances-2026-11-16/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50525658",
-        "name": "petethomas",
-        "hn_url": "https://news.ycombinator.com/item?id=50525658"
-      },
-      "duration_sec": null,
-      "views": 152,
-      "comments": 64,
-      "published_at": "2026-11-17T00:23:21+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -942,7 +923,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50833479"
       },
       "duration_sec": null,
-      "views": 448,
+      "views": 450,
       "comments": 356,
       "published_at": "2026-12-10T04:24:35+00:00",
       "summary": "",
@@ -988,6 +969,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50913292",
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50913292",
+        "name": "jonbaer",
+        "hn_url": "https://news.ycombinator.com/item?id=50913292"
+      },
+      "duration_sec": null,
+      "views": 97,
+      "comments": 140,
+      "published_at": "2026-12-16T01:02:34+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
       "id": "hn:50532322",
       "title": "A US Federal Women's Prison Became a \"Rape Club\"",
       "url": "https://www.propublica.org/article/federal-womens-prison-sexual-abuse-reform-dublin-bop",
@@ -1002,25 +1002,6 @@
       "views": 87,
       "comments": 48,
       "published_at": "2026-11-17T15:03:25+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50913292",
-      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50913292",
-        "name": "jonbaer",
-        "hn_url": "https://news.ycombinator.com/item?id=50913292"
-      },
-      "duration_sec": null,
-      "views": 80,
-      "comments": 95,
-      "published_at": "2026-12-16T01:02:34+00:00",
       "summary": "",
       "matched_keyword": "fed",
       "lang": "en"
@@ -1059,25 +1040,6 @@
       "views": 38,
       "comments": 6,
       "published_at": "2026-12-12T19:47:18+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50523346",
-      "title": "The Fed Is Worried AI Agents Could Trigger a Bank Run",
-      "url": "https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50523346",
-        "name": "pera",
-        "hn_url": "https://news.ycombinator.com/item?id=50523346"
-      },
-      "duration_sec": null,
-      "views": 27,
-      "comments": 15,
-      "published_at": "2026-11-16T21:12:02+00:00",
       "summary": "",
       "matched_keyword": "fed",
       "lang": "en"

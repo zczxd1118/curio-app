@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-12-16T14:08:41.334395+00:00",
+  "fetched_at": "2026-12-17T09:31:57.672493+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -11,12 +11,12 @@
     "SemiAnalysis（半导体深度）": 10,
     "EE Times": 10,
     "HN · TSMC": 2,
-    "HN · Nvidia": 19,
+    "HN · Nvidia": 18,
     "HN · semiconductor": 2,
     "HN · 电子信息与芯片": 0
   },
   "subtopics": [],
-  "total": 43,
+  "total": 42,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -189,6 +189,74 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/ibm-explains-how-quantum-will-make-billions-by-2030/",
+      "title": "IBM Explains How Quantum Will Make Billions by 2030",
+      "url": "https://www.eetimes.com/ibm-explains-how-quantum-will-make-billions-by-2030/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Alan Patterson",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-16T23:00:00+00:00",
+      "summary": "IBM targets $5B in quantum business by 2030, citing quantum advantage, fault tolerance, and client demand. The post IBM Explains How Quantum Will Make Billions by 2030 appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/tsmc-to-build-22-6b-fab-in-texas/",
+      "title": "TSMC to Build $22.6B Fab in Texas",
+      "url": "https://www.eetimes.com/tsmc-to-build-22-6b-fab-in-texas/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Alan Patterson",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-16T18:37:46+00:00",
+      "summary": "TSMC’s $22.6B Texas fab is pushing U.S. chipmaking deeper into AI-driven expansion alongside Samsung and SpaceX. The post TSMC to Build $22.6B Fab in Texas appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/differential-pair-routing-for-signal-integrity-and-emi-a-practical-field-guide-for-high-speed-pcb-layout/",
+      "title": "Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout",
+      "url": "https://www.eetimes.com/differential-pair-routing-for-signal-integrity-and-emi-a-practical-field-guide-for-high-speed-pcb-layout/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Cadence Design Systems, Inc",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-16T15:00:00+00:00",
+      "summary": "When a differential pair loses its balance, the symptoms show up late and expensively: closed eyes, failed EMC scans, and a board respin. This practical field guide gives high-speed PCB designers a clear framework for preventing those failures by keeping the two conductors of a pair electrically identical from driver to receiver. The paper starts [&#8230;] The post Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout appeared first on EE Times...",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/from-phase-noise-to-jitter-choosing-a-clock-source-for-high-speed-data-converters/",
+      "title": "From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters",
+      "url": "https://www.eetimes.com/from-phase-noise-to-jitter-choosing-a-clock-source-for-high-speed-data-converters/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "David Brown, President, Berkeley Nucleonics Corp.",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-16T15:00:00+00:00",
+      "summary": "The clock that drives a high-speed data converter can set its performance limit, ahead of the converter itself. Timing error at the sampling instant becomes voltage error, and the effect grows with input frequency and resolution. Clock datasheets publish phase noise as a table of offsets, while converter datasheets specify jitter in femtoseconds. This brief [&#8230;] The post From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/sgs-wins-top-security-platform-award/",
       "title": "SGS Wins Top Security Platform Award",
       "url": "https://www.eetimes.com/sgs-wins-top-security-platform-award/",
@@ -291,74 +359,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/designing-whats-next-breaking-down-silos-for-the-future-of-3d-ic/",
-      "title": "Designing What’s Next: Breaking Down Silos for the Future of 3D IC",
-      "url": "https://www.eetimes.com/designing-whats-next-breaking-down-silos-for-the-future-of-3d-ic/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Siemens",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-15T14:18:52+00:00",
-      "summary": "Join this webinar as our expert explores how 3D IC design is evolving toward a more connected, system-level approach. The post Designing What’s Next: Breaking Down Silos for the Future of 3D IC appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/the-24-month-vehicle-rethinking-automotive-development/",
-      "title": "The 24-Month Vehicle: Rethinking Automotive Development",
-      "url": "https://www.eetimes.com/the-24-month-vehicle-rethinking-automotive-development/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Hanno Wolff, Executive Director - Head of Business Development Automotive, Synopsys",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-15T14:00:00+00:00",
-      "summary": "Discover why automakers are rethinking vehicle development and how virtual-first engineering can accelerate innovation, integration, and time to market. The post The 24-Month Vehicle: Rethinking Automotive Development appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/eu-chips-act-2-0-targets-demand-and-supply-chain-gaps/",
-      "title": "EU Chips Act 2.0 Targets Demand and Supply Chain Gaps",
-      "url": "https://www.eetimes.com/eu-chips-act-2-0-targets-demand-and-supply-chain-gaps/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Pablo Valerio",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-15T13:24:38+00:00",
-      "summary": "As AI shakes up global chip demand, Brussels seeks to address six key industrial gaps while aligning new funding with the 2028 to 2034 EU budget. The post EU Chips Act 2.0 Targets Demand and Supply Chain Gaps appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/south-hollands-quantum-ambition-give-the-science-room-to-grow/",
-      "title": "South Holland’s Quantum Ambition: Give the Science Room to Grow",
-      "url": "https://www.eetimes.com/south-hollands-quantum-ambition-give-the-science-room-to-grow/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Pat Brans",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-15T09:39:01+00:00",
-      "summary": "Talent, capital, and shared infrastructure underpin a regional effort to turn quantum research into an industry that matters to the Netherlands and Europe. The post South Holland’s Quantum Ambition: Give the Science Room to Grow appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
       "id": "hn:50913795",
       "title": "Governor Abbott Announces $22B TSMC Expansion in Texas",
       "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county",
@@ -416,25 +416,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50730556",
-      "title": "Nvidia partners with SpaceX to launch datacenters into space",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50730556",
-        "name": "jonbaer",
-        "hn_url": "https://news.ycombinator.com/item?id=50730556"
-      },
-      "duration_sec": null,
-      "views": 571,
-      "comments": 1775,
-      "published_at": "2026-12-02T15:41:51+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50767641",
       "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
       "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
@@ -468,25 +449,6 @@
       "views": 161,
       "comments": 94,
       "published_at": "2026-12-10T00:38:34+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50731700",
-      "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50731700",
-        "name": "blinding-streak",
-        "hn_url": "https://news.ycombinator.com/item?id=50731700"
-      },
-      "duration_sec": null,
-      "views": 157,
-      "comments": 132,
-      "published_at": "2026-12-02T16:47:26+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -606,6 +568,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50927091",
+      "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+      "url": "https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50927091",
+        "name": "armcat",
+        "hn_url": "https://news.ycombinator.com/item?id=50927091"
+      },
+      "duration_sec": null,
+      "views": 38,
+      "comments": 13,
+      "published_at": "2026-12-16T22:16:33+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
       "id": "hn:50792257",
       "title": "The Nvidia Trainwreck",
       "url": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
@@ -701,25 +682,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50734049",
-      "title": "Tencent, Alibaba, ByteDance shift Nvidia budget to domestic chips after US curbs",
-      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50734049",
-        "name": "yogthos",
-        "hn_url": "https://news.ycombinator.com/item?id=50734049"
-      },
-      "duration_sec": null,
-      "views": 22,
-      "comments": 5,
-      "published_at": "2026-12-02T19:02:59+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50834079",
       "title": "Why Nvidia's Business Interests Align with Open-Source AI (Eric S. Raymond)",
       "url": "https://twitter.com/esrtweet/status/2130063069682290955",
@@ -750,9 +712,28 @@
         "hn_url": "https://news.ycombinator.com/item?id=50912915"
       },
       "duration_sec": null,
-      "views": 110,
-      "comments": 77,
+      "views": 125,
+      "comments": 105,
       "published_at": "2026-12-16T00:22:37+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50917537",
+      "title": "Jensen Huang 'admits to more affairs with foreign nationals'",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50917537",
+        "name": "Betelbuddy",
+        "hn_url": "https://news.ycombinator.com/item?id=50917537"
+      },
+      "duration_sec": null,
+      "views": 22,
+      "comments": 14,
+      "published_at": "2026-12-16T10:33:57+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
