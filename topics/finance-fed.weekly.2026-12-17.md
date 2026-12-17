@@ -2,26 +2,26 @@
 
 > 今日 1 条头条 + 1 条备选
 
-_今天最重要的信号有两个：一是 Nvidia 因内控缺陷推迟季报、纽约总检察长立案调查，加上 CEO 黄仁勋在国会听证中承认更多涉外关系，AI 算力龙头的治理风险从八卦升级为财务与法律事件；二是 Anthropic 内部 AI Agent 数量已达员工 8 倍（43,000 个），同时 Google 发布首个前沿网络安全模型 Titanium。前者说明 Agent 规模化已进入「组织重构」阶段，后者说明大厂正把 Agent 能力塞进安全攻防。_
+_今天最重要的信号有两个：一是 Anthropic 内部 AI Agent 数量已达员工的 8 倍（43,000 个），Agent 从工具变成组织基础设施；二是 Nvidia 因内控重大缺陷推迟季报、黄仁勋承认更多海外关系，叠加纽约州总检察长调查，AI 算力龙头进入治理与信任危机。对做 Agent 项目的你，前者是方向验证，后者是风险提示。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Claude 推出个人理财功能
+### 1. 巴西税务局在 GitHub 以 MIT 协议开源其税务计算器
 
-**[金融]** · ⭐⭐⭐ · _alwillis_
+**[金融]** · ⭐⭐⭐ · _dvaplima_
 
-Anthropic 把 Agent 能力伸进个人金融场景，值得看它如何做权限与数据边界。
+政府级税务计算器开源，工程透明度案例，但与你的 Agent 项目关联弱。
 
-📺 [打开原文](https://claude.com/resources/articles/introducing-personal-finance-in-claude)
+📺 [打开原文](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria)
 
 ---
 
 ## 📋 备选阅读
 
-- [高盛看到 AI 取代美国就业的首批迹象](https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html) —— 高盛报告给出 AI 影响就业的早期数据，比宏观叙事更具体。
-  _cybermango_
+- [Claude 上线个人理财功能（Personal Finance in Claude）](https://claude.com/resources/articles/introducing-personal-finance-in-claude) —— Claude 向个人金融场景延伸，是 Agent 落地消费端的信号，但细节未展开。
+  _alwillis_
 
 ---
 
