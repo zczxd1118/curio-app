@@ -2,23 +2,23 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-17T09:31:41.238548+00:00",
+  "fetched_at": "2026-12-18T09:21:33.983960+00:00",
   "platforms": [
     "hackernews",
     "rss"
   ],
   "source_stats": {
     "华尔街见闻 API": 0,
-    "HN · stock market": 9,
+    "HN · stock market": 10,
     "HN · IPO": 16,
-    "HN · earnings": 0,
-    "HN · Federal Reserve": 0,
+    "HN · earnings": 1,
+    "HN · Federal Reserve": 1,
     "Bilibili · 股票分析": 0,
     "Bilibili · A股": 0,
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 45,
+  "total": 48,
   "items": [
     {
       "id": "hn:50779630",
@@ -116,6 +116,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50940952",
+      "title": "Michael Burry Calls Palantir 'A Bubble Stock with a Cult Following'",
+      "url": "https://247wallst.com/investing/2026/12/17/michael-burry-calls-palantir-a-bubble-stock-with-a-cult-following-and-is-betting-against-it-shares-have-climbed-44-in-six-months/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50940952",
+        "name": "mgh2",
+        "hn_url": "https://news.ycombinator.com/item?id=50940952"
+      },
+      "duration_sec": null,
+      "views": 24,
+      "comments": 2,
+      "published_at": "2026-12-17T19:12:30+00:00",
+      "summary": "",
+      "matched_keyword": "stock",
+      "lang": "en"
+    },
+    {
       "id": "hn:50809249",
       "title": "Trump faced up to $104M in stock losses before reinstating Jensen Huang",
       "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
@@ -204,7 +223,7 @@
       },
       "duration_sec": null,
       "views": 483,
-      "comments": 455,
+      "comments": 454,
       "published_at": "2026-12-10T11:40:19+00:00",
       "summary": "",
       "matched_keyword": "IPO",
@@ -451,7 +470,7 @@
       },
       "duration_sec": null,
       "views": 410,
-      "comments": 254,
+      "comments": 255,
       "published_at": "2026-12-04T18:03:19+00:00",
       "summary": "",
       "matched_keyword": "IPO",
@@ -493,6 +512,44 @@
       "published_at": "2026-12-04T11:26:34+00:00",
       "summary": "",
       "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50787125",
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50787125",
+        "name": "konnora",
+        "hn_url": "https://news.ycombinator.com/item?id=50787125"
+      },
+      "duration_sec": null,
+      "views": 120,
+      "comments": 21,
+      "published_at": "2026-12-06T20:02:17+00:00",
+      "summary": "",
+      "matched_keyword": "earnings",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50690625",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50690625",
+        "name": "ryanedennis",
+        "hn_url": "https://news.ycombinator.com/item?id=50690625"
+      },
+      "duration_sec": null,
+      "views": 338,
+      "comments": 158,
+      "published_at": "2026-11-29T18:28:11+00:00",
+      "summary": "",
+      "matched_keyword": "Federal Reserve",
       "lang": "en"
     },
     {
