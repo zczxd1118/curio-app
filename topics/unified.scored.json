@@ -1,256 +1,240 @@
 {
-  "date": "2026-12-17",
-  "intro": "今天最重要的信号有两个：一是 Anthropic 内部 AI Agent 数量已达员工的 8 倍（43,000 个），Agent 从工具变成组织基础设施；二是 Nvidia 因内控重大缺陷推迟季报、黄仁勋承认更多海外关系，叠加纽约州总检察长调查，AI 算力龙头进入治理与信任危机。对做 Agent 项目的你，前者是方向验证，后者是风险提示。",
+  "date": "2026-12-18",
+  "intro": "今天最重要的信号是 AI 基础设施的资本开支正在被重新定价：TSMC 在德州追加 226 亿美元 2nm 厂、Samsung 把 Taylor 扩到五座厂，同时 Nvidia 因内部控制问题推迟季报、纽约总检察长启动调查。另一条线是模型能力继续外溢到工程侧——Lovable 支持 vibe-code 原生 iOS/Android 应用，Claude 上线语音触发任务。对做 Agent 项目的你，前者决定未来 6 个月的算力成本，后者是可直接抄的交互范式。",
   "headlines": [
     {
       "rank": 1,
-      "domain": "大厂 AI 动态",
-      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
-      "source": "Andrew Heinzman",
+      "domain": "AI 算力 / 半导体",
+      "id": "rss:https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab",
+      "source": "Anton Shilov",
       "stars": 5,
-      "title": "Anthropic 内部 AI Agent 数量达员工 8 倍：43,000 个 Agent 承担 99% 内部消息，多年项目数月完成",
-      "lead": "Anthropic 披露其内部 Agent  workforce 已达 43,000 个，是员工数的 8 倍，生成 99% 的内部消息，并把原本多年的项目压缩到数月完成。这不是演示，是生产环境里的组织级 Agent 编排。对正在做 content-curator 的你，这是「多 Agent 协作 + 子 Agent 分工」路线的最强背书，但也意味着单 Agent 玩法很快会显得原始。",
+      "title": "TSMC 确认德州 226 亿美元 2nm 厂，美国先进制程产能再翻一倍",
+      "lead": "TSMC 在 Brazos County 确认第三座美国厂，投资 226 亿美元、主打 2nm，距 Musk 的 Terafab 约 30 英里。同一天 Samsung 宣布把 Taylor 扩到五座厂、总投资最高 1330 亿美元。两家同时把最先进制程搬到美国，说明 AI 芯片的产能竞赛已经从设计端转到制造端，未来 18 个月的瓶颈是晶圆不是模型。",
       "confirmed": [
-        "Anthropic 内部 AI Agent 数量为 43,000 个，员工数的 8 倍",
-        "这些 Agent 生成 99% 的内部消息",
-        "Agent  workforce 把多年期项目压缩到数月完成",
-        "Anthropic 称改进来自 Agent 性能提升与对「Agent 群体如何工作」的新理解",
-        "该数据由 Tom's Hardware 于 2026-12-15 报道"
+        "TSMC 确认在德州 Brazos County 建 226 亿美元 2nm 厂，为其美国第三座设施",
+        "Samsung 同日宣布 Taylor 扩至五座厂，总投资最高 1330 亿美元，含 2nm 以下逻辑与 HBM base die",
+        "两座新厂均位于德州，TSMC 新厂距 Musk 的 Terafab 约 30 英里",
+        "Micron 同日宣布纽约 250 亿美元 HBM 封装厂，2031 年投产、预计 1.8 万岗位",
+        "Broadcom-TOPPAN 合资计划 2027 年在新加坡建玻璃基板试产线，月产 1.5 万片"
       ],
       "judgment": [
-        "43,000 个 Agent 的统计口径未公开，是否含定时任务/批处理脚本尚不明确",
-        "「99% 内部消息」是否包含系统日志与自动通知，可能高估 Agent 的决策占比",
-        "「多年项目数月完成」缺少具体项目名与基线对比，难以验证",
-        "这种密度是否可复制到中小团队，还是依赖 Anthropic 自身模型与算力优势",
-        "Agent 数量 8 倍于员工是否带来新的治理与审计成本，报道未涉及"
+        "2nm 美国产线实际量产时间未公布，2028 年前难形成有效供给",
+        "1330 亿美元是上限口径，Samsung 实际分期投入节奏取决于 HBM 订单",
+        "玻璃基板试产线 2027 年能否按期运行仍属计划，未看到设备订单确认",
+        "美国本土先进制程成本溢价是否转嫁给云厂商，尚无定价信息"
       ],
-      "implication": "你应该把 content-curator 从「一个 Agent 跑完」改成「主 Agent + 子 Agent 分工」：抓取、筛选、写稿、校验各一个，用 MCP 或 Skills 隔离工具权限。Anthropic 的 8:1 说明瓶颈不在模型而在编排，先把你项目的 Agent 拓扑画出来，比换模型更值。"
+      "implication": "你如果要做推理成本敏感的个人 Agent 项目，别赌 2027 年前算力降价——这轮扩产最早 2028 年才落地。短期更现实的是把模型调用做成可切换层，等 2nm 产能释放时能第一时间切到更便宜的推理档位。"
     },
     {
       "rank": 2,
-      "domain": "AI 算力 / 半导体",
-      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
-      "source": "Shane Downing",
+      "domain": "大厂 AI 动态",
+      "id": "rss:https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "Sarah Perez",
       "stars": 4,
-      "title": "开源 GCPU 把 AI Agent 整个塞进 Nvidia GPU 显存里跑：bash/git/Python 不再回 CPU，沙箱号称快 130 倍",
-      "lead": "Generated Computers 开源了 GCPU，一个把 AI Agent、工具和文件全部放进 Nvidia GPU 显存运行的操作系统，省掉 CPU 往返，宣称沙箱比 CPU 方案快 130 倍。这是「Agent 运行时」层面的新思路：不是优化模型，而是优化 Agent 执行环境。对做部署和推理优化的你，值得看它的架构而不是只看 130 倍。",
+      "title": "Lovable 支持 vibe-code 原生 iOS/Android 应用，AI 建站工具开始吃移动端",
+      "lead": "Lovable 从纯 Web 应用生成扩展到原生移动端，用户可以在同一流程里创建、测试并提交到 Apple 和 Google 应用商店。这是 vibe coding 工具第一次把「上架」这一步也包进来，意味着个人开发者的交付链路被压缩到一次对话。对做 content-curator 的你，这是可以直接复用的分发路径。",
       "confirmed": [
-        "Generated Computers 开源 GCPU，代码在 GitHub 可查",
-        "GCPU 在 Nvidia GPU 显存内运行 bash、git、Python 等 Agent 工具",
-        "设计目标是消除 Agent 工具调用时的 CPU 往返",
-        "官方宣称沙箱执行比 CPU 方案快 130 倍",
-        "Tom's Hardware 于 2026-12-16 报道"
+        "Lovable 新增原生 iOS 和 Android 应用生成能力，覆盖创建、测试、提交商店全流程",
+        "此前 Lovable 仅支持 Web 应用生成",
+        "同日 Claude 上线语音触发任务与写邮件、实时翻译功能",
+        "Meta 的 Muse 语音模型向开发者开放，与 Lovable 同属「模型能力下沉到应用层」趋势"
       ],
       "judgment": [
-        "130 倍是特定沙箱基准，不代表端到端 Agent 任务加速",
-        "显存内跑 OS 对 GPU 型号与驱动有强依赖，通用性待验证",
-        "安全隔离是否可靠：Agent 在显存里执行任意代码的逃逸风险未说明",
-        "项目成熟度未知，是否适合生产还是仅研究原型",
-        "对非 Nvidia 硬件（AMD/Apple）是否有路线图未提及"
+        "原生代码质量与商店审核通过率尚无公开数据，可能仍需要人工修",
+        "是否支持自定义原生模块（如推送、支付）未说明",
+        "定价与调用额度是否随移动端构建上涨，未公布",
+        "「提交到商店」是自动完成还是仅生成可提交包，官方措辞模糊"
       ],
-      "implication": "你如果给 content-curator 做本地沙箱，先别急着上 GCPU，但要把「Agent 工具执行环境」当成独立层来设计：工具调用走 MCP，执行隔离走容器，GCPU 是未来可替换的加速件。读它的 README 和 benchmark 脚本，比看 130 倍标题有用。"
+      "implication": "你的 content-curator 如果还停在 Web 端，这周值得花两小时试一次 Lovable 的移动端流程，重点看它生成的工程结构和商店提交环节是否真能省掉 Xcode 配置。能省掉，你的简历上就多一条「端到端交付」的实证。"
     },
     {
       "rank": 3,
-      "domain": "大厂 AI 动态",
-      "id": "rss:https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "source": "Hayden Field",
+      "domain": "AI 算力 / 半导体",
+      "id": "hn:50938539",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "source": "attels33",
       "stars": 4,
-      "title": "OpenAI Agent 负责人 Thibault Sottiaux 访谈：Agent 需要变简单，而不是堆更多工具",
-      "lead": "The Verge 专访 OpenAI 的 Thibault Sottiaux，核心观点是 AI Agent 的下一步是「变简单」——减少工具数量、收敛交互面，而不是继续堆能力。这和你做 content-curator 的直觉相反：多数人第一反应是加更多 MCP、更多 Skill。访谈里对「为什么简单更难」的解释，比教程稀缺。",
+      "title": "Google 因疑似 Gemini 条款违规直接停掉整个 GCP 项目，开发者账号风险浮出水面",
+      "lead": "Canarics 在 HN 发文称，Google 以其 GCP 项目疑似违反 Gemini 使用条款为由，直接暂停了整个项目。这不是单个 API key 被封，而是整个云项目被冻结，连带影响所有依赖该项目的服务。同一天 HN 上还有一条「Google 账号因 Gemini 使用被封」的旧帖被重新翻出，说明这不是孤例。",
       "confirmed": [
-        "The Verge 于 2026-12-16 发布对 OpenAI 的 Thibault Sottiaux 的专访",
-        "Sottiaux 负责 OpenAI 的 AI Agent 相关工作",
-        "访谈核心论点是 Agent 需要简化而非增加工具",
-        "文章回顾了 Agent 行业「ideation/experimentation/deployment」的年度主题演变",
-        "这是深度对话而非产品发布稿"
+        "Canarics 称其整个 GCP 项目因疑似 Gemini 条款违规被 Google 暂停",
+        "HN 讨论帖获 437 分，评论区出现多个类似账号被封的案例",
+        "此前 11 月底已有「Google 账号因 Gemini 使用被封」的推文在 HN 获 598 分",
+        "Google 未公开说明具体违规条款与申诉流程"
       ],
       "judgment": [
-        "「变简单」是产品哲学还是对当前工具调用失败率的回应，访谈未给数据",
-        "OpenAI 是否会在 ChatGPT 里削减 Agent 工具数量，没有明确路线图",
-        "简化是否意味着把复杂度转移到模型内部，对开发者意味着什么未展开",
-        "与 Anthropic 的 43,000 Agent 路线是否矛盾，两家未直接对比",
-        "访谈是否受 OpenAI 公关口径影响，需对照其他信源"
+        "触发封禁的具体行为（是 prompt 内容、调用量还是地区）尚不明确",
+        "是否存在误封与恢复机制，目前只有单方说法",
+        "对个人开发者与企业的处理是否一致，无官方口径",
+        "是否与近期 Gemini 系列模型密集发布后的风控收紧有关，属推测"
       ],
-      "implication": "你最近在给 content-curator 加 MCP 和 Skill 时，先做一次减法：列出每个工具被调用的真实频率，砍掉 30 天没用过的。Sottiaux 的「简单」不是少写代码，是让 Agent 的决策面更窄、更可预测——这正好是你简历里能讲的故事。"
+      "implication": "你做 Agent 项目如果依赖单一云厂商的模型 API，这是必须现在就处理的单点风险：把模型调用抽象成一层适配器，至少准备一个备用 provider，并把关键 prompt 与配置存在自己仓库里而不是云控制台。真被封时，切换成本是小时级而不是天级。"
     },
     {
       "rank": 4,
-      "domain": "AI 算力 / 半导体",
-      "id": "hn:50913795",
-      "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county",
-      "source": "osnium123",
-      "stars": 4,
-      "title": "TSMC 在德州 Brazos County 追加 226 亿美元建厂，美国 AI 芯片产能再下一城",
-      "lead": "德州州长 Abbott 宣布 TSMC 在 Brazos County 的 226 亿美元扩产，EE Times 同日确认这是 AI 驱动扩产的一部分，与 Samsung、SpaceX 的德州布局并列。对电子信息工程的你，这是产业地理的硬信号：先进制程与封装正在向美国南部集中，而不是只留在亚利桑那。",
-      "confirmed": [
-        "德州州长办公室 2026-12-16 发布 TSMC 扩产公告",
-        "投资额 226 亿美元，地点为 Brazos County",
-        "EE Times 同日报道确认该扩产属于 AI 驱动扩产",
-        "报道提到 Samsung 与 SpaceX 也在德州扩张",
-        "TSMC 亚利桑那之外新增德州据点"
-      ],
-      "judgment": [
-        "226 亿美元对应几座厂、什么制程节点，公告未细说",
-        "Brazos County 是否含先进封装（CoWoS）产能，尚不明确",
-        "投产时间表与补贴结构未公布，实际落地节奏待观察",
-        "对台积电台湾产能的稀释比例未知",
-        "是否与 Apple/Micron 的德州记忆体交易形成本地供应链，未确认"
-      ],
-      "implication": "你如果考虑毕业后的方向，德州正在变成「先进制程 + 封装 + 记忆体」的复合集群，比只看亚利桑那更值得跟踪。把 TSMC、Samsung、Micron 在德州的厂址和制程画一张表，面试时能讲出产业地理的判断，比背工艺节点加分。"
-    },
-    {
-      "rank": 5,
-      "domain": "股票",
+      "domain": "金融",
       "id": "hn:50836838",
       "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
       "source": "ftchd",
       "stars": 4,
-      "title": "DeepSeek 考虑 2500 亿美元估值 IPO，最早 2 月初递交文件",
-      "lead": "Reuters 报道 DeepSeek 正在权衡 2500 亿美元估值的 IPO，计划 2 月初前递交文件。在 Anthropic 上市后破发、AI 股回撤的背景下，这是中国大模型公司第一次以这个量级冲击公开市场。对关注模型发布动态的你，DeepSeek 的定价会成为中国 AI 资产的锚。",
+      "title": "DeepSeek 考虑 2500 亿美元估值 IPO，最快 2 月初递交文件",
+      "lead": "Reuters 援引知情人士称，DeepSeek 正在评估以 2500 亿美元估值 IPO，计划 2 月初前递交文件。这个估值放在 Anthropic 上市后跌破发行价、Nasdaq 抹平全年涨幅的背景下，是一次逆势定价。如果成行，它会是第一家以中国开源模型路线拿到美国资本市场定价的公司。",
       "confirmed": [
-        "Reuters 2026-12-10 报道 DeepSeek 考虑 2500 亿美元估值 IPO",
-        "计划最早 2 月初递交文件",
-        "消息源为知情人士（people say）",
-        "报道发生在 Anthropic IPO 破发与 AI 股回撤之后",
-        "DeepSeek 尚未官方确认"
+        "Reuters 报道 DeepSeek 评估 2500 亿美元估值 IPO，计划 2 月初前递交文件",
+        "HN 讨论帖获 483 分",
+        "同期 Anthropic 上市后跌破 83 美元发行价，Nasdaq 抹平 2026 年全部涨幅",
+        "Anthropic 上市后 Amazon 与 Google 合计持股接近 30%"
       ],
       "judgment": [
-        "2500 亿美元估值是否含未披露的融资条款，尚不明确",
-        "2 月初递交是递表还是路演，时间口径模糊",
-        "在 AI 股回撤期定价，承销商是否下调区间未知",
-        "DeepSeek 的营收与算力成本结构未公开，估值缺乏公开锚点",
-        "是否选择港股还是美股，报道未说明"
+        "2500 亿美元是估值区间上限还是目标值，报道未明确",
+        "上市地点（港股/美股）与承销方未披露",
+        "在 AI 板块回调期能否完成定价，取决于 1 月市场情绪",
+        "DeepSeek 的收入与算力成本结构未公开，估值缺乏可比锚点"
       ],
-      "implication": "你不需要炒概念股，但要把 DeepSeek 的 IPO 当成模型发布节奏的先行指标：递表前后通常伴随模型更新或开源动作。把 2 月初设成日历提醒，届时对照它是否放出新模型，比看股价有用。"
+      "implication": "这条对你不是投资信号，是行业信号：如果 DeepSeek 真以 2500 亿美元定价，说明开源模型路线的商业价值被资本市场正式承认，你简历里「基于开源模型做 Agent」的叙事会更好讲。留意 2 月初的招股书，里面大概率有国内推理成本的第一个公开数字。"
+    },
+    {
+      "rank": 5,
+      "domain": "大厂 AI 动态",
+      "id": "rss:https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source": "Robert Hart",
+      "stars": 4,
+      "title": "GPT-6.3 Astra 被玩成监控机器：猜 PIN、读唇、还原碎纸文件",
+      "lead": "The Verge 报道，用户正在把 OpenAI 的 GPT-6.3 Astra 用于猜 PIN、读唇、还原碎纸文件和从笔迹运动反推手写内容，相关视频在社交平台病毒式传播。这些能力不是新模型特性，而是多模态推理在真实场景里的组合外溢。对做 Agent 的人，这是一份现成的「能力边界清单」。",
+      "confirmed": [
+        "The Verge 报道 GPT-6.3 Astra 被用于猜 PIN、读唇、还原碎纸文件、笔迹反推",
+        "相关演示视频在社交平台病毒式传播",
+        "Astra 是 OpenAI 当前旗舰模型，此前已出现在多个 vibe coding 演示中",
+        "OpenAI 未对具体用例的防护措施作出回应"
+      ],
+      "judgment": [
+        "这些演示是否可稳定复现、成功率多少，报道未给数字",
+        "OpenAI 是否会针对此类用例加护栏，尚无动作",
+        "是否涉及真实隐私数据还是摆拍，部分案例存疑",
+        "对 Agent 开发者而言，这类能力是机会还是合规风险，取决于落地场景"
+      ],
+      "implication": "你如果要在 Agent 里接多模态输入（截图、摄像头、文档），这条是必读的边界参考：先想清楚你的 Agent 会不会无意中具备「从图像反推敏感信息」的能力，再决定要不要加输入过滤。做个人工具可以放开，做给别人用的产品必须提前想。"
     }
   ],
   "shortlist": [
     {
       "domain": "AI",
-      "title": "Claude Code 从 0 到 1 全攻略：装环境、设权限、接 MCP、写 Skill、拆子智能体、配 Hooks",
+      "title": "Claude Code 从 0 到 1 全攻略：装环境、接 MCP、写 Skill、拆子智能体、配 Hooks",
       "url": "http://www.bilibili.com/video/av117642291582518",
       "source": "大模型分享员",
-      "one_liner": "覆盖 Claude Code 全链路且含 Hooks/子 Agent，工程细节密度高，但发布时间稍早，放备选。"
+      "one_liner": "B 站少见的把 MCP + Skill + Hooks + 子 Agent 全链路讲完的教程，11 月发布，和你的项目栈高度重合。"
     },
     {
       "domain": "AI",
-      "title": "T3 Code 完整教程：开源 AI IDE，手机下发任务，一条指令拉起多个 AI 线程并行改代码",
-      "url": "http://www.bilibili.com/video/av117671802705979",
-      "source": "AI超元域",
-      "one_liner": "多 Agent 并行调度 Claude Code/Codex 的工作台，契合你的 Agent 编排兴趣，但工具较新待验证。"
+      "title": "14K Star 开源 Claude Code 桌面端 cc-haha：5 个 Agent 分工做开发",
+      "url": "http://www.bilibili.com/video/av117276346946735",
+      "source": "程序员阿江-Relakkes",
+      "one_liner": "Agent Teams 的真实任务演示（队长拆任务、前后端测试分工），比教程更接近工程实践。"
     },
     {
       "domain": "AI",
-      "title": "51 万行源码真相：Claude Code 架构深度解读，四大约束架构与 8 大设计模式",
-      "url": "http://www.bilibili.com/video/av116413847044339",
-      "source": "赋范课堂",
-      "one_liner": "讲上下文爆炸与成本失控的工程解法，深度够但偏复盘，适合周末看。"
-    },
-    {
-      "domain": "AI",
-      "title": "从零实现自己的 Agent 第十一期：多 Agent 协作（附 GitHub 源码）",
+      "title": "从零实现自己的 agent 第十一期：多 agent 协作（附教学仓库）",
       "url": "http://www.bilibili.com/video/av117496514418485",
       "source": "小单说AI",
-      "one_liner": "有教学仓库和实战项目，多 Agent 协作的代码级讲解，但系列较长需挑着看。"
+      "one_liner": "带 GitHub 源码的系列教程，多 Agent 协作部分可直接对照你的 content-curator 架构。"
+    },
+    {
+      "domain": "AI",
+      "title": "Claude Code 接入微信，一行命令实现远程开发（cc-connect）",
+      "url": "http://www.bilibili.com/video/av116350093694897",
+      "source": "下班学AI",
+      "one_liner": "把 Claude Code 接到 IM 的轻量方案，适合做「手机上触发 Agent 跑任务」的个人工作流。"
+    },
+    {
+      "domain": "AI",
+      "title": "【AI 时代的 STM32 教程】AI Agent 初体验：一句话让 AI 完成工程创建与烧录",
+      "url": "http://www.bilibili.com/video/av117529699682124",
+      "source": "keysking",
+      "one_liner": "电子信息工程背景的你会关心：Agent 直接操作 STM32C5 工程创建、配置、编译烧录的实操。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "Hygon 发布 2900 亿晶体管 AI 加速器，宣称达 GB300 的 60-70% 性能但功耗 3000W",
+      "title": "Nvidia 因内部控制重大缺陷推迟季报，纽约总检察长启动调查",
+      "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
+      "source": "jbegley",
+      "one_liner": "Nvidia 一周内连出三件事（推迟季报、AG 调查、CEO 证词风波），是本期算力板块最大的不确定性。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "Hygon 发布 2900 亿晶体管 AI 加速器，称达 GB300 的 60-70% 性能但功耗 3000W",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
       "source": "Anton Shilov",
-      "one_liner": "国产加速器性能追到 GB300 的 6-7 成，但能效差 6.49 倍，数字有信息量，放备选。"
+      "one_liner": "国产加速器第一次给出可对比的性能数字，但 6.49x 的每瓦性能差距说明能效仍是硬伤。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "Apple 与 Micron 签 85 亿美元协议，2028 年起采购美国产记忆体",
-      "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
-      "source": "Anton Shilov",
-      "one_liner": "美国产 LPDDR5X 的长期订单，产业地理信号明确，但时间线在 2028 之后。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "Toronto 通过 1 年 AI 数据中心禁令，市议会 22-2 票通过",
+      "title": "Toronto 通过为期一年的 AI 数据中心禁令，市议会 22:2 投票通过",
       "url": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
       "source": "Jowi Morales",
-      "one_liner": "加拿大最大城市对 >54,000 平方英尺数据中心设 1 年禁令，AI 算力的地方政治阻力开始显性化。"
+      "one_liner": "北美首个大城市级别的数据中心暂停令，电价与噪音成为 AI 基建的本地政治阻力。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "Micron 5X00 SSD 因 16 位计数器 bug，65,535 小时后降速到 1 MB/s",
-      "url": "https://www.tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources",
-      "source": "Mark Tyson",
-      "one_liner": "16 位计数器溢出导致调试日志拖垮控制器，工程细节扎实，但影响面限于特定 SSD。"
+      "title": "32GB DDR5 RDIMM 现货价三个月跌约 38%，合约价仍高企",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
+      "source": "Bruno Ferreira",
+      "one_liner": "内存现货价开始松动，是 AI 硬件成本见顶的第一个可量化信号。"
     },
     {
       "domain": "大厂 AI 动态",
-      "title": "Google 发布 Titanium：首个专用前沿网络安全模型，已用于挖零日漏洞",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "source": "Lucas Ropek",
-      "one_liner": "Gemini 家族新增网络安全专用模型，方向新但细节少，放备选观察。"
+      "title": "Thinking Machines 上线实时 AI 模型，距首次展示约七个月",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "Connie Loizos",
+      "one_liner": "Murati 的公司今年第一个实质交付，实时模型是语音 Agent 的关键拼图。"
     },
     {
       "domain": "大厂 AI 动态",
-      "title": "Cyera 融资 10 亿美元，估值 200 亿，专做 Agent 行为监控与审批",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "Lucas Ropek",
-      "one_liner": "Agent 安全赛道单笔 10 亿美元融资，说明企业级 Agent 治理是真实付费点。"
-    },
-    {
-      "domain": "大厂 AI 动态",
-      "title": "前 OpenAI/Anthropic 研究员宣誓证词：两家为竞争压低安全标准",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "title": "Mistral 发布两个小尺寸开放权重模型，对标中国开源模型",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "source": "Rebecca Bellan",
-      "one_liner": "宣誓证词涉及商业压力与员工财务激励，是安全叙事的重要反证，但需等更多信源。"
+      "one_liner": "欧洲开源阵营的回应，小模型 + 高能效是它选定的差异化路线。"
     },
     {
       "domain": "大厂 AI 动态",
-      "title": "Meta Muse 登陆美国 AI 眼镜，支持自定义唤醒词与跨设备续聊",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "source": "Sarah Perez",
-      "one_liner": "Muse 从手机扩展到眼镜，Agent 的硬件入口在推进，但 beta 阶段信息有限。"
+      "title": "Claude 支持语音触发任务、写邮件与实时翻译",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "Ivan Mehta",
+      "one_liner": "语音成为 Agent 的正式入口，和 Lovable 移动端是同一条「交互下沉」趋势。"
     },
     {
-      "domain": "股票",
-      "title": "Nvidia's Unwind：当 AI 融资开始反向（Net Interest）",
+      "domain": "金融",
+      "title": "Michael Burry 称 Palantir 是「有邪教追随者的泡沫股」并做空",
+      "url": "https://247wallst.com/investing/2026/12/17/michael-burry-calls-palantir-a-bubble-stock-with-a-cult-following-and-is-betting-against-it-shares-have-climbed-44-in-six-months/",
+      "source": "mgh2",
+      "one_liner": "AI 应用股在六个月内涨 44% 后被知名空头点名，是板块情绪的分水岭信号。"
+    },
+    {
+      "domain": "金融",
+      "title": "Nvidia's Unwind：当 AI 融资开始反向",
       "url": "https://www.netinterest.co/p/nvidias-unwind",
       "source": "Marc Rubinstein",
-      "one_liner": "Marc Rubinstein 拆解 AI 融资从扩张转向收缩的机制，深度够但偏宏观，放备选。"
+      "one_liner": "Net Interest 的长文，把 AI 资本开支的融资结构讲清楚，是理解这轮回调的框架。"
     },
     {
       "domain": "股票",
-      "title": "Anthropic 承诺 9000 亿美元支出，华尔街预期其债务为垃圾级",
-      "url": "https://www.wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d",
-      "source": "mgh2",
-      "one_liner": "9000 亿美元承诺支出与垃圾债预期，是 AI 资本开支风险的硬数字，但属旧闻跟进。"
+      "title": "Anthropic 上市后跌破 83 美元发行价，$4T AI 市值蒸发",
+      "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
+      "source": "qlte",
+      "one_liner": "AI 板块最大的定价事件，和 DeepSeek IPO 形成对照，值得放在一起看。"
     },
     {
-      "domain": "金融",
-      "title": "巴西税务局在 GitHub 以 MIT 协议开源其税务计算器",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
-      "source": "dvaplima",
-      "one_liner": "政府级税务计算器开源，工程透明度案例，但与你的 Agent 项目关联弱。"
-    },
-    {
-      "domain": "金融",
-      "title": "Claude 上线个人理财功能（Personal Finance in Claude）",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "source": "alwillis",
-      "one_liner": "Claude 向个人金融场景延伸，是 Agent 落地消费端的信号，但细节未展开。"
-    },
-    {
-      "domain": "电子信息与芯片",
-      "title": "黄仁勋在情报委员会听证会上承认更多海外关系，美大使称其长期难保 CEO 位",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
-      "source": "Betelbuddy",
-      "one_liner": "Nvidia 治理危机的政治线，与内控缺陷、纽约州调查叠加，但属人物八卦向，放备选。"
+      "domain": "股票",
+      "title": "美国股市开始 23/5 交易，向连续交易市场靠近",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "source": "mikhael",
+      "one_liner": "交易时段的结构性变化，对做量化或盯盘的人是基础设施级改动。"
     }
   ],
   "_meta": {
     "scored_by": "deepseek/deepseek-chat",
-    "scored_at": "2026-12-17T11:30:24+0000"
+    "scored_at": "2026-12-18T10:13:03+0000"
   }
 }
