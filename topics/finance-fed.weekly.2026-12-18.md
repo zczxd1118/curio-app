@@ -2,39 +2,40 @@
 
 > 今日 1 条头条 + 2 条备选
 
-_今天最重要的信号是 AI 基础设施的资本开支正在被重新定价：TSMC 在德州追加 226 亿美元 2nm 厂、Samsung 把 Taylor 扩到五座厂，同时 Nvidia 因内部控制问题推迟季报、纽约总检察长启动调查。另一条线是模型能力继续外溢到工程侧——Lovable 支持 vibe-code 原生 iOS/Android 应用，Claude 上线语音触发任务。对做 Agent 项目的你，前者决定未来 6 个月的算力成本，后者是可直接抄的交互范式。_
+_今天最重要的信号是 AI 资本与算力同时进入“压力测试”：Anthropic IPO 后跌破发行价、Nvidia 因内控问题推迟季报，而 TSMC 和 Samsung 仍在美国砸下百亿级 2nm 产能。对做 Agent 的你来说，另一条线更直接——Claude 开始支持语音触发任务，Lovable 能 vibe-code 原生 iOS/Android 应用，工具链正在从“写代码”扩到“交付产品”。_
 
 ---
 
 ## 🌟 今日精选
 
-### 4. DeepSeek 考虑 2500 亿美元估值 IPO，最快 2 月初递交文件
+### 5. 美国众议院提出 Safe AI Act，要求对前沿 AI 实施联邦监管
 
-**[金融]** · ⭐⭐⭐⭐ · _ftchd_
+**[金融]** · ⭐⭐⭐⭐ · _freakynit_
 
-Reuters 援引知情人士称，DeepSeek 正在评估以 2500 亿美元估值 IPO，计划 2 月初前递交文件。这个估值放在 Anthropic 上市后跌破发行价、Nasdaq 抹平全年涨幅的背景下，是一次逆势定价。如果成行，它会是第一家以中国开源模型路线拿到美国资本市场定价的公司。
+众议员 Sara Jacobs 办公室挂出一份 Safe AI Act 草案 PDF，要求对 frontier AI 建立联邦层面的监管框架。在 Anthropic IPO 破发、各州各自立法的背景下，这是把“前沿模型监管”从州级拉回联邦的第一次实质动作。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Reuters 报道 DeepSeek 评估 2500 亿美元估值 IPO，计划 2 月初前递交文件 | 2500 亿美元是估值区间上限还是目标值，报道未明确 |
-| HN 讨论帖获 483 分 | 上市地点（港股/美股）与承销方未披露 |
-| 同期 Anthropic 上市后跌破 83 美元发行价，Nasdaq 抹平 2026 年全部涨幅 | 在 AI 板块回调期能否完成定价，取决于 1 月市场情绪 |
-| Anthropic 上市后 Amazon 与 Google 合计持股接近 30% | DeepSeek 的收入与算力成本结构未公开，估值缺乏可比锚点 |
+| Safe AI Act 草案 PDF 挂在众议员 Sara Jacobs 官网 | 草案的“frontier AI”定义与阈值（算力/参数）尚未公开细节 |
+| 草案要求对 frontier AI 实施联邦监管 | 是否包含开源模型豁免，是决定社区反应的关键，目前未知 |
+| HN 上该条目获得 450 点 | 法案通过概率低，但会定义后续讨论的词汇表 |
+| 同期 Toronto 通过为期一年的 AI 数据中心禁令（22:2 投票） | 联邦框架与州级立法（如科罗拉多、加州）如何衔接未说明 |
+| 纽约市通过 Delivery Protection Act，限制 Amazon 第三方配送 |  |
 
 **📖 主编点评**
 
-这条对你不是投资信号，是行业信号：如果 DeepSeek 真以 2500 亿美元定价，说明开源模型路线的商业价值被资本市场正式承认，你简历里「基于开源模型做 Agent」的叙事会更好讲。留意 2 月初的招股书，里面大概率有国内推理成本的第一个公开数字。
+你做的 Agent 项目短期不受影响，但“frontier AI”的监管定义会决定未来开源模型的合规边界。值得把这份 PDF 存下来，等它进入委员会审议时再读一遍——那时候的版本会比现在更能说明问题。
 
-📺 [打开原文](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
+📺 [打开原文](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
 
 ---
 
 ## 📋 备选阅读
 
-- [Michael Burry 称 Palantir 是「有邪教追随者的泡沫股」并做空](https://247wallst.com/investing/2026/12/17/michael-burry-calls-palantir-a-bubble-stock-with-a-cult-following-and-is-betting-against-it-shares-have-climbed-44-in-six-months/) —— AI 应用股在六个月内涨 44% 后被知名空头点名，是板块情绪的分水岭信号。
-  _mgh2_
-- [Nvidia's Unwind：当 AI 融资开始反向](https://www.netinterest.co/p/nvidias-unwind) —— Net Interest 的长文，把 AI 资本开支的融资结构讲清楚，是理解这轮回调的框架。
-  _Marc Rubinstein_
+- [Goldman Sachs 看到 AI 取代美国岗位的“第一批迹象”](https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html) —— 投行口径的就业数据信号，比媒体讨论更克制，适合当背景参考。
+  _cybermango_
+- [法国财政部信息系统遭未授权访问](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/) —— 官方公告，HN 311 点，主权级金融系统的安全事件，细节值得追。
+  _LelouBil_
 
 ---
 
