@@ -2,23 +2,23 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-18T09:21:33.983960+00:00",
+  "fetched_at": "2026-12-19T09:01:39.204835+00:00",
   "platforms": [
     "hackernews",
     "rss"
   ],
   "source_stats": {
     "华尔街见闻 API": 0,
-    "HN · stock market": 10,
-    "HN · IPO": 16,
-    "HN · earnings": 1,
-    "HN · Federal Reserve": 1,
+    "HN · stock market": 9,
+    "HN · IPO": 13,
+    "HN · earnings": 0,
+    "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
     "Bilibili · A股": 0,
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 48,
+  "total": 42,
   "items": [
     {
       "id": "hn:50779630",
@@ -127,7 +127,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50940952"
       },
       "duration_sec": null,
-      "views": 24,
+      "views": 28,
       "comments": 2,
       "published_at": "2026-12-17T19:12:30+00:00",
       "summary": "",
@@ -187,25 +187,6 @@
       "views": 170,
       "comments": 3,
       "published_at": "2026-12-07T12:18:03+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50770557",
-      "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
-      "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50770557",
-        "name": "jonbaer",
-        "hn_url": "https://news.ycombinator.com/item?id=50770557"
-      },
-      "duration_sec": null,
-      "views": 17,
-      "comments": 0,
-      "published_at": "2026-12-05T05:18:06+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -344,25 +325,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50547901",
-      "title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
-      "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50547901",
-        "name": "sshah03",
-        "hn_url": "https://news.ycombinator.com/item?id=50547901"
-      },
-      "duration_sec": null,
-      "views": 53,
-      "comments": 0,
-      "published_at": "2026-11-18T15:59:04+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
       "id": "hn:50635706",
       "title": "Anthropic CEO Dario Amodei and Sister Daniela Sold $561M in Stock During IPO",
       "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/anthropic-ceo-dario-amodei-sold-280-million-in-shares-as-part-of-record-ipo/",
@@ -420,25 +382,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50549623",
-      "title": "Just say no to Anthropic's IPO",
-      "url": "https://garymarcus.substack.com/p/just-say-no-to-anthropics-ipo",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50549623",
-        "name": "Betelbuddy",
-        "hn_url": "https://news.ycombinator.com/item?id=50549623"
-      },
-      "duration_sec": null,
-      "views": 25,
-      "comments": 10,
-      "published_at": "2026-11-18T17:54:16+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
       "id": "hn:50574383",
       "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
       "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
@@ -477,25 +420,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50548485",
-      "title": "\"Anthropic Is Not a Safe AI Company\" – Coalition Challenges Anthropic Safety",
-      "url": "https://www.businesswire.com/news/home/20261118974464/en/Anthropic-is-Not-a-Safe-AI-Company---Broad-Coalition-of-Scientists-Legal-Scholars-and-Tech-Leaders-Challenge-Anthropics-Safety-Branding-Ahead-of-IPO",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50548485",
-        "name": "sshah03",
-        "hn_url": "https://news.ycombinator.com/item?id=50548485"
-      },
-      "duration_sec": null,
-      "views": 149,
-      "comments": 80,
-      "published_at": "2026-11-18T16:41:22+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
       "id": "hn:50759372",
       "title": "OpenAI trails internal targets in year-end push to increase revenue",
       "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
@@ -512,44 +436,6 @@
       "published_at": "2026-12-04T11:26:34+00:00",
       "summary": "",
       "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50787125",
-      "title": "Learnings from running an LLM honeypot network",
-      "url": "https://vectoral.com/blog/llm-honeypot-network",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50787125",
-        "name": "konnora",
-        "hn_url": "https://news.ycombinator.com/item?id=50787125"
-      },
-      "duration_sec": null,
-      "views": 120,
-      "comments": 21,
-      "published_at": "2026-12-06T20:02:17+00:00",
-      "summary": "",
-      "matched_keyword": "earnings",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50690625",
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50690625",
-        "name": "ryanedennis",
-        "hn_url": "https://news.ycombinator.com/item?id=50690625"
-      },
-      "duration_sec": null,
-      "views": 338,
-      "comments": 158,
-      "published_at": "2026-11-29T18:28:11+00:00",
-      "summary": "",
-      "matched_keyword": "Federal Reserve",
       "lang": "en"
     },
     {

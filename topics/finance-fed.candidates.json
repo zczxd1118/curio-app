@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-18T09:21:41.699072+00:00",
+  "fetched_at": "2026-12-19T09:01:56.604339+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -12,15 +12,49 @@
     "Net Interest（金融行业深度）": 20,
     "华尔街见闻 API": 0,
     "arXiv q-fin（量化金融论文）": 0,
-    "HN · Federal Reserve": 1,
+    "HN · Federal Reserve": 0,
     "HN · inflation": 2,
     "HN · Tesla": 3,
-    "HN · finance": 15,
+    "HN · finance": 13,
     "HN · fed": 12
   },
   "subtopics": [],
-  "total": 62,
+  "total": 60,
   "items": [
+    {
+      "id": "rss:https://stratechery.com/2026/widgets-and-workbenches/",
+      "title": "2026.51: Widgets and Workbenches",
+      "url": "https://stratechery.com/2026/widgets-and-workbenches/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://stratechery.com/feed/",
+        "name": "Ben Thompson",
+        "feed_title": "Stratechery by Ben Thompson"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-18T18:00:00+00:00",
+      "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+      "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://stratechery.com/feed/",
+        "name": "Ben Thompson",
+        "feed_title": "Stratechery by Ben Thompson"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-18T11:00:00+00:00",
+      "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+      "lang": "en"
+    },
     {
       "id": "rss:https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
       "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
@@ -155,40 +189,6 @@
       "views": null,
       "published_at": "2026-12-09T11:00:00+00:00",
       "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
-      "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
-      "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://stratechery.com/feed/",
-        "name": "Ben Thompson",
-        "feed_title": "Stratechery by Ben Thompson"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-08T11:00:00+00:00",
-      "summary": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
-      "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
-      "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://stratechery.com/feed/",
-        "name": "Ben Thompson",
-        "feed_title": "Stratechery by Ben Thompson"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-07T11:00:00+00:00",
-      "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
       "lang": "en"
     },
     {
@@ -532,25 +532,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50690625",
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50690625",
-        "name": "ryanedennis",
-        "hn_url": "https://news.ycombinator.com/item?id=50690625"
-      },
-      "duration_sec": null,
-      "views": 338,
-      "comments": 158,
-      "published_at": "2026-11-29T18:28:11+00:00",
-      "summary": "",
-      "matched_keyword": "Federal Reserve",
-      "lang": "en"
-    },
-    {
       "id": "hn:50785433",
       "title": "US home prices: record highs in dollars, but not after inflation",
       "url": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
@@ -601,7 +582,7 @@
       },
       "duration_sec": null,
       "views": 374,
-      "comments": 628,
+      "comments": 630,
       "published_at": "2026-12-07T12:12:10+00:00",
       "summary": "",
       "matched_keyword": "Tesla",
@@ -836,6 +817,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50952722",
+      "title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
+      "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50952722",
+        "name": "JumpCrisscross",
+        "hn_url": "https://news.ycombinator.com/item?id=50952722"
+      },
+      "duration_sec": null,
+      "views": 55,
+      "comments": 49,
+      "published_at": "2026-12-18T15:26:17+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
       "id": "hn:50884641",
       "title": "Bloomberg: The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html",
@@ -874,63 +874,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50722408",
-      "title": "Warren Buffett, the 'Oracle of Omaha,' Dies at 96",
-      "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50722408",
-        "name": "dcgudeman",
-        "hn_url": "https://news.ycombinator.com/item?id=50722408"
-      },
-      "duration_sec": null,
-      "views": 21,
-      "comments": 1,
-      "published_at": "2026-12-01T23:12:56+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50844779",
-      "title": "Is Bitcoin dead, for real this time?",
-      "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50844779",
-        "name": "FabHK",
-        "hn_url": "https://news.ycombinator.com/item?id=50844779"
-      },
-      "duration_sec": null,
-      "views": 20,
-      "comments": 16,
-      "published_at": "2026-12-10T21:26:55+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50641373",
-      "title": "Wall Street Expects Anthropic's Committed $900B Debt to Be Junk",
-      "url": "https://www.wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50641373",
-        "name": "mgh2",
-        "hn_url": "https://news.ycombinator.com/item?id=50641373"
-      },
-      "duration_sec": null,
-      "views": 20,
-      "comments": 4,
-      "published_at": "2026-11-25T12:08:31+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
       "id": "hn:50833479",
       "title": "A bill to provide for federal oversight of frontier AI [pdf]",
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
@@ -945,6 +888,25 @@
       "views": 450,
       "comments": 356,
       "published_at": "2026-12-10T04:24:35+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50690625",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50690625",
+        "name": "ryanedennis",
+        "hn_url": "https://news.ycombinator.com/item?id=50690625"
+      },
+      "duration_sec": null,
+      "views": 338,
+      "comments": 158,
+      "published_at": "2026-11-29T18:28:11+00:00",
       "summary": "",
       "matched_keyword": "fed",
       "lang": "en"
@@ -980,8 +942,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50913292"
       },
       "duration_sec": null,
-      "views": 97,
-      "comments": 146,
+      "views": 100,
+      "comments": 147,
       "published_at": "2026-12-16T01:02:34+00:00",
       "summary": "",
       "matched_keyword": "fed",
@@ -1113,8 +1075,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50944081"
       },
       "duration_sec": null,
-      "views": 67,
-      "comments": 20,
+      "views": 77,
+      "comments": 32,
       "published_at": "2026-12-17T22:46:15+00:00",
       "summary": "",
       "matched_keyword": "fed",

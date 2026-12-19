@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-12-18T09:21:46.637558+00:00",
+  "fetched_at": "2026-12-19T09:02:03.437443+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -16,7 +16,7 @@
     "HN · 电子信息与芯片": 0
   },
   "subtopics": [],
-  "total": 42,
+  "total": 41,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -189,6 +189,57 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
+      "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
+      "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Moshe Zalcberg",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "summary": "AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit. The post The Post-Quantum Era Arrived Early. Is Your Silicon Ready? appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/",
+      "title": "Spain Creates One Semiconductor Company Every Month",
+      "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Pablo Valerio",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-18T21:00:00+00:00",
+      "summary": "More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor ecosystem in Spain. The post Spain Creates One Semiconductor Company Every Month appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/the-hidden-cost-of-idle-qubits/",
+      "title": "The Hidden Cost of Idle Qubits",
+      "url": "https://www.eetimes.com/the-hidden-cost-of-idle-qubits/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Izhar Medalsy",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-18T16:44:45+00:00",
+      "summary": "Idle qubit errors and slow measurement can erase gate-fidelity gains; design quantum hardware around full error-correction cycles. The post The Hidden Cost of Idle Qubits appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/ibm-ionq-make-the-case-for-enterprise-quantum-computing/",
       "title": "IBM, IonQ Make the Case for Enterprise Quantum Computing",
       "url": "https://www.eetimes.com/ibm-ionq-make-the-case-for-enterprise-quantum-computing/",
@@ -308,57 +359,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal/",
-      "title": "Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal",
-      "url": "https://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Majeed Ahmad",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T10:57:10+00:00",
-      "summary": "Micron will produce LPDDR5X memory chips for Apple’s in-house cellular modems at its Virginia fab. The post Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/simplifying-sensor-selection-accelerating-design-and-enabling-smarter-applications/",
-      "title": "Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications",
-      "url": "https://www.eetimes.com/simplifying-sensor-selection-accelerating-design-and-enabling-smarter-applications/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Honeywell, Arrow Electronics",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T10:23:34+00:00",
-      "summary": "Discover how Honeywell is making pressure sensing easier for engineers designing next-generation medical, industrial, and connected devices. The post Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/building-smarter-more-secure-automation-networks-with-single-pair-ethernet-10base-t1s/",
-      "title": "Building Smarter, More Secure Automation Networks with Single Pair Ethernet (10BASE-T1S)",
-      "url": "https://www.eetimes.com/building-smarter-more-secure-automation-networks-with-single-pair-ethernet-10base-t1s/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Arrow Electronics, NXP",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T10:04:28+00:00",
-      "summary": "Join this webinar to explore how NXP is helping advance building automation with its next-generation Single Pair Ethernet solution. The post Building Smarter, More Secure Automation Networks with Single Pair Ethernet (10BASE-T1S) appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
       "id": "hn:50938564",
       "title": "TSMC confirms new $22.6B fab in Texas for 2nm",
       "url": "https://www.reuters.com/world/asia-pacific/tsmc-confirms-new-226-billion-factory-texas-2026-12-16/",
@@ -370,7 +370,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50938564"
       },
       "duration_sec": null,
-      "views": 20,
+      "views": 21,
       "comments": 1,
       "published_at": "2026-12-17T16:47:16+00:00",
       "summary": "",
@@ -430,25 +430,6 @@
       "views": 768,
       "comments": 427,
       "published_at": "2026-12-06T20:21:36+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50767641",
-      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50767641",
-        "name": "recsv-heredoc",
-        "hn_url": "https://news.ycombinator.com/item?id=50767641"
-      },
-      "duration_sec": null,
-      "views": 217,
-      "comments": 189,
-      "published_at": "2026-12-04T22:12:40+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -530,6 +511,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50952722",
+      "title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
+      "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50952722",
+        "name": "JumpCrisscross",
+        "hn_url": "https://news.ycombinator.com/item?id=50952722"
+      },
+      "duration_sec": null,
+      "views": 55,
+      "comments": 49,
+      "published_at": "2026-12-18T15:26:17+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
       "id": "hn:50797401",
       "title": "Nvidia's \"secret agreement\" with Beijing, hidden from the US until last week",
       "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
@@ -544,6 +544,25 @@
       "views": 53,
       "comments": 7,
       "published_at": "2026-12-07T16:51:16+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50957659",
+      "title": "The Issue with Nvidia No One Is Talking About",
+      "url": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50957659",
+        "name": "mooreds",
+        "hn_url": "https://news.ycombinator.com/item?id=50957659"
+      },
+      "duration_sec": null,
+      "views": 48,
+      "comments": 41,
+      "published_at": "2026-12-18T21:36:10+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -682,25 +701,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50834079",
-      "title": "Why Nvidia's Business Interests Align with Open-Source AI (Eric S. Raymond)",
-      "url": "https://twitter.com/esrtweet/status/2130063069682290955",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50834079",
-        "name": "ryan_j_naughton",
-        "hn_url": "https://news.ycombinator.com/item?id=50834079"
-      },
-      "duration_sec": null,
-      "views": 21,
-      "comments": 8,
-      "published_at": "2026-12-10T05:53:06+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:50912915",
       "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
       "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
@@ -736,25 +736,6 @@
       "published_at": "2026-12-16T10:33:57+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50546253",
-      "title": "Dutch resist 'unacceptable' US bid to tighten semiconductor export controls",
-      "url": "https://www.politico.eu/article/dutch-resist-unacceptable-us-bid-to-tighten-semiconductor-export-controls-asml/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50546253",
-        "name": "sergdigon",
-        "hn_url": "https://news.ycombinator.com/item?id=50546253"
-      },
-      "duration_sec": null,
-      "views": 39,
-      "comments": 33,
-      "published_at": "2026-11-18T13:46:35+00:00",
-      "summary": "",
-      "matched_keyword": "semiconductor",
       "lang": "en"
     },
     {
