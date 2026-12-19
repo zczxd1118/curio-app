@@ -1,121 +1,120 @@
 # Curio 趋势雷达 · 2026-12-19
 
-> 你的私人主编 · 今日跨域精选 5 条头条 + 16 条备选
+> 你的私人主编 · 今日跨域精选 5 条头条 + 15 条备选
 
-_今天最重要的信号是 Nvidia 从卖卡转向租算力（$5/GPU-hour），同时 TSMC 确认 226 亿美元德州 2nm 厂——算力供给的商业模式和地理布局都在重排。另一条线是 Google 一周内连发 Gemini Helium/Agent 等模型，大厂模型迭代节奏明显加快。_
+_今天最重要的信号是 AI 基础设施的商业模式正在变形：Nvidia 从卖卡转向按 GPU 小时出租，Micron 内存毛利率冲到 86.7% 且 2027 产能售罄，说明算力与内存的定价权仍在上游。与此同时，Anthropic 公开主张放慢开发节奏，而华尔街押注加速，安全与商业的张力会成为未来半年的主线。_
 
 ---
 
 ## 🌟 AI 算力 / 半导体
 
-### 1. Nvidia 改卖为租：$5/GPU-hour 出租 AI 服务器，保留硬件所有权以堵走私
+### 1. Nvidia 改卖为租：$5/GPU 小时出租 AI 服务器，保留硬件所有权以堵走私
 
 **[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _Anton Shilov_
 
-Nvidia 计划不再直接出售 AI 服务器，改为按 $5/GPU-hour 出租，云厂商分 $3/小时，超过 $8 的部分利润分成。硬件所有权仍归 Nvidia，目的是降低芯片经第三方流入中国的风险。这是算力商业模式的一次结构性转向。
+Nvidia 计划不再直接出售 AI 服务器，而是以每 GPU 小时 5 美元的价格出租给数据中心客户，云厂商分得 3 美元/小时，超过 8 美元的部分再分成。Nvidia 保留硬件所有权，核心动机是降低芯片经第三方流入中国的风险。这标志着 GPU 从一次性资本支出变成持续运营收入，对云厂商的现金流模型和 Nvidia 的资产负债表都是结构性改变。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Nvidia 将按 $5/GPU-hour 向客户出租 AI 服务器，而非直接出售 | 该租赁模式是否会被云厂商接受，还是变相推高算力成本 |
-| 云服务商可获得 $3/小时分成，超过 $8/小时的部分参与利润分享 | 保留所有权能否真正阻止芯片经第三方转手 |
-| Nvidia 保留硬件所有权，旨在遏制芯片走私至中国 | 利润分成机制的具体执行细节尚未公开 |
-| 该模式与近期参议院对 Nvidia 芯片走私的调查同步推进 | 对 Nvidia 毛利率和现金流的影响尚待财报验证 |
+| Nvidia 将按 $5/GPU 小时向客户出租 AI 服务器，而非直接出售 | 出租模式能否被超大规模云厂商接受，还是会被视为变相锁定 |
+| 云服务提供商获得 $3/小时分成，超过 $8/小时的部分参与利润分成 | 保留所有权后，Nvidia 的折旧与残值风险如何计入财报 |
+| Nvidia 保留硬件所有权，目的是遏制芯片走私至中国 | 该模式是否真能堵住走私，还是只是把风险从销售端转移到租赁端 |
+| 该模式已在部分数据中心客户中推进，具体合同条款未公开 | 对 GPU 二级市场和租赁价格的影响尚不明朗 |
 
 **📖 主编点评**
 
-你如果做 Agent 项目需要自建推理，算力成本结构可能从“买卡”转向“租小时”，预算模型要重算。关注后续云厂商的转售定价，这直接决定你的 side project 能不能长期跑下去。
+如果你在评估 AI 基础设施成本，别再只按买卡算 TCO——租赁模式会让 GPU 小时价格成为新的基准单位。做 Agent 或推理服务时，把单位 token 成本与 GPU 小时价格挂钩，会比看整机报价更接近真实。
 
 📺 [打开原文](https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership)
 
 ---
 
-### 2. TSMC 确认 226 亿美元德州 2nm 新厂，先进制程产能向美国本土迁移
+### 3. Micron 毛利率冲到 86.7%，营收涨 366%，2027 年产能已售罄
 
-**[AI 算力 / 半导体]** · ⭐⭐⭐⭐ · _alephnerd_
+**[AI 算力 / 半导体]** · ⭐⭐⭐⭐ · _Joel Loynds_
 
-TSMC 确认在德州新建 226 亿美元的 2nm 晶圆厂。这是其美国扩产计划中制程最先进的一笔，意味着 2nm 产能将首次在美国本土落地。对 AI 芯片供应链的地缘布局是实质性变化。
+Micron 最新财报显示毛利率达到 86.7%，营收同比增长 366%，主要受内存定价上涨驱动。公司表示 2027 年产能已全部售罄，2028 年也卖出了一半。这对 AI 买家不是好消息：HBM 和 DRAM 的供应紧张会持续推高推理与训练成本，而且短期内看不到缓解。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| TSMC 确认在德州投资 226 亿美元建设 2nm 晶圆厂 | 量产时间表和良率尚未公布 |
-| 这是 TSMC 美国扩产计划中制程最先进的工厂 | 美国本土 2nm 成本是否显著高于台湾，影响最终芯片定价 |
-| 2nm 产能将首次在美国本土生产 | 是否足以缓解 AI 芯片的产能瓶颈仍不确定 |
-| 消息由 Reuters 于 12 月 16 日报道 | 对台海地缘风险的分散效果有待观察 |
+| Micron 毛利率达到 86.7%，营收同比增长 366% | 如此高的毛利率是否可持续，还是周期顶部的信号 |
+| 增长主要由内存定价上涨驱动，而非出货量 | AI 买家是否会因此加速转向替代方案或减少内存配置 |
+| 2027 年产能已全部售罄，2028 年已售出一半 | 中国 CXMT 与 YMTC 的扩产能否在 2027 年前缓解紧张 |
+| HBM 与 DRAM 供应紧张预计持续到 2028 年 | 内存涨价对消费级 SSD 和 PC 的传导幅度尚不明确 |
 
 **📖 主编点评**
 
-你关注 AI 芯片供给时，2nm 美国本土化是未来 2-3 年算力成本的关键变量。短期不影响你的项目，但值得记一笔：先进制程的地理分布正在从单点变成多点。
+如果你在规划任何需要 GPU 或大内存的 side project，现在就把内存成本按 2027 年价格做预算，别按今天的报价。本地跑大模型的话，HBM 紧张意味着二手卡和消费级 GPU 的性价比会进一步分化。
 
-📺 [打开原文](https://www.reuters.com/world/asia-pacific/tsmc-confirms-new-226-billion-factory-texas-2026-12-16/)
+📺 [打开原文](https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028)
 
 ---
 
 ## 🌟 大厂 AI 动态
 
-### 3. Google 发布 Gemini Helium，一周内连发 Helium/Agent/Decision 2 多款模型
+### 2. Google 发布 Gemini Helium，同日还有 Titanium 与 Decision 2，模型线全面铺开
 
-**[大厂 AI 动态]** · ⭐⭐⭐⭐ · __hmj_
+**[大厂 AI 动态]** · ⭐⭐⭐⭐⭐ · __hmj_
 
-Google 在 12 月 18 日发布 Gemini Helium，HN 上 679 分。同一周内还发布了 Gemini Agent、Gemini Decision 2、Gemini Live Duplex 1 等。大厂模型迭代节奏明显加快，Agent 能力被单独产品化。
+Google 在 12 月 18 日发布 Gemini Helium，此前一周内还推出了 Gemini Titanium（前沿网络安全方向）、Gemini Decision 2、Gemini Agent 和 Gemini Live Duplex 1。Helium 在 HN 拿到 679 分，Titanium 742 分，说明社区对这条产品线的关注度极高。Google 正在用多个专用模型覆盖编码、安全、决策、实时对话，而不是押注单一旗舰。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Google 于 12 月 18 日发布 Gemini Helium，HN 679 分 | Helium 的具体能力边界和基准分数尚未在候选摘要中给出 |
-| 同周发布 Gemini Agent（12/14）、Gemini Decision 2（12/15）、Gemini Live Duplex 1（12/16） | Agent 产品与现有 Gemini 应用的整合方式不明 |
-| Gemini Helium 同时出现在 Google 官方博客和 Cloud 文档 | 一周多发的节奏是否可持续，还是年末冲量 |
-| Gemini Agent 有独立产品页 gemini.google/overview/agent/ | 对开发者 API 定价和可用性的影响待确认 |
+| Gemini Helium 于 12 月 18 日发布，HN 讨论 679 分 | Helium 的具体能力边界与定价尚未在公开文档中完整披露 |
+| Gemini Titanium 定位前沿网络安全防御，12 月 16 日发布，HN 742 分 | 多型号并行是否会让开发者选择困难，还是形成清晰的分工 |
+| Gemini Decision 2 与 Gemini Agent 在 12 月 14-15 日相继上线 | Titanium 的网络安全能力是否面向企业客户单独售卖 |
+| Gemini Live Duplex 1 支持实时双向语音，12 月 16 日发布 | 这些型号与 Gemini 4 系列的关系（是替代还是补充）仍不明确 |
+| Google 在 12 月内至少发布 6 个 Gemini 子型号 |  |
 
 **📖 主编点评**
 
-你做 content-curator 的 Agent 项目，Gemini Agent 的独立产品化值得拆开看：Google 把 Agent 从模型里单独拎出来，说明 Agent 层正在成为独立竞争面。建议直接读 Agent 产品页，看它和 MCP/Skills 的对应关系。
+你正在做 content-curator，Gemini Agent 和 Decision 2 值得直接试——前者可能简化你的子 Agent 编排，后者适合做内容筛选决策。别急着追每个型号，先看 Helium 的 API 文档里有没有新的工具调用或长上下文特性。
 
 📺 [打开原文](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
 
 ---
 
-## 🌟 股票
+### 5. Anthropic 想放慢 AI 开发节奏，华尔街却在押注加速
 
-### 4. DeepSeek 考虑 2500 亿美元估值 IPO，拟 2 月初递交文件
+**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _Rebecca Bellan_
 
-**[股票]** · ⭐⭐⭐⭐ · _ftchd_
-
-Reuters 报道 DeepSeek 正在权衡以 2500 亿美元估值 IPO，计划 2 月初递交文件。在 Anthropic IPO 破发、AI 板块回调的背景下，这是中国大模型公司最大规模的一次上市尝试。
+TechCrunch 报道 Anthropic 公开主张对前沿 AI 开发节奏加以限制，而华尔街对 Anthropic 的营收预测已达到万亿美元级别。安全研究者与立法者也在推动限制更强模型的开发速度。这种张力在 Anthropic 上市后变得更加尖锐：公司一边讲安全，一边面对加速的商业预期。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| DeepSeek 考虑以 2500 亿美元估值 IPO | 2500 亿美元估值是否能在当前市场环境下成立 |
-| 计划 2027 年 2 月初递交文件 | DeepSeek 的收入和盈利数据尚未公开 |
-| 消息由 Reuters 于 12 月 10 日报道，HN 483 分 | 中国监管对 AI 公司境外上市的审批节奏不明 |
-| 背景是 Anthropic IPO 后破发、纳斯达克回吐 2026 年涨幅 | 是否会影响其他中国大模型公司的融资定价 |
+| Anthropic 公开主张对 AI 开发节奏加以限制 | Anthropic 的安全主张是否会转化为实际的产品节奏放缓 |
+| 华尔街对 Anthropic 的营收预测达到万亿美元级别 | 华尔街的万亿营收预测是否包含监管放松的假设 |
+| 安全研究者与部分立法者支持限制前沿模型开发速度 | 立法者推动的限制能否在 2027 年落地 |
+| Anthropic 已上市，面临公开市场的季度业绩压力 | 安全与加速的张力会如何影响 Anthropic 的估值 |
 
 **📖 主编点评**
 
-你不需要盯股价，但 DeepSeek 的 IPO 文件会是第一份中国大模型公司的公开财务披露。2 月初文件出来时，值得看它的推理成本和收入结构——这比任何评测都更能说明模型生意的真实经济性。
+你做 content-curator 时，这条值得放进长期观察清单：如果 Anthropic 真的放慢发布节奏，依赖其模型 API 的 Agent 项目需要准备备选模型。别把架构绑死在单一供应商上，尤其是当供应商公开说“我们要慢一点”的时候。
 
-📺 [打开原文](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
+📺 [打开原文](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
 
 ---
 
 ## 🌟 金融
 
-### 5. 美国众议院提出 Safe AI Act：对前沿 AI 模型实施联邦监管
+### 4. DeepSeek 考虑 $2500 亿估值 IPO，计划 2 月初提交文件
 
-**[金融]** · ⭐⭐⭐⭐ · _freakynit_
+**[金融]** · ⭐⭐⭐⭐ · _ftchd_
 
-众议员 Sara Jacobs 提出 Safe AI Act 法案草案，要求对前沿 AI 模型实施联邦层面的监管。HN 上 450 分。这是美国立法层面对前沿模型监管的又一次具体推进，与 Anthropic 呼吁放慢开发节奏形成呼应。
+Reuters 报道 DeepSeek 正在权衡以 2500 亿美元估值进行 IPO，计划在 2 月初提交文件。这个估值放在 Anthropic 上市后跌破发行价的背景下显得格外激进。DeepSeek 的筹码是开源模型生态和低成本推理，但资本市场对 AI 公司的耐心正在被 Anthropic 的股价走势重新定价。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Safe AI Act 法案草案由众议员 Sara Jacobs 提出 | 法案通过概率和最终条款尚不明朗 |
-| 法案要求对前沿 AI 模型实施联邦监管 | “前沿模型”的界定标准和监管门槛未定 |
-| HN 讨论 450 分，发布于 12 月 10 日 | 对开源模型和 API 提供商的适用范围待明确 |
-| 同期 Anthropic 公开呼吁放慢 AI 开发节奏 | 是否会影响 Gemini/Claude 等模型的发布节奏 |
+| DeepSeek 考虑以 $250B 估值进行 IPO | 2500 亿美元估值能否被公开市场接受，还是会被下调 |
+| 计划在 2027 年 2 月初提交文件 | DeepSeek 的营收结构是否足以支撑该估值 |
+| 消息来自 Reuters 引述知情人士 | IPO 时间表是否会因市场情绪推迟 |
+| Anthropic 上市后已跌破 $83 发行价，AI 板块整体承压 | 中国监管对 AI 公司海外上市的态度仍不明朗 |
 
 **📖 主编点评**
 
-你做 Agent 项目如果用到前沿模型 API，监管框架的变化会直接影响可用性和合规成本。建议把这份 PDF 存下来，重点看“前沿模型”的定义——它决定了你用的模型会不会被纳入监管。
+如果你关注 AI 公司的估值锚，DeepSeek 的 IPO 定价会比任何分析报告都更能说明市场对开源模型商业化的真实预期。2 月文件提交前，留意它的营收披露——那会是第一个公开的开源模型公司财务样本。
 
-📺 [打开原文](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
+📺 [打开原文](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
 
 ---
 
@@ -123,49 +122,47 @@ Reuters 报道 DeepSeek 正在权衡以 2500 亿美元估值 IPO，计划 2 月�
 
 ### AI
 
-- [程序员鱼皮做了个可玩的 AI 编程自学网，覆盖 70+ 概念与实操工坊](http://www.bilibili.com/video/av117801893236883) —— 12/17 发布，免费免登录，覆盖 Vibe Coding/MCP/Skills/Agent，适合你对照自己的项目查漏。
-  _程序员鱼皮_
-- [Claude Code 从 0 到 1 全攻略：MCP / SubAgent / Skill / Hook 全流程](http://www.bilibili.com/video/av115954889596221) —— 带时间戳的完整实操，MCP/SubAgent/Skill/Hook 都有，工程细节密度高，但发布时间较早。
+- [Claude Code 从 0 到 1 全攻略：MCP / SubAgent / Agent Skill / Hook 全流程](http://www.bilibili.com/video/av115954889596221) —— 时间戳详细，覆盖 MCP、SubAgent、Skill、Hook，适合当参考手册而非头条。
   _马克的技术工作坊_
-- [Claude(Code) 桌面 APP 全攻略：Agent 软件长什么样](http://www.bilibili.com/video/av117580048108571) —— 11/08 发布，讲 Claude Desktop 把 Code/Design/Cowork 收进同一客户端，适合看 Agent 产品形态。
-  _技术爬爬虾_
-- [14K Star Claude Code 开源桌面端，5 个 AI 自己分工干活](http://www.bilibili.com/video/av117276346946735) —— cc-haha 的 Agent Teams 演示：队长拆任务，前后端测试分工，和你的多 Agent 项目直接相关。
+- [Claude Code 接入微信，一行命令实现远程开发（cc-connect）](http://www.bilibili.com/video/av116350093694897) —— 工程细节具体，但工具较窄，适合作为 side project 的灵感而非今日头条。
+  _下班学AI_
+- [14K Star Claude Code 开源桌面端 cc-haha：5 个 AI Agent 分工干活](http://www.bilibili.com/video/av117276346946735) —— Agent Teams 的真实演示，有源码，但发布时间较早，新颖度略低。
   _程序员阿江-Relakkes_
-- [DeepSeek Harness 实测 vs Claude Code：同模型不同工具链的差距](http://www.bilibili.com/video/av117100337236191) —— 用同一个 DeepSeek 模型对比两个 Harness，说明工具链对最终效果的影响，工程视角稀缺。
-  _程序员晓刘_
+- [我做了个能玩的 AI 编程自学网，覆盖 70 多个概念与实操工坊](http://www.bilibili.com/video/av117801893236883) —— 12 月 17 日发布，互动教程形式新颖，但偏入门，适合备选。
+  _程序员鱼皮_
 
 ### AI 算力 / 半导体
 
-- [Micron 毛利率 86.7%，营收暴涨 366%，2027 年产能已售罄](https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028) —— 内存涨价到 86.7% 毛利率，2027 年产能售罄——AI 买家的成本压力还在后面。
-  _Joel Loynds_
-- [Huawei 要求客户自带 HBM 内存，Nvidia 暂停出货](https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000) —— 国产 HBM3e 产能只够 80 万颗，华为目标 200 万——中国 AI 芯片的瓶颈在内存不在算力。
+- [TSMC 确认在德州新建 $226 亿 2nm 晶圆厂](https://www.reuters.com/world/asia-pacific/tsmc-confirms-new-226-billion-factory-texas-2026-12-16/) —— 重要产能新闻，但 HN 讨论仅 21 分，细节有限，放备选。
+  _alephnerd_
+- [Huawei 要求客户自带 HBM 内存，Nvidia 暂停出货](https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000) —— 中国 HBM 自给率不足的硬数据，值得关注但非今日头条。
   _Jowi Morales_
-- [Voyage AI 开源 ilogs：用小 LLM 把 1GB Agent 日志压到 69MB](https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds) —— 用 Qwen3 小模型压缩 Agent 日志，1GB→69MB，比 gzip 紧 1.4 倍——你做 Agent 项目可能用得上。
+- [Voyage AI 开源日志压缩器：1GB Agent 日志压到 69MB，比 gzip 紧 1.4 倍](https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds) —— 对 Agent 开发者有直接工程价值，但场景较窄，放备选。
   _Shane Downing_
-- [Mistral 5 Flash/Nano 发布：95B Nano 单张 H100 可跑，击败自家 1T 旗舰](https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship) —— 95B 模型单卡 H100 可跑且超过 1T 旗舰，开源模型效率路线的新证据。
+- [Mistral 5 Flash 与 Nano 发布：Nano 95B 单卡 H100 可跑](https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship) —— 开源模型新进展，Nano 单卡可跑有吸引力，但评测数据尚少。
   _Shane Downing_
 
 ### 大厂 AI 动态
 
-- [OpenAI 给 ChatGPT 加实时视频对话，手机摄像头直接看](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) —— 12/18 上线，ChatGPT 可通过手机摄像头实时看环境回答问题，多模态交互的新形态。
+- [OpenAI 给 ChatGPT 加上实时视频对话](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) —— 功能更新，但缺乏工程细节，适合备选而非头条。
   _Ivan Mehta_
-- [Anthropic 想放慢 AI 开发，华尔街却在押注加速](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/) —— 华尔街预测 Anthropic 万亿营收，公司自己却在呼吁限制开发节奏——安全与商业的张力。
-  _Rebecca Bellan_
-- [EFF 推出移除 AI 摘要的浏览器扩展，要求 Google 允许关闭 AI 搜索](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/) —— EFF 做了个扩展去掉 Google/Bing 的 AI 摘要，用户对 AI 搜索的抵触在工具化。
+- [EFF 呼吁 Google 允许关闭搜索中的 AI，并发布去 AI 扩展](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/) —— 用户权利议题，有工具可试，但影响面尚小。
   _Sarah Perez_
+- [Google 因疑似 Gemini 条款违规暂停整个 GCP 项目](https://canarics.com/blog/google-suspended-our-gcp-project) —— HN 458 分，对依赖 GCP 的开发者是警示，但个案细节有限。
+  _attels33_
 
 ### 股票
 
-- [Michael Burry 称 Palantir 是“有邪教追随者的泡沫股”并做空](https://247wallst.com/investing/2026/12/17/michael-burry-calls-palantir-a-bubble-stock-with-a-cult-following-and-is-betting-against-it-shares-have-climbed-44-in-six-months/) —— Burry 做空 Palantir，股价六个月涨 44%——AI 概念股的估值分歧在加大。
+- [Michael Burry 称 Palantir 是“有邪教追随者的泡沫股”并做空](https://247wallst.com/investing/2026/12/17/michael-burry-calls-palantir-a-bubble-stock-with-a-cult-following-and-is-betting-against-it-shares-have-climbed-44-in-six-months/) —— 名人做空观点，有话题性但缺乏新事实，放备选。
   _mgh2_
-- [Nvidia 的 Unwind：当 AI 融资开始反向](https://www.netinterest.co/p/nvidias-unwind) —— Net Interest 深度分析 AI 融资从扩张转向收缩，和 Nvidia 租赁模式互为印证。
+- [Nvidia 的 Unwind：当 AI 融资开始逆转](https://www.netinterest.co/p/nvidias-unwind) —— Net Interest 深度分析，但发布时间 12 月 12 日，新颖度略低。
   _Marc Rubinstein_
 
 ### 金融
 
-- [法国财政部信息系统遭未授权访问](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/) —— 法国财政部 DG Trésor 系统被入侵，HN 311 分——国家级金融系统的安全事件。
-  _LelouBil_
-- [Goldman Sachs 看到 AI 取代美国岗位的初步迹象](https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html) —— 高盛报告首次观察到 AI 对就业的实质影响，比宏观叙事更具体。
+- [美国众议院通过法案禁止议员买卖股票](https://text.npr.org/nx-s1-6070728) —— 制度性新闻，但尚未成为法律，影响待观察。
+  _tocs3_
+- [Goldman Sachs 看到 AI 取代美国就业的首批迹象](https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html) —— 宏观信号，但 HN 讨论仅 118 分，数据细节不足。
   _cybermango_
 
 ---
