@@ -2,41 +2,41 @@
 
 > 今日 1 条头条 + 3 条备选
 
-_今天最重要的信号是 Nvidia 的商业模式正在从卖卡转向租算力：$5/GPU-hour 的租赁定价 + 强制云厂商追踪租户，直接回应中国走私与监管压力。另一条是 Gemini 一周内连发 Helium / Titanium / Agent 三款产品，Google 正在把模型层竞争推向 Agent 与安全场景。对你来说，前者影响 AI 基础设施成本，后者影响你选哪个 Agent 底座。_
+_今天最重要的信号有两个：Nvidia 从卖卡转向按 GPU-小时出租服务器（$5/小时），同时内存价格推高 Micron 毛利率到 86.7%、2027 年产能已售罄——算力与内存的定价权正在重排。另一条是 Google 一周内连发 Gemini Helium/Titanium/Agent，大厂模型迭代进入周更节奏，你的 Agent 项目选型需要重新评估。_
 
 ---
 
 ## 🌟 今日精选
 
-### 3. DeepSeek 考虑 $2500 亿估值 IPO，最早 2 月初递交文件
+### 4. 美国散户 AI 股票敞口超过三分之一，Anthropic IPO 破发后风险集中度上升
 
-**[股票]** · ⭐⭐⭐⭐ · _ftchd_
+**[股票]** · ⭐⭐⭐⭐ · _thm_
 
-Reuters 报道 DeepSeek 正在评估以 $2500 亿估值 IPO，计划 2027 年 2 月初递交文件。这个估值放在 Anthropic 已跌破 $83 IPO 发行价、Nasdaq 抹平 2026 年涨幅的背景下，是一个逆势信号。中国 AI 公司正在用 IPO 窗口对冲美国 AI 资产抛售。
+FT 报道美国散户投资者对 AI 股票的敞口已超过其组合的三分之一。背景是 Anthropic IPO 后股价跌破 $83 发行价、Nasdaq 抹去 2026 年全部涨幅、$4T AI 市值蒸发。散户在 AI 板块的集中度达到历史高位，而机构已在讨论“AI 融资反转”。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| DeepSeek 考虑 $2500 亿估值 IPO，计划 2 月初递交文件 | DeepSeek 的 $2500 亿估值能否被二级市场接受，取决于 2027 年 Q1 的 AI 情绪 |
-| 消息来自 Reuters，援引知情人士 | IPO 地点（港股 / 美股 / A 股）尚未确认，影响估值锚定 |
-| 同期 Anthropic 已跌破 $83 IPO 发行价，Nasdaq 抹平 2026 年涨幅 | 如果 DeepSeek 成功上市，会否带动中国 AI 资产重估，尚属判断 |
-| 美国散户对 AI 股票的敞口已超过三分之一 | Anthropic 破发是否意味着 AI 一级市场估值体系整体下修，需要更多数据 |
-| Michael Burry 公开称 Palantir 是泡沫股并做空 |  |
+| 美国散户对 AI 股票的敞口超过组合的三分之一（FT 报道） | 散户敞口数据是时点值还是趋势，FT 未给出时间序列 |
+| Anthropic IPO 后股价跌破 $83 发行价 | AI 板块回调是估值修正还是融资链条断裂的前兆，尚无定论 |
+| Nasdaq 在 AI 抛售中抹去 2026 年全部涨幅 | Anthropic 的 $900B 承诺债务被华尔街视为垃圾级，信用风险未定价完毕 |
+| WSJ 报道 Anthropic IPO 破发伴随 $4T AI 市值蒸发 | 散户集中度是否触发监管关注，目前无信号 |
+| Anthropic CEO Dario Amodei 与姐妹在 IPO 期间卖出 $561M 股票 |  |
 
 **📖 主编点评**
 
-你不需要交易，但应该把 DeepSeek IPO 当作中国 AI 模型公司估值锚来跟踪。如果它成功定价，说明市场对开源模型商业化路径有信心，对你做 Agent 项目选开源底座是正面信号。
+这条不是让你去交易，而是提醒你：AI 行业的融资环境正在从“讲故事拿钱”转向“看现金流”。你做的 content-curator 如果未来想商业化或申请实习，投资人现在问的第一个问题会是单位经济模型，而不是 DAU。提前把成本结构（API 调用、存储、推理）算清楚，比功能清单更有说服力。
 
-📺 [打开原文](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
+📺 [打开原文](https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b)
 
 ---
 
 ## 📋 备选阅读
 
-- [美国散户 AI 股票敞口超过三分之一](https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b) —— AI 资产集中度风险的具体数字，和 DeepSeek IPO 形成对照，但单条信息量偏薄。
-  _thm_
-- [Michael Burry 称 Palantir 是“有邪教追随者的泡沫股”并做空](https://247wallst.com/investing/2026/12/17/michael-burry-calls-palantir-a-bubble-stock-with-a-cult-following-and-is-betting-against-it-shares-have-climbed-44-in-six-months/) —— 知名空头的公开表态，Palantir 六个月涨 44% 后做空，属于情绪面信号。
+- [DeepSeek 考虑 $250B 估值 IPO，2 月前递交文件](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/) —— Reuters 独家：$250B 估值、2 月前 filing，中国 AI 资产的定价锚。
+  _ftchd_
+- [Michael Burry 称 Palantir 是“有邪教追随者的泡沫股”并做空](https://247wallst.com/investing/2026/12/17/michael-burry-calls-palantir-a-bubble-stock-with-a-cult-following-and-is-betting-against-it-shares-have-climbed-44-in-six-months/) —— 股价六个月涨 44% 之际 Burry 公开做空，AI 应用层的估值分歧在加大。
   _mgh2_
-- [Net Interest：2027 年可能发生的十件意外](https://www.netinterest.co/p/2027-some-things-that-could-happen) —— Marc Rubinstein 的年度预测长文，适合周末读，但非当日新闻。
+- [Net Interest：Nvidia's Unwind——当 AI 融资开始反转](https://www.netinterest.co/p/nvidias-unwind) —— Marc Rubinstein 深度：AI 融资链条从扩张转向收缩的机制分析，适合长读。
   _Marc Rubinstein_
 
 ---
