@@ -2,7 +2,7 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-19T09:01:39.204835+00:00",
+  "fetched_at": "2026-12-20T09:12:16.683275+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -10,7 +10,7 @@
   "source_stats": {
     "华尔街见闻 API": 0,
     "HN · stock market": 9,
-    "HN · IPO": 13,
+    "HN · IPO": 12,
     "HN · earnings": 0,
     "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
@@ -18,27 +18,8 @@
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 42,
+  "total": 41,
   "items": [
-    {
-      "id": "hn:50779630",
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50779630",
-        "name": "hochmartinez",
-        "hn_url": "https://news.ycombinator.com/item?id=50779630"
-      },
-      "duration_sec": null,
-      "views": 189,
-      "comments": 55,
-      "published_at": "2026-12-06T00:37:45+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
     {
       "id": "hn:50838201",
       "title": "House passes bill that would ban lawmakers from buying stocks",
@@ -130,6 +111,25 @@
       "views": 28,
       "comments": 2,
       "published_at": "2026-12-17T19:12:30+00:00",
+      "summary": "",
+      "matched_keyword": "stock",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50968446",
+      "title": "US retail investors' exposure to AI stocks grows to more than a third",
+      "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50968446",
+        "name": "thm",
+        "hn_url": "https://news.ycombinator.com/item?id=50968446"
+      },
+      "duration_sec": null,
+      "views": 23,
+      "comments": 9,
+      "published_at": "2026-12-19T18:37:48+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -344,25 +344,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50564282",
-      "title": "No Bailout for the AI Bubble, Anthropic IPO Protesters Say",
-      "url": "https://www.techpolicy.press/no-bailout-for-the-ai-bubble-anthropic-ipo-protesters-say/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50564282",
-        "name": "cdrnsf",
-        "hn_url": "https://news.ycombinator.com/item?id=50564282"
-      },
-      "duration_sec": null,
-      "views": 51,
-      "comments": 36,
-      "published_at": "2026-11-19T18:42:13+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
       "id": "hn:50588647",
       "title": "Anthropic's IPO bank closed position meant to stabilize stock",
       "url": "https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20",
@@ -436,6 +417,23 @@
       "published_at": "2026-12-04T11:26:34+00:00",
       "summary": "",
       "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.netinterest.co/p/2027-some-things-that-could-happen",
+      "title": "2027: Some Things That Could Happen",
+      "url": "https://www.netinterest.co/p/2027-some-things-that-could-happen",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.netinterest.co/feed",
+        "name": "Marc Rubinstein",
+        "feed_title": "Net Interest"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-19T17:19:05+00:00",
+      "summary": "Ten Surprises for the Year Ahead",
       "lang": "en"
     },
     {
@@ -759,23 +757,6 @@
       "views": null,
       "published_at": "2026-08-03T10:05:15+00:00",
       "summary": "Situational Awareness and Amaranth 20 Years Apart",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.netinterest.co/p/paypal-declined",
-      "title": "PayPal, Declined",
-      "url": "https://www.netinterest.co/p/paypal-declined",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.netinterest.co/feed",
-        "name": "Marc Rubinstein",
-        "feed_title": "Net Interest"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-07-24T16:33:10+00:00",
-      "summary": "Inside the Bid for an Iconic Fintech",
       "lang": "en"
     }
   ]

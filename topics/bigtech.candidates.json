@@ -2,7 +2,7 @@
   "domain": "大厂 AI 动态",
   "domain_id": "bigtech",
   "topic_id": "default",
-  "fetched_at": "2026-12-19T09:01:26.449428+00:00",
+  "fetched_at": "2026-12-20T09:12:09.790304+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -15,20 +15,122 @@
     "Product Hunt（新产品脉搏）": 30,
     "36氪 AI": 0,
     "少数派": 10,
-    "HN · Gemini": 22,
+    "HN · Gemini": 21,
     "HN · Copilot": 1,
     "HN · Apple Intelligence": 1,
     "HN · Llama": 6,
     "HN · Bedrock": 1,
-    "HN · DeepMind": 9
+    "HN · DeepMind": 7
   },
   "subtopics": [
     {
       "name": "default"
     }
   ],
-  "total": 139,
+  "total": 136,
   "items": [
+    {
+      "id": "rss:https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.theverge.com/rss/index.xml",
+        "name": "Verge Staff",
+        "feed_title": "The Verge"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-19T18:00:00+00:00",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest [&#8230;]",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "title": "The Verge’s 2026 holiday gift guide for kids",
+      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.theverge.com/rss/index.xml",
+        "name": "Brad Bourque",
+        "feed_title": "The Verge"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-19T15:00:00+00:00",
+      "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying [&#8230;]",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.theverge.com/rss/index.xml",
+        "name": "Nilay Patel",
+        "feed_title": "The Verge"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-19T15:00:00+00:00",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.theverge.com/rss/index.xml",
+        "name": "Andrew Webster",
+        "feed_title": "The Verge"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-19T14:00:00+00:00",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [&#8230;]",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.theverge.com/rss/index.xml",
+        "name": "John Higgins",
+        "feed_title": "The Verge"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-19T14:00:00+00:00",
+      "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they [&#8230;]",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.theverge.com/rss/index.xml",
+        "name": "David Pierce",
+        "feed_title": "The Verge"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-19T13:00:00+00:00",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary [&#8230;]",
+      "lang": "en"
+    },
     {
       "id": "rss:https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
       "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
@@ -98,105 +200,88 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+      "id": "rss:https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.theverge.com/rss/index.xml",
-        "name": "Sheena Vasani",
-        "feed_title": "The Verge"
+        "id": "https://techcrunch.com/feed/",
+        "name": "Anthony Ha",
+        "feed_title": "TechCrunch"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-18T15:21:38+00:00",
-      "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday low by $2. [&#8230;]",
+      "published_at": "2026-12-19T21:26:42+00:00",
+      "summary": "NYC passed a separate ban on December 12.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-      "title": "007 First Light is getting a sequel",
-      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+      "id": "rss:https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.theverge.com/rss/index.xml",
-        "name": "Andrew Webster",
-        "feed_title": "The Verge"
+        "id": "https://techcrunch.com/feed/",
+        "name": "Anthony Ha",
+        "feed_title": "TechCrunch"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-18T15:18:04+00:00",
-      "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or [&#8230;]",
+      "published_at": "2026-12-19T20:43:28+00:00",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-      "title": "The Snap Specs are a disaster",
-      "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+      "id": "rss:https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.theverge.com/rss/index.xml",
-        "name": "David Pierce",
-        "feed_title": "The Verge"
+        "id": "https://techcrunch.com/feed/",
+        "name": "Anthony Ha",
+        "feed_title": "TechCrunch"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-18T14:39:32+00:00",
-      "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. [&#8230;]",
+      "published_at": "2026-12-19T20:05:57+00:00",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-      "title": "The first live-action Zelda movie footage is coming next week",
-      "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+      "id": "rss:https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.theverge.com/rss/index.xml",
-        "name": "Andrew Webster",
-        "feed_title": "The Verge"
+        "id": "https://techcrunch.com/feed/",
+        "name": "Ram Iyer",
+        "feed_title": "TechCrunch"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-18T14:21:39+00:00",
-      "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage from the film, giving a first look at the [&#8230;]",
+      "published_at": "2026-12-19T18:00:00+00:00",
+      "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "id": "rss:https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.theverge.com/rss/index.xml",
-        "name": "Andrew Liszewski",
-        "feed_title": "The Verge"
+        "id": "https://techcrunch.com/feed/",
+        "name": "Aisha Malik",
+        "feed_title": "TechCrunch"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-18T14:18:28+00:00",
-      "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A [&#8230;]",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-      "title": "Silksong’s first expansion feels like a grand pirate adventure",
-      "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.theverge.com/rss/index.xml",
-        "name": "Jay Peters",
-        "feed_title": "The Verge"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-18T14:00:00+00:00",
-      "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green [&#8230;]",
+      "published_at": "2026-12-19T17:23:18+00:00",
+      "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
       "lang": "en"
     },
     {
@@ -455,91 +540,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://techcrunch.com/feed/",
-        "name": "Amanda Silberling",
-        "feed_title": "TechCrunch"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T20:52:29+00:00",
-      "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://techcrunch.com/feed/",
-        "name": "Julie Bort",
-        "feed_title": "TechCrunch"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T19:55:41+00:00",
-      "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "title": "Small pipes could be a big business — if Autofac can automate it",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://techcrunch.com/feed/",
-        "name": "Tim Fernholz",
-        "feed_title": "TechCrunch"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T19:30:32+00:00",
-      "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical [&#8230;]",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-      "title": "Google Finance lands on iPhone with a dedicated iOS app",
-      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://techcrunch.com/feed/",
-        "name": "Aisha Malik",
-        "feed_title": "TechCrunch"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T19:01:29+00:00",
-      "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://techcrunch.com/feed/",
-        "name": "Rebecca Bellan",
-        "feed_title": "TechCrunch"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T18:29:37+00:00",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "lang": "en"
-    },
-    {
       "id": "rss:https://stratechery.com/2026/widgets-and-workbenches/",
       "title": "2026.51: Widgets and Workbenches",
       "url": "https://stratechery.com/2026/widgets-and-workbenches/",
@@ -707,6 +707,40 @@
       "views": null,
       "published_at": "2026-12-09T11:00:00+00:00",
       "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://arstechnica.com/feed/",
+        "name": "Jennifer Ouellette",
+        "feed_title": "Ars Technica"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-19T21:46:30+00:00",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://arstechnica.com/feed/",
+        "name": "Dylan Baddour, Inside Climate News",
+        "feed_title": "Ars Technica"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-19T12:15:32+00:00",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
       "lang": "en"
     },
     {
@@ -1016,77 +1050,77 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://arstechnica.com/feed/",
-        "name": "Scharon Harding",
-        "feed_title": "Ars Technica"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T19:18:22+00:00",
-      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://arstechnica.com/feed/",
-        "name": "Ashley Belanger",
-        "feed_title": "Ars Technica"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T18:46:25+00:00",
-      "summary": "TikTok plans to appeal the Digital Services Act ruling.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/botato-2",
-      "title": "Botato",
-      "url": "https://www.producthunt.com/products/botato-2",
+      "id": "rss:https://www.producthunt.com/products/hue-5",
+      "title": "Hue",
+      "url": "https://www.producthunt.com/products/hue-5",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.producthunt.com/feed",
-        "name": "Zac Zuo",
+        "name": "Nico Lumma",
         "feed_title": "Product Hunt — The best new products, every day"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-11-04T06:57:55+00:00",
-      "summary": "Bring your AI agent (Instinct, Hermes etc) to the meeting Discussion | Link",
+      "published_at": "2026-12-17T20:33:13+00:00",
+      "summary": "Test your AI agent in simulated Gmail, Slack and more Discussion | Link",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/agentrail-2",
-      "title": "Agentrail",
-      "url": "https://www.producthunt.com/products/agentrail-2",
+      "id": "rss:https://www.producthunt.com/products/folderklick",
+      "title": "FolderKlick",
+      "url": "https://www.producthunt.com/products/folderklick",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.producthunt.com/feed",
-        "name": "Jonno Riekwel",
+        "name": "Chris Messina",
         "feed_title": "Product Hunt — The best new products, every day"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-16T14:07:16+00:00",
-      "summary": "Analytics, Evals & Gateway for AI Agent Users Discussion | Link",
+      "published_at": "2026-12-17T20:06:11+00:00",
+      "summary": "Click a Finder window and your save dialog jumps there Discussion | Link",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/deepseek",
-      "title": "DeepSeek-V4.1-Flash-1214",
-      "url": "https://www.producthunt.com/products/deepseek",
+      "id": "rss:https://www.producthunt.com/products/awake-6",
+      "title": "Awake",
+      "url": "https://www.producthunt.com/products/awake-6",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Dawid Woźniak",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-15T13:07:48+00:00",
+      "summary": "Keep your Mac awake when you need it Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/zizka-ai",
+      "title": "ZizkaDB",
+      "url": "https://www.producthunt.com/products/zizka-ai",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "fmerian",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T14:09:32+00:00",
+      "summary": "Open-source compliance database for AI agents Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/fish-speech",
+      "title": "Fish Audio Realtime1-Mini",
+      "url": "https://www.producthunt.com/products/fish-speech",
       "platform": "rss",
       "source": {
         "type": "rss",
@@ -1096,25 +1130,246 @@
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-14T12:34:12+00:00",
-      "summary": "Open-weight 1M-context model with parallel tool execution Discussion | Link",
+      "published_at": "2026-12-14T17:04:11+00:00",
+      "summary": "Open-weight full-duplex voice agent with 77 ms latency Discussion | Link",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/helix-gtm",
-      "title": "Helix GTM",
-      "url": "https://www.producthunt.com/products/helix-gtm",
+      "id": "rss:https://www.producthunt.com/products/morgen",
+      "title": "Morgen MCP",
+      "url": "https://www.producthunt.com/products/morgen",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.producthunt.com/feed",
-        "name": "Jonno Riekwel",
+        "name": "Jim Hartung",
         "feed_title": "Product Hunt — The best new products, every day"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-07T16:16:25+00:00",
-      "summary": "Each GTM task as an AI tool Discussion | Link",
+      "published_at": "2026-12-10T09:50:29+00:00",
+      "summary": "Plan your day by asking Claude or ChatGPT Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/aureum-3",
+      "title": "Aureum",
+      "url": "https://www.producthunt.com/products/aureum-3",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Rohan Chaubey",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-18T15:05:40+00:00",
+      "summary": "Talk to satellites. Track what’s really happening on Earth. Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/codetik",
+      "title": "Codetik",
+      "url": "https://www.producthunt.com/products/codetik",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Alex Shelkovskiy",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-11-06T16:50:11+00:00",
+      "summary": "Small apps for big ideas Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/rocky-2",
+      "title": "Rocky",
+      "url": "https://www.producthunt.com/products/rocky-2",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Crro",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-18T07:54:06+00:00",
+      "summary": "AI Code Review With Your Own Models & Cloud Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/upwind",
+      "title": "Upwind",
+      "url": "https://www.producthunt.com/products/upwind",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Hina",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-16T07:25:39+00:00",
+      "summary": "Open-source Next.js runtime for Cloudflare Workers Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/perch-15",
+      "title": "Perch",
+      "url": "https://www.producthunt.com/products/perch-15",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "shyam verma",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-13T09:17:06+00:00",
+      "summary": "Your AI coding agents, in the Mac notch Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/circul",
+      "title": "Circul",
+      "url": "https://www.producthunt.com/products/circul",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Y.O.",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-14T14:41:28+00:00",
+      "summary": "Garbage collection days for 1,600+ cities in Japan Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/helmo",
+      "title": "Helmo",
+      "url": "https://www.producthunt.com/products/helmo",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Ano",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-14T09:28:13+00:00",
+      "summary": "Your coding agents, in the MacBook notch Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/tarry",
+      "title": "Tarry",
+      "url": "https://www.producthunt.com/products/tarry",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "PETER",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-20T06:19:19+00:00",
+      "summary": "A personal assistant that runs the AI on your own PC Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/boop-diary",
+      "title": "Boop Diary",
+      "url": "https://www.producthunt.com/products/boop-diary",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Aleksei Lobanov",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-11T14:54:29+00:00",
+      "summary": "A doodle diary that draws your days for you Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/rebound-mixtape",
+      "title": "Rebound Mixtape",
+      "url": "https://www.producthunt.com/products/rebound-mixtape",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Stephane",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-01T12:49:47+00:00",
+      "summary": "Make a mixtape for someone, or for the whole world Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/notchone",
+      "title": "NotchOne",
+      "url": "https://www.producthunt.com/products/notchone",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Devendra Tayade",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-15T09:01:00+00:00",
+      "summary": "Your Mac's notch, for coding agents and everyday tools Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/wring",
+      "title": "Wring 2.0",
+      "url": "https://www.producthunt.com/products/wring",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Ashwani Gupta",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-17T16:52:37+00:00",
+      "summary": "Redact secrets before you paste into AI, offline on your Mac Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/abbyy-fineparser",
+      "title": "ABBYY FineParser",
+      "url": "https://www.producthunt.com/products/abbyy-fineparser",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "fmerian",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-08T17:52:40+00:00",
+      "summary": "Self-hosted document parsing that cuts LLM tokens by 40% Discussion | Link",
       "lang": "en"
     },
     {
@@ -1135,26 +1390,43 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/ginnel",
-      "title": "Ginnel",
-      "url": "https://www.producthunt.com/products/ginnel",
+      "id": "rss:https://www.producthunt.com/products/agentrail-2",
+      "title": "Agentrail",
+      "url": "https://www.producthunt.com/products/agentrail-2",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.producthunt.com/feed",
-        "name": "Naval Bhandari",
+        "name": "Jonno Riekwel",
         "feed_title": "Product Hunt — The best new products, every day"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-10T09:42:49+00:00",
-      "summary": "A taskbar, Start menu and PC keys for your Mac Discussion | Link",
+      "published_at": "2026-12-16T14:07:16+00:00",
+      "summary": "Analytics, Evals & Gateway for AI Agent Users Discussion | Link",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/meta-ai",
-      "title": "Muse Realtime Voice",
-      "url": "https://www.producthunt.com/products/meta-ai",
+      "id": "rss:https://www.producthunt.com/products/helix-gtm",
+      "title": "Helix GTM",
+      "url": "https://www.producthunt.com/products/helix-gtm",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Jonno Riekwel",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-07T16:16:25+00:00",
+      "summary": "Each GTM task as an AI tool Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/deepseek",
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "url": "https://www.producthunt.com/products/deepseek",
       "platform": "rss",
       "source": {
         "type": "rss",
@@ -1164,25 +1436,8 @@
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-17T18:09:01+00:00",
-      "summary": "Meta's real-time voice model with 200+ preset voices Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/heygen",
-      "title": "HeyGen Identity Vault",
-      "url": "https://www.producthunt.com/products/heygen",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Deepak 🏆",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-18T14:53:02+00:00",
-      "summary": "Protect your likeness from unauthorized AI avatar creation Discussion | Link",
+      "published_at": "2026-12-14T12:34:12+00:00",
+      "summary": "Open-weight 1M-context model with parallel tool execution Discussion | Link",
       "lang": "en"
     },
     {
@@ -1203,6 +1458,23 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.producthunt.com/products/meta-ai",
+      "title": "Muse Realtime Voice",
+      "url": "https://www.producthunt.com/products/meta-ai",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Rohan Chaubey",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-17T18:09:01+00:00",
+      "summary": "Meta's real-time voice model with 200+ preset voices Discussion | Link",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.producthunt.com/products/polylane",
       "title": "polystatus.dev",
       "url": "https://www.producthunt.com/products/polylane",
@@ -1217,23 +1489,6 @@
       "views": null,
       "published_at": "2026-12-15T19:34:56+00:00",
       "summary": "A free status page for your site in seconds Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/elevenlabs",
-      "title": "ElevenLabs Voice Changer v2",
-      "url": "https://www.producthunt.com/products/elevenlabs",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Surya",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T11:50:31+00:00",
-      "summary": "Swap your voice but keep your emotion and timing Discussion | Link",
       "lang": "en"
     },
     {
@@ -1254,310 +1509,72 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/tinytoken",
-      "title": "tinytoken",
-      "url": "https://www.producthunt.com/products/tinytoken",
+      "id": "rss:https://www.producthunt.com/products/ginnel",
+      "title": "Ginnel",
+      "url": "https://www.producthunt.com/products/ginnel",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.producthunt.com/feed",
-        "name": "Junu Yang",
+        "name": "Naval Bhandari",
         "feed_title": "Product Hunt — The best new products, every day"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-18T00:45:21+00:00",
-      "summary": "Track AI agent usage & resume chats from your Mac menu bar Discussion | Link",
+      "published_at": "2026-12-10T09:42:49+00:00",
+      "summary": "A taskbar, Start menu and PC keys for your Mac Discussion | Link",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/drift-one-life",
-      "title": "Drift: One Life",
-      "url": "https://www.producthunt.com/products/drift-one-life",
+      "id": "rss:https://www.producthunt.com/products/heygen",
+      "title": "HeyGen Identity Vault",
+      "url": "https://www.producthunt.com/products/heygen",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.producthunt.com/feed",
-        "name": "Divyaansh Anuj",
+        "name": "Deepak 🏆",
         "feed_title": "Product Hunt — The best new products, every day"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-18T02:41:46+00:00",
-      "summary": "Play a whole life from inside the human body Discussion | Link",
+      "published_at": "2026-12-18T14:53:02+00:00",
+      "summary": "Protect your likeness from unauthorized AI avatar creation Discussion | Link",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool",
-      "title": "MAO",
-      "url": "https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool",
+      "id": "rss:https://www.producthunt.com/products/elevenlabs",
+      "title": "ElevenLabs Voice Changer v2",
+      "url": "https://www.producthunt.com/products/elevenlabs",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.producthunt.com/feed",
-        "name": "MIGUEL",
+        "name": "Surya",
         "feed_title": "Product Hunt — The best new products, every day"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-16T16:06:52+00:00",
-      "summary": "MAO is a desktop app for multi-agent coding Discussion | Link",
+      "published_at": "2026-12-17T11:50:31+00:00",
+      "summary": "Swap your voice but keep your emotion and timing Discussion | Link",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/spitball",
-      "title": "Spitball",
-      "url": "https://www.producthunt.com/products/spitball",
+      "id": "rss:https://sspai.com/post/121048",
+      "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+      "url": "https://sspai.com/post/121048",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "nathan gonzalez",
-        "feed_title": "Product Hunt — The best new products, every day"
+        "id": "https://sspai.com/feed",
+        "name": "少数派编辑部",
+        "feed_title": "少数派"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-18T05:07:35+00:00",
-      "summary": "Turn team brainstorms into working prototypes Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/ichi-go",
-      "title": "Ichi Go",
-      "url": "https://www.producthunt.com/products/ichi-go",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Tim Raiter",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-18T04:14:56+00:00",
-      "summary": "From a prompt to a 3D house and permit plans Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/suzu-transcribe",
-      "title": "Suzu Transcribe",
-      "url": "https://www.producthunt.com/products/suzu-transcribe",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Alex Chien",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-18T01:10:03+00:00",
-      "summary": "Turn a song into sheet music for every instrument Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/stackblaze",
-      "title": "StackBlaze",
-      "url": "https://www.producthunt.com/products/stackblaze",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Adam Kamali",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-11T02:28:44+00:00",
-      "summary": "Take AI-generated apps from prototype to production Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/nanocorp",
-      "title": "NanoCorp",
-      "url": "https://www.producthunt.com/products/nanocorp",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Pierre-Louis Soulié",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T18:31:26+00:00",
-      "summary": "AI agents that build, launch and run your online business Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/murshid-browser",
-      "title": "Murshid Browser",
-      "url": "https://www.producthunt.com/products/murshid-browser",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Emre Sokullu",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T08:47:04+00:00",
-      "summary": "An open-source Arc alternative with WebBrain AI in ⌘T Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/purrsuit-2",
-      "title": "Purrsuit",
-      "url": "https://www.producthunt.com/products/purrsuit-2",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Daniel Dafoe",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-18T07:42:38+00:00",
-      "summary": "A cozy 3D cat-petting game you can play with friends Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/proto-mind",
-      "title": "Proto-Mind",
-      "url": "https://www.producthunt.com/products/proto-mind",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Yurii Yaremenko",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-16T13:59:13+00:00",
-      "summary": "Turn a screen recording into a prototype you can try in chat Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/hebbian-rua",
-      "title": "Hebbian RUA",
-      "url": "https://www.producthunt.com/products/hebbian-rua",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Brandon",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T15:17:01+00:00",
-      "summary": "The fastest, simplest way to control robots with AI Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/bombastra",
-      "title": "Bombastra",
-      "url": "https://www.producthunt.com/products/bombastra",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Bohdan Bondarchuk",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T12:37:27+00:00",
-      "summary": "Build shared worlds with ChatGPT and Astra 6.3 Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/agentcall-3",
-      "title": "Agentcall",
-      "url": "https://www.producthunt.com/products/agentcall-3",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Anand Balakrishnan",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-11T08:59:36+00:00",
-      "summary": "Your AI agents join meetings and speak 90+ languages Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/heedeo",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "fmerian",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-03T06:36:02+00:00",
-      "summary": "Stop free trial abuse without asking users for a card Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/stepinside",
-      "title": "stepinside",
-      "url": "https://www.producthunt.com/products/stepinside",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Miguel Salinas",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T19:22:40+00:00",
-      "summary": "Turn a real estate listing into a walkable 3D home tour Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/fredrin",
-      "title": "Fredrin",
-      "url": "https://www.producthunt.com/products/fredrin",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "fmerian",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-11-25T09:27:41+00:00",
-      "summary": "The Multiplayer Software Factory Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/ulpaso-2",
-      "title": "ulpaso",
-      "url": "https://www.producthunt.com/products/ulpaso-2",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Minkyu Lee",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T14:27:12+00:00",
-      "summary": "Make a song with AI and edit it track by track Discussion | Link",
-      "lang": "en"
+      "published_at": "2026-12-19T13:00:00+00:00",
+      "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ...查看全文",
+      "lang": "zh"
     },
     {
       "id": "rss:https://sspai.com/prime/story/zhuanglesha-261219",
@@ -1713,21 +1730,23 @@
       "lang": "zh"
     },
     {
-      "id": "rss:https://sspai.com/post/120850",
-      "title": "趁着年底，我们把几款复古周边做成了盲盒",
-      "url": "https://sspai.com/post/120850",
-      "platform": "rss",
+      "id": "hn:50953587",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "platform": "hackernews",
       "source": {
-        "type": "rss",
-        "id": "https://sspai.com/feed",
-        "name": "什么陈",
-        "feed_title": "少数派"
+        "type": "hackernews",
+        "id": "50953587",
+        "name": "_hmj",
+        "hn_url": "https://news.ycombinator.com/item?id=50953587"
       },
       "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T04:24:13+00:00",
-      "summary": "如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代Macintosh做成了充电器，把BB机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的C ...查看全文",
-      "lang": "zh"
+      "views": 818,
+      "comments": 669,
+      "published_at": "2026-12-18T16:33:12+00:00",
+      "summary": "",
+      "matched_keyword": "Gemini",
+      "lang": "en"
     },
     {
       "id": "hn:50921547",
@@ -1741,28 +1760,9 @@
         "hn_url": "https://news.ycombinator.com/item?id=50921547"
       },
       "duration_sec": null,
-      "views": 742,
+      "views": 743,
       "comments": 343,
       "published_at": "2026-12-16T16:03:28+00:00",
-      "summary": "",
-      "matched_keyword": "Gemini",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50953587",
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50953587",
-        "name": "_hmj",
-        "hn_url": "https://news.ycombinator.com/item?id=50953587"
-      },
-      "duration_sec": null,
-      "views": 679,
-      "comments": 556,
-      "published_at": "2026-12-18T16:33:12+00:00",
       "summary": "",
       "matched_keyword": "Gemini",
       "lang": "en"
@@ -1779,7 +1779,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50893169"
       },
       "duration_sec": null,
-      "views": 635,
+      "views": 636,
       "comments": 326,
       "published_at": "2026-12-14T17:12:31+00:00",
       "summary": "",
@@ -1874,28 +1874,9 @@
         "hn_url": "https://news.ycombinator.com/item?id=50938539"
       },
       "duration_sec": null,
-      "views": 458,
+      "views": 460,
       "comments": 199,
       "published_at": "2026-12-17T16:45:43+00:00",
-      "summary": "",
-      "matched_keyword": "Gemini",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50568130",
-      "title": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
-      "url": "https://git-aarvin.github.io/mei/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50568130",
-        "name": "hn-aarvin",
-        "hn_url": "https://news.ycombinator.com/item?id=50568130"
-      },
-      "duration_sec": null,
-      "views": 378,
-      "comments": 249,
-      "published_at": "2026-11-19T23:35:35+00:00",
       "summary": "",
       "matched_keyword": "Gemini",
       "lang": "en"
@@ -1988,8 +1969,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50953462"
       },
       "duration_sec": null,
-      "views": 89,
-      "comments": 20,
+      "views": 92,
+      "comments": 22,
       "published_at": "2026-12-18T16:24:46+00:00",
       "summary": "",
       "matched_keyword": "Gemini",
@@ -2319,25 +2300,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50557885",
-      "title": "DeepMind Employees Are Unionising",
-      "url": "https://www.gdmunion.co.uk",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50557885",
-        "name": "nervai",
-        "hn_url": "https://news.ycombinator.com/item?id=50557885"
-      },
-      "duration_sec": null,
-      "views": 124,
-      "comments": 90,
-      "published_at": "2026-11-19T09:28:56+00:00",
-      "summary": "",
-      "matched_keyword": "DeepMind",
-      "lang": "en"
-    },
-    {
       "id": "hn:50582629",
       "title": "A few hours ago Google DeepMind created a math horizon repo",
       "url": "https://github.com/google-deepmind/math-horizon",
@@ -2414,25 +2376,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50569519",
-      "title": "What Comes After AGI?",
-      "url": "https://institute.deepmind.com/essays/what-comes-after-agi/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50569519",
-        "name": "jdkee",
-        "hn_url": "https://news.ycombinator.com/item?id=50569519"
-      },
-      "duration_sec": null,
-      "views": 179,
-      "comments": 349,
-      "published_at": "2026-11-20T02:44:13+00:00",
-      "summary": "",
-      "matched_keyword": "DeepMind",
-      "lang": "en"
-    },
-    {
       "id": "hn:50731215",
       "title": "Finding faster quantum algorithms with agents and formal verification",
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -2464,7 +2407,7 @@
       },
       "duration_sec": null,
       "views": 131,
-      "comments": 131,
+      "comments": 132,
       "published_at": "2026-12-15T18:36:08+00:00",
       "summary": "",
       "matched_keyword": "DeepMind",
