@@ -2,15 +2,15 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-20T09:12:16.683275+00:00",
+  "fetched_at": "2026-12-21T10:20:04.110323+00:00",
   "platforms": [
     "hackernews",
     "rss"
   ],
   "source_stats": {
     "华尔街见闻 API": 0,
-    "HN · stock market": 9,
-    "HN · IPO": 12,
+    "HN · stock market": 8,
+    "HN · IPO": 10,
     "HN · earnings": 0,
     "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
@@ -18,7 +18,7 @@
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 41,
+  "total": 38,
   "items": [
     {
       "id": "hn:50838201",
@@ -35,63 +35,6 @@
       "views": 76,
       "comments": 23,
       "published_at": "2026-12-10T13:50:06+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50785446",
-      "title": "US stock market 23/5 trading begins tonight",
-      "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50785446",
-        "name": "sahilsingla47",
-        "hn_url": "https://news.ycombinator.com/item?id=50785446"
-      },
-      "duration_sec": null,
-      "views": 53,
-      "comments": 24,
-      "published_at": "2026-12-06T17:07:41+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50786706",
-      "title": "US stock exchanges begin 23/5 trading, moving closer to continuous equity market",
-      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50786706",
-        "name": "mikhael",
-        "hn_url": "https://news.ycombinator.com/item?id=50786706"
-      },
-      "duration_sec": null,
-      "views": 51,
-      "comments": 21,
-      "published_at": "2026-12-06T19:16:58+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50783963",
-      "title": "You can now trade stocks around the clock, 5 days a week. Not many are happy",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50783963",
-        "name": "blinding-streak",
-        "hn_url": "https://news.ycombinator.com/item?id=50783963"
-      },
-      "duration_sec": null,
-      "views": 41,
-      "comments": 7,
-      "published_at": "2026-12-06T14:14:30+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -127,7 +70,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50968446"
       },
       "duration_sec": null,
-      "views": 23,
+      "views": 24,
       "comments": 9,
       "published_at": "2026-12-19T18:37:48+00:00",
       "summary": "",
@@ -168,6 +111,44 @@
       "views": 15,
       "comments": 1,
       "published_at": "2026-12-10T03:10:37+00:00",
+      "summary": "",
+      "matched_keyword": "stock",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50827608",
+      "title": "The AI Drag on the Stock Market Is Worse Than It Looks",
+      "url": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50827608",
+        "name": "toomuchtodo",
+        "hn_url": "https://news.ycombinator.com/item?id=50827608"
+      },
+      "duration_sec": null,
+      "views": 10,
+      "comments": 1,
+      "published_at": "2026-12-09T19:36:03+00:00",
+      "summary": "",
+      "matched_keyword": "stock",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50857987",
+      "title": "Seoul stocks crash over 5% on AI funding fears, Fed rates",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/11/korea-KOSPI-Korea-Stock-Index-shares-crash-five-percent-AI/9431796979607/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50857987",
+        "name": "nephihaha",
+        "hn_url": "https://news.ycombinator.com/item?id=50857987"
+      },
+      "duration_sec": null,
+      "views": 10,
+      "comments": 0,
+      "published_at": "2026-12-11T19:32:27+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -306,25 +287,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50582280",
-      "title": "Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall Street",
-      "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50582280",
-        "name": "qlte",
-        "hn_url": "https://news.ycombinator.com/item?id=50582280"
-      },
-      "duration_sec": null,
-      "views": 67,
-      "comments": 5,
-      "published_at": "2026-11-20T21:18:46+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
       "id": "hn:50635706",
       "title": "Anthropic CEO Dario Amodei and Sister Daniela Sold $561M in Stock During IPO",
       "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/anthropic-ceo-dario-amodei-sold-280-million-in-shares-as-part-of-record-ipo/",
@@ -358,25 +320,6 @@
       "views": 35,
       "comments": 1,
       "published_at": "2026-11-21T12:43:24+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50574383",
-      "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
-      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50574383",
-        "name": "cdrnsf",
-        "hn_url": "https://news.ycombinator.com/item?id=50574383"
-      },
-      "duration_sec": null,
-      "views": 534,
-      "comments": 945,
-      "published_at": "2026-11-20T13:29:59+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"

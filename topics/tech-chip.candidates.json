@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-12-20T09:12:28.485976+00:00",
+  "fetched_at": "2026-12-21T10:20:19.030545+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -11,12 +11,12 @@
     "SemiAnalysis（半导体深度）": 10,
     "EE Times": 10,
     "HN · TSMC": 3,
-    "HN · Nvidia": 17,
+    "HN · Nvidia": 16,
     "HN · semiconductor": 2,
     "HN · 电子信息与芯片": 0
   },
   "subtopics": [],
-  "total": 41,
+  "total": 40,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -189,6 +189,23 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm/",
+      "title": "Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm",
+      "url": "https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Majeed Ahmad",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-21T07:01:06+00:00",
+      "summary": "The Japanese chipmaker is taking its software game to the next level after acquiring the PCB design company Altium. The post Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
       "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
       "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
@@ -342,23 +359,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/asi-powering-implantable-medical-devices-with-ultra-low-power-asics/",
-      "title": "ASI Powering Implantable Medical Devices with Ultra-low-power ASICs",
-      "url": "https://www.eetimes.com/asi-powering-implantable-medical-devices-with-ultra-low-power-asics/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Stephen Las Marias",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T14:00:00+00:00",
-      "summary": "ASI develops ultra-low-power mixed-signal ASICs for implantable devices that must operate reliably for decades. The post ASI Powering Implantable Medical Devices with Ultra-low-power ASICs appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
       "id": "hn:50938564",
       "title": "TSMC confirms new $22.6B fab in Texas for 2nm",
       "url": "https://www.reuters.com/world/asia-pacific/tsmc-confirms-new-226-billion-factory-texas-2026-12-16/",
@@ -413,25 +413,6 @@
       "published_at": "2026-11-28T23:42:21+00:00",
       "summary": "",
       "matched_keyword": "TSMC",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50787332",
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50787332",
-        "name": "cdrnsf",
-        "hn_url": "https://news.ycombinator.com/item?id=50787332"
-      },
-      "duration_sec": null,
-      "views": 768,
-      "comments": 427,
-      "published_at": "2026-12-06T20:21:36+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
       "lang": "en"
     },
     {
@@ -599,27 +580,8 @@
       },
       "duration_sec": null,
       "views": 41,
-      "comments": 14,
+      "comments": 15,
       "published_at": "2026-12-16T22:16:33+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50792257",
-      "title": "The Nvidia Trainwreck",
-      "url": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50792257",
-        "name": "Betelbuddy",
-        "hn_url": "https://news.ycombinator.com/item?id=50792257"
-      },
-      "duration_sec": null,
-      "views": 34,
-      "comments": 11,
-      "published_at": "2026-12-07T07:28:53+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -696,6 +658,25 @@
       "views": 27,
       "comments": 1,
       "published_at": "2026-12-11T16:45:43+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50983059",
+      "title": "A $0.60 open Nvidia model beat every paid API at who spoke when",
+      "url": "https://peoplemakethings.com/diarize",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50983059",
+        "name": "ohy",
+        "hn_url": "https://news.ycombinator.com/item?id=50983059"
+      },
+      "duration_sec": null,
+      "views": 26,
+      "comments": 0,
+      "published_at": "2026-12-20T23:28:01+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"

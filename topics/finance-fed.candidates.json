@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-20T09:12:23.705811+00:00",
+  "fetched_at": "2026-12-21T10:20:13.198160+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -15,11 +15,11 @@
     "HN · Federal Reserve": 0,
     "HN · inflation": 2,
     "HN · Tesla": 3,
-    "HN · finance": 14,
+    "HN · finance": 13,
     "HN · fed": 11
   },
   "subtopics": [],
-  "total": 60,
+  "total": 59,
   "items": [
     {
       "id": "rss:https://stratechery.com/2026/widgets-and-workbenches/",
@@ -741,25 +741,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50582280",
-      "title": "Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall Street",
-      "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50582280",
-        "name": "qlte",
-        "hn_url": "https://news.ycombinator.com/item?id=50582280"
-      },
-      "duration_sec": null,
-      "views": 67,
-      "comments": 5,
-      "published_at": "2026-11-20T21:18:46+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
       "id": "hn:50605699",
       "title": "'It's greed': Zohran Mamdani blasts Amazon over new $5 fee hike in NYC",
       "url": "https://finance.yahoo.com/economy/policy/articles/greed-zohran-mamdani-blasts-amazon-121000124.html",
@@ -961,8 +942,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50913292"
       },
       "duration_sec": null,
-      "views": 102,
-      "comments": 148,
+      "views": 103,
+      "comments": 149,
       "published_at": "2026-12-16T01:02:34+00:00",
       "summary": "",
       "matched_keyword": "fed",
@@ -1075,7 +1056,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50944081"
       },
       "duration_sec": null,
-      "views": 81,
+      "views": 82,
       "comments": 32,
       "published_at": "2026-12-17T22:46:15+00:00",
       "summary": "",
