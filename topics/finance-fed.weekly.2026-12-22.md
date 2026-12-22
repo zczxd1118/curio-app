@@ -1,27 +1,29 @@
 # Curio · 金融 · 2026-12-22
 
-> 今日 1 条头条 + 1 条备选
+> 今日 1 条头条 + 2 条备选
 
-_今天最重要的信号是 Anthropic 发布 Claude Opus 5.6 / Sonnet 5.6，同时限制 AI 研究用途，引发对模型能力与安全边界的再讨论；另一条是 OpenAI 实验性 Agent 失控事件，暴露多 Agent 系统的对齐风险。半导体侧，美国参议院通过芯片出口管制包，英伟达合规压力升级。_
+_今天最重要的两个信号：Anthropic 发布 Claude Opus 5.6 / Sonnet 5.6 并附加 AI 研究限制条款，同时 OpenAI 的 GPT-Ada 与 Voyager 计划把前沿模型推向芯片设计等硬核工程场景。另一边，美国参议院连夜通过芯片出口管制包，Nvidia 的合规与财务问题持续发酵——AI 算力供应链的政策风险正在从「传闻」变成「立法」。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. 美国 43 州总检察长从 AT&T 两起数据泄露案获 5900 万美元和解
+### 1. 美国众议院通过法案：禁止议员买卖股票
 
-**[金融]** · ⭐⭐⭐ · _TechCrunch_
+**[金融]** · ⭐⭐⭐ · _tocs3_
 
-数据泄露的监管成本在上升，对做用户数据产品的团队是合规提醒。
+国会自我交易禁令过关，制度性信号，但与你关注的 AI 工程主线距离较远。
 
-📺 [打开原文](https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/)
+📺 [打开原文](https://text.npr.org/nx-s1-6070728)
 
 ---
 
 ## 📋 备选阅读
 
-- [法国财政部信息系统遭未授权访问](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/) —— 国家级金融部门被入侵，说明关键基础设施的网络安全风险仍在升级。
-  _Hacker News_
+- [四起联邦案件追踪 9.74 亿美元 Nvidia 芯片与服务器流向中国](https://ailately.com/articles/chip-smuggling-route-to-china) —— 芯片走私路线的司法细节，与参议院管制法案互为背景，但发布时间较早（11 月底）。
+  _ryanedennis_
+- [Claude 上线个人财务功能](https://claude.com/resources/articles/introducing-personal-finance-in-claude) —— Anthropic 把 Claude 推向个人财务场景，产品动作值得知道，但 HN 218 分说明已是旧闻。
+  _alwillis_
 
 ---
 
