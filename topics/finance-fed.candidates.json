@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-21T10:20:13.198160+00:00",
+  "fetched_at": "2026-12-22T09:59:26.779710+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -14,13 +14,30 @@
     "arXiv q-fin（量化金融论文）": 0,
     "HN · Federal Reserve": 0,
     "HN · inflation": 2,
-    "HN · Tesla": 3,
+    "HN · Tesla": 2,
     "HN · finance": 13,
     "HN · fed": 11
   },
   "subtopics": [],
-  "total": 59,
+  "total": 58,
   "items": [
+    {
+      "id": "rss:https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+      "title": "The 2026 Stratechery Year in Review",
+      "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://stratechery.com/feed/",
+        "name": "Ben Thompson",
+        "feed_title": "Stratechery by Ben Thompson"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "summary": "The most popular and most important posts on Stratechery in 2026.",
+      "lang": "en"
+    },
     {
       "id": "rss:https://stratechery.com/2026/widgets-and-workbenches/",
       "title": "2026.51: Widgets and Workbenches",
@@ -172,23 +189,6 @@
       "views": null,
       "published_at": "2026-12-10T11:00:00+00:00",
       "summary": "An interview with Mark Gurman about covering Apple, the company's risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
-      "title": "iOS and AI, The App Inversion, AI Abstraction",
-      "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://stratechery.com/feed/",
-        "name": "Ben Thompson",
-        "feed_title": "Stratechery by Ben Thompson"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-09T11:00:00+00:00",
-      "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
       "lang": "en"
     },
     {
@@ -570,44 +570,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50794287",
-      "title": "Tesla and SpaceX end talks over merger",
-      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50794287",
-        "name": "ViktorRay",
-        "hn_url": "https://news.ycombinator.com/item?id=50794287"
-      },
-      "duration_sec": null,
-      "views": 374,
-      "comments": 630,
-      "published_at": "2026-12-07T12:12:10+00:00",
-      "summary": "",
-      "matched_keyword": "Tesla",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50794338",
-      "title": "Tesla, SpaceX Call Off Merger Talks",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50794338",
-        "name": "berkeleyjunk",
-        "hn_url": "https://news.ycombinator.com/item?id=50794338"
-      },
-      "duration_sec": null,
-      "views": 170,
-      "comments": 3,
-      "published_at": "2026-12-07T12:18:03+00:00",
-      "summary": "",
-      "matched_keyword": "Tesla",
-      "lang": "en"
-    },
-    {
       "id": "hn:50823465",
       "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
       "url": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
@@ -622,6 +584,25 @@
       "views": 53,
       "comments": 12,
       "published_at": "2026-12-09T15:06:36+00:00",
+      "summary": "",
+      "matched_keyword": "Tesla",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50868312",
+      "title": "Introducing Powercore | Tesla Megapack",
+      "url": "https://www.youtube.com/watch?v=ttP8a-bwyMs",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50868312",
+        "name": "ksec",
+        "hn_url": "https://news.ycombinator.com/item?id=50868312"
+      },
+      "duration_sec": null,
+      "views": 26,
+      "comments": 6,
+      "published_at": "2026-12-12T18:53:49+00:00",
       "summary": "",
       "matched_keyword": "Tesla",
       "lang": "en"
@@ -999,7 +980,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50968395"
       },
       "duration_sec": null,
-      "views": 33,
+      "views": 34,
       "comments": 4,
       "published_at": "2026-12-19T18:32:21+00:00",
       "summary": "",

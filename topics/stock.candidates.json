@@ -2,7 +2,7 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-21T10:20:04.110323+00:00",
+  "fetched_at": "2026-12-22T09:59:18.180276+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -10,7 +10,7 @@
   "source_stats": {
     "华尔街见闻 API": 0,
     "HN · stock market": 8,
-    "HN · IPO": 10,
+    "HN · IPO": 9,
     "HN · earnings": 0,
     "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
@@ -18,8 +18,27 @@
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 38,
+  "total": 37,
   "items": [
+    {
+      "id": "hn:50987780",
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50987780",
+        "name": "janmo",
+        "hn_url": "https://news.ycombinator.com/item?id=50987780"
+      },
+      "duration_sec": null,
+      "views": 165,
+      "comments": 29,
+      "published_at": "2026-12-21T08:55:01+00:00",
+      "summary": "",
+      "matched_keyword": "stock",
+      "lang": "en"
+    },
     {
       "id": "hn:50838201",
       "title": "House passes bill that would ban lawmakers from buying stocks",
@@ -154,25 +173,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50794338",
-      "title": "Tesla, SpaceX Call Off Merger Talks",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50794338",
-        "name": "berkeleyjunk",
-        "hn_url": "https://news.ycombinator.com/item?id=50794338"
-      },
-      "duration_sec": null,
-      "views": 170,
-      "comments": 3,
-      "published_at": "2026-12-07T12:18:03+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
       "id": "hn:50836838",
       "title": "DeepSeek weighs $250B IPO, filing by February",
       "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
@@ -301,25 +301,6 @@
       "views": 52,
       "comments": 15,
       "published_at": "2026-11-24T22:27:19+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50588647",
-      "title": "Anthropic's IPO bank closed position meant to stabilize stock",
-      "url": "https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50588647",
-        "name": "anon373839",
-        "hn_url": "https://news.ycombinator.com/item?id=50588647"
-      },
-      "duration_sec": null,
-      "views": 35,
-      "comments": 1,
-      "published_at": "2026-11-21T12:43:24+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
