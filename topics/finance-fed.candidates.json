@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-22T09:59:26.779710+00:00",
+  "fetched_at": "2026-12-23T09:46:09.002329+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -12,15 +12,32 @@
     "Net Interest（金融行业深度）": 20,
     "华尔街见闻 API": 0,
     "arXiv q-fin（量化金融论文）": 0,
-    "HN · Federal Reserve": 0,
+    "HN · Federal Reserve": 1,
     "HN · inflation": 2,
-    "HN · Tesla": 2,
-    "HN · finance": 13,
-    "HN · fed": 11
+    "HN · Tesla": 3,
+    "HN · finance": 14,
+    "HN · fed": 9
   },
   "subtopics": [],
-  "total": 58,
+  "total": 59,
   "items": [
+    {
+      "id": "rss:https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
+      "title": "Winter Break: December 22nd to January 4th",
+      "url": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://stratechery.com/feed/",
+        "name": "Ben Thompson",
+        "feed_title": "Stratechery by Ben Thompson"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-22T15:04:04+00:00",
+      "summary": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5. In addition, Sharp Tech, Sharp China, and Dithering will all return the week of January 4. Greatest of All Talk and Asianometry will post through the holidays on a reduced schedule. The full [&#8230;]",
+      "lang": "en"
+    },
     {
       "id": "rss:https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
       "title": "The 2026 Stratechery Year in Review",
@@ -172,23 +189,6 @@
       "views": null,
       "published_at": "2026-12-11T11:00:00+00:00",
       "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
-      "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
-      "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://stratechery.com/feed/",
-        "name": "Ben Thompson",
-        "feed_title": "Stratechery by Ben Thompson"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-10T11:00:00+00:00",
-      "summary": "An interview with Mark Gurman about covering Apple, the company's risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him.",
       "lang": "en"
     },
     {
@@ -532,6 +532,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:51018962",
+      "title": "Meta's Secretive Expansion into Alberta Deserves a Federal Investigation",
+      "url": "https://thewalrus.ca/meta-alberta-data-centre/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51018962",
+        "name": "emptybits",
+        "hn_url": "https://news.ycombinator.com/item?id=51018962"
+      },
+      "duration_sec": null,
+      "views": 11,
+      "comments": 0,
+      "published_at": "2026-12-23T05:57:52+00:00",
+      "summary": "",
+      "matched_keyword": "Federal Reserve",
+      "lang": "en"
+    },
+    {
       "id": "hn:50785433",
       "title": "US home prices: record highs in dollars, but not after inflation",
       "url": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
@@ -589,6 +608,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:51008388",
+      "title": "Tesla spent 2026 quitting the car business",
+      "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51008388",
+        "name": "hubraumhugo",
+        "hn_url": "https://news.ycombinator.com/item?id=51008388"
+      },
+      "duration_sec": null,
+      "views": 33,
+      "comments": 19,
+      "published_at": "2026-12-22T15:44:29+00:00",
+      "summary": "",
+      "matched_keyword": "Tesla",
+      "lang": "en"
+    },
+    {
       "id": "hn:50868312",
       "title": "Introducing Powercore | Tesla Megapack",
       "url": "https://www.youtube.com/watch?v=ttP8a-bwyMs",
@@ -641,6 +679,25 @@
       "views": 218,
       "comments": 214,
       "published_at": "2026-12-04T00:23:05+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50715370",
+      "title": "AI is now the biggest threat to global finance",
+      "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50715370",
+        "name": "samizdis",
+        "hn_url": "https://news.ycombinator.com/item?id=50715370"
+      },
+      "duration_sec": null,
+      "views": 15,
+      "comments": 3,
+      "published_at": "2026-12-01T14:21:36+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -717,25 +774,6 @@
       "views": 72,
       "comments": 66,
       "published_at": "2026-11-29T00:57:07+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50605699",
-      "title": "'It's greed': Zohran Mamdani blasts Amazon over new $5 fee hike in NYC",
-      "url": "https://finance.yahoo.com/economy/policy/articles/greed-zohran-mamdani-blasts-amazon-121000124.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50605699",
-        "name": "madihaa",
-        "hn_url": "https://news.ycombinator.com/item?id=50605699"
-      },
-      "duration_sec": null,
-      "views": 59,
-      "comments": 66,
-      "published_at": "2026-11-23T00:23:37+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -855,6 +893,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:50632962",
+      "title": "CEO Colette Kress was left in the dark about Jensen Huang's return",
+      "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-longtime-cfo-and-now-former-interim-ceo-colette-kress-was-left-in-the-dark-about-jensen-huangs-return-report-144057460.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50632962",
+        "name": "Betelbuddy",
+        "hn_url": "https://news.ycombinator.com/item?id=50632962"
+      },
+      "duration_sec": null,
+      "views": 17,
+      "comments": 6,
+      "published_at": "2026-11-24T19:09:20+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
       "id": "hn:50833479",
       "title": "A bill to provide for federal oversight of frontier AI [pdf]",
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
@@ -888,25 +945,6 @@
       "views": 338,
       "comments": 158,
       "published_at": "2026-11-29T18:28:11+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50602847",
-      "title": "Canada recommits to federal funding for news",
-      "url": "https://www.niemanlab.org/2026/11/a-government-that-gets-it-canada-recommits-to-federal-funding-for-news/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50602847",
-        "name": "DeepLogin",
-        "hn_url": "https://news.ycombinator.com/item?id=50602847"
-      },
-      "duration_sec": null,
-      "views": 127,
-      "comments": 134,
-      "published_at": "2026-11-22T19:10:38+00:00",
       "summary": "",
       "matched_keyword": "fed",
       "lang": "en"
@@ -981,7 +1019,7 @@
       },
       "duration_sec": null,
       "views": 34,
-      "comments": 4,
+      "comments": 5,
       "published_at": "2026-12-19T18:32:21+00:00",
       "summary": "",
       "matched_keyword": "fed",
@@ -1002,25 +1040,6 @@
       "views": 27,
       "comments": 6,
       "published_at": "2026-12-11T17:16:47+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50603397",
-      "title": "SFO will flood this week from tides, federal expert says",
-      "url": "https://www.sfchronicle.com/travel/article/sfo-airport-flood-weather-22543280.php",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50603397",
-        "name": "donohoe",
-        "hn_url": "https://news.ycombinator.com/item?id=50603397"
-      },
-      "duration_sec": null,
-      "views": 20,
-      "comments": 1,
-      "published_at": "2026-11-22T20:09:16+00:00",
       "summary": "",
       "matched_keyword": "fed",
       "lang": "en"

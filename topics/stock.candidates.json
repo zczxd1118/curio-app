@@ -2,17 +2,17 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-22T09:59:18.180276+00:00",
+  "fetched_at": "2026-12-23T09:46:01.155664+00:00",
   "platforms": [
     "hackernews",
     "rss"
   ],
   "source_stats": {
     "华尔街见闻 API": 0,
-    "HN · stock market": 8,
+    "HN · stock market": 7,
     "HN · IPO": 9,
     "HN · earnings": 0,
-    "HN · Federal Reserve": 0,
+    "HN · Federal Reserve": 1,
     "Bilibili · 股票分析": 0,
     "Bilibili · A股": 0,
     "Net Interest": 20
@@ -32,8 +32,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50987780"
       },
       "duration_sec": null,
-      "views": 165,
-      "comments": 29,
+      "views": 326,
+      "comments": 57,
       "published_at": "2026-12-21T08:55:01+00:00",
       "summary": "",
       "matched_keyword": "stock",
@@ -92,25 +92,6 @@
       "views": 24,
       "comments": 9,
       "published_at": "2026-12-19T18:37:48+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50809249",
-      "title": "Trump faced up to $104M in stock losses before reinstating Jensen Huang",
-      "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50809249",
-        "name": "lilerjee",
-        "hn_url": "https://news.ycombinator.com/item?id=50809249"
-      },
-      "duration_sec": null,
-      "views": 17,
-      "comments": 0,
-      "published_at": "2026-12-08T15:03:28+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -341,6 +322,25 @@
       "published_at": "2026-12-04T11:26:34+00:00",
       "summary": "",
       "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51018962",
+      "title": "Meta's Secretive Expansion into Alberta Deserves a Federal Investigation",
+      "url": "https://thewalrus.ca/meta-alberta-data-centre/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51018962",
+        "name": "emptybits",
+        "hn_url": "https://news.ycombinator.com/item?id=51018962"
+      },
+      "duration_sec": null,
+      "views": 11,
+      "comments": 0,
+      "published_at": "2026-12-23T05:57:52+00:00",
+      "summary": "",
+      "matched_keyword": "Federal Reserve",
       "lang": "en"
     },
     {
