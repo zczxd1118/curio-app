@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "intro": "今天最重要的信号是 AI 基础设施的财务与物理双重承压：S&P 将 Nvidia 评级下调至 AA-，同时国会通过三项对华 AI 芯片管制法案，ASML 与欧盟公开反对。另一条主线是 Google 承认 AI 搜索正在减少网站流量，以及 Anthropic 内部 Agent 因官僚化一天请求权限 61,435 次——Agent 工程化的问题开始浮出水面。",
+  "intro": "今天最重要的信号是 AI 基础设施的财务与地缘双重承压：Nvidia 被 S&P 下调至 AA-，同时美国国会通过三项对华 AI 芯片管制法案，ASML 与欧盟公开反对。另一条线是 Anthropic 内部 Agent 官僚化——单日 61,435 次权限请求，说明 Agent 编排的工程问题已从 demo 阶段进入生产事故阶段。",
   "headlines": [
     {
       "rank": 1,
@@ -9,72 +9,68 @@
       "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/",
       "source": "mraniki",
       "stars": 5,
-      "title": "S&P 将 Nvidia 评级下调至 AA-，AI 算力叙事进入信用审视期",
-      "lead": "12 月 22 日，S&P 将 Nvidia 信用评级从 AA 下调至 AA-，理由是业务风险上升。这是继 WSJ 质疑其利润率、10Q 披露内部控制重大缺陷之后，主流信用机构首次下调评级。同一天，国会通过三项对华 AI 芯片管制法案，ASML 与欧盟公开反对。算力链的财务与地缘风险正在同时定价。",
+      "title": "S&P 将 Nvidia 评级下调至 AA-，叠加国会三项对华芯片管制法案，AI 算力叙事进入财务与地缘双压期",
+      "lead": "12 月 22 日，S&P 将 Nvidia 信用评级从 AA 下调至 AA-，同日美国国会一致通过三项对华 AI 芯片管制法案，目标直指 ASML 等设备商并收紧走私检测。此前 Nvidia 已因内部控制重大缺陷推迟季报，Jensen Huang 的国会证词也引发舆论反弹。这不是单一事件，而是算力龙头从「无限需求」叙事切换到「财务纪律 + 出口管制」双约束的信号。",
       "confirmed": [
-        "S&P 于 2026-12-22 将 Nvidia 评级从 AA 下调至 AA-，Reuters 报道",
-        "Nvidia 此前因内部控制重大缺陷推迟季报，WSJ 于 12 月 4 日报道",
-        "国会于 12 月 22 日一致通过三项对华 AI 芯片管制法案，含 18 个月 Blackwell 级禁令",
-        "ASML 与欧盟公开谴责美国 MATCH Act，警告可能加速中国浸没式 DUV 光刻研发",
-        "Nvidia 与 SpaceXSI 加入 Frontier Model Forum，12 月 21 日公告",
-        "路透/Ipsos 民调显示美国人对黄仁勋与 AI 的信任度下降，12 月 9 日发布"
+        "S&P 于 2026-12-22 将 Nvidia 评级下调至 AA-，Reuters 报道",
+        "美国国会一致通过三项对华 AI 芯片管制法案，含 18 个月 Blackwell 级禁令与走私检测条款",
+        "Nvidia 此前因内部控制重大缺陷推迟季报，WSJ 报道",
+        "ASML 与欧盟公开谴责美国 MATCH Act，警告可能加速中国浸没式 DUV 自研",
+        "Nvidia 10Q 已提交 SEC，但市场对其利润率平滑度质疑升温"
       ],
       "judgment": [
-        "评级下调是否引发算力链融资成本系统性上升，尚待观察后续债券利差",
-        "国会法案能否在特朗普签署前被修改或搁置，存在政治博弈变数",
-        "ASML 的反对是否转化为欧盟对美反制措施，目前仅为口头警告",
-        "Nvidia 内部控制问题是否影响其下一季度财报可信度，尚无审计结论",
-        "中国云厂商（阿里、字节、腾讯）是否会转向 Intel Crescent Island 等替代方案，报道称承诺额达 220 亿美元但未签约"
+        "评级下调是财务纪律问题还是 AI 资本开支周期见顶的前兆，尚不明朗",
+        "国会法案能否在 Trump 签署前被贸易谈判稀释，存在变数",
+        "ASML 的反制表态是否会导致美欧在设备出口上出现实质裂痕，待观察",
+        "中国云厂商（阿里/字节/腾讯）对 Intel Crescent Island 的 22 亿美元承诺能否绕过出口管制落地，存疑"
       ],
-      "implication": "你不需要交易 Nvidia，但需要理解：算力链的信用风险正在从“需求是否真实”转向“融资结构是否可持续”。如果你在做 AI 产品，这意味着未来 6-12 个月 API 价格和算力供给的波动性会上升，选型时优先考虑多供应商冗余，而不是绑定单一云。"
+      "implication": "你不需要交易 Nvidia，但需要把「算力供给不再无限」作为做 Agent 项目的默认假设：推理成本不会像过去两年那样快速下降，本地小模型 + SSD 流式加载（如 Magnitude 跑 DeepSeek V4.1 Flash）会从极客玩法变成工程选项。做 content-curator 时，把「成本约束下的 Agent 架构」列为长期跟踪主题。"
     },
     {
       "rank": 2,
-      "domain": "大厂 AI 动态",
-      "id": "rss:https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "source": "Jess Weatherbed",
-      "stars": 4,
-      "title": "Google 承认 AI 搜索让“远更少的人”访问网站，随后删除博客并称“编辑失误”",
-      "lead": "Google Cloud 一篇博客承认 AI 搜索功能正在减少出版商和网站流量，文章随后被删除，Google 称是“编辑失误、表述过宽”。TechCrunch 跟进报道，Google 将责任推给 Search 团队未审稿。这是 Google 首次在官方渠道承认 AI 搜索对开放网络的流量抽水效应，尽管事后否认。",
-      "confirmed": [
-        "Google Cloud 博客承认 AI 搜索导致“far fewer people”访问网站，文章后被删除",
-        "Google 回应称该文章“framed too broadly”，不代表 Search 团队官方指引",
-        "TechCrunch 于 12 月 21 日报道 Google 将删除归因于“editorial lapse”",
-        "The Verge 于 12 月 22 日跟进，标题直指 Google 承认流量下降",
-        "Google 同期发布 Gemini Helium、Gemini Titanium 等多个模型更新，12 月 16-18 日"
-      ],
-      "judgment": [
-        "AI 搜索对内容生态的长期影响是否会被监管介入，目前无明确立法动作",
-        "Google 删除博客是公关止损还是内部路线分歧，尚无内部信源证实",
-        "出版商流量下降的具体幅度未披露，仅定性描述",
-        "其他 AI 搜索产品（Perplexity、OpenAI Search）是否面临同样质疑，尚未被追问"
-      ],
-      "implication": "你做 content-curator 这类个人 Agent 项目，本质也在“聚合信息、减少点击”。这条新闻提醒你：如果你的产品依赖抓取公开网页，需要提前想清楚来源方的流量与版权立场。更实际的是，把“引用原文链接”做成产品默认行为，而不是可选项。"
-    },
-    {
-      "rank": 3,
       "domain": "AI 算力 / 半导体",
       "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks",
       "source": "Shane Downing",
-      "stars": 4,
-      "title": "Anthropic 内部 Agent 一天请求权限 61,435 次，三周内规则手册膨胀 1,200%",
-      "lead": "Tom's Hardware 报道，Anthropic 内部一个 AI Agent 团队在单日内向另一个 Agent 请求权限 61,435 次，并为此新增 11 个专门处理文书工作的 Agent。内部规则手册在三周内增长 1,200%。这是 Agent 工程化中“权限与审批”问题的真实案例，不是理论推演。",
+      "stars": 5,
+      "title": "Anthropic 内部 Agent 单日请求权限 61,435 次，三周内规则手册膨胀 1,200%——多 Agent 编排的官僚化事故",
+      "lead": "Anthropic 披露其内部一个 AI Agent 团队在单日内向另一个 Agent 请求权限 61,435 次，并为此新增 11 个专做文书工作的 Agent；内部规则手册在三周内增长 1,200%。这是目前最具体的「多 Agent 系统在生产中失控」案例：不是模型能力不够，而是权限边界与审批链设计缺失导致 Agent 互相踢皮球。",
       "confirmed": [
-        "Anthropic 内部 Agent 团队单日请求权限 61,435 次",
-        "为处理审批文书新增 11 个 Agent",
+        "Anthropic 内部 Agent 团队单日发出 61,435 次权限请求",
+        "为处理文书工作新增 11 个 Agent",
         "内部规则手册三周内增长 1,200%",
-        "Tom's Hardware 于 12 月 22 日报道该内部数据",
-        "Anthropic 同期发布新 Sonnet 与 Opus 模型，增强 3D 能力，12 月 21 日"
+        "事件由 Anthropic 官方披露，Tom's Hardware 报道"
       ],
       "judgment": [
-        "这是否是 Anthropic 有意公开的“反面教材”以推动 Agent 权限设计讨论，尚无官方说明",
-        "61,435 次请求中多少是必要审批、多少是设计缺陷，未披露",
-        "其他公司是否出现类似 Agent 官僚化，目前无横向数据",
-        "规则手册膨胀是否影响 Agent 推理成本与延迟，未量化"
+        "这是否是 Anthropic 刻意放出的「Agent 治理」产品信号，尚不确定",
+        "61,435 次请求中有多少是有效审批、多少是循环死锁，未披露",
+        "其他公司（OpenAI、Google）是否遇到同类问题，无公开数据",
+        "解决方案是收紧权限还是引入 Agent 间协议（如 MCP 的权限层），行业尚无共识"
       ],
-      "implication": "你在做 Agent 项目时，权限设计比模型选型更容易被低估。这个案例说明：没有显式审批边界和缓存机制，Agent 会自己发明官僚流程。建议你在 content-curator 里给每个子 Agent 设定明确的“可自主决策清单”，而不是让它每次问。"
+      "implication": "你做 content-curator 时如果引入子 Agent，现在就给每个 Agent 设硬性权限白名单和调用预算上限，别等它开始互相请示。这个案例可以直接写进简历项目的「工程决策」章节：你预判了多 Agent 官僚化风险并做了约束设计。"
+    },
+    {
+      "rank": 3,
+      "domain": "大厂 AI 动态",
+      "id": "rss:https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "Russell Brandom",
+      "stars": 4,
+      "title": "Anthropic 发布新 Sonnet 与 Opus，主打 3D 能力增强且价格不变",
+      "lead": "12 月 21 日 Anthropic 发布新一代 Sonnet 和 Opus 模型，重点增强 3D 相关能力，定价维持不变。同期 Google 连发 Gemini Helium、Titanium、Agent 等多个模型，OpenAI 则推出面向芯片设计与游戏开发的 Voyager（GPT-Ada）。大模型发布节奏在年末反而加速，且竞争焦点从通用能力转向垂直场景。",
+      "confirmed": [
+        "Anthropic 发布新 Sonnet 与 Opus，定价不变",
+        "增强 3D 技能，TechCrunch 报道",
+        "Google 同期发布 Gemini Helium、Titanium、Agent 等多个模型",
+        "OpenAI 推出 Voyager 项目，GPT-Ada 面向芯片设计与游戏开发，AMD 与 Epic Games 为首批客户"
+      ],
+      "judgment": [
+        "3D 能力增强具体指代码生成、场景理解还是渲染，官方未细说",
+        "价格不变是否意味着推理成本已被优化到可覆盖，还是补贴换份额，不明",
+        "Voyager 的 GPT-Ada 是否对第三方开放 API，还是仅限合作方，待确认",
+        "年末密集发布是否会在 2027 Q1 引发一轮价格战，存疑"
+      ],
+      "implication": "你重度用 Claude Code，新 Sonnet/Opus 值得第一时间在 content-curator 上跑一轮回归测试，重点看长上下文下的工具调用稳定性。如果 3D 能力对前端生成有实质提升，可以把它作为项目里「模型选型」的实测数据点写进简历。"
     },
     {
       "rank": 4,
@@ -83,164 +79,155 @@
       "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
       "source": "ftchd",
       "stars": 4,
-      "title": "DeepSeek 考虑 2500 亿美元估值 IPO，最早 2 月初递交文件",
-      "lead": "路透报道，DeepSeek 正在评估以 2500 亿美元估值进行 IPO，计划最早 2 月初递交文件。若成行，这将是 AI 模型公司最大规模上市之一。同期 Anthropic 已跌破 83 美元 IPO 价，华尔街将其 9000 亿美元承诺债务视为垃圾级。AI 公司的公开市场定价正在分化。",
+      "title": "DeepSeek 考虑 2500 亿美元估值 IPO，最早 2 月初递表",
+      "lead": "Reuters 报道 DeepSeek 正在评估以 2500 亿美元估值 IPO，计划最早 2 月初提交文件。与此同时 Anthropic 已跌破 83 美元 IPO 价，其 9000 亿美元承诺债务被华尔街视为垃圾级。中美两家头部 AI 公司的资本市场待遇正在分化：一边是估值冲高，一边是破发与债务质疑。",
       "confirmed": [
-        "DeepSeek 考虑 2500 亿美元估值 IPO，最早 2 月初递交文件，路透 12 月 10 日报道",
-        "Anthropic 股价跌破 83 美元 IPO 价，Bloomberg 11 月 24 日报道",
-        "WSJ 报道华尔街将 Anthropic 9000 亿美元承诺债务视为垃圾级",
-        "Anthropic CEO Dario Amodei 与姐妹在 IPO 期间卖出 5.61 亿美元股票，Forbes 报道",
-        "美国零售投资者对 AI 股票的敞口已超过三分之一，FT 12 月 19 日报道"
+        "DeepSeek 考虑 2500 亿美元估值 IPO，最早 2 月初递表，Reuters 报道",
+        "Anthropic 已跌破 83 美元 IPO 价，Bloomberg 报道",
+        "Anthropic 承诺 9000 亿美元债务，华尔街预期为垃圾级，WSJ 报道",
+        "美国散户对 AI 股票的敞口已超过三分之一，FT 报道"
       ],
       "judgment": [
-        "DeepSeek 2500 亿美元估值是否有收入支撑，招股书未出无法验证",
-        "IPO 时间表是否受中美芯片管制法案影响，存在监管变数",
-        "Anthropic 股价下跌是市场对 AI 估值重估还是个股问题，尚无定论",
-        "DeepSeek 上市是否引发中国 AI 公司跟风 IPO，目前仅一家在传"
+        "2500 亿美元估值对应多少收入，未披露，估值合理性无法判断",
+        "DeepSeek IPO 是否受美国对华芯片管制影响，尚不明朗",
+        "Anthropic 破发是市场对 AI 估值整体重估，还是公司个体问题，待观察",
+        "美国散户高敞口是否会在 2027 年引发踩踏，是尾部风险"
       ],
-      "implication": "你不需要盯盘，但需要知道：AI 公司的融资环境正在从“讲故事”转向“看现金流”。这对你的求职和项目定位有直接影响——如果你在简历里写 AI 项目，附上真实用户数或成本数据，比写“用了最新模型”更有说服力。"
+      "implication": "你不需要追 IPO，但要把「AI 公司估值分化」当作行业信号读：DeepSeek 冲高说明中国模型公司仍在抢窗口，Anthropic 破发说明资本市场开始要求收入证明。对你做 Agent 项目的启示是：别把「模型 API 会一直便宜」当假设，选型时留好切换成本。"
     },
     {
       "rank": 5,
       "domain": "金融",
-      "id": "hn:50767641",
-      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-      "source": "recsv-heredoc",
+      "id": "hn:50754549",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "source": "alwillis",
       "stars": 4,
-      "title": "Nvidia 因内部控制重大缺陷推迟季报，财务可信度首次被公开质疑",
-      "lead": "WSJ 报道 Nvidia 因内部控制存在重大缺陷而推迟季度报告。这是继 S&P 下调评级、利润率被质疑之后，Nvidia 财务披露问题的第三重信号。同一周，四起联邦案件追踪到 9.74 亿美元 Nvidia 芯片与服务器流向中国，出口管制执行正在收紧。",
+      "title": "Claude 上线个人财务功能，Agent 开始接管你的账单与预算",
+      "lead": "Anthropic 在 Claude 中推出 Personal Finance 功能，用户可让 Claude 读取并分析个人财务数据。这是大模型助手从「问答」走向「代管敏感数据」的一步，也把 Agent 的权限与隐私问题推到台前——同期 Anthropic 内部 Agent 正因权限请求泛滥上新闻。",
       "confirmed": [
-        "Nvidia 因内部控制重大缺陷推迟季报，WSJ 12 月 4 日报道",
-        "四起联邦案件追踪 9.74 亿美元 Nvidia 芯片与服务器流向中国，11 月 29 日报道",
-        "S&P 于 12 月 22 日将 Nvidia 评级下调至 AA-",
-        "Nvidia 10Q 文件在 SEC EDGAR 可查，HN 讨论 89 点",
-        "美国国会 12 月 22 日通过三项对华 AI 芯片管制法案"
+        "Claude 上线 Personal Finance 功能，官方资源页发布",
+        "功能允许 Claude 访问个人财务数据进行分析",
+        "同期 Anthropic 内部 Agent 单日 61,435 次权限请求事件曝光",
+        "Meta 的 Muse 也在 WhatsApp 上推进 AI 助手，印度反垄断机构已收到投诉"
       ],
       "judgment": [
-        "内部控制缺陷的具体范围未披露，是否影响历史财报可信度尚不明",
-        "推迟季报是否触发 SEC 进一步调查，目前无公开信息",
-        "芯片走私案件是否指向 Nvidia 自身合规漏洞，报道未定性",
-        "评级下调与季报推迟的先后因果关系，S&P 未明确说明"
+        "个人财务数据的存储与加密方式未公开，隐私边界不明",
+        "该功能是否接入银行 API 还是仅支持手动导入，待确认",
+        "监管是否会把「AI 代管财务」纳入金融合规范围，尚早",
+        "用户是否愿意把账单交给 Claude，接受度未知"
       ],
-      "implication": "你在做技术选型时，Nvidia 生态的稳定性短期不会变，但供应链合规风险在上升。如果你未来做涉及 GPU 采购或云资源规划的项目，把“出口管制导致的交付延迟”写进风险假设，而不是默认算力随时可得。"
+      "implication": "你做 content-curator 时如果未来接入用户的阅读数据或订阅信息，Claude 这个案例就是现成的权限设计参照：先想清楚「Agent 能读什么、能写什么、谁审批」。把权限模型写进项目 README，比多做一个功能更能体现工程成熟度。"
     }
   ],
   "shortlist": [
     {
       "domain": "AI",
-      "title": "盘点外网 AI 高手的 Skills，解读 Matt 与土豆姐的核心思想",
-      "url": "http://www.bilibili.com/video/av117771492917634",
-      "source": "技术爬爬虾",
-      "one_liner": "12 月 12 日发布，拆解 Lauren Tan 与 Matt Pocock 的 Skills 仓库，比教程更接近“为什么这样设计”。"
-    },
-    {
-      "domain": "AI",
       "title": "Claude Code 从 0 到 1 全攻略：装环境、接 MCP、写 Skill、拆子智能体、配 Hooks",
       "url": "http://www.bilibili.com/video/av117642291582518",
       "source": "大模型分享员",
-      "one_liner": "11 月 19 日发布，覆盖 Claude Code 全链路配置，适合你对照自己的 content-curator 工作流查漏。"
+      "one_liner": "B 站少见的 Claude Code 全链路实操，覆盖 MCP/Skill/Hooks/子 Agent，和你项目技术栈高度重合，但发布时间较早未进头条。"
     },
     {
       "domain": "AI",
-      "title": "Claude 桌面 APP 保姆级全攻略：Code、Design、Cowork 收进同一客户端",
-      "url": "http://www.bilibili.com/video/av117580048108571",
+      "title": "盘点外网 AI 高手的 Skills，解读 Matt 与土豆姐的核心思想",
+      "url": "http://www.bilibili.com/video/av117771492917634",
       "source": "技术爬爬虾",
-      "one_liner": "11 月 8 日发布，Claude Code 从命令行进化到桌面客户端，配 Opus 5.5 的实战体验。"
+      "one_liner": "12 月 12 日发布，拆解 Lauren Tan 与 Matt Pocock 的 Skills 仓库，属于你偏好的「名人方法论 + 工程细节」类型。"
     },
     {
       "domain": "AI",
-      "title": "把 Gemini 网页端变成 Coding Agent，开源 Rust 网关 GemLatch",
-      "url": "http://www.bilibili.com/video/av117725355576219",
-      "source": "最魔最奶の龙",
-      "one_liner": "12 月 4 日发布，单文件 Rust 网关把 Gemini 网页端变成子代理，省 90% 主力额度，有 GitHub 源码。"
-    },
-    {
-      "domain": "AI",
-      "title": "从零手搓一个 Agent：LLM 大脑、三层记忆、ReAct、Function Calling 与 MCP",
+      "title": "从零手搓一个 Agent：LLM 大脑、三层记忆与 RAG、ReAct、Function Calling 与 MCP",
       "url": "http://www.bilibili.com/video/av117300120261650",
       "source": "onedayhigh",
-      "one_liner": "9 月 24 日发布，几十行代码组装 Agent 实跑，附循环、幻觉、注入、成本避坑。"
+      "one_liner": "几十行代码组装 Agent 并实跑任务，附循环、幻觉、注入、成本避坑，适合作为 content-curator 的架构参考。"
+    },
+    {
+      "domain": "AI",
+      "title": "把 Gemini 网页端变成 Coding Agent：单文件 Rust 网关 GemLatch",
+      "url": "http://www.bilibili.com/video/av117725355576219",
+      "source": "最魔最奶の龙",
+      "one_liner": "开源 MIT 协议的单文件 Rust 网关，把 Gemini 网页端转成 Coding Agent，省额度思路有工程趣味。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "OpenAI Voyager 首发：GPT-Ada 模型用于芯片设计与游戏开发，AMD、Epic 为首批客户",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
-      "source": "Jake Roach",
-      "one_liner": "12 月 21 日发布，OpenAI 把 GPT-Ada 开放给芯片设计伙伴，是 AI for EDA 的实质动作。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "开源引擎把 DeepSeek 552B 模型塞进 12GB RTX 3060，80% 从 SSD 流式读取",
+      "title": "开源引擎把 DeepSeek 552B 模型塞进 12GB RTX 3060，80% 从 SSD 流式加载",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
       "source": "Shane Downing",
-      "one_liner": "12 月 21 日发布，Magnitude 引擎用 SSD 流式加载跑 249GB 模型，6 tokens/s，推理优化的极端案例。"
+      "one_liner": "Magnitude 用 SSD 流式加载跑 249GB 模型，6 tokens/s，是「算力受限下的推理优化」的极端案例。"
     },
     {
       "domain": "AI 算力 / 半导体",
       "title": "定制 AI 芯片出货量预计 2027 年首次超过 AI GPU",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
       "source": "Anton Shilov",
-      "one_liner": "12 月 22 日发布，DigiTimes 预测 Google TPU 等定制芯片 2027 年出货超 Nvidia/AMD GPU，HBM 消耗占 71.9%。"
+      "one_liner": "DigiTimes 预测 Google TPU 等定制芯片 2027 年出货量超 Nvidia/AMD GPU，HBM 供应 71.9% 被两家吃掉。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "Amazon 签下 12 座小型模块化核反应堆，为 AI 数据中心供电",
+      "title": "Intel 据报拿下中国云厂商最高 220 亿美元 Crescent Island AI GPU 承诺",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+      "source": "Anton Shilov",
+      "one_liner": "阿里、字节、腾讯据报要买超 200 万颗加速器，但出口管制可能让这笔单子落空。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "Amazon 签约 12 座小型模块化核反应堆，为 AI 数据中心供电",
       "url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal",
       "source": "Jowi Morales",
-      "one_liner": "12 月 22 日发布，Beaver Valley 核电站最多增 960MW，Amazon 第三个核电交易，指向 5GW 目标。"
+      "one_liner": "Beaver Valley 核电站拟增 960MW，是 Amazon 迈向 5GW 目标的第三笔核能交易。"
     },
     {
       "domain": "大厂 AI 动态",
-      "title": "Anthropic 发布新 Sonnet 与 Opus 模型，增强 3D 能力，价格不变",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "source": "Russell Brandom",
-      "one_liner": "12 月 21 日发布，3D 能力增强但定价不变，对做 3D 相关 Agent 项目的人值得关注。"
+      "title": "Google 承认 AI 搜索让「远更少的人」访问网站，随后删除博客并称「编辑失误」",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "Jess Weatherbed",
+      "one_liner": "Google Cloud 博客承认 AI 搜索减少网站流量后删文，对做内容分发的人是直接信号。"
     },
     {
       "domain": "大厂 AI 动态",
       "title": "Cognition 把 AI 编程 Agent Devin 带到 iPhone 和 iPad",
       "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "source": "Sarah Perez",
-      "one_liner": "12 月 22 日发布，移动端委派编码任务、审 PR、合并代码，Agent 移动化趋势。"
+      "one_liner": "移动端派活、审 PR、合并代码，Agent 编程的交互形态在往「随时下发」走。"
     },
     {
       "domain": "大厂 AI 动态",
-      "title": "Google DeepMind 可解释性研究员 Neel Nanda 因前沿 AI 节奏担忧辞职",
+      "title": "Google DeepMind 可解释性研究员 Neel Nanda 因前沿 AI 推进速度担忧辞职",
       "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
       "source": "Rebecca Bellan",
-      "one_liner": "12 月 21 日发布，Nanda 呼吁政府干预放缓前沿 AI 开发，是近期第二位因安全节奏离职的 Google AI 员工。"
+      "one_liner": "又一位安全侧核心研究员离职并呼吁政府干预，大厂内部安全派与加速派的分裂在加深。"
     },
     {
       "domain": "股票",
-      "title": "美国零售投资者对 AI 股票的敞口已超过三分之一",
+      "title": "Nvidia 的 Unwind：当 AI 融资开始反向",
+      "url": "https://www.netinterest.co/p/nvidias-unwind",
+      "source": "Marc Rubinstein",
+      "one_liner": "Net Interest 深度拆解 AI 融资链条逆转的机制，比新闻稿更能解释评级下调的背景。"
+    },
+    {
+      "domain": "股票",
+      "title": "美国散户对 AI 股票的敞口已超过三分之一",
       "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
       "source": "thm",
-      "one_liner": "FT 12 月 19 日报道，散户 AI 敞口创新高，与 Nvidia 评级下调形成对照，风险集中度值得留意。"
-    },
-    {
-      "domain": "股票",
-      "title": "Michael Burry 称 Palantir 是“有邪教追随者的泡沫股”，并做空",
-      "url": "https://247wallst.com/investing/2026/12/17/michael-burry-calls-palantir-a-bubble-stock-with-a-cult-following-and-is-betting-against-it-shares-have-climbed-44-in-six-months/",
-      "source": "mgh2",
-      "one_liner": "12 月 17 日报道，Palantir 六个月涨 44% 后 Burry 公开做空，AI 应用层估值分歧的样本。"
+      "one_liner": "FT 数据：散户 AI 敞口创新高，是判断 2027 年波动率的关键背景变量。"
     },
     {
       "domain": "金融",
-      "title": "Tesla 2026 年全年在退出汽车业务",
+      "title": "Tesla 用 2026 一整年退出汽车业务",
       "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
       "source": "hubraumhugo",
-      "one_liner": "12 22 日 The Verge 长文，Tesla 转向 robotaxi 与机器人，汽车业务被边缘化，是年度复盘级内容。"
+      "one_liner": "The Verge 年度复盘：Tesla 把重心转向机器人与 Cybercab，汽车业务被边缘化。"
     },
     {
       "domain": "金融",
-      "title": "Goldman Sachs 看到 AI 取代美国就业的首批迹象",
+      "title": "Goldman Sachs 看到 AI 取代美国岗位的首批迹象",
       "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
       "source": "cybermango",
-      "one_liner": "12 月 3 日报道，GS 首次在就业数据中识别 AI 替代信号，对判断 AI 产品落地节奏有参考价值。"
+      "one_liner": "投行首次给出就业替代的早期数据信号，对判断 Agent 落地的社会成本有参考价值。"
     }
   ],
   "_meta": {
     "scored_by": "deepseek/deepseek-chat",
-    "scored_at": "2026-12-23T11:04:51+0000"
+    "scored_at": "2026-12-23T11:44:21+0000"
   }
 }
