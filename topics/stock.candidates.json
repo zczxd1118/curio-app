@@ -2,15 +2,15 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-23T09:46:01.155664+00:00",
+  "fetched_at": "2026-12-24T10:02:51.703854+00:00",
   "platforms": [
     "hackernews",
     "rss"
   ],
   "source_stats": {
     "华尔街见闻 API": 0,
-    "HN · stock market": 7,
-    "HN · IPO": 9,
+    "HN · stock market": 5,
+    "HN · IPO": 8,
     "HN · earnings": 0,
     "HN · Federal Reserve": 1,
     "Bilibili · 股票分析": 0,
@@ -18,7 +18,7 @@
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 37,
+  "total": 34,
   "items": [
     {
       "id": "hn:50987780",
@@ -32,7 +32,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50987780"
       },
       "duration_sec": null,
-      "views": 326,
+      "views": 332,
       "comments": 57,
       "published_at": "2026-12-21T08:55:01+00:00",
       "summary": "",
@@ -92,44 +92,6 @@
       "views": 24,
       "comments": 9,
       "published_at": "2026-12-19T18:37:48+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50832994",
-      "title": "House passes bill to curb stock trading by government officials",
-      "url": "https://abcnews.com/Business/wireStory/house-passes-bill-curb-stock-trading-government-officials-138802825",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50832994",
-        "name": "nreece",
-        "hn_url": "https://news.ycombinator.com/item?id=50832994"
-      },
-      "duration_sec": null,
-      "views": 15,
-      "comments": 1,
-      "published_at": "2026-12-10T03:10:37+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50827608",
-      "title": "The AI Drag on the Stock Market Is Worse Than It Looks",
-      "url": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50827608",
-        "name": "toomuchtodo",
-        "hn_url": "https://news.ycombinator.com/item?id=50827608"
-      },
-      "duration_sec": null,
-      "views": 10,
-      "comments": 1,
-      "published_at": "2026-12-09T19:36:03+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -230,25 +192,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50620721",
-      "title": "Freeing the iPod Nano 5G",
-      "url": "https://viktorkrapivin.com/blog/nano5g-priv-prvd",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50620721",
-        "name": "rpm_conservatio",
-        "hn_url": "https://news.ycombinator.com/item?id=50620721"
-      },
-      "duration_sec": null,
-      "views": 151,
-      "comments": 20,
-      "published_at": "2026-11-23T23:03:13+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
       "id": "hn:50628932",
       "title": "Anthropic is below its IPO price",
       "url": "https://www.msn.com/en-us/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/ar-AA2i7rqa",
@@ -336,7 +279,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=51018962"
       },
       "duration_sec": null,
-      "views": 11,
+      "views": 13,
       "comments": 0,
       "published_at": "2026-12-23T05:57:52+00:00",
       "summary": "",

@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-23T09:46:09.002329+00:00",
+  "fetched_at": "2026-12-24T10:03:00.504284+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -14,12 +14,12 @@
     "arXiv q-fin（量化金融论文）": 0,
     "HN · Federal Reserve": 1,
     "HN · inflation": 2,
-    "HN · Tesla": 3,
-    "HN · finance": 14,
-    "HN · fed": 9
+    "HN · Tesla": 2,
+    "HN · finance": 15,
+    "HN · fed": 13
   },
   "subtopics": [],
-  "total": 59,
+  "total": 63,
   "items": [
     {
       "id": "rss:https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
@@ -543,7 +543,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=51018962"
       },
       "duration_sec": null,
-      "views": 11,
+      "views": 13,
       "comments": 0,
       "published_at": "2026-12-23T05:57:52+00:00",
       "summary": "",
@@ -589,25 +589,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50823465",
-      "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
-      "url": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50823465",
-        "name": "ohjeez",
-        "hn_url": "https://news.ycombinator.com/item?id=50823465"
-      },
-      "duration_sec": null,
-      "views": 53,
-      "comments": 12,
-      "published_at": "2026-12-09T15:06:36+00:00",
-      "summary": "",
-      "matched_keyword": "Tesla",
-      "lang": "en"
-    },
-    {
       "id": "hn:51008388",
       "title": "Tesla spent 2026 quitting the car business",
       "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
@@ -620,7 +601,7 @@
       },
       "duration_sec": null,
       "views": 33,
-      "comments": 19,
+      "comments": 20,
       "published_at": "2026-12-22T15:44:29+00:00",
       "summary": "",
       "matched_keyword": "Tesla",
@@ -893,6 +874,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:51022778",
+      "title": "States must act to protect ICC from US sanctions – top court official",
+      "url": "https://www.reuters.com/business/finance/states-must-act-right-now-protect-icc-us-sanctions-top-court-official-says-2026-12-22/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51022778",
+        "name": "Vinnl",
+        "hn_url": "https://news.ycombinator.com/item?id=51022778"
+      },
+      "duration_sec": null,
+      "views": 20,
+      "comments": 1,
+      "published_at": "2026-12-23T13:26:46+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
       "id": "hn:50632962",
       "title": "CEO Colette Kress was left in the dark about Jensen Huang's return",
       "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-longtime-cfo-and-now-former-interim-ceo-colette-kress-was-left-in-the-dark-about-jensen-huangs-return-report-144057460.html",
@@ -962,7 +962,7 @@
       },
       "duration_sec": null,
       "views": 103,
-      "comments": 149,
+      "comments": 150,
       "published_at": "2026-12-16T01:02:34+00:00",
       "summary": "",
       "matched_keyword": "fed",
@@ -1045,6 +1045,63 @@
       "lang": "en"
     },
     {
+      "id": "hn:51026455",
+      "title": "Core inflation accelerated to a three-year high, Fed's preferred measure shows",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51026455",
+        "name": "MilnerRoute",
+        "hn_url": "https://news.ycombinator.com/item?id=51026455"
+      },
+      "duration_sec": null,
+      "views": 20,
+      "comments": 4,
+      "published_at": "2026-12-23T17:56:34+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51028863",
+      "title": "Sam Altman Calls for Federal AI Agency as Models Surpass Human Intelligence",
+      "url": "https://twitter.com/sama/status/2135841878721589325",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51028863",
+        "name": "10xDev",
+        "hn_url": "https://news.ycombinator.com/item?id=51028863"
+      },
+      "duration_sec": null,
+      "views": 19,
+      "comments": 4,
+      "published_at": "2026-12-23T21:03:47+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50685251",
+      "title": "Feds shut $6B Indiana lender in biggest bank failure in over two years",
+      "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50685251",
+        "name": "panny",
+        "hn_url": "https://news.ycombinator.com/item?id=50685251"
+      },
+      "duration_sec": null,
+      "views": 14,
+      "comments": 1,
+      "published_at": "2026-11-29T05:23:51+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
       "id": "hn:50944081",
       "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
       "url": "https://github.com/FedNazar/KittenRed",
@@ -1059,6 +1116,25 @@
       "views": 82,
       "comments": 32,
       "published_at": "2026-12-17T22:46:15+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51014394",
+      "title": "Ugly (But Fast) Dot Product",
+      "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51014394",
+        "name": "goshtasb",
+        "hn_url": "https://news.ycombinator.com/item?id=51014394"
+      },
+      "duration_sec": null,
+      "views": 42,
+      "comments": 3,
+      "published_at": "2026-12-22T21:57:43+00:00",
       "summary": "",
       "matched_keyword": "fed",
       "lang": "en"
