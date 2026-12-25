@@ -2,23 +2,23 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-24T10:02:51.703854+00:00",
+  "fetched_at": "2026-12-25T10:06:42.251630+00:00",
   "platforms": [
     "hackernews",
     "rss"
   ],
   "source_stats": {
     "华尔街见闻 API": 0,
-    "HN · stock market": 5,
-    "HN · IPO": 8,
+    "HN · stock market": 4,
+    "HN · IPO": 5,
     "HN · earnings": 0,
-    "HN · Federal Reserve": 1,
+    "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
     "Bilibili · A股": 0,
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 34,
+  "total": 29,
   "items": [
     {
       "id": "hn:50987780",
@@ -32,28 +32,9 @@
         "hn_url": "https://news.ycombinator.com/item?id=50987780"
       },
       "duration_sec": null,
-      "views": 332,
+      "views": 333,
       "comments": 57,
       "published_at": "2026-12-21T08:55:01+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50838201",
-      "title": "House passes bill that would ban lawmakers from buying stocks",
-      "url": "https://text.npr.org/nx-s1-6070728",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50838201",
-        "name": "tocs3",
-        "hn_url": "https://news.ycombinator.com/item?id=50838201"
-      },
-      "duration_sec": null,
-      "views": 76,
-      "comments": 23,
-      "published_at": "2026-12-10T13:50:06+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -135,25 +116,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50627836",
-      "title": "Anthropic breaks below $83 IPO price",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50627836",
-        "name": "Betelbuddy",
-        "hn_url": "https://news.ycombinator.com/item?id=50627836"
-      },
-      "duration_sec": null,
-      "views": 436,
-      "comments": 809,
-      "published_at": "2026-11-24T13:23:47+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
       "id": "hn:50842707",
       "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
       "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
@@ -187,44 +149,6 @@
       "views": 218,
       "comments": 78,
       "published_at": "2026-11-28T14:54:24+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50628932",
-      "title": "Anthropic is below its IPO price",
-      "url": "https://www.msn.com/en-us/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/ar-AA2i7rqa",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50628932",
-        "name": "novaRom",
-        "hn_url": "https://news.ycombinator.com/item?id=50628932"
-      },
-      "duration_sec": null,
-      "views": 130,
-      "comments": 3,
-      "published_at": "2026-11-24T14:41:15+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50635706",
-      "title": "Anthropic CEO Dario Amodei and Sister Daniela Sold $561M in Stock During IPO",
-      "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/anthropic-ceo-dario-amodei-sold-280-million-in-shares-as-part-of-record-ipo/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50635706",
-        "name": "Betelbuddy",
-        "hn_url": "https://news.ycombinator.com/item?id=50635706"
-      },
-      "duration_sec": null,
-      "views": 52,
-      "comments": 15,
-      "published_at": "2026-11-24T22:27:19+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
@@ -265,25 +189,6 @@
       "published_at": "2026-12-04T11:26:34+00:00",
       "summary": "",
       "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:51018962",
-      "title": "Meta's Secretive Expansion into Alberta Deserves a Federal Investigation",
-      "url": "https://thewalrus.ca/meta-alberta-data-centre/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "51018962",
-        "name": "emptybits",
-        "hn_url": "https://news.ycombinator.com/item?id=51018962"
-      },
-      "duration_sec": null,
-      "views": 13,
-      "comments": 0,
-      "published_at": "2026-12-23T05:57:52+00:00",
-      "summary": "",
-      "matched_keyword": "Federal Reserve",
       "lang": "en"
     },
     {

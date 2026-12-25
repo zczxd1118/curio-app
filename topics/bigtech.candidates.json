@@ -2,7 +2,7 @@
   "domain": "大厂 AI 动态",
   "domain_id": "bigtech",
   "topic_id": "default",
-  "fetched_at": "2026-12-24T10:02:40.361816+00:00",
+  "fetched_at": "2026-12-25T10:06:35.528941+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -15,9 +15,9 @@
     "Product Hunt（新产品脉搏）": 30,
     "36氪 AI": 0,
     "少数派": 10,
-    "HN · Gemini": 22,
+    "HN · Gemini": 21,
     "HN · Copilot": 1,
-    "HN · Apple Intelligence": 1,
+    "HN · Apple Intelligence": 2,
     "HN · Llama": 6,
     "HN · Bedrock": 1,
     "HN · DeepMind": 7
@@ -29,6 +29,142 @@
   ],
   "total": 136,
   "items": [
+    {
+      "id": "rss:https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.theverge.com/rss/index.xml",
+        "name": "Dominic Preston",
+        "feed_title": "The Verge"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T18:00:00+00:00",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.theverge.com/rss/index.xml",
+        "name": "Sheena Vasani",
+        "feed_title": "The Verge"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T15:30:00+00:00",
+      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s [&#8230;]",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.theverge.com/rss/index.xml",
+        "name": "Dominic Preston",
+        "feed_title": "The Verge"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T13:08:03+00:00",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.theverge.com/rss/index.xml",
+        "name": "Sheena Vasani",
+        "feed_title": "The Verge"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T13:00:00+00:00",
+      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone [&#8230;]",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.theverge.com/rss/index.xml",
+        "name": "Dominic Preston",
+        "feed_title": "The Verge"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T12:34:55+00:00",
+      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses [&#8230;]",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.theverge.com/rss/index.xml",
+        "name": "Georgina Torbet",
+        "feed_title": "The Verge"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T12:00:00+00:00",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.theverge.com/rss/index.xml",
+        "name": "Dominic Preston",
+        "feed_title": "The Verge"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T11:27:03+00:00",
+      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and drones that are, shall [&#8230;]",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.theverge.com/rss/index.xml",
+        "name": "Dominic Preston",
+        "feed_title": "The Verge"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T10:50:37+00:00",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [&#8230;]",
+      "lang": "en"
+    },
     {
       "id": "rss:https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
       "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
@@ -64,139 +200,105 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+      "id": "rss:https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.theverge.com/rss/index.xml",
-        "name": "Sheena Vasani",
-        "feed_title": "The Verge"
+        "id": "https://techcrunch.com/feed/",
+        "name": "Amanda Silberling",
+        "feed_title": "TechCrunch"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-23T18:47:35+00:00",
-      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229.99 ($30 off), [&#8230;]",
+      "published_at": "2026-12-24T22:32:42+00:00",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+      "id": "rss:https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.theverge.com/rss/index.xml",
-        "name": "Andrew Liszewski",
-        "feed_title": "The Verge"
+        "id": "https://techcrunch.com/feed/",
+        "name": "Ram Iyer",
+        "feed_title": "TechCrunch"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-23T16:46:55+00:00",
-      "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot doesn't accidentally boil over [&#8230;]",
+      "published_at": "2026-12-24T16:38:02+00:00",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "id": "rss:https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.theverge.com/rss/index.xml",
-        "name": "Emma Roth",
-        "feed_title": "The Verge"
+        "id": "https://techcrunch.com/feed/",
+        "name": "Amanda Silberling",
+        "feed_title": "TechCrunch"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-23T16:07:21+00:00",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]",
+      "published_at": "2026-12-24T16:01:28+00:00",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-      "title": "2026, shipped",
-      "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+      "id": "rss:https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.theverge.com/rss/index.xml",
-        "name": "Danielle Steussy",
-        "feed_title": "The Verge"
+        "id": "https://techcrunch.com/feed/",
+        "name": "Aisha Malik",
+        "feed_title": "TechCrunch"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-23T16:00:00+00:00",
-      "summary": "I have to admit, I&#8217;m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026 Verge Product retro. I joined The Verge in October [&#8230;]",
+      "published_at": "2026-12-24T15:40:17+00:00",
+      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
-      "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+      "id": "rss:https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.theverge.com/rss/index.xml",
-        "name": "Cameron Faulkner",
-        "feed_title": "The Verge"
+        "id": "https://techcrunch.com/feed/",
+        "name": "Sarah Perez",
+        "feed_title": "TechCrunch"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-23T15:15:42+00:00",
-      "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they&#8217;re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returned to an all-time low of $39.99 ($20 off) at Walmart. The [&#8230;]",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "title": "Claude is refusing to do a ton of math now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "id": "rss:https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.theverge.com/rss/index.xml",
-        "name": "Robert Hart",
-        "feed_title": "The Verge"
+        "id": "https://techcrunch.com/feed/",
+        "name": "Zack Whittaker",
+        "feed_title": "TechCrunch"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-23T15:13:22+00:00",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [&#8230;]",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
-      "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
-      "url": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.theverge.com/rss/index.xml",
-        "name": "Andrew Webster",
-        "feed_title": "The Verge"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-23T15:00:00+00:00",
-      "summary": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining of Nosferatu. They're movies that blend terror with obsessive attention to period detail. For [&#8230;]",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "title": "Friend’s AI pendant is now $999 per month",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.theverge.com/rss/index.xml",
-        "name": "Jess Weatherbed",
-        "feed_title": "The Verge"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-23T14:03:21+00:00",
-      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [&#8230;]",
+      "published_at": "2026-12-24T13:45:26+00:00",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
       "lang": "en"
     },
     {
@@ -230,7 +332,7 @@
       "duration_sec": null,
       "views": null,
       "published_at": "2026-12-23T19:27:01+00:00",
-      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
       "lang": "en"
     },
     {
@@ -438,108 +540,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://techcrunch.com/feed/",
-        "name": "Jagmeet Singh",
-        "feed_title": "TechCrunch"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T13:33:18+00:00",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://techcrunch.com/feed/",
-        "name": "Julie Bort",
-        "feed_title": "TechCrunch"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-21T21:55:48+00:00",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://techcrunch.com/feed/",
-        "name": "Lucas Ropek",
-        "feed_title": "TechCrunch"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-21T21:46:02+00:00",
-      "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://techcrunch.com/feed/",
-        "name": "Connie Loizos",
-        "feed_title": "TechCrunch"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-21T21:41:00+00:00",
-      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://techcrunch.com/feed/",
-        "name": "Tim Fernholz",
-        "feed_title": "TechCrunch"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-21T21:35:40+00:00",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://techcrunch.com/feed/",
-        "name": "Kirsten Korosec",
-        "feed_title": "TechCrunch"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-21T21:31:09+00:00",
-      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
-      "lang": "en"
-    },
-    {
       "id": "rss:https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
       "title": "Winter Break: December 22nd to January 4th",
       "url": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
@@ -710,8 +710,76 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://arstechnica.com/feed/",
+        "name": "Jennifer Ouellette",
+        "feed_title": "Ars Technica"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T18:44:38+00:00",
+      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://arstechnica.com/feed/",
+        "name": "Jacek Krywko",
+        "feed_title": "Ars Technica"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T15:00:23+00:00",
+      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://arstechnica.com/feed/",
+        "name": "Nick Indge",
+        "feed_title": "Ars Technica"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T13:00:41+00:00",
+      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://arstechnica.com/feed/",
+        "name": "Stephen Clark",
+        "feed_title": "Ars Technica"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T12:00:10+00:00",
+      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "title": "In Memoriam: Clint Eastwood",
+      "title": "In Memoriam: Our top 12 Clint Eastwood films",
       "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
       "platform": "rss",
       "source": {
@@ -982,111 +1050,94 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://arstechnica.com/feed/",
-        "name": "Nick Indge",
-        "feed_title": "Ars Technica"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T20:30:45+00:00",
-      "summary": "The privilege escalation flaw dates back to December 2018.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
-      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
-      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://arstechnica.com/feed/",
-        "name": "Ashley Belanger",
-        "feed_title": "Ars Technica"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T19:55:05+00:00",
-      "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-      "title": "Live-action Legend of Zelda gets first trailer",
-      "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://arstechnica.com/feed/",
-        "name": "Jennifer Ouellette",
-        "feed_title": "Ars Technica"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T19:30:18+00:00",
-      "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://arstechnica.com/feed/",
-        "name": "Ashley Belanger",
-        "feed_title": "Ars Technica"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T17:20:26+00:00",
-      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/fastdive",
-      "title": "Fastdive",
-      "url": "https://www.producthunt.com/products/fastdive",
+      "id": "rss:https://www.producthunt.com/products/pushary",
+      "title": "Pushary",
+      "url": "https://www.producthunt.com/products/pushary",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.producthunt.com/feed",
-        "name": "Anish Kr Singh",
+        "name": "Rohan Chaubey",
         "feed_title": "Product Hunt — The best new products, every day"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-23T20:16:52+00:00",
-      "summary": "Talk to your Mac: it sees your screen and does the work Discussion | Link",
+      "published_at": "2026-12-14T14:08:15+00:00",
+      "summary": "Bring users back when your AI agent needs their OK Discussion | Link",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/openai",
-      "title": "ChatGPT Dot for Meetings",
-      "url": "https://www.producthunt.com/products/openai",
+      "id": "rss:https://www.producthunt.com/products/diffkind",
+      "title": "Diffkind",
+      "url": "https://www.producthunt.com/products/diffkind",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.producthunt.com/feed",
-        "name": "Shivam👾",
+        "name": "Preetham Rangu",
         "feed_title": "Product Hunt — The best new products, every day"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-23T05:49:32+00:00",
-      "summary": "An AI meeting assistant that acts on your next steps Discussion | Link",
+      "published_at": "2026-12-21T15:35:16+00:00",
+      "summary": "Catch broken API calls and get draft PRs when APIs change Discussion | Link",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/railway-2",
-      "title": "Railway Express",
-      "url": "https://www.producthunt.com/products/railway-2",
+      "id": "rss:https://www.producthunt.com/products/hey-mint",
+      "title": "Hey Mint",
+      "url": "https://www.producthunt.com/products/hey-mint",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Shiv Awasthi",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T21:16:34+00:00",
+      "summary": "Open-source voice assistant that lives in your Mac's notch Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/creature-lab",
+      "title": "Creature Lab",
+      "url": "https://www.producthunt.com/products/creature-lab",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Oney Erge",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-08T08:01:47+00:00",
+      "summary": "Turn a robot's fall into a regression test Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/comilla",
+      "title": "Comilla",
+      "url": "https://www.producthunt.com/products/comilla",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Ignacio",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T16:55:54+00:00",
+      "summary": "Type on your Mac by moving your lips, no microphone Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/bun-4",
+      "title": "Bun 1.5",
+      "url": "https://www.producthunt.com/products/bun-4",
       "platform": "rss",
       "source": {
         "type": "rss",
@@ -1096,8 +1147,178 @@
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-23T18:20:09+00:00",
-      "summary": "Give every coding agent its own copy of your cloud stack Discussion | Link",
+      "published_at": "2026-12-24T16:59:58+00:00",
+      "summary": "Compile TypeScript and JavaScript to native executables Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/vercel",
+      "title": "Vercel Drives",
+      "url": "https://www.producthunt.com/products/vercel",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Shivam👾",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T16:22:47+00:00",
+      "summary": "Persistent file storage for AI agents without a sandbox Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+      "title": "Apps in ElevenCreative",
+      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Kshitij Mishra",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T13:52:45+00:00",
+      "summary": "Turn the creative work you repeat into a one-click tool Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/openai-o3-mini",
+      "title": "Sound Generation in ChatGPT and Codex",
+      "url": "https://www.producthunt.com/products/openai-o3-mini",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Shivam👾",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T10:32:34+00:00",
+      "summary": "Generate realistic sound for games, videos and animations Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/langchain",
+      "title": "LangChain raven-1",
+      "url": "https://www.producthunt.com/products/langchain",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Rohan Chaubey",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-16T17:46:47+00:00",
+      "summary": "Evaluate agent trajectories with answers tied to evidence Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/hunted-space",
+      "title": "Hunted Space 3",
+      "url": "https://www.producthunt.com/products/hunted-space",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Dan Mindru",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-15T15:10:23+00:00",
+      "summary": "Your Product Hunt HQ: early stats, insights and dashboards Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/neutrino-2",
+      "title": "Neutrino-2",
+      "url": "https://www.producthunt.com/products/neutrino-2",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Zac Zuo",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-25T03:25:06+00:00",
+      "summary": "Frontier 26B reasoning in 4.8GB Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/fixa-dev",
+      "title": "Fixa 2.0",
+      "url": "https://www.producthunt.com/products/fixa-dev",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Etai Gabbai",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-14T05:37:11+00:00",
+      "summary": "Assign it work like a teammate, get back a pull request Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/key-weave",
+      "title": "Key Weave",
+      "url": "https://www.producthunt.com/products/key-weave",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Hannes Software",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-18T06:16:02+00:00",
+      "summary": "Offline two-hand piano accompaniment plugin (VST3/AU) Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/airgen",
+      "title": "Airgen",
+      "url": "https://www.producthunt.com/products/airgen",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Aakash Bhadana",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-23T10:49:38+00:00",
+      "summary": "Self-improving AI agent teams in your own cloud Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/pop-site",
+      "title": "Pop Site",
+      "url": "https://www.producthunt.com/products/pop-site",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Jet",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2025-04-17T04:39:09+00:00",
+      "summary": "The website builder you fill in like a form Discussion | Link",
       "lang": "en"
     },
     {
@@ -1118,23 +1339,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/plainreq",
-      "title": "PlainReq",
-      "url": "https://www.producthunt.com/products/plainreq",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Suhwan Kim",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-24T01:44:01+00:00",
-      "summary": "Local Git-native .http API client for VS Code & Cursor Discussion | Link",
-      "lang": "en"
-    },
-    {
       "id": "rss:https://www.producthunt.com/products/n8n-io",
       "title": "n8n Werk",
       "url": "https://www.producthunt.com/products/n8n-io",
@@ -1149,6 +1353,57 @@
       "views": null,
       "published_at": "2026-12-23T18:21:45+00:00",
       "summary": "Run coding agents and bots in one open-source workspace Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/skylight-5",
+      "title": "Skylight",
+      "url": "https://www.producthunt.com/products/skylight-5",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Prom Sereyreaksa",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T03:10:34+00:00",
+      "summary": "The best open source dynamic island for Windows, Mac & Linux Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/railway-2",
+      "title": "Railway Express",
+      "url": "https://www.producthunt.com/products/railway-2",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Nico Lumma",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-23T18:20:09+00:00",
+      "summary": "Give every coding agent its own copy of your cloud stack Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/openai",
+      "title": "ChatGPT Dot for Meetings",
+      "url": "https://www.producthunt.com/products/openai",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Shivam👾",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-23T05:49:32+00:00",
+      "summary": "An AI meeting assistant that acts on your next steps Discussion | Link",
       "lang": "en"
     },
     {
@@ -1169,20 +1424,20 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/dji-live-bridge",
-      "title": "Stream My Drone",
-      "url": "https://www.producthunt.com/products/dji-live-bridge",
+      "id": "rss:https://www.producthunt.com/products/flights-by-the-weather-channel",
+      "title": "Flights by The Weather Channel",
+      "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.producthunt.com/feed",
-        "name": "Taner Özel",
+        "name": "Nicholas Brazil",
         "feed_title": "Product Hunt — The best new products, every day"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-23T18:16:17+00:00",
-      "summary": "Live stream your DJI drone from your phone, no computer Discussion | Link",
+      "published_at": "2026-12-23T18:15:22+00:00",
+      "summary": "Know why your flight is late, not only that it is Discussion | Link",
       "lang": "en"
     },
     {
@@ -1203,6 +1458,23 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.producthunt.com/products/opensurgery",
+      "title": "OpenSurgery",
+      "url": "https://www.producthunt.com/products/opensurgery",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Samar Ali Hussain",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-23T13:19:59+00:00",
+      "summary": "Take over a simulated gallbladder operation in your browser Discussion | Link",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.producthunt.com/products/roblox",
       "title": "Roblox Build",
       "url": "https://www.producthunt.com/products/roblox",
@@ -1217,6 +1489,23 @@
       "views": null,
       "published_at": "2026-12-23T17:44:23+00:00",
       "summary": "Describe a game and Roblox builds it, right on your phone Discussion | Link",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.producthunt.com/products/plainreq",
+      "title": "PlainReq",
+      "url": "https://www.producthunt.com/products/plainreq",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.producthunt.com/feed",
+        "name": "Suhwan Kim",
+        "feed_title": "Product Hunt — The best new products, every day"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T01:44:01+00:00",
+      "summary": "Local Git-native .http API client for VS Code & Cursor Discussion | Link",
       "lang": "en"
     },
     {
@@ -1237,327 +1526,106 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/opensurgery",
-      "title": "OpenSurgery",
-      "url": "https://www.producthunt.com/products/opensurgery",
+      "id": "rss:https://www.producthunt.com/products/dji-live-bridge",
+      "title": "Stream My Drone",
+      "url": "https://www.producthunt.com/products/dji-live-bridge",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.producthunt.com/feed",
-        "name": "Samar Ali Hussain",
+        "name": "Taner Özel",
         "feed_title": "Product Hunt — The best new products, every day"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-23T13:19:59+00:00",
-      "summary": "Take over a simulated gallbladder operation in your browser Discussion | Link",
+      "published_at": "2026-12-23T18:16:17+00:00",
+      "summary": "Live stream your DJI drone from your phone, no computer Discussion | Link",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/flights-by-the-weather-channel",
-      "title": "Flights by The Weather Channel",
-      "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
+      "id": "rss:https://www.producthunt.com/products/fastdive",
+      "title": "Fastdive",
+      "url": "https://www.producthunt.com/products/fastdive",
       "platform": "rss",
       "source": {
         "type": "rss",
         "id": "https://www.producthunt.com/feed",
-        "name": "Nicholas Brazil",
+        "name": "Anish Kr Singh",
         "feed_title": "Product Hunt — The best new products, every day"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-23T18:15:22+00:00",
-      "summary": "Know why your flight is late, not only that it is Discussion | Link",
+      "published_at": "2026-12-23T20:16:52+00:00",
+      "summary": "Talk to your Mac: it sees your screen and does the work Discussion | Link",
       "lang": "en"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/skylight-5",
-      "title": "Skylight",
-      "url": "https://www.producthunt.com/products/skylight-5",
+      "id": "rss:https://sspai.com/post/121353",
+      "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+      "url": "https://sspai.com/post/121353",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Prom Sereyreaksa",
-        "feed_title": "Product Hunt — The best new products, every day"
+        "id": "https://sspai.com/feed",
+        "name": "程天冲",
+        "feed_title": "少数派"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-24T03:10:34+00:00",
-      "summary": "An open source island for Windows, Mac and Linux Discussion | Link",
-      "lang": "en"
+      "published_at": "2026-12-25T07:00:00+00:00",
+      "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...查看全文",
+      "lang": "zh"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/runevr",
-      "title": "RunEvr Collaborative Boards",
-      "url": "https://www.producthunt.com/products/runevr",
+      "id": "rss:https://sspai.com/post/119962",
+      "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+      "url": "https://sspai.com/post/119962",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Zac Zuo",
-        "feed_title": "Product Hunt — The best new products, every day"
+        "id": "https://sspai.com/feed",
+        "name": "随便好啦",
+        "feed_title": "少数派"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-11T09:29:21+00:00",
-      "summary": "Interactive Boards for calls, review and collaboration Discussion | Link",
-      "lang": "en"
+      "published_at": "2026-12-25T02:24:53+00:00",
+      "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。查看全文",
+      "lang": "zh"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/statefold-2",
-      "title": "Statefold",
-      "url": "https://www.producthunt.com/products/statefold-2",
+      "id": "rss:https://sspai.com/post/121513",
+      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+      "url": "https://sspai.com/post/121513",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Mohammed Farmaan",
-        "feed_title": "Product Hunt — The best new products, every day"
+        "id": "https://sspai.com/feed",
+        "name": "少数派编辑部",
+        "feed_title": "少数派"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-20T08:33:55+00:00",
-      "summary": "Run Claude Code, Codex and more in the cloud, on your plan Discussion | Link",
-      "lang": "en"
+      "published_at": "2026-12-25T00:49:03+00:00",
+      "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文",
+      "lang": "zh"
     },
     {
-      "id": "rss:https://www.producthunt.com/products/snugward",
-      "title": "Snugward",
-      "url": "https://www.producthunt.com/products/snugward",
+      "id": "rss:https://sspai.com/post/121231",
+      "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+      "url": "https://sspai.com/post/121231",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Rushabh Yeole",
-        "feed_title": "Product Hunt — The best new products, every day"
+        "id": "https://sspai.com/feed",
+        "name": "M00Nface",
+        "feed_title": "少数派"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-23T02:41:06+00:00",
-      "summary": "Find leaked API keys on your Mac and clear out the junk Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/edie",
-      "title": "edie",
-      "url": "https://www.producthunt.com/products/edie",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Abhay Maurya",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-18T10:21:38+00:00",
-      "summary": "Agentic video editor. Edit videos by just describing. Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/muse-by-meta",
-      "title": "Muse Glimmer 1.5",
-      "url": "https://www.producthunt.com/products/muse-by-meta",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Kate Ramakaieva",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-19T13:15:18+00:00",
-      "summary": "Open-weight 30B AI for local coding and agents Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/lelu-ai",
-      "title": "Lelu",
-      "url": "https://www.producthunt.com/products/lelu-ai",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Abenezer",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-23T06:23:35+00:00",
-      "summary": "Guardrails for Claude Code, Codex and AI Agents Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/bob-6",
-      "title": "Bob",
-      "url": "https://www.producthunt.com/products/bob-6",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Nico Lumma",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T21:58:17+00:00",
-      "summary": "Open-source 3D engine your AI agent can drive Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/devin-by-cognition",
-      "title": "Devin for iPhone and iPad",
-      "url": "https://www.producthunt.com/products/devin-by-cognition",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Nico Lumma",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T21:58:12+00:00",
-      "summary": "Start, steer and merge coding agent work from your phone Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/ideogram",
-      "title": "Ideogram 4.6 Layerize",
-      "url": "https://www.producthunt.com/products/ideogram",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Rohan Chaubey",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T17:38:42+00:00",
-      "summary": "Turn any flat image into editable layers, text included Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/perplexity-ai",
-      "title": "Perplexity Search API",
-      "url": "https://www.producthunt.com/products/perplexity-ai",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Shruti Tripathi",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T12:40:21+00:00",
-      "summary": "Fast web search for AI agents, rebuilt on 100B+ documents Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/starship-tracker",
-      "title": "Starship Tracker",
-      "url": "https://www.producthunt.com/products/starship-tracker",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Gulnoor Cheema",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T11:56:36+00:00",
-      "summary": "See where SpaceX's Starship is and replay every flight Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/musicxml-singer",
-      "title": "MusicXML Singer",
-      "url": "https://www.producthunt.com/products/musicxml-singer",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Moshe Gordon Radian (VehpuS) [he/him]",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T10:03:41+00:00",
-      "summary": "Hear every choir part sung, by you or by your AI agent Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/playyy",
-      "title": "Playyy",
-      "url": "https://www.producthunt.com/products/playyy",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Zac Zuo",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T07:01:36+00:00",
-      "summary": "Create editable designs, decks & sites on one AI canvas Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/claude",
-      "title": "Claude 3D Builds",
-      "url": "https://www.producthunt.com/products/claude",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Surya",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T06:55:12+00:00",
-      "summary": "Describe an object and get a 3D model you can print Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/mistral-7b",
-      "title": "Mistral 5",
-      "url": "https://www.producthunt.com/products/mistral-7b",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "fmerian",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-21T16:03:01+00:00",
-      "summary": "Open-weight frontier models for agentic and coding workloads Discussion | Link",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.producthunt.com/products/rescuetime",
-      "title": "Pulse Browser",
-      "url": "https://www.producthunt.com/products/rescuetime",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.producthunt.com/feed",
-        "name": "Bianca Landis",
-        "feed_title": "Product Hunt — The best new products, every day"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-21T03:12:35+00:00",
-      "summary": "Scroll with purpose. Browse with focus Discussion | Link",
-      "lang": "en"
+      "published_at": "2026-12-24T09:30:00+00:00",
+      "summary": "我想了半天，觉得无论如何，得能自己上厕所。查看全文",
+      "lang": "zh"
     },
     {
       "id": "rss:https://sspai.com/post/121329",
@@ -1662,74 +1730,6 @@
       "lang": "zh"
     },
     {
-      "id": "rss:https://sspai.com/post/121293",
-      "title": "派早报：《塞尔达传说》真人电影预告公布等",
-      "url": "https://sspai.com/post/121293",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://sspai.com/feed",
-        "name": "少数派编辑部",
-        "feed_title": "少数派"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-23T00:18:43+00:00",
-      "summary": "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。查看全文",
-      "lang": "zh"
-    },
-    {
-      "id": "rss:https://sspai.com/post/121233",
-      "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
-      "url": "https://sspai.com/post/121233",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://sspai.com/feed",
-        "name": "Matrix机器人",
-        "feed_title": "少数派"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T09:03:00+00:00",
-      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
-      "lang": "zh"
-    },
-    {
-      "id": "rss:https://sspai.com/post/120416",
-      "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
-      "url": "https://sspai.com/post/120416",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://sspai.com/feed",
-        "name": "Ventuss",
-        "feed_title": "少数派"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T06:31:23+00:00",
-      "summary": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。查看全文",
-      "lang": "zh"
-    },
-    {
-      "id": "rss:https://sspai.com/post/121051",
-      "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
-      "url": "https://sspai.com/post/121051",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://sspai.com/feed",
-        "name": "PiEgg",
-        "feed_title": "少数派"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T03:04:09+00:00",
-      "summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？查看全文",
-      "lang": "zh"
-    },
-    {
       "id": "hn:50980867",
       "title": "I got a live feed of everyone's Gemini chat titles",
       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
@@ -1761,7 +1761,7 @@
       },
       "duration_sec": null,
       "views": 829,
-      "comments": 673,
+      "comments": 674,
       "published_at": "2026-12-18T16:33:12+00:00",
       "summary": "",
       "matched_keyword": "Gemini",
@@ -1893,7 +1893,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=51012173"
       },
       "duration_sec": null,
-      "views": 486,
+      "views": 489,
       "comments": 255,
       "published_at": "2026-12-22T19:47:35+00:00",
       "summary": "",
@@ -1934,25 +1934,6 @@
       "views": 362,
       "comments": 142,
       "published_at": "2026-12-16T20:07:25+00:00",
-      "summary": "",
-      "matched_keyword": "Gemini",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50638320",
-      "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
-      "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50638320",
-        "name": "hoodied",
-        "hn_url": "https://news.ycombinator.com/item?id=50638320"
-      },
-      "duration_sec": null,
-      "views": 226,
-      "comments": 176,
-      "published_at": "2026-11-25T04:03:33+00:00",
       "summary": "",
       "matched_keyword": "Gemini",
       "lang": "en"
@@ -2181,6 +2162,25 @@
       "views": 16,
       "comments": 5,
       "published_at": "2026-12-07T09:15:02+00:00",
+      "summary": "",
+      "matched_keyword": "Apple Intelligence",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51039208",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51039208",
+        "name": "tabs_and_coffee",
+        "hn_url": "https://news.ycombinator.com/item?id=51039208"
+      },
+      "duration_sec": null,
+      "views": 132,
+      "comments": 126,
+      "published_at": "2026-12-24T15:58:39+00:00",
       "summary": "",
       "matched_keyword": "Apple Intelligence",
       "lang": "en"

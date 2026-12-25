@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-24T10:03:00.504284+00:00",
+  "fetched_at": "2026-12-25T10:06:52.332534+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -12,14 +12,14 @@
     "Net Interest（金融行业深度）": 20,
     "华尔街见闻 API": 0,
     "arXiv q-fin（量化金融论文）": 0,
-    "HN · Federal Reserve": 1,
+    "HN · Federal Reserve": 0,
     "HN · inflation": 2,
     "HN · Tesla": 2,
-    "HN · finance": 15,
-    "HN · fed": 13
+    "HN · finance": 14,
+    "HN · fed": 12
   },
   "subtopics": [],
-  "total": 63,
+  "total": 60,
   "items": [
     {
       "id": "rss:https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
@@ -532,25 +532,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:51018962",
-      "title": "Meta's Secretive Expansion into Alberta Deserves a Federal Investigation",
-      "url": "https://thewalrus.ca/meta-alberta-data-centre/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "51018962",
-        "name": "emptybits",
-        "hn_url": "https://news.ycombinator.com/item?id=51018962"
-      },
-      "duration_sec": null,
-      "views": 13,
-      "comments": 0,
-      "published_at": "2026-12-23T05:57:52+00:00",
-      "summary": "",
-      "matched_keyword": "Federal Reserve",
-      "lang": "en"
-    },
-    {
       "id": "hn:50785433",
       "title": "US home prices: record highs in dollars, but not after inflation",
       "url": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
@@ -893,25 +874,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50632962",
-      "title": "CEO Colette Kress was left in the dark about Jensen Huang's return",
-      "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-longtime-cfo-and-now-former-interim-ceo-colette-kress-was-left-in-the-dark-about-jensen-huangs-return-report-144057460.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50632962",
-        "name": "Betelbuddy",
-        "hn_url": "https://news.ycombinator.com/item?id=50632962"
-      },
-      "duration_sec": null,
-      "views": 17,
-      "comments": 6,
-      "published_at": "2026-11-24T19:09:20+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
       "id": "hn:50833479",
       "title": "A bill to provide for federal oversight of frontier AI [pdf]",
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
@@ -1102,6 +1064,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:51014394",
+      "title": "Ugly (but fast) dot product",
+      "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51014394",
+        "name": "goshtasb",
+        "hn_url": "https://news.ycombinator.com/item?id=51014394"
+      },
+      "duration_sec": null,
+      "views": 126,
+      "comments": 45,
+      "published_at": "2026-12-22T21:57:43+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
       "id": "hn:50944081",
       "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
       "url": "https://github.com/FedNazar/KittenRed",
@@ -1116,44 +1097,6 @@
       "views": 82,
       "comments": 32,
       "published_at": "2026-12-17T22:46:15+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
-      "id": "hn:51014394",
-      "title": "Ugly (But Fast) Dot Product",
-      "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "51014394",
-        "name": "goshtasb",
-        "hn_url": "https://news.ycombinator.com/item?id=51014394"
-      },
-      "duration_sec": null,
-      "views": 42,
-      "comments": 3,
-      "published_at": "2026-12-22T21:57:43+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50637507",
-      "title": "Bosses who pushed AI at work are now drowning in \"workslop\"",
-      "url": "https://www.businessinsider.com/ai-generated-workslop-leads-to-policies-firings-boss-fed-up-2026-11",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50637507",
-        "name": "madihaa",
-        "hn_url": "https://news.ycombinator.com/item?id=50637507"
-      },
-      "duration_sec": null,
-      "views": 18,
-      "comments": 1,
-      "published_at": "2026-11-25T02:08:48+00:00",
       "summary": "",
       "matched_keyword": "fed",
       "lang": "en"

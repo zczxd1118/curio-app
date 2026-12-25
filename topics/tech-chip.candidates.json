@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-12-24T10:03:08.708931+00:00",
+  "fetched_at": "2026-12-25T10:06:57.042403+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -11,12 +11,12 @@
     "SemiAnalysis（半导体深度）": 10,
     "EE Times": 10,
     "HN · TSMC": 3,
-    "HN · Nvidia": 14,
+    "HN · Nvidia": 13,
     "HN · semiconductor": 2,
     "HN · 电子信息与芯片": 0
   },
   "subtopics": [],
-  "total": 38,
+  "total": 37,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -189,6 +189,40 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
+      "title": "What Do You Want to Build This Holiday?",
+      "url": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Moshe Zalcberg",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T17:16:22+00:00",
+      "summary": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
+      "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+      "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Pablo Valerio",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-24T12:05:53+00:00",
+      "summary": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
       "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
       "url": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
@@ -325,40 +359,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/mottronix-taps-cea-leti-to-scale-mott-ram-to-1-mbit/",
-      "title": "Mottronix Taps CEA-Leti to Scale Mott-RAM to 1 Mbit",
-      "url": "https://www.eetimes.com/mottronix-taps-cea-leti-to-scale-mott-ram-to-1-mbit/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Gary Hilson",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T14:14:32+00:00",
-      "summary": "Mottronix is positioning its low-power Mott-RAM for in-memory computing at the edge rather than the data center. The post Mottronix Taps CEA-Leti to Scale Mott-RAM to 1 Mbit appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery/",
-      "title": "PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery",
-      "url": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Yashasvini Razdan",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T08:55:46+00:00",
-      "summary": "Infineon's Gerald Deboy explains how AI data centers are shifting from 48 V to 800 V DC and pushing power delivery closer to GPUs as rack loads near 1 MW. The post PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
       "id": "hn:50938564",
       "title": "TSMC confirms new $22.6B fab in Texas for 2nm",
       "url": "https://www.reuters.com/world/asia-pacific/tsmc-confirms-new-226-billion-factory-texas-2026-12-16/",
@@ -416,6 +416,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:51036170",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51036170",
+        "name": "theanonymousone",
+        "hn_url": "https://news.ycombinator.com/item?id=51036170"
+      },
+      "duration_sec": null,
+      "views": 1210,
+      "comments": 724,
+      "published_at": "2026-12-24T11:33:09+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
       "id": "hn:50995231",
       "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
       "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
@@ -428,7 +447,7 @@
       },
       "duration_sec": null,
       "views": 188,
-      "comments": 138,
+      "comments": 139,
       "published_at": "2026-12-21T19:10:16+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -446,8 +465,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=51031390"
       },
       "duration_sec": null,
-      "views": 93,
-      "comments": 34,
+      "views": 97,
+      "comments": 41,
       "published_at": "2026-12-24T00:49:37+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -492,25 +511,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50848000",
-      "title": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
-      "url": "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50848000",
-        "name": "petethomas",
-        "hn_url": "https://news.ycombinator.com/item?id=50848000"
-      },
-      "duration_sec": null,
-      "views": 48,
-      "comments": 5,
-      "published_at": "2026-12-11T03:02:37+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
       "id": "hn:51010580",
       "title": "S&P downgrades Nvidia rating to 'AA-'",
       "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/",
@@ -549,20 +549,20 @@
       "lang": "en"
     },
     {
-      "id": "hn:50838629",
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "id": "hn:51043635",
+      "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
+      "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "50838629",
-        "name": "jermaustin1",
-        "hn_url": "https://news.ycombinator.com/item?id=50838629"
+        "id": "51043635",
+        "name": "ktosobcy",
+        "hn_url": "https://news.ycombinator.com/item?id=51043635"
       },
       "duration_sec": null,
-      "views": 32,
-      "comments": 13,
-      "published_at": "2026-12-10T14:25:32+00:00",
+      "views": 36,
+      "comments": 11,
+      "published_at": "2026-12-24T22:32:10+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -636,7 +636,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=51016703"
       },
       "duration_sec": null,
-      "views": 24,
+      "views": 26,
       "comments": 1,
       "published_at": "2026-12-23T00:55:07+00:00",
       "summary": "",
@@ -658,25 +658,6 @@
       "views": 130,
       "comments": 107,
       "published_at": "2026-12-16T00:22:37+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50917537",
-      "title": "Jensen Huang 'admits to more affairs with foreign nationals'",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50917537",
-        "name": "Betelbuddy",
-        "hn_url": "https://news.ycombinator.com/item?id=50917537"
-      },
-      "duration_sec": null,
-      "views": 23,
-      "comments": 14,
-      "published_at": "2026-12-16T10:33:57+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
