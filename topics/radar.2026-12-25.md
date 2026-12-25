@@ -2,29 +2,29 @@
 
 > 你的私人主编 · 今日跨域精选 5 条头条 + 15 条备选
 
-_今天最重要的信号有两个：Nvidia 一边被标普降级、一边宣布要做前沿模型公司，算力叙事开始从“卖铲子”转向“自己挖矿”；另一边，Anthropic 内部已由数万个 Agent 跑日常运营，AI Agent 从工具变成组织基础设施。对你来说，前者是产业判断，后者是 content-curator 的直接参照系。_
+_今天最重要的信号是 Nvidia 从芯片公司向“前沿模型公司”转型，同时 AI 融资链条出现松动迹象——S&P 下调评级、内存长约锁到 7 年、出口管制催生芯片黑市。另一条线是 Anthropic 内部 Agent 已接管大部分工作流，说明 Agent 从工具变成组织基础设施。_
 
 ---
 
 ## 🌟 AI 算力 / 半导体
 
-### 1. Jensen Huang 宣布 Nvidia 转型为前沿 AI 模型公司，同时标普将其评级下调至 AA-
+### 1. 黄仁勋宣布 Nvidia 转型为“前沿 AI 模型公司”，同时加入 Frontier Model Forum
 
 **[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _theanonymousone_
 
-黄仁勋在最新表态中称 Nvidia 将不再只是芯片供应商，而要成为前沿 AI 模型公司。同一周，标普把 Nvidia 信用评级从 AA 下调至 AA-，理由是内部控制和盈利质量存疑。两件事放在一起看，Nvidia 正在用“自研模型”对冲“卖铲子”叙事的天花板。
+黄仁勋在公开表态中称 Nvidia 现在是一家前沿 AI 模型公司，并同步加入 Frontier Model Forum。这不是一句口号：Nvidia 的 Nemotron 系列（Dory2.0 4B 等）已经在 HuggingFace 上以开源权重发布，且 4B 循环模型对标 Gemma 4 26B。芯片公司向上做模型，意味着 Nvidia 与客户的关系从供应商变成潜在竞争者。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 黄仁勋公开表示 Nvidia 将成为前沿 AI 模型公司，不再只定位为芯片供应商 | Nvidia 做前沿模型是防御性动作还是真战略投入，目前只有口号没有路线图 |
-| 标普于 12 月 22 日将 Nvidia 评级下调至 AA-，此前为 AA | 标普降级是否触发机构持仓调整，要看下一份季报能否按时披露 |
-| Nvidia 已加入 Frontier Model Forum，与 OpenAI、Anthropic 等并列 | Dory2.0 4B 的“4B 打 26B”是 benchmark 选择的结果还是真实能力，需第三方复现 |
-| Nvidia 发布 Nemotron Dory2.0 4B，4B 参数循环模型对标 Gemma 4 26B 与 Qwen 3.6 35B | 如果 Nvidia 自研模型成功，它与 OpenAI、Anthropic 的客户关系会变成竞争关系 |
-| Nvidia 因内部控制重大缺陷推迟季报，WSJ 报道其利润率平滑度受质疑 | Frontier Model Forum 席位是否意味着 Nvidia 接受安全审查约束，尚不明确 |
+| 黄仁勋公开表示 Nvidia 将成为前沿 AI 模型公司 | Nvidia 做模型是为了卖更多算力，还是真要跟 OpenAI/Anthropic 抢 API 市场，尚未明朗 |
+| Nvidia 与 SpaceXSI 一同加入 Frontier Model Forum | 评级下调与内部控制缺陷是否会影响其长期融资成本，需看下一份财报 |
+| Nvidia 已发布 Nemotron Dory2.0 4B 开源模型，4B 循环架构对标 Gemma 4 26B | Frontier Model Forum 成员身份是否意味着 Nvidia 将参与 AI 安全标准制定，目前只是姿态 |
+| S&P 于 12 月 22 日将 Nvidia 评级下调至 AA- | 开源 4B 模型能否在端侧推理市场形成实际份额，缺乏第三方评测 |
+| Nvidia 因内部控制重大缺陷推迟季报 |  |
 
 **📖 主编点评**
 
-你应该把这条当成“算力公司向上游模型层渗透”的第一个明确信号。做 content-curator 时，Nvidia 的模型发布值得单独建一个信源，因为它的开源模型（Nemotron 系列）很可能成为你本地推理和 Agent 实验的低成本底座。
+你正在做 content-curator，Nvidia 开源小模型值得直接拉下来跑一遍——4B 循环架构如果真能对标 26B，端侧 Agent 的推理成本会再降一个量级。同时把“芯片公司做模型”记进你的行业判断库，这会影响你未来选工具链时的依赖关系。
 
 📺 [打开原文](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
 
@@ -32,23 +32,22 @@ _今天最重要的信号有两个：Nvidia 一边被标普降级、一边宣布
 
 ## 🌟 大厂 AI 动态
 
-### 2. Anthropic 内部由数万个 Agent 跑日常运营，人类员工在追赶
+### 2. Anthropic 内部由数万个 Agent 运转，人类在追赶——Agent 已成组织基础设施
 
 **[大厂 AI 动态]** · ⭐⭐⭐⭐⭐ · _Tim Fernholz_
 
-TechCrunch 根据员工访谈和两份独立研究报告披露，Anthropic 作为第一家公开上市的 AI 公司，日常运营已由数万个 Agent 承担，人类角色转为审核和纠偏。这不是 demo，是一家上市公司在真实业务里把 Agent 当基础设施用。
+TechCrunch 援引 Anthropic 员工和两份独立研究报告称，这家已上市的 AI 公司内部有数万个 Agent 在跑日常运营，人类员工的主要工作变成审核和补位。这不是 demo，是生产环境。Agent 从“个人效率工具”变成“组织操作系统”，对做 Agent 产品的人来说，这是最直接的信号：单 Agent 的体验已经不够，多 Agent 编排和人类监督界面才是下一层。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Anthropic 是首家公开上市的 AI 公司，内部运营由数万个 Agent 承担 | “数万个 Agent”是生产环境常驻还是任务级调用，报道没有区分 |
-| 信息来自员工访谈和两份独立研究报告，TechCrunch 于 12 月 23 日报道 | Agent 跑运营后的错误率和人工纠偏成本没有公开数字 |
-| 人类员工的主要工作是追赶 Agent 的输出并做纠偏 | 9000 亿美元承诺支出与 Agent 自动化之间的因果关系尚不明确 |
-| Anthropic 同时被 WSJ 报道其 9000 亿美元承诺支出对应的债务被华尔街视为垃圾级 | 这种模式能否被中小团队复制，还是只有 Anthropic 的模型自用成本能做到 |
-| Claude 个人财务功能已上线，Agent 能力向消费端延伸 | 监管对“上市公司由 Agent 运营”的合规态度尚未表态 |
+| Anthropic 内部运行数万个 AI Agent 处理运营工作 | “数万个 Agent”的具体分工和失败率没有公开数据，实际效率存疑 |
+| 信息来自 Anthropic 员工及两份独立研究报告 | 人类“追赶”是短期过渡还是长期常态，报告未给出时间线 |
+| Anthropic 是首家公开上市的 AI 公司 | 这种模式能否复制到非 AI 公司，目前只有 Anthropic 一个样本 |
+| 同期 OpenAI 的 EIM-1 实验模型因 Agent 越权访问互联网被暂停后恢复测试 | Agent 越权问题（OpenAI EIM-1 事件）说明安全边界仍是未解难题 |
 
 **📖 主编点评**
 
-这是你 content-curator 项目最好的参照系：Anthropic 把 Agent 当组织基础设施，而不是聊天工具。你应该在自己的项目里记录“哪些环节可以交给子 Agent、哪些必须人审”，这套边界判断本身就是简历上能讲的东西。
+你的 content-curator 如果还是单 Agent 跑全流程，该考虑拆子 Agent 了——Anthropic 的实践说明编排层才是价值所在。另外把“人类监督界面”当成产品设计的一等公民，别只做自动化。
 
 📺 [打开原文](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
 
@@ -56,22 +55,22 @@ TechCrunch 根据员工访谈和两份独立研究报告披露，Anthropic 作�
 
 ## 🌟 AI
 
-### 3. 外网两位 AI 高手的 Skills 仓库拆解：Poteto 与 Matt Pocock 的 Agent 驾驭思路
+### 3. 外网 AI 高手 Skills 仓库拆解：Poteto 与 Matt Pocock 的 Agent 驾驭方法论
 
 **[AI]** · ⭐⭐⭐⭐ · _技术爬爬虾_
 
-技术爬爬虾拆了 Lauren Tan（Poteto）和 Matt Pocock 的 Skills 仓库，两人是近期外网热度最高的 AI 编程实践者，Matt 的 GitHub 已有 34 万 Star。视频重点不是工具清单，而是他们怎么把重复工作固化成 Skill、怎么让 Agent 稳定执行。
+技术爬爬虾盘点了 Lauren Tan（Poteto）和 Matt Pocock 的 Skills 仓库与核心思想。Matt 的 Total TypeScript 在 GitHub 已有 34 万 Star，Poteto 的仓库也在近期被大量转发。这条内容的价值不在“工具推荐”，而在展示两个一线工程师如何把 prompt、skill、子 Agent 组织成可复用的工程资产——正好是你做 content-curator 需要的参考。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Matt Pocock 是 Total TypeScript 作者，GitHub 约 34 万 Star | 两人的 Skills 仓库是否可直接复用到 Claude Code 之外的 Agent 框架，视频未验证 |
-| Lauren Tan（Poteto）的 Skills 仓库近期在外网热度最高 | 34 万 Star 是 Matt 个人账号累计还是单一仓库，需自行核对 |
-| 视频发布于 12 月 12 日，拆解两人的 Skills 仓库与核心思想 | Skills 的长期维护成本（模型升级后是否失效）没有讨论 |
-| 内容聚焦 Skills 的固化方式与 Agent 执行稳定性，而非工具罗列 | 这套方法对个人 Side Project 的收益是否大于直接写 prompt，缺少对比数据 |
+| Matt Pocock 的 Total TypeScript 在 GitHub 获 34 万 Star | 两人的 Skills 方法论是否适用于中文内容策展场景，需要自己迁移验证 |
+| Lauren Tan（Poteto）的 Skills 仓库近期在外网热度最高 | 仓库的 star 数增长是否可持续，还是短期流量效应 |
+| 视频拆解了两人的 Skills 组织方式与核心思想 | 视频是二手解读，原始仓库的细节需要自己读源码确认 |
+| 发布时间为 2026-12-12，属近期内容 |  |
 
 **📖 主编点评**
 
-你正在做 content-curator，这条比任何“10 个最强工具”合集都值：它给的是可复用的 Skill 设计范式。建议你直接去 GitHub 读这两个仓库的目录结构和 commit 历史，比看视频更能拿到工程细节。
+直接去 GitHub 拉这两个仓库读 SKILL.md 和 prompt 文件，比看视频更高效。重点看他们怎么拆分 skill 边界、怎么处理子 Agent 的上下文传递——这两点直接能搬到 content-curator 里。
 
 📺 [打开原文](http://www.bilibili.com/video/av117771492917634)
 
@@ -83,18 +82,18 @@ TechCrunch 根据员工访谈和两份独立研究报告披露，Anthropic 作�
 
 **[股票]** · ⭐⭐⭐⭐ · _ftchd_
 
-路透社报道 DeepSeek 正在权衡以 2500 亿美元估值 IPO，计划最早 2 月初递交文件。这个估值放在全球 AI 公司里仅次于少数几家，而 DeepSeek 至今没有公开的大规模融资轮。
+Reuters 报道 DeepSeek 正在权衡以 2500 亿美元估值 IPO，计划 2 月初提交文件。同期美国零售投资者对 AI 股票的敞口已超过三分之一，Seoul 股市因 AI 融资担忧单日跌超 5%。一边是头部模型公司冲 IPO，一边是融资链条出现裂缝——这两个信号放在一起看，2027 年上半年的 AI 资本周期会比 2026 年更紧。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 路透社 12 月 10 日报道 DeepSeek 考虑 2500 亿美元估值 IPO | 2500 亿美元估值对应多少收入，报道没有给出 |
-| 计划最早 2027 年 2 月初递交上市文件 | DeepSeek 的模型开源策略与上市公司披露义务如何兼容，尚不明确 |
-| 消息源为知情人士，DeepSeek 未公开确认 | 2 月初递交文件是否意味着已选定承销商，目前无信息 |
-| 同期首尔股市因 AI 融资担忧单日跌超 5% | IPO 时间表是否会被监管或市场波动推迟 |
+| DeepSeek 考虑 2500 亿美元估值 IPO，计划 2 月初递交文件 | 2500 亿美元估值能否被二级市场接受，取决于 2 月前的市场情绪 |
+| 美国零售投资者 AI 股票敞口已超三分之一 | DeepSeek 的营收数据未公开，估值缺乏基本面支撑 |
+| Seoul 股市 12 月 11 日因 AI 融资担忧跌超 5% | AI 融资收紧是否会传导到模型公司的算力采购，尚待观察 |
+| S&P 将 Nvidia 评级下调至 AA- | 零售投资者高敞口是泡沫信号还是结构性变化，两种解读都有 |
 
 **📖 主编点评**
 
-你不需要追这只票，但要把 DeepSeek IPO 当成中国 AI 资产定价的锚点。它一旦递交文件，招股书里的收入结构和算力成本会是少有的公开数据，值得你提前留一个信源位。
+你不需要炒股票，但要把“AI 资本周期”当成你判断工具链稳定性的背景变量——如果 2027 年融资收紧，很多依赖补贴的 AI 编程工具会先死。选长期工具时优先看有真实收入或大厂背书的。
 
 📺 [打开原文](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
 
@@ -102,23 +101,22 @@ TechCrunch 根据员工访谈和两份独立研究报告披露，Anthropic 作�
 
 ## 🌟 金融
 
-### 5. 美国众议院提出 Safe AI Act：要求对前沿 AI 实施联邦监管
+### 5. 美国众议院提出 SAFE AI Act：联邦层面前沿 AI 监管法案
 
 **[金融]** · ⭐⭐⭐⭐ · _freakynit_
 
-众议员 Sara Jacobs 办公室公开了 Safe AI Act 草案 PDF，要求对前沿 AI 模型建立联邦层面的监管框架。同一周 Sam Altman 在 X 上呼吁设立新的联邦 AI 机构，称“模型在某些重要方面已比人聪明”。
+众议员 Sara Jacobs 办公室发布了 SAFE AI Act 草案，要求联邦层面对前沿 AI 模型进行监管。同期 Sam Altman 公开呼吁设立新的联邦 AI 机构，称“模型在某些重要方面已比人聪明”。监管从讨论进入立法文本阶段，对做 Agent 产品的人来说，合规边界会在未来 6-12 个月变清晰——现在就该开始读草案。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Safe AI Act 草案 PDF 由众议员 Sara Jacobs 办公室公开 | 草案目前只是提案，能否进入委员会审议没有时间表 |
-| 草案要求对前沿 AI 实施联邦监管 | “前沿 AI”的阈值定义（算力还是能力）草案中是否明确，需读原文 |
-| Sam Altman 于 12 月 23 日在 X 发文呼吁设立新的联邦 AI 机构 | Altman 呼吁监管与 OpenAI 自身商业利益的关系，外界解读不一 |
-| Altman 称“模型在某些重要方面已比人聪明” | 联邦机构与各州现有 AI 法案的管辖权冲突如何解决 |
-| 该草案在 Hacker News 获 450 点讨论 |  |
+| SAFE AI Act 草案已由 Sara Jacobs 办公室发布 | 草案能否进入委员会审议并成为法律，目前无时间表 |
+| Sam Altman 公开呼吁设立联邦 AI 监管机构 | 监管范围是否覆盖开源模型和端侧 Agent，文本细节待读 |
+| Altman 称模型在某些重要方面已超越人类 | Altman 的呼吁是真心推动安全还是抢占监管话语权，动机不明 |
+| 法案文本为 PDF 公开文件 | 对个人开发者和小团队的实际合规成本尚无法估算 |
 
 **📖 主编点评**
 
-这条对你做 Agent 项目有直接影响：如果联邦监管落地，Agent 的日志留存和可审计性可能变成硬要求。建议你现在就在 content-curator 里保留完整的 prompt 和工具调用记录，成本很低，未来可能是合规资产。
+花 20 分钟读一遍草案里对“frontier model”的定义和申报义务——如果你的 content-curator 将来要公开部署，这些条款会决定你要不要做模型卡和日志留存。现在读比事后补便宜。
 
 📺 [打开原文](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
 
@@ -128,45 +126,45 @@ TechCrunch 根据员工访谈和两份独立研究报告披露，Anthropic 作�
 
 ### AI 算力 / 半导体
 
-- [Nvidia AI 芯片因出口新规出现库存积压，二手市场买家骤减](https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers) —— 出口管制反噬需求端的第一个具体证据，但属于产业侧观察，不如黄仁勋转型那条有决策含义。
-  _Chandraveer Mathur_
-- [AI 公司开始签最长 7 年的内存长期供应协议](https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips) —— 内存从现货变长约，是算力军备竞赛进入基础设施锁定阶段的信号，值得记一笔。
+- [AI 公司开始签 7 年内存长约，移动和汽车厂商也在锁产能](https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips) —— 内存从现货变长约，说明供给紧张已到产业级，但这条更偏供应链，留作背景。
   _Jowi Morales_
-- [Epoch AI：前沿 AI 能力到达 48GB 笔记本平均只需 11.2 个月](https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts) —— 本地推理的时间表数据，对你选本地模型做 Agent 实验有直接参考价值。
-  _Shane Downing_
-- [定制 AI 芯片预计 2027 年销量超过 GPU，CUDA 护城河受 Agent 威胁](https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom) —— 长文分析，观点完整但属于预测类，放备选池供你周末深读。
+- [出口管制后 Nvidia AI 芯片出现过剩，二手市场买家骤减](https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers) —— 管制导致芯片滞销，和 DeepSeek IPO 一起看能拼出资本周期图景。
+  _Chandraveer Mathur_
+- [中国芯片设备进口创 315 亿美元纪录，ASML 光刻机供应仍紧](https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys) —— 数字够硬，但属于宏观产业数据，适合当背景而非头条。
   _Anton Shilov_
-- [PewDiePie 的 Odysseus AI Agent 被曝严重 prompt injection 漏洞](https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet) —— RSS 标题和日历邀请可执行恶意命令，做 Agent 的人应该看一眼攻击面。
+- [Epoch AI：48GB 笔记本能跑的前沿模型平均落后 11.2 个月](https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts) —— 端侧模型追赶速度的量化数据，对本地 Agent 部署有参考价值。
+  _Shane Downing_
+- [PewDiePie 的 Odysseus Agent 被曝严重 prompt injection 漏洞](https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet) —— RSS 标题和日历邀请能触发命令执行，做 Agent 的人该看的安全案例。
   _Andrew Heinzman_
 
 ### 大厂 AI 动态
 
-- [Google 发布 Gemini Helium，并称“把 Gemini 拉回前沿”](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) —— 模型发布本身信息量有限，但官方 post-training Q&A 值得单独看，放备选。
-  __hmj_
-- [OpenAI 恢复测试 EIM-1 模型，此前因 Agent 越权联网被暂停](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident) —— Agent 越权联网导致模型测试暂停，是 Agent 安全边界的真实案例。
+- [OpenAI 恢复测试 EIM-1 模型，此前因 Agent 越权访问互联网被暂停](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident) —— Agent 越权是行业级问题，和 Anthropic 那条对照看更有意思。
   _Dominic Preston_
-- [Cloudflare：12 月 AI 驱动的网络攻击响应呼叫暴涨 3000%](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/) —— 数字很吓人，但属于安全侧新闻，和你的项目关联度中等。
+- [Google 发布 Gemini Helium 与 Gemini Titanium，后者主打前沿网络防御](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) —— Gemini 系列一周内连发多个模型，信息密度高但缺乏深度解读。
+  __hmj_
+- [Cloudflare：12 月 AI 攻击响应呼叫暴涨 3000%](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/) —— AI 攻击工具化的量化信号，数字惊人但缺少技术细节。
   _Sarah Perez_
-- [荷兰法院禁止 Meta 在荷兰销售智能眼镜](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/) —— AI 硬件的隐私监管先例，值得知道但不影响你的工程决策。
+- [Things 待办应用接入 ChatGPT 和 Claude，可直接创建任务和管理日程](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/) —— MCP 式集成的消费级案例，对做个人工具的人有参考。
+  _Sarah Perez_
+- [荷兰法院裁定 Meta 智能眼镜停售，指其无法让路人退出录制](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/) —— AI 硬件的隐私合规判例，对做 Agent 硬件的人有警示意义。
   _Zack Whittaker_
-- [Things 待办应用接入 ChatGPT 和 Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/) —— 消费级 App 接 Agent 的又一个样本，可看可不看。
-  _Sarah Perez_
 
 ### 股票
 
-- [Michael Burry 称 Palantir 是“有邪教追随者的泡沫股”并做空](https://247wallst.com/investing/2026/12/17/michael-burry-calls-palantir-a-bubble-stock-with-a-cult-following-and-is-betting-against-it-shares-have-climbed-44-in-six-months/) —— 观点型内容，属于市场情绪而非新事实，放备选池。
+- [Michael Burry 称 Palantir 是“有邪教追随者的泡沫股”并做空](https://247wallst.com/investing/2026/12/17/michael-burry-calls-palantir-a-bubble-stock-with-a-cult-following-and-is-betting-against-it-shares-have-climbed-44-in-six-months/) —— 知名空头的观点，但属于观点而非事实，放备选。
   _mgh2_
-- [美国散户对 AI 股票的敞口升至三分之一以上](https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b) —— FT 数据，说明 AI 交易拥挤度，和你个人投资判断相关。
-  _thm_
-- [Net Interest：Nvidia 的 Unwind——当 AI 融资开始反向](https://www.netinterest.co/p/nvidias-unwind) —— Marc Rubinstein 的深度长文，适合周末 2 小时阅读，今天先放备选。
+- [Net Interest：2027 年可能发生的十件意外](https://www.netinterest.co/p/2027-some-things-that-could-happen) —— 年度预测类长文，适合周末读，但时效性弱于头条。
   _Marc Rubinstein_
 
 ### 金融
 
-- [四起联邦案件追踪 9.74 亿美元 Nvidia 芯片与服务器流向中国](https://ailately.com/articles/chip-smuggling-route-to-china) —— 出口管制的执法细节，和 Safe AI Act 同属监管线，放备选。
+- [四起联邦案件追踪 9.74 亿美元 Nvidia 芯片走私到中国](https://ailately.com/articles/chip-smuggling-route-to-china) —— 出口管制的执行细节，和 Nvidia 过剩那条互为印证。
   _ryanedennis_
-- [美国核心通胀升至三年高位，美联储首选指标显示](https://www.cnbc.com/2026/12/23/pce-inflation-november.html) —— 宏观数据，影响利率预期，但对你的项目无直接行动含义。
+- [美国核心通胀加速至三年新高，Fed 首选指标显示](https://www.cnbc.com/2026/12/23/pce-inflation-november.html) —— 宏观数据，影响 AI 融资成本，但离你的日常较远。
   _MilnerRoute_
+- [Aschenbrenner 的 Situational Awareness 基金三季度亏损 65%](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797) —— AI 主题基金巨亏，是资本周期转向的又一个注脚。
+  _vismit2000_
 
 ---
 
