@@ -2,14 +2,14 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-25T10:06:42.251630+00:00",
+  "fetched_at": "2026-12-26T09:39:24.309931+00:00",
   "platforms": [
     "hackernews",
     "rss"
   ],
   "source_stats": {
     "华尔街见闻 API": 0,
-    "HN · stock market": 4,
+    "HN · stock market": 3,
     "HN · IPO": 5,
     "HN · earnings": 0,
     "HN · Federal Reserve": 0,
@@ -18,7 +18,7 @@
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 29,
+  "total": 28,
   "items": [
     {
       "id": "hn:50987780",
@@ -32,7 +32,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50987780"
       },
       "duration_sec": null,
-      "views": 333,
+      "views": 334,
       "comments": 57,
       "published_at": "2026-12-21T08:55:01+00:00",
       "summary": "",
@@ -73,25 +73,6 @@
       "views": 24,
       "comments": 9,
       "published_at": "2026-12-19T18:37:48+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50857987",
-      "title": "Seoul stocks crash over 5% on AI funding fears, Fed rates",
-      "url": "https://www.upi.com/Top_News/World-News/2026/12/11/korea-KOSPI-Korea-Stock-Index-shares-crash-five-percent-AI/9431796979607/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50857987",
-        "name": "nephihaha",
-        "hn_url": "https://news.ycombinator.com/item?id=50857987"
-      },
-      "duration_sec": null,
-      "views": 10,
-      "comments": 0,
-      "published_at": "2026-12-11T19:32:27+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -189,6 +170,23 @@
       "published_at": "2026-12-04T11:26:34+00:00",
       "summary": "",
       "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.netinterest.co/p/net-interest-2026-year-in-review",
+      "title": "Net Interest 2026 Year in Review",
+      "url": "https://www.netinterest.co/p/net-interest-2026-year-in-review",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.netinterest.co/feed",
+        "name": "Marc Rubinstein",
+        "feed_title": "Net Interest"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-25T15:57:58+00:00",
+      "summary": "Happy Christmas to All My Readers",
       "lang": "en"
     },
     {
@@ -512,23 +510,6 @@
       "views": null,
       "published_at": "2026-08-14T16:46:59+00:00",
       "summary": "Nvidia, Guarantor of Last Resort",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.netinterest.co/p/leopolds-fall",
-      "title": "Leopold’s Fall",
-      "url": "https://www.netinterest.co/p/leopolds-fall",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.netinterest.co/feed",
-        "name": "Marc Rubinstein",
-        "feed_title": "Net Interest"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-08-03T10:05:15+00:00",
-      "summary": "Situational Awareness and Amaranth 20 Years Apart",
       "lang": "en"
     }
   ]

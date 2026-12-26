@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-25T10:06:52.332534+00:00",
+  "fetched_at": "2026-12-26T09:39:31.597283+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -12,14 +12,14 @@
     "Net Interest（金融行业深度）": 20,
     "华尔街见闻 API": 0,
     "arXiv q-fin（量化金融论文）": 0,
-    "HN · Federal Reserve": 0,
+    "HN · Federal Reserve": 1,
     "HN · inflation": 2,
-    "HN · Tesla": 2,
-    "HN · finance": 14,
+    "HN · Tesla": 3,
+    "HN · finance": 13,
     "HN · fed": 12
   },
   "subtopics": [],
-  "total": 60,
+  "total": 61,
   "items": [
     {
       "id": "rss:https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
@@ -189,6 +189,23 @@
       "views": null,
       "published_at": "2026-12-11T11:00:00+00:00",
       "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.netinterest.co/p/net-interest-2026-year-in-review",
+      "title": "Net Interest 2026 Year in Review",
+      "url": "https://www.netinterest.co/p/net-interest-2026-year-in-review",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.netinterest.co/feed",
+        "name": "Marc Rubinstein",
+        "feed_title": "Net Interest"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-25T15:57:58+00:00",
+      "summary": "Happy Christmas to All My Readers",
       "lang": "en"
     },
     {
@@ -515,20 +532,22 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.netinterest.co/p/leopolds-fall",
-      "title": "Leopold’s Fall",
-      "url": "https://www.netinterest.co/p/leopolds-fall",
-      "platform": "rss",
+      "id": "hn:51018962",
+      "title": "Meta's Secretive Expansion into Alberta Deserves a Federal Investigation",
+      "url": "https://thewalrus.ca/meta-alberta-data-centre/",
+      "platform": "hackernews",
       "source": {
-        "type": "rss",
-        "id": "https://www.netinterest.co/feed",
-        "name": "Marc Rubinstein",
-        "feed_title": "Net Interest"
+        "type": "hackernews",
+        "id": "51018962",
+        "name": "emptybits",
+        "hn_url": "https://news.ycombinator.com/item?id=51018962"
       },
       "duration_sec": null,
-      "views": null,
-      "published_at": "2026-08-03T10:05:15+00:00",
-      "summary": "Situational Awareness and Amaranth 20 Years Apart",
+      "views": 13,
+      "comments": 0,
+      "published_at": "2026-12-23T05:57:52+00:00",
+      "summary": "",
+      "matched_keyword": "Federal Reserve",
       "lang": "en"
     },
     {
@@ -567,6 +586,25 @@
       "published_at": "2026-12-03T14:52:13+00:00",
       "summary": "",
       "matched_keyword": "inflation",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51055881",
+      "title": "Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit",
+      "url": "https://news.ycombinator.com/item?id=51055881",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51055881",
+        "name": "dogscatstrees",
+        "hn_url": "https://news.ycombinator.com/item?id=51055881"
+      },
+      "duration_sec": null,
+      "views": 45,
+      "comments": 43,
+      "published_at": "2026-12-26T00:55:47+00:00",
+      "summary": "",
+      "matched_keyword": "Tesla",
       "lang": "en"
     },
     {
@@ -641,25 +679,6 @@
       "views": 218,
       "comments": 214,
       "published_at": "2026-12-04T00:23:05+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50715370",
-      "title": "AI is now the biggest threat to global finance",
-      "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50715370",
-        "name": "samizdis",
-        "hn_url": "https://news.ycombinator.com/item?id=50715370"
-      },
-      "duration_sec": null,
-      "views": 15,
-      "comments": 3,
-      "published_at": "2026-12-01T14:21:36+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -760,6 +779,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:51049824",
+      "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+      "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51049824",
+        "name": "xqcgrek2",
+        "hn_url": "https://news.ycombinator.com/item?id=51049824"
+      },
+      "duration_sec": null,
+      "views": 34,
+      "comments": 0,
+      "published_at": "2026-12-25T14:17:42+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
       "id": "hn:50884641",
       "title": "Bloomberg: The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html",
@@ -831,25 +869,6 @@
       "views": 20,
       "comments": 16,
       "published_at": "2026-12-10T21:26:55+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50641373",
-      "title": "Wall Street Expects Anthropic's Committed $900B Debt to Be Junk",
-      "url": "https://www.wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50641373",
-        "name": "mgh2",
-        "hn_url": "https://news.ycombinator.com/item?id=50641373"
-      },
-      "duration_sec": null,
-      "views": 20,
-      "comments": 4,
-      "published_at": "2026-11-25T12:08:31+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -1075,8 +1094,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=51014394"
       },
       "duration_sec": null,
-      "views": 126,
-      "comments": 45,
+      "views": 132,
+      "comments": 47,
       "published_at": "2026-12-22T21:57:43+00:00",
       "summary": "",
       "matched_keyword": "fed",

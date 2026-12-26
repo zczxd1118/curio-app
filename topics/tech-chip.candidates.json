@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-12-25T10:06:57.042403+00:00",
+  "fetched_at": "2026-12-26T09:39:36.889809+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -11,12 +11,12 @@
     "SemiAnalysis（半导体深度）": 10,
     "EE Times": 10,
     "HN · TSMC": 3,
-    "HN · Nvidia": 13,
+    "HN · Nvidia": 10,
     "HN · semiconductor": 2,
     "HN · 电子信息与芯片": 0
   },
   "subtopics": [],
-  "total": 37,
+  "total": 34,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -427,8 +427,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=51036170"
       },
       "duration_sec": null,
-      "views": 1210,
-      "comments": 724,
+      "views": 1273,
+      "comments": 749,
       "published_at": "2026-12-24T11:33:09+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -446,7 +446,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50995231"
       },
       "duration_sec": null,
-      "views": 188,
+      "views": 189,
       "comments": 139,
       "published_at": "2026-12-21T19:10:16+00:00",
       "summary": "",
@@ -560,8 +560,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=51043635"
       },
       "duration_sec": null,
-      "views": 36,
-      "comments": 11,
+      "views": 40,
+      "comments": 17,
       "published_at": "2026-12-24T22:32:10+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -579,66 +579,9 @@
         "hn_url": "https://news.ycombinator.com/item?id=50986171"
       },
       "duration_sec": null,
-      "views": 28,
+      "views": 29,
       "comments": 1,
       "published_at": "2026-12-21T05:32:57+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50855516",
-      "title": "Nvidia to stop selling GPUs to some \"regional cloud providers\"",
-      "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50855516",
-        "name": "g0xA52A2A",
-        "hn_url": "https://news.ycombinator.com/item?id=50855516"
-      },
-      "duration_sec": null,
-      "views": 27,
-      "comments": 1,
-      "published_at": "2026-12-11T16:45:43+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50983059",
-      "title": "A $0.60 open Nvidia model beat every paid API at who spoke when",
-      "url": "https://peoplemakethings.com/diarize",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50983059",
-        "name": "ohy",
-        "hn_url": "https://news.ycombinator.com/item?id=50983059"
-      },
-      "duration_sec": null,
-      "views": 27,
-      "comments": 0,
-      "published_at": "2026-12-20T23:28:01+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:51016703",
-      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself – Nvidia Nemotron",
-      "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "51016703",
-        "name": "qainsights",
-        "hn_url": "https://news.ycombinator.com/item?id=51016703"
-      },
-      "duration_sec": null,
-      "views": 26,
-      "comments": 1,
-      "published_at": "2026-12-23T00:55:07+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
