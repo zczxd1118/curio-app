@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-26T09:39:31.597283+00:00",
+  "fetched_at": "2026-12-27T10:00:53.346273+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -12,14 +12,14 @@
     "Net Interest（金融行业深度）": 20,
     "华尔街见闻 API": 0,
     "arXiv q-fin（量化金融论文）": 0,
-    "HN · Federal Reserve": 1,
+    "HN · Federal Reserve": 0,
     "HN · inflation": 2,
-    "HN · Tesla": 3,
-    "HN · finance": 13,
+    "HN · Tesla": 2,
+    "HN · finance": 10,
     "HN · fed": 12
   },
   "subtopics": [],
-  "total": 61,
+  "total": 56,
   "items": [
     {
       "id": "rss:https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
@@ -532,25 +532,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:51018962",
-      "title": "Meta's Secretive Expansion into Alberta Deserves a Federal Investigation",
-      "url": "https://thewalrus.ca/meta-alberta-data-centre/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "51018962",
-        "name": "emptybits",
-        "hn_url": "https://news.ycombinator.com/item?id=51018962"
-      },
-      "duration_sec": null,
-      "views": 13,
-      "comments": 0,
-      "published_at": "2026-12-23T05:57:52+00:00",
-      "summary": "",
-      "matched_keyword": "Federal Reserve",
-      "lang": "en"
-    },
-    {
       "id": "hn:50785433",
       "title": "US home prices: record highs in dollars, but not after inflation",
       "url": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
@@ -600,8 +581,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=51055881"
       },
       "duration_sec": null,
-      "views": 45,
-      "comments": 43,
+      "views": 55,
+      "comments": 48,
       "published_at": "2026-12-26T00:55:47+00:00",
       "summary": "",
       "matched_keyword": "Tesla",
@@ -622,25 +603,6 @@
       "views": 33,
       "comments": 20,
       "published_at": "2026-12-22T15:44:29+00:00",
-      "summary": "",
-      "matched_keyword": "Tesla",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50868312",
-      "title": "Introducing Powercore | Tesla Megapack",
-      "url": "https://www.youtube.com/watch?v=ttP8a-bwyMs",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50868312",
-        "name": "ksec",
-        "hn_url": "https://news.ycombinator.com/item?id=50868312"
-      },
-      "duration_sec": null,
-      "views": 26,
-      "comments": 6,
-      "published_at": "2026-12-12T18:53:49+00:00",
       "summary": "",
       "matched_keyword": "Tesla",
       "lang": "en"
@@ -790,7 +752,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=51049824"
       },
       "duration_sec": null,
-      "views": 34,
+      "views": 35,
       "comments": 0,
       "published_at": "2026-12-25T14:17:42+00:00",
       "summary": "",
@@ -831,63 +793,6 @@
       "views": 28,
       "comments": 8,
       "published_at": "2026-12-04T20:23:20+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50722408",
-      "title": "Warren Buffett, the 'Oracle of Omaha,' Dies at 96",
-      "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50722408",
-        "name": "dcgudeman",
-        "hn_url": "https://news.ycombinator.com/item?id=50722408"
-      },
-      "duration_sec": null,
-      "views": 21,
-      "comments": 1,
-      "published_at": "2026-12-01T23:12:56+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50844779",
-      "title": "Is Bitcoin dead, for real this time?",
-      "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50844779",
-        "name": "FabHK",
-        "hn_url": "https://news.ycombinator.com/item?id=50844779"
-      },
-      "duration_sec": null,
-      "views": 20,
-      "comments": 16,
-      "published_at": "2026-12-10T21:26:55+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:51022778",
-      "title": "States must act to protect ICC from US sanctions – top court official",
-      "url": "https://www.reuters.com/business/finance/states-must-act-right-now-protect-icc-us-sanctions-top-court-official-says-2026-12-22/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "51022778",
-        "name": "Vinnl",
-        "hn_url": "https://news.ycombinator.com/item?id=51022778"
-      },
-      "duration_sec": null,
-      "views": 20,
-      "comments": 1,
-      "published_at": "2026-12-23T13:26:46+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -1094,7 +999,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=51014394"
       },
       "duration_sec": null,
-      "views": 132,
+      "views": 133,
       "comments": 47,
       "published_at": "2026-12-22T21:57:43+00:00",
       "summary": "",

@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-12-26T09:39:36.889809+00:00",
+  "fetched_at": "2026-12-27T10:01:21.404144+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -427,8 +427,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=51036170"
       },
       "duration_sec": null,
-      "views": 1273,
-      "comments": 749,
+      "views": 1281,
+      "comments": 756,
       "published_at": "2026-12-24T11:33:09+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -446,8 +446,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50995231"
       },
       "duration_sec": null,
-      "views": 189,
-      "comments": 139,
+      "views": 190,
+      "comments": 141,
       "published_at": "2026-12-21T19:10:16+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -466,7 +466,7 @@
       },
       "duration_sec": null,
       "views": 97,
-      "comments": 41,
+      "comments": 42,
       "published_at": "2026-12-24T00:49:37+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -511,6 +511,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:51043635",
+      "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
+      "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51043635",
+        "name": "ktosobcy",
+        "hn_url": "https://news.ycombinator.com/item?id=51043635"
+      },
+      "duration_sec": null,
+      "views": 42,
+      "comments": 17,
+      "published_at": "2026-12-24T22:32:10+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
       "id": "hn:51010580",
       "title": "S&P downgrades Nvidia rating to 'AA-'",
       "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/",
@@ -544,25 +563,6 @@
       "views": 41,
       "comments": 15,
       "published_at": "2026-12-16T22:16:33+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:51043635",
-      "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
-      "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "51043635",
-        "name": "ktosobcy",
-        "hn_url": "https://news.ycombinator.com/item?id=51043635"
-      },
-      "duration_sec": null,
-      "views": 40,
-      "comments": 17,
-      "published_at": "2026-12-24T22:32:10+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"

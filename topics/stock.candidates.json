@@ -2,7 +2,7 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-26T09:39:24.309931+00:00",
+  "fetched_at": "2026-12-27T10:00:12.801046+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -12,13 +12,13 @@
     "HN · stock market": 3,
     "HN · IPO": 5,
     "HN · earnings": 0,
-    "HN · Federal Reserve": 0,
+    "HN · Federal Reserve": 1,
     "Bilibili · 股票分析": 0,
     "Bilibili · A股": 0,
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 28,
+  "total": 29,
   "items": [
     {
       "id": "hn:50987780",
@@ -170,6 +170,25 @@
       "published_at": "2026-12-04T11:26:34+00:00",
       "summary": "",
       "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51018962",
+      "title": "Meta's Secretive Expansion into Alberta Deserves a Federal Investigation",
+      "url": "https://thewalrus.ca/meta-alberta-data-centre/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51018962",
+        "name": "emptybits",
+        "hn_url": "https://news.ycombinator.com/item?id=51018962"
+      },
+      "duration_sec": null,
+      "views": 13,
+      "comments": 0,
+      "published_at": "2026-12-23T05:57:52+00:00",
+      "summary": "",
+      "matched_keyword": "Federal Reserve",
       "lang": "en"
     },
     {
