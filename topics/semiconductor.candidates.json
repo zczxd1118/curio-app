@@ -2,7 +2,7 @@
   "domain": "AI 算力 / 半导体",
   "domain_id": "semiconductor",
   "topic_id": "default",
-  "fetched_at": "2026-12-27T09:59:46.348310+00:00",
+  "fetched_at": "2026-12-28T11:04:57.818943+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -13,7 +13,7 @@
     "AnandTech": 0,
     "Tom's Hardware": 30,
     "HN · TSMC": 3,
-    "HN · Nvidia": 16,
+    "HN · Nvidia": 17,
     "HN · semiconductor": 2,
     "HN · ASML / EUV": 1,
     "HN · AI chip 厂商": 0,
@@ -24,7 +24,7 @@
       "name": "default"
     }
   ],
-  "total": 71,
+  "total": 72,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -197,6 +197,23 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
+      "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
+      "url": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Ron Honig",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-28T09:15:42+00:00",
+      "summary": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure. The post From Silicon Fabs to AI Factories: Moore&#8217;s Law and the Economics of Capital Replacement appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
       "title": "What Do You Want to Build This Holiday?",
       "url": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
@@ -350,25 +367,399 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure/",
-      "title": "Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure",
-      "url": "https://www.eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure/",
+      "id": "rss:https://www.tomshardware.com/video-games/retro-gaming/portable-commodore-64-laptop-returns-with-genuine-40-year-old-hardware-new-portable-64-video-series-shows-the-process-of-gutting-and-modifying-c64-around-a-usb-power-bank",
+      "title": "Portable Commodore 64 \"laptop\" returns with genuine 40-year-old hardware — new Portable 64 video series shows the process of gutting and modifying C64 around a USB power bank",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/portable-commodore-64-laptop-returns-with-genuine-40-year-old-hardware-new-portable-64-video-series-shows-the-process-of-gutting-and-modifying-c64-around-a-usb-power-bank",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "EE Times",
-        "feed_title": "EE Times"
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Andrew Heinzman",
+        "feed_title": "Latest from Tom's Hardware"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-22T19:41:22+00:00",
-      "summary": "Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion. The post Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure appeared first on EE Times.",
+      "published_at": "2026-12-28T11:00:00+00:00",
+      "summary": "Industrial designer Kevin Noki is rebuilding his custom Portable 64 laptop around original Commodore 64 hardware instead of Raspberry Pi emulation. A new video series outlines the process, including modifications to the original motherboard, a keyboard deep-clean, and sparky power bank mishaps.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+      "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Anton Shilov",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T23:20:28+00:00",
+      "summary": "Trump believes that export restrictions on advanced processors not only stimulates China to gain semiconductor independence, but could spark World War III.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+      "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
+      "url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Kunal Khullar",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T18:25:00+00:00",
+      "summary": "MSI's budget-friendly gaming laptop combines a 144 Hz Full HD display, Ryzen 7 processor, and Nvidia RTX 5070 graphics.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync",
+      "title": "Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser",
+      "url": "https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Andrew Heinzman",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T17:58:07+00:00",
+      "summary": "Bookworm, an open-source browser-based app, turns PDFs, EPUBs, and more into 3D books with rich lighting and animations. It supports annotations, multi-device syncing, and works offline without an account. Users can also self-host Bookworm, though the official web-based version stores data in the browser, not in a server.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing",
+      "title": "'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cables",
+      "url": "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Jhet Borja",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T17:35:00+00:00",
+      "summary": "Roughly Here is a website that uses the latency between your browser and the 50+ public servers it sends requests to in order to get an estimated area.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
+      "title": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Mark Tyson",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T17:10:13+00:00",
+      "summary": "Luxury yachts are increasingly targeted by cyber attackers, say reports.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
+      "title": "Popular torrent site EZTV hijacked with Windows malware",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Andrew Heinzman",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T16:21:19+00:00",
+      "summary": "Torrent site EZTV has been compromised, with magnet and .torrent links swapped for malicious .zip files carrying a Windows executable. TorrentFreak found 498 of 500 listings affected, including 'Game of Thrones' torrents dating back to 2016.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
+      "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Mark Tyson",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T16:05:00+00:00",
+      "summary": "Japan’s word of the year 2026 is 'gyurareru,' internet slang that describes a person who has been made redundant by AI.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/monitors/gaming-monitors/acer-nitro-xz340ckr-34-inch-wuhd-dual-mode-gaming-monitor-review",
+      "title": "Acer Nitro XZ340CKR 34-inch WUHD dual-mode gaming monitor review: Extra-fine pixel density with speedy performance",
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/acer-nitro-xz340ckr-34-inch-wuhd-dual-mode-gaming-monitor-review",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Christian Eberle",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T16:00:00+00:00",
+      "summary": "Acer’s 34-inch Ultra-wide Nitro XZ340CKR is a 5120 x 2160 pixel VA panel that runs at 180 Hz. It can also do 360 Hz at 2560 x 1080 with HDR10, Adaptive-Sync, and wide gamut color. It delivers premium game performance for a surprisingly low price.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/video-games/playstation/ps5-homebrew-unlocks-displayport-output-on-the-front-usb-c-port-native-payload-lets-users-add-custom-adapters-beyond-vr-headsets",
+      "title": "PS5 homebrew unlocks DisplayPort output on the front USB-C port",
+      "url": "https://www.tomshardware.com/video-games/playstation/ps5-homebrew-unlocks-displayport-output-on-the-front-usb-c-port-native-payload-lets-users-add-custom-adapters-beyond-vr-headsets",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Jhet Borja",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T15:40:00+00:00",
+      "summary": "The PS5 only allows certain devices to negotiate DisplayPort communication on the front USB-C port; this homebrew lets users add devices to that list.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+      "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
+      "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Anton Shilov",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T15:20:00+00:00",
+      "summary": "Not the first in the world, but one of the first platforms from a renowned maker to feature MCIO and MXIO connectors to route 192 PCIe 6.0 lanes.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
+      "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI",
+      "url": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Jowi Morales",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "summary": "This is u/wewillmakeitnow's next handheld console project after the PS4 Slim.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
+      "title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell",
+      "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Mark Tyson",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T14:35:00+00:00",
+      "summary": "The leaked Windows 3.1 source code includes jokes and gossip about Donald Turmp, BillG, Gaben and Elvis.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
+      "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7",
+      "url": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Kunal Khullar",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T14:20:00+00:00",
+      "summary": "A Geekbench 7 submission shows Sony's console running Windows 11, with its AMD GPU delivering a Vulkan score just shy of the RTX 4060's average.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+      "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Anton Shilov",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T14:00:00+00:00",
+      "summary": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
+      "title": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve",
+      "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Mark Tyson",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T13:12:08+00:00",
+      "summary": "On Christmas Eve, Ukraine sent two ground drones to rescue four civilians from the dangerous ‘kill zone’ near the front lines held against Russian forces.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
+      "title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays",
+      "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Stewart Bendle",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T13:00:00+00:00",
+      "summary": "The best gaming laptop deals available over the holiday season. Nvidia graphics solutions and a choice of AMD or Intel-based CPUs.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+      "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Shane Downing",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T12:40:00+00:00",
+      "summary": "MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm AI accelerator that has been tested on FPGAs.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
+      "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement",
+      "url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Shane Downing",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T12:20:00+00:00",
+      "summary": "WinPOPBit 1.1 patches Windows 11 to boot on AMD’s Athlon 64 and Intel’s Core 2 Duo by emulating CPU instructions they lack.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident",
+      "title": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables",
+      "url": "https://www.tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Jowi Morales",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T12:00:00+00:00",
+      "summary": "The seafarer claimed to have \"intimate knowledge\" of the Russian shadow vessel that reportedly planned to conduct the attack.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
+      "title": "Developer packs entire bootable Linux and Doom into a 4.1MB PNG image",
+      "url": "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Zhiye Liu",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T11:40:00+00:00",
+      "summary": "Dope OS packs Linux and Doom into PNG and GIF images that boot in a web browser once the file is renamed to .html.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+      "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Bruno Ferreira",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T11:20:00+00:00",
+      "summary": "Game dev shows off a neural path tracing renderer running a full scene at 60 FPS on an RTX 4070 — studio creating custom game engine with neutral networks for shading",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram",
+      "title": "DOS95 operating system runs vintage DOS, Windows 3.1, and classic Mac applications natively on both old and modern PCs",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.tomshardware.com/feeds/all",
+        "name": "Bruno Ferreira",
+        "feed_title": "Latest from Tom's Hardware"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-27T11:00:00+00:00",
+      "summary": "DOS95 operating system runs vintage DOS, Windows, and Mac applications natively on both old and modern PCs — custom kernel and operating system comes with built-in Wine and Executer 2000 needs only a 486DX2 and 32 MB of RAM",
       "lang": "en"
     },
     {
       "id": "rss:https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
-      "title": "Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC – complete liquid-cooled Micro-ATX rig with 32GB DDR5, 1TB SSD and 20-Core Intel Core Ultra 7 260K",
+      "title": "Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC",
       "url": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
       "platform": "rss",
       "source": {
@@ -385,7 +776,7 @@
     },
     {
       "id": "rss:https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
-      "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
+      "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD",
       "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
       "platform": "rss",
       "source": {
@@ -419,7 +810,7 @@
     },
     {
       "id": "rss:https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
-      "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle – speedy Ryzen 7 7800X3D CPU, 32GB V-Color DDR5-6000, and quality Asus TUF X870E motherboard at a discount",
+      "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle",
       "url": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
       "platform": "rss",
       "source": {
@@ -453,7 +844,7 @@
     },
     {
       "id": "rss:https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price",
-      "title": "Samsung’s 32-inch Odyssey G8 240Hz 4K QD-OLED gaming monitor is a ridiculous 38% ($420) off– upgrade your monitor to the premium G80SH OLED for only $679, an all-time low price",
+      "title": "Samsung’s 32-inch Odyssey G8 240Hz 4K QD-OLED gaming monitor is a ridiculous 38% ($420) off",
       "url": "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price",
       "platform": "rss",
       "source": {
@@ -470,7 +861,7 @@
     },
     {
       "id": "rss:https://www.tomshardware.com/peripherals/docking-stations-hubs/9-in-1-blu-ray-hub-hits-kickstarter-for-usd59-has-a-built-in-phone-charger-burns-100gb-bdxl-and-100-year-m-discs",
-      "title": "9-in-1 Blu-ray hub hits Kickstarter for $59, has a built-in phone charger — burns 100GB BDXL and 100-year M-Discs",
+      "title": "9-in-1 Blu-ray hub hits Kickstarter for $59, has a built-in phone charger",
       "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/9-in-1-blu-ray-hub-hits-kickstarter-for-usd59-has-a-built-in-phone-charger-burns-100gb-bdxl-and-100-year-m-discs",
       "platform": "rss",
       "source": {
@@ -483,397 +874,6 @@
       "views": null,
       "published_at": "2026-12-26T15:00:00+00:00",
       "summary": "This 9-in-1 hub will let you burn CDs, DVDs, and Blu-ray discs while charging your phone and transferring files to your device.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
-      "title": "macOS 27 runs natively on a Raspberry Pi 5 with a single command",
-      "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Andrew Heinzman",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-26T14:30:00+00:00",
-      "summary": "A duo of open-source tools, called Project Malum and Pectin, can install and run macOS 27.2.1 directly on a Raspberry Pi 5, Compute Module 5 (IO Board), or Pi 500+ through kernelcache translation and a custom Metal graphics driver.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-      "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Shane Downing",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-26T14:00:00+00:00",
-      "summary": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
-      "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Anton Shilov",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-26T13:30:00+00:00",
-      "summary": "Companies that exceed rare earth quotas by over 30% face shutdowns in China as CCP tightens regulations.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/3d-printing/score-a-bambu-lab-3d-printer-before-the-year-is-out-with-these-holiday-sale-discounts-starting-from-usd199-popular-models-like-the-p1s-and-a1-mini-on-sale-with-up-to-35-percent-off-consumables-while-stock-lasts",
-      "title": "Score a Bambu Lab 3D printer before the year is out with these holiday sale discounts, starting from $199",
-      "url": "https://www.tomshardware.com/3d-printing/score-a-bambu-lab-3d-printer-before-the-year-is-out-with-these-holiday-sale-discounts-starting-from-usd199-popular-models-like-the-p1s-and-a1-mini-on-sale-with-up-to-35-percent-off-consumables-while-stock-lasts",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Ben Stockton",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-26T13:00:00+00:00",
-      "summary": "With 2026 nearly over, you've still got time to pick up a Bambu Lab 3D printer before the new year at a discounted price, with printers starting from $199.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
-      "title": "New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter",
-      "url": "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-26T12:40:00+00:00",
-      "summary": "This cartridge lets you load up your music library into a microSD card to play your favorite tunes on the retro handheld.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
-      "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’",
-      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Shane Downing",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-26T12:15:00+00:00",
-      "summary": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
-      "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod",
-      "url": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Mark Tyson",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-26T11:50:00+00:00",
-      "summary": "New verbose Windows 11 tool shows 'everything happening behind it, from the power button to the desktop and back again, on a real boot log.'",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds",
-      "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds",
-      "url": "https://www.tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-26T11:25:00+00:00",
-      "summary": "The Faster Startup Version mod cuts some of the game's unnecessary loading features to reduce loading time by more than 20 seconds.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
-      "title": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy",
-      "url": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Mark Tyson",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-26T11:00:00+00:00",
-      "summary": "Firmware developers have enabled a whole new level of 3D printer benchmarking after they shared the code to run classic PC games like Doom 3, Quake III, and Diablo with Hellfire on their 3D printer’s SoC and built-in screen.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message",
-      "title": "Battery-free holiday card lights up 21 Charlieplexed LEDs using only your phone's NFC",
-      "url": "https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Bruno Ferreira",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-26T10:30:00+00:00",
-      "summary": "Holiday card with 21 LED blinkenlights powers up with only NFC scanning — complete with customized digital message",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters",
-      "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make",
-      "url": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Mark Tyson",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-25T15:28:06+00:00",
-      "summary": "Tech Ingredients democratizes drone defense with a homemade drone killer that costs around $270 in total to put together.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals",
-      "title": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
-      "url": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Mark Tyson",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-25T15:00:00+00:00",
-      "summary": "Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here's a list of the best discounts from retailers including UK outlets such as Amazon, Currys, Argos, Very, and more.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
-      "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
-      "url": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Zhiye Liu",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-25T15:00:00+00:00",
-      "summary": "The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the existing competition?",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
-      "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-25T14:30:00+00:00",
-      "summary": "Inzai City residents are suing the private company that approved the project, arguing that these are factories and shouldn't be placed near homes.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-      "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Mark Tyson",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-25T14:00:00+00:00",
-      "summary": "Iconic blank media mogul Maxell has taken to social media to cheer a reported boom in the sales of CDs and DVDs, which are as much as 47% up according to a large UK charity.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
-      "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jhet Borja",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-25T13:29:07+00:00",
-      "summary": "xQc rips off an upcoming Steam game using Claude and has the original game's indie developer \"disappointed and stressed out\"",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
-      "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Shane Downing",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-25T13:00:00+00:00",
-      "summary": "Ampixa Labs has fit its open-source sanoTTS text-to-speech model, all 8,979 parameters of it, into one 2,795-byte QR code.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
-      "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
-      "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Jowi Morales",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-25T12:37:27+00:00",
-      "summary": "President Trump said that the bill would hurt the U.S. economy.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
-      "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Shane Downing",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-25T12:30:00+00:00",
-      "summary": "A lawsuit alleges that Cerebras’ wafer-scale AI chips wear out far faster than its IPO filings represented.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
-      "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads",
-      "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Zhiye Liu",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-25T12:00:00+00:00",
-      "summary": "One Reddit user took apart a used AMD Radeon VII from eBay and found factory plastic film still on its thermal pads.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
-      "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted",
-      "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Mark Tyson",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-25T11:44:57+00:00",
-      "summary": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
-      "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator",
-      "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Chandraveer Mathur",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-25T11:30:00+00:00",
-      "summary": "Windows Notepad and Paint now demand a Microsoft 365 subscription in addition to being a signed-in user",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
-      "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions",
-      "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.tomshardware.com/feeds/all",
-        "name": "Chandraveer Mathur",
-        "feed_title": "Latest from Tom's Hardware"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-24T21:30:00+00:00",
-      "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
       "lang": "en"
     },
     {
@@ -945,9 +945,28 @@
         "hn_url": "https://news.ycombinator.com/item?id=51036170"
       },
       "duration_sec": null,
-      "views": 1281,
-      "comments": 756,
+      "views": 1285,
+      "comments": 758,
       "published_at": "2026-12-24T11:33:09+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51073598",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51073598",
+        "name": "acossta",
+        "hn_url": "https://news.ycombinator.com/item?id=51073598"
+      },
+      "duration_sec": null,
+      "views": 407,
+      "comments": 321,
+      "published_at": "2026-12-27T13:29:24+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -1041,7 +1060,7 @@
       },
       "duration_sec": null,
       "views": 42,
-      "comments": 17,
+      "comments": 18,
       "published_at": "2026-12-24T22:32:10+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -1154,7 +1173,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=51069581"
       },
       "duration_sec": null,
-      "views": 23,
+      "views": 24,
       "comments": 23,
       "published_at": "2026-12-27T02:36:47+00:00",
       "summary": "",

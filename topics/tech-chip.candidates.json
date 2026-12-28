@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-12-27T10:01:21.404144+00:00",
+  "fetched_at": "2026-12-28T11:05:36.509022+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -11,12 +11,12 @@
     "SemiAnalysis（半导体深度）": 10,
     "EE Times": 10,
     "HN · TSMC": 3,
-    "HN · Nvidia": 10,
+    "HN · Nvidia": 11,
     "HN · semiconductor": 2,
     "HN · 电子信息与芯片": 0
   },
   "subtopics": [],
-  "total": 34,
+  "total": 35,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -189,6 +189,23 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
+      "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
+      "url": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Ron Honig",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-28T09:15:42+00:00",
+      "summary": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure. The post From Silicon Fabs to AI Factories: Moore&#8217;s Law and the Economics of Capital Replacement appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
       "title": "What Do You Want to Build This Holiday?",
       "url": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
@@ -342,23 +359,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure/",
-      "title": "Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure",
-      "url": "https://www.eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "EE Times",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-22T19:41:22+00:00",
-      "summary": "Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion. The post Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
       "id": "hn:50938564",
       "title": "TSMC confirms new $22.6B fab in Texas for 2nm",
       "url": "https://www.reuters.com/world/asia-pacific/tsmc-confirms-new-226-billion-factory-texas-2026-12-16/",
@@ -427,9 +427,28 @@
         "hn_url": "https://news.ycombinator.com/item?id=51036170"
       },
       "duration_sec": null,
-      "views": 1281,
-      "comments": 756,
+      "views": 1285,
+      "comments": 758,
       "published_at": "2026-12-24T11:33:09+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51073598",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51073598",
+        "name": "acossta",
+        "hn_url": "https://news.ycombinator.com/item?id=51073598"
+      },
+      "duration_sec": null,
+      "views": 407,
+      "comments": 321,
+      "published_at": "2026-12-27T13:29:24+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
@@ -523,7 +542,7 @@
       },
       "duration_sec": null,
       "views": 42,
-      "comments": 17,
+      "comments": 18,
       "published_at": "2026-12-24T22:32:10+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
