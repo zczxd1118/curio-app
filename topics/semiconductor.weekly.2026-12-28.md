@@ -1,47 +1,45 @@
 # Curio · AI 算力 / 半导体 · 2026-12-28
 
-> 今日 1 条头条 + 5 条备选
+> 今日 1 条头条 + 4 条备选
 
-_今天最重要的信号是 Nvidia 从卖芯片转向做前沿模型公司，同时 DeepSeek 传出 2500 亿美元 IPO 估值——算力与模型层的边界正在重画。另一条线是 Google 给 Gemini 加密码学护栏，说明大厂开始把安全约束写进模型发布流程。_
+_今天最重要的信号是 Nvidia 宣布要做 frontier model 公司，从卖芯片转向卖模型和算力租赁，直接和 OpenAI、AWS 竞争。另一条是 DeepSeek 传出 2500 亿美元 IPO 估值、2 月前递表，中国大模型资产开始进入公开市场定价阶段。AI 编程工具侧，Claude 新增 Saved Logins，Agent 开始接管浏览器登录态。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Nvidia 宣布转型前沿模型公司：从卖 GPU 到出租算力、监控芯片数十年
+### 1. Nvidia 宣布转型 frontier model 公司：出租 AI 硬件、监控芯片数十年，直接对标 OpenAI 与 AWS
 
-**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _theanonymousone_
+**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _Anton Shilov_
 
-Jensen Huang 在 12 月 24 日公开表示 Nvidia 将成为前沿 AI 模型公司，并计划把 AI 硬件出租、对芯片做数十年监控。Tom's Hardware 补充称其目标是获取经常性收入，同时与 AWS、OpenAI 等客户竞争。这不是一次产品发布，而是商业模式的重构。
+Jensen Huang 在最新表态中把 Nvidia 的定位从芯片供应商改成 frontier model 公司，计划把 AI 硬件出租并长期监控芯片运行。这意味着 Nvidia 要同时做模型、算力和云服务，和它最大的客户们正面竞争。对开发者来说，未来模型 API 的供给方可能多一个 Nvidia。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Jensen Huang 公开表态 Nvidia 将成为 frontier AI model company | 模型自研是防御性动作还是真实战略，尚未有产品级证据 |
-| Nvidia 计划出租 AI 硬件并对芯片做长期监控以获取经常性收入 | 出租硬件与监控芯片的商业模式细节未公开，收入模型不明 |
-| 该定位将使其与 AWS、OpenAI 等现有客户直接竞争 | 与 OpenAI、AWS 的客户关系是否会因此恶化尚属未知 |
-| Nvidia 已加入 Frontier Model Forum，与 SpaceXSI 同批 | AA- 评级下调是否与转型叙事有关，目前只是时间巧合 |
-| S&P 于 12 月 22 日将 Nvidia 评级下调至 AA- |  |
+| Nvidia 官方确认将转型为 frontier model 公司，不再只卖芯片 | 模型能力能否进入第一梯队尚未验证，目前只有 Nemotron 系列小模型 |
+| 计划出租 AI 硬件，并对芯片进行长达数十年的运行监控 | 出租硬件与监控芯片的商业模式细节未公布，定价和 SLA 不明 |
+| 目标是与 AWS、OpenAI 等云和模型厂商竞争 | 与 OpenAI、AWS 的客户关系可能因此恶化，客户是否继续采购存疑 |
+| Jensen Huang 称此举瞄准大规模 recurring revenue | 监管层是否允许芯片厂商同时做模型和云服务，尚无表态 |
+| Nvidia 已加入 Frontier Model Forum，与 SpaceXSI 同批 |  |
 
 **📖 主编点评**
 
-你如果做 Agent 项目，应该把 Nvidia 从“纯算力供应商”重新归类为潜在模型竞争者。短期看，Nvidia 自研模型可能带来更便宜的推理 API；中期看，它和 OpenAI 的关系会变紧张，选型时别把单一供应商当长期假设。
+你如果做 Agent 项目，值得把 Nvidia 的模型 API 加入候选清单，尤其是 Nemotron 小模型在本地推理上的性价比。但别急着迁移，等它公布出租硬件的定价和 SLA 再判断。
 
-📺 [打开原文](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
+📺 [打开原文](https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers)
 
 ---
 
 ## 📋 备选阅读
 
-- [Nvidia AI 芯片占全球 EUV 产能 6–9%，2023 年仅为 1%](https://epoch.ai/data-insights/nvidia-euv-capacity-share) —— Epoch AI 数据洞察，用 EUV 产能占比量化 Nvidia 对先进制程的挤占，数字硬但篇幅短。
+- [Nvidia 的 AI 芯片占用全球 6–9% 的 EUV 产能，2023 年只有 1%](https://epoch.ai/data-insights/nvidia-euv-capacity-share) —— Epoch AI 的数据洞察，用 EUV 产能占比量化 Nvidia 对先进制程的挤占，数字比观点更有说服力。
   _acossta_
-- [MiniMax 用中国 EDA 工具设计 55nm AI 加速器，称能效达 RTX Pro 6000 的 7.86 倍](https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas) —— 模型参与芯片设计的新案例，但只在 FPGA 上验证过，数字需打折看。
-  _Shane Downing_
-- [Nvidia Nemotron Dory2.0 4B：循环 4B 模型对标 Gemma 4 26B、Qwen 3.6 35B](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF) —— 小参数循环架构的实测对标，适合关注推理优化的人，但缺独立复现。
+- [Nvidia Nemotron Dory2.0 4B：循环 4B 模型对标 Gemma 4 26B、Qwen 3.6 35B](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF) —— 4B 参数靠循环结构打到 26B 级别，本地推理玩家值得试，但只有 GGUF 权重、评测细节少。
   _nateb2022_
-- [Trump 警告芯片出口限制可能刺激中国攻台、触发第三次世界大战](https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress) —— 政策风险信号，与 TechCrunch 同题报道重复，选 Tom's Hardware 版本。
-  _Anton Shilov_
-- [Asus 服务器主板取消板载 PCIe 插槽，改用铜缆走 192 条 PCIe 6.0 lane](https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead) —— 服务器互连的工程细节，对硬件方向读者有价值，但离你的 Agent 项目较远。
-  _Anton Shilov_
+- [MiniMax 的 M4 模型用 7 个国产 EDA 工具设计出 55nm AI 加速器](https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas) —— 声称能效是 RTX Pro 6000 的 7.86 倍，但只在 FPGA 上跑过，55nm 制程也落后，属于概念验证。
+  _Shane Downing_
+- [Trump 警告芯片出口法案可能让中国攻台“不可避免”](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/) —— 出口管制法案的政治博弈，影响台积电产能预期，但属于政策噪音，短期不改变工程决策。
+  _Anthony Ha_
 
 ---
 

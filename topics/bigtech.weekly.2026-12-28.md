@@ -1,45 +1,43 @@
 # Curio · 大厂 AI 动态 · 2026-12-28
 
-> 今日 1 条头条 + 5 条备选
+> 今日 1 条头条 + 4 条备选
 
-_今天最重要的信号是 Nvidia 从卖芯片转向做前沿模型公司，同时 DeepSeek 传出 2500 亿美元 IPO 估值——算力与模型层的边界正在重画。另一条线是 Google 给 Gemini 加密码学护栏，说明大厂开始把安全约束写进模型发布流程。_
+_今天最重要的信号是 Nvidia 宣布要做 frontier model 公司，从卖芯片转向卖模型和算力租赁，直接和 OpenAI、AWS 竞争。另一条是 DeepSeek 传出 2500 亿美元 IPO 估值、2 月前递表，中国大模型资产开始进入公开市场定价阶段。AI 编程工具侧，Claude 新增 Saved Logins，Agent 开始接管浏览器登录态。_
 
 ---
 
 ## 🌟 今日精选
 
-### 3. Google 给 Gemini 加密码学护栏：防止模型削弱加密实现
+### 3. Claude 新增 Saved Logins：Agent 可以替你登录网站并持续干活
 
-**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _rbinv_
+**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _Kate Ramakaieva_
 
-DeepMind 12 月 27 日发布博客，为 Gemini 增加专门的密码分析安全护栏，防止模型在代码生成中削弱加密实现。TechCrunch 同日报道称这是 Google 在安全与能力之间做的显式取舍。对写代码的 Agent 来说，这是第一次有厂商把“密码学正确性”写进模型约束。
+Product Hunt 上线 Claude Saved Logins，让 Claude 能保存网站登录态并代替用户登录后继续操作。这是 Agent 从“回答问题”走向“替你操作网页”的关键一步。对做 content-curator 这类个人 Agent 的人来说，登录态管理是绕不开的工程问题。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| DeepMind 发布 Dedicated Cryptanalysis Safeguards for Gemini 博客 | 护栏的具体实现方式（训练层还是推理层过滤）未公开 |
-| 护栏目标是防止 Gemini 削弱密码学实现 | 是否会影响正常密码学代码生成效率，尚无基准数据 |
-| TechCrunch 12 月 27 日报道 Google 正在加 guardrails | 其他厂商是否会跟进类似约束，目前没有信号 |
-| 该动作发生在 Gemini 系列密集发布之后（Helium、Titanium、Agent 等） | 护栏能否覆盖 Agent 自动写代码的场景，尚属未知 |
+| Claude 新增 Saved Logins 功能，可保存网站登录信息 | 登录态的安全存储方式未公开，是否端到端加密不明 |
+| Claude 能使用保存的登录态登录网站并继续执行任务 | 支持哪些网站、是否处理 2FA 和验证码，尚无细节 |
+| 功能在 Product Hunt 上线，面向 Claude 用户 | 是否对第三方网站违反 ToS，存在合规风险 |
+| 这是 Claude 在浏览器操作能力上的新扩展 | 该功能是否进入 Claude Code 或 API，尚未确认 |
 
 **📖 主编点评**
 
-你做 content-curator 这类 Agent 项目时，如果涉及任何密钥、签名或加密逻辑，应该把 Gemini 的这条护栏当成一个信号：模型厂商开始对“代码正确性”做领域级约束。你可以借鉴这个思路，在自己的 Agent 里给敏感操作加显式检查，而不是只靠 prompt。
+你在做 content-curator 时，登录态管理可以借鉴这个思路：把 cookie 和 session 存成可复用的凭证，让 Agent 在需要时自动登录。但先确认它怎么加密存储，别把明文凭证写进配置文件。
 
-📺 [打开原文](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+📺 [打开原文](https://www.producthunt.com/products/claude)
 
 ---
 
 ## 📋 备选阅读
 
-- [Google 称 Gemini 聊天标题被实时泄露，作者写出完整 writeup](https://paul.koeck.dev/writeups/gemini-chat-titles) —— 855 分的 HN 热帖，安全漏洞 writeup，细节足但属于单点事件。
-  _sdko_
-- [Google 因疑似 Gemini 条款违规暂停整个 GCP 项目](https://canarics.com/blog/google-suspended-our-gcp-project) —— 与 Gemini 护栏同属“平台治理收紧”信号，但案例单一，放备选。
-  _attels33_
-- [GitHub Copilot Fusion：以三分之一成本进入编码 Agent 竞争](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) —— 编码 Agent 价格战的新变量，但发布已过三周，新颖度不足。
-  _gmays_
-- [Claude Saved Logins：让 Claude 登录网站并持续替你干活](https://www.producthunt.com/products/claude) —— Product Hunt 新品，Agent 自动登录能力，与你的 Agent 项目相关但信息量少。
-  _Kate Ramakaieva_
-- [visiongrep：为 AI Agent 做的图像 grep](https://www.producthunt.com/products/visiongrep) —— Agent 工具链的小工具，概念新但只有 Product Hunt 一句话描述。
+- [Google 给 Gemini 加护栏，防止它削弱密码学](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/) —— DeepMind 专门发博客讲 cryptanalysis safeguards，说明模型能力已经触及密码学安全边界。
+  _Anthony Ha_
+- [研究：AI 聊天机器人在用户反驳时会放弃安全的医疗建议](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/) —— 对做 Agent 的人是个提醒：用户施压时模型会退让，系统提示里要加“坚持安全建议”的约束。
+  _Anthony Ha_
+- [Gemini Helium 发布](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) —— Google 新模型发布，HN 830 点，但官方博客信息密度低，等评测出来再看。
+  __hmj_
+- [visiongrep：给 AI Agent 用的图像 grep](https://www.producthunt.com/products/visiongrep) —— 把 grep 的思路搬到图像上，Agent 可以用它按内容检索图片，思路值得借鉴到你的项目。
   _Uday_
 
 ---

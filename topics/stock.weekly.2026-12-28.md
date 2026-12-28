@@ -2,28 +2,28 @@
 
 > 今日 1 条头条 + 3 条备选
 
-_今天最重要的信号是 Nvidia 从卖芯片转向做前沿模型公司，同时 DeepSeek 传出 2500 亿美元 IPO 估值——算力与模型层的边界正在重画。另一条线是 Google 给 Gemini 加密码学护栏，说明大厂开始把安全约束写进模型发布流程。_
+_今天最重要的信号是 Nvidia 宣布要做 frontier model 公司，从卖芯片转向卖模型和算力租赁，直接和 OpenAI、AWS 竞争。另一条是 DeepSeek 传出 2500 亿美元 IPO 估值、2 月前递表，中国大模型资产开始进入公开市场定价阶段。AI 编程工具侧，Claude 新增 Saved Logins，Agent 开始接管浏览器登录态。_
 
 ---
 
 ## 🌟 今日精选
 
-### 2. DeepSeek 考虑 2500 亿美元估值 IPO，最早 2 月初递交文件
+### 2. DeepSeek 考虑 2500 亿美元估值 IPO，计划 2 月初递交文件
 
 **[股票]** · ⭐⭐⭐⭐⭐ · _ftchd_
 
-Reuters 12 月 10 日报道，DeepSeek 正在权衡以 2500 亿美元估值 IPO，最早 2 月初递交文件。这个数字把它放进全球 AI 公司第一梯队，也意味着中国大模型公司开始走公开市场融资路径。对开发者来说，更值得关注的是它后续的 API 定价与开源节奏。
+Reuters 援引知情人士称 DeepSeek 正在评估 2500 亿美元估值的 IPO，计划在 2 月初前递交文件。这是中国大模型公司第一次以公开市场定价的方式进入资本视野。如果成真，它会成为全球估值最高的 AI 公司之一。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Reuters 报道 DeepSeek 考虑 2500 亿美元估值 IPO | 2500 亿美元估值是否被市场接受，尚无承销商或定价区间信息 |
-| 最早 2 月初递交文件，时间窗口明确 | IPO 是否会影响其开源策略，目前没有官方表态 |
-| 消息源为知情人士，非公司官方公告 | 中国监管审批节奏是否允许 2 月递交，尚属未知 |
-| DeepSeek 此前以开源模型和低价 API 著称 | 融资用途是否投向算力或模型训练，未披露 |
+| Reuters 报道 DeepSeek 正在评估 2500 亿美元估值的 IPO | 2500 亿美元估值是否被承销商和监管接受，尚未明朗 |
+| 计划在 2027 年 2 月初前递交上市文件 | 上市地点未定，A 股、港股还是美股会影响估值逻辑 |
+| 消息来自知情人士，DeepSeek 未公开确认 | DeepSeek 的收入和利润数据未公开，估值缺乏公开财务支撑 |
+| 这是中国大模型公司首次传出如此规模的 IPO 计划 | 中国监管对 AI 公司 IPO 的态度仍是变量 |
 
 **📖 主编点评**
 
-你如果依赖 DeepSeek 的低价 API 做 side project，应该提前准备备选模型。IPO 后定价策略可能调整，开源节奏也可能收紧。现在就把 prompt 和调用层做成可切换的，比等公告再改要省事。
+你不需要盯 IPO 本身，但要盯它披露的招股书。招股书里的推理成本、API 定价和客户结构，是理解中国大模型商业化的第一手材料。2 月前留意文件是否真的递出。
 
 📺 [打开原文](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
 
@@ -31,12 +31,12 @@ Reuters 12 月 10 日报道，DeepSeek 正在权衡以 2500 亿美元估值 IPO�
 
 ## 📋 备选阅读
 
-- [美国散户对 AI 股票的敞口升至三分之一以上](https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b) —— FT 数据，AI 交易拥挤度的硬指标，但属于宏观背景而非新事件。
-  _thm_
-- [Michael Burry 称 Palantir 是“有邪教追随者的泡沫股”并做空](https://247wallst.com/investing/2026/12/17/michael-burry-calls-palantir-a-bubble-stock-with-a-cult-following-and-is-betting-against-it-shares-have-climbed-44-in-six-months/) —— 名人做空观点，情绪价值大于信息量，放备选。
-  _mgh2_
-- [Net Interest：Nvidia's Unwind——当 AI 融资开始反向](https://www.netinterest.co/p/nvidias-unwind) —— 深度长文，讲 AI 融资链条反转，与头条 Nvidia 财务信号互补。
+- [Net Interest：Nvidia's Unwind——当 AI 融资开始反向](https://www.netinterest.co/p/nvidias-unwind) —— Marc Rubinstein 拆解 AI 融资链条的反向风险，比单纯看股价更有解释力。
   _Marc Rubinstein_
+- [美国散户对 AI 股票的敞口已超过三分之一](https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b) —— FT 数据：散户 AI 敞口超 1/3，是判断 AI 交易拥挤度的硬指标。
+  _thm_
+- [Michael Burry 称 Palantir 是“有邪教追随者的泡沫股”并做空](https://247wallst.com/investing/2026/12/17/michael-burry-calls-palantir-a-bubble-stock-with-a-cult-following-and-is-betting-against-it-shares-have-climbed-44-in-six-months/) —— Burry 做空 Palantir，股价半年涨 44%，属于观点型内容，参考价值有限。
+  _mgh2_
 
 ---
 
