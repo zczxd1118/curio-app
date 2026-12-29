@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-28T11:05:31.247105+00:00",
+  "fetched_at": "2026-12-29T10:42:11.218608+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -15,11 +15,11 @@
     "HN · Federal Reserve": 0,
     "HN · inflation": 2,
     "HN · Tesla": 2,
-    "HN · finance": 10,
+    "HN · finance": 9,
     "HN · fed": 12
   },
   "subtopics": [],
-  "total": 56,
+  "total": 55,
   "items": [
     {
       "id": "rss:https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
@@ -703,25 +703,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50683882",
-      "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
-      "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50683882",
-        "name": "vismit2000",
-        "hn_url": "https://news.ycombinator.com/item?id=50683882"
-      },
-      "duration_sec": null,
-      "views": 72,
-      "comments": 66,
-      "published_at": "2026-11-29T00:57:07+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
       "id": "hn:50952722",
       "title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
       "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
@@ -855,6 +836,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:51094527",
+      "title": "Federal law enforcement is trying to unmask anonymous online critics of ICE",
+      "url": "https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51094527",
+        "name": "1659447091",
+        "hn_url": "https://news.ycombinator.com/item?id=51094527"
+      },
+      "duration_sec": null,
+      "views": 65,
+      "comments": 13,
+      "published_at": "2026-12-28T21:22:32+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
       "id": "hn:50867840",
       "title": "An offline computer fed through a webcam data diode",
       "url": "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html",
@@ -969,25 +969,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50685251",
-      "title": "Feds shut $6B Indiana lender in biggest bank failure in over two years",
-      "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50685251",
-        "name": "panny",
-        "hn_url": "https://news.ycombinator.com/item?id=50685251"
-      },
-      "duration_sec": null,
-      "views": 14,
-      "comments": 1,
-      "published_at": "2026-11-29T05:23:51+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
       "id": "hn:51014394",
       "title": "Ugly (but fast) dot product",
       "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
@@ -999,7 +980,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=51014394"
       },
       "duration_sec": null,
-      "views": 134,
+      "views": 135,
       "comments": 48,
       "published_at": "2026-12-22T21:57:43+00:00",
       "summary": "",

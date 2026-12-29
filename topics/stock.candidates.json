@@ -2,7 +2,7 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-28T11:05:21.509016+00:00",
+  "fetched_at": "2026-12-29T10:42:01.632473+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -10,7 +10,7 @@
   "source_stats": {
     "华尔街见闻 API": 0,
     "HN · stock market": 3,
-    "HN · IPO": 5,
+    "HN · IPO": 4,
     "HN · earnings": 0,
     "HN · Federal Reserve": 1,
     "Bilibili · 股票分析": 0,
@@ -18,7 +18,7 @@
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 29,
+  "total": 28,
   "items": [
     {
       "id": "hn:50987780",
@@ -111,25 +111,6 @@
       "views": 350,
       "comments": 10,
       "published_at": "2026-12-10T19:11:45+00:00",
-      "summary": "",
-      "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50678290",
-      "title": "iOS on iPod Nano",
-      "url": "https://github.com/nfzerox/iOSOniPodNano",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50678290",
-        "name": "msephton",
-        "hn_url": "https://news.ycombinator.com/item?id=50678290"
-      },
-      "duration_sec": null,
-      "views": 218,
-      "comments": 78,
-      "published_at": "2026-11-28T14:54:24+00:00",
       "summary": "",
       "matched_keyword": "IPO",
       "lang": "en"
