@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-29T10:42:11.218608+00:00",
+  "fetched_at": "2026-12-30T10:30:48.156636+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -12,14 +12,14 @@
     "Net Interest（金融行业深度）": 20,
     "华尔街见闻 API": 0,
     "arXiv q-fin（量化金融论文）": 0,
-    "HN · Federal Reserve": 0,
+    "HN · Federal Reserve": 1,
     "HN · inflation": 2,
     "HN · Tesla": 2,
     "HN · finance": 9,
     "HN · fed": 12
   },
   "subtopics": [],
-  "total": 55,
+  "total": 56,
   "items": [
     {
       "id": "rss:https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
@@ -532,6 +532,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:51018962",
+      "title": "Meta's Secretive Expansion into Alberta Deserves a Federal Investigation",
+      "url": "https://thewalrus.ca/meta-alberta-data-centre/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51018962",
+        "name": "emptybits",
+        "hn_url": "https://news.ycombinator.com/item?id=51018962"
+      },
+      "duration_sec": null,
+      "views": 13,
+      "comments": 0,
+      "published_at": "2026-12-23T05:57:52+00:00",
+      "summary": "",
+      "matched_keyword": "Federal Reserve",
+      "lang": "en"
+    },
+    {
       "id": "hn:50785433",
       "title": "US home prices: record highs in dollars, but not after inflation",
       "url": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
@@ -582,7 +601,7 @@
       },
       "duration_sec": null,
       "views": 56,
-      "comments": 48,
+      "comments": 50,
       "published_at": "2026-12-26T00:55:47+00:00",
       "summary": "",
       "matched_keyword": "Tesla",
@@ -798,25 +817,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50690625",
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50690625",
-        "name": "ryanedennis",
-        "hn_url": "https://news.ycombinator.com/item?id=50690625"
-      },
-      "duration_sec": null,
-      "views": 338,
-      "comments": 158,
-      "published_at": "2026-11-29T18:28:11+00:00",
-      "summary": "",
-      "matched_keyword": "fed",
-      "lang": "en"
-    },
-    {
       "id": "hn:50913292",
       "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
       "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
@@ -847,7 +847,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=51094527"
       },
       "duration_sec": null,
-      "views": 65,
+      "views": 69,
       "comments": 13,
       "published_at": "2026-12-28T21:22:32+00:00",
       "summary": "",
@@ -931,6 +931,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:51097277",
+      "title": "The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages",
+      "url": "https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51097277",
+        "name": "zdw",
+        "hn_url": "https://news.ycombinator.com/item?id=51097277"
+      },
+      "duration_sec": null,
+      "views": 24,
+      "comments": 3,
+      "published_at": "2026-12-29T00:58:12+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
       "id": "hn:51026455",
       "title": "Core inflation accelerated to a three-year high, Fed's preferred measure shows",
       "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
@@ -981,7 +1000,7 @@
       },
       "duration_sec": null,
       "views": 135,
-      "comments": 48,
+      "comments": 49,
       "published_at": "2026-12-22T21:57:43+00:00",
       "summary": "",
       "matched_keyword": "fed",
