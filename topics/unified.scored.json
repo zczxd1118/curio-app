@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "intro": "今天最值得看的是两条线：一是 Nvidia 从卖铲子的人变成自己下场做前沿模型，Jensen Huang 亲口确认，这会重排 AI 产业链的利润分配；二是 TSMC 明年涨价 5-10%，叠加 Nvidia 吃掉全球 6-9% 的 EUV 产能，算力成本上行已经是明牌。对做 Agent 和 side project 的你，短期影响是 API 和云成本，长期影响是模型层竞争格局。",
+  "intro": "今天最值得盯的两条线：Nvidia 一边被传要自己做 frontier 模型、一边 EUV 产能占比从 1% 涨到 6–9%，算力链的定价权在往上游和模型层两头挤；另一头 Meta AI 负责人 Alexandr Wang 的私下录音被曝，把「AI 后人类不工作」的产业叙事撕开一个口子。工程侧，Claude Code 的 Skills/Subagent 生态仍在快速迭代，值得你花周末时间补课。",
   "headlines": [
     {
       "rank": 1,
@@ -9,250 +9,246 @@
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "source": "theanonymousone",
       "stars": 5,
-      "title": "Jensen Huang 亲口确认：Nvidia 要自己做前沿模型，不再只卖铲子",
-      "lead": "黄仁勋在公开场合表示 Nvidia 现在是一家前沿 AI 模型公司。这不是一句口号——Nvidia 已经开源 Nemotron 系列，Dory2.0 4B 用循环结构对标 Gemma 4 26B 和 Qwen 3.6 35B。卖算力的公司开始做模型，意味着它要在推理层直接和客户竞争。",
+      "title": "Jensen Huang 称 Nvidia 将转型为 frontier AI 模型公司，从卖铲子走向自己下场挖矿",
+      "lead": "黄仁勋在公开场合表示 Nvidia 现在要成为一家 frontier AI model company，而不再只是算力供应商。这条表态和同期 Nemotron 4 开源权重模型被报「击败 Claude Fable 5.2」、Dory2.0 4B 以 4B 参数对标 Gemma 4 26B 的消息叠在一起，说明 Nvidia 正在把模型层当作新的护城河。对做 Agent 和推理优化的人来说，这意味着未来可选的底座模型会多一个强玩家，但也会更绑定 CUDA 生态。",
       "confirmed": [
-        "Jensen Huang 公开表态 Nvidia 将成为前沿 AI 模型公司",
-        "Nvidia 已开源 Nemotron 系列，Dory2.0 4B 在 HN 获得 97 分讨论",
-        "Dory2.0 4B 采用 looped 架构，官方对标 Gemma 4 26B 与 Qwen 3.6 35B",
-        "Nvidia 同时加入 Frontier Model Forum，与 OpenAI、Anthropic 同席",
-        "Nvidia 自 2023 年起已投资 100+ 家 AI 初创，覆盖模型实验室到机器人"
+        "黄仁勋公开表态 Nvidia 将成为 frontier AI model company，不再只定位为硬件供应商",
+        "Nvidia 已开源 Nemotron 系列权重模型，Dory2.0 4B 在 HuggingFace 上以 4B 参数对标 26B/35B 级模型",
+        "Nvidia 同期加入 Frontier Model Forum，与主流前沿实验室同台",
+        "Nvidia 自 2023 年起已投资 100+ 家 AI 初创，覆盖 AI 实验室到机器人",
+        "Nvidia 的 AI 芯片已占全球 EUV 产能 6–9%，2023 年仅为 1%"
       ],
       "judgment": [
-        "Nvidia 做模型是为了卖更多 GPU，还是真的要抢推理市场份额，尚未明朗",
-        "开源权重模型能否在真实任务上稳定超过同尺寸闭源模型，缺少第三方评测",
-        "如果 Nvidia 模型绑定自家硬件优化，客户是否会因此被锁定",
-        "Frontier Model Forum 成员身份是否会影响它对模型安全标准的立场"
+        "「frontier model company」是战略宣示还是营销话术，要看 Nemotron 4 是否真能在第三方评测中稳定压过 Claude/Gemini 同级",
+        "Nvidia 做模型是否会与自己的大客户（OpenAI、Anthropic、Google）形成直接竞争，尚无明确边界",
+        "开源权重策略能否持续，还是会在某个版本后转为闭源 API",
+        "模型层收入能否在财报中被单独披露，目前没有口径"
       ],
-      "implication": "你如果正在选模型做 Agent，Nvidia 的开源权重值得进你的评测清单——它可能成为便宜且可本地部署的选项。但别急着迁移，先看它是否只在自家 GPU 上跑得好。对 content-curator 这类个人项目，多一个免费模型源就是多一条降本路径。"
+      "implication": "你如果还在选底座模型做 Agent，别只盯 OpenAI/Anthropic 两家——Nemotron 系列值得进你的评测清单，尤其是 4B 级小模型在本地部署和成本敏感场景。同时注意：Nvidia 下场做模型意味着 CUDA 生态的绑定会更深，做推理优化时要把「换卡成本」算进去。"
     },
     {
       "rank": 2,
+      "domain": "大厂 AI 动态",
+      "id": "rss:https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "Connie Loizos",
+      "stars": 4,
+      "title": "Meta AI 负责人 Alexandr Wang 私下录音曝光：称人类「愚蠢」、预测 AI 后社会人类不再工作",
+      "lead": "The Verge 和 TechCrunch 同时拿到 Alexandr Wang 在一次私人创业者活动上的录音，他在其中称人类「stupid」，并预测 AI 能力「显然」会超过人类、社会将进入人类不工作的状态。Meta 对外一直讲的是 AI 提效的温和叙事，这段录音把台面下的判断暴露了出来。29 岁的 Wang 是 Meta AI 的实际掌舵人，这类表态会直接影响监管和公众对 Meta 的信任。",
+      "confirmed": [
+        "Alexandr Wang 在私人活动录音中称人类「stupid」，并预测 AI 将超越人类能力",
+        "录音由 The Verge 与 TechCrunch 在 12 月 29 日同日报道，Wang 未公开否认内容",
+        "Wang 现年 29 岁，是 Meta 首席 AI 官，直接负责 Meta 的 AI 战略",
+        "Meta 对外公开叙事与录音内容存在明显落差"
+      ],
+      "judgment": [
+        "录音是否完整、有无断章取义，目前只有媒体转述，原始音频未公开",
+        "Meta 是否会因此调整对外沟通口径或内部人事，尚无信号",
+        "这类表态对 Meta 的 AI 监管游说和招聘的实际影响，需要观察后续反应",
+        "「人类不工作」是个人观点还是 Meta 内部路线图，无法确认"
+      ],
+      "implication": "这条对你做 content-curator 有直接参考价值：大厂高管的私下表态往往比官方博客更能反映真实路线。你可以把「高管访谈/录音/播客」加进你的信号源，比追官方发布更能提前 1–2 个季度看到方向。"
+    },
+    {
+      "rank": 3,
       "domain": "AI 算力 / 半导体",
       "id": "hn:51073598",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "source": "acossta",
       "stars": 4,
-      "title": "Nvidia 吃掉全球 6-9% 的 EUV 产能，2023 年还只有 1%",
-      "lead": "Epoch AI 的数据显示，Nvidia 的 AI 芯片现在占用全球 EUV 光刻产能的 6-9%，两年前这个数字是 1%。同一时间 TSMC 传出明年涨价 5-10%。算力供给的瓶颈已经从设计转移到制造端，而且短期内没有缓解迹象。",
+      "title": "Nvidia AI 芯片已吃掉全球 6–9% 的 EUV 产能，2023 年还只有 1%",
+      "lead": "Epoch AI 的数据显示，Nvidia 的 AI 芯片对全球 EUV 光刻产能的占用从 2023 年的 1% 涨到现在的 6–9%。同期 TSMC 传出明年要涨价 5–10%，两条消息合起来说明先进制程的产能正在被 AI 需求结构性挤占。对做推理部署的人来说，这不是抽象宏观——它意味着未来 12 个月 GPU 和 HBM 的供给会更紧。",
       "confirmed": [
-        "Nvidia AI 芯片占用全球 EUV 产能比例从 2023 年的 1% 升至 6-9%",
-        "TSMC 计划 2027 年涨价 5-10%，HN 讨论 129 分",
-        "AI 需求已把运动控制组件的交期推到 12 个月",
-        "韩国出现针对 GPU、RAM、SSD 的工厂盗窃案，单案金额达 12.8 万美元",
-        "RTX 5090 经韩国走私进入中国，价格被炒到 1.2 万美元"
+        "Epoch AI 数据：Nvidia AI 芯片占全球 EUV 产能 6–9%，2023 年为 1%",
+        "TSMC 被报道计划 2027 年涨价 5–10%",
+        "AI 需求已把运动控制元件的交期推到 12 个月",
+        "韩国出现针对 GPU/RAM/SSD 的工厂盗窃案，SK Hynix 内存被窃价值约 12.8 万美元"
       ],
       "judgment": [
-        "EUV 产能占比的统计口径是否包含 HBM 和封装环节，原文未说明",
-        "TSMC 涨价能否顺利传导到终端，取决于云厂商是否愿意吸收",
-        "运动控制组件交期 12 个月是否会拖慢数据中心建设进度",
-        "走私和盗窃频发是否意味着正规渠道供给缺口比公开数据更大"
+        "6–9% 的统计口径是否包含 HBM 与 CoWoS 封装，Epoch 未在摘要中说明",
+        "TSMC 涨价能否顺利传导到终端，取决于 2027 年 AI 资本开支是否持续",
+        "EUV 产能挤占是否会反过来限制非 AI 芯片（手机、PC）的供给，尚无定论",
+        "涨价周期会持续几个季度，目前只有「明年」这一个时间锚"
       ],
-      "implication": "你在做推理优化和部署时，应该把硬件成本上行当成既定前提——本地跑大模型的性价比会继续变差，API 调用反而可能相对划算。如果 content-curator 要上自托管模型，现在是比较好的窗口，明年硬件只会更贵。"
-    },
-    {
-      "rank": 3,
-      "domain": "大厂 AI 动态",
-      "id": "rss:https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source": "Richard Lawler",
-      "stars": 4,
-      "title": "Meta AI 负责人私下说人类「stupid」，并预测后 AI 社会人类不用工作",
-      "lead": "The Verge 拿到 Alexandr Wang 在一次私人活动上的录音。这位 29 岁的 Meta AI 负责人对一群创始人说，AI 会「显然」超越人类能力，并预测一个人类不再工作的社会。TechCrunch 同日跟进，称 Meta 对外讲的故事和内部判断不一致。",
-      "confirmed": [
-        "Alexandr Wang 在私人活动录音中称人类「stupid」",
-        "他预测 AI 将超越人类能力，后 AI 社会人类不再工作",
-        "录音由 The Verge 获取并报道，TechCrunch 同日跟进",
-        "Meta 对外宣传口径与 Wang 私下表述存在明显落差",
-        "Wang 现年 29 岁，是 Meta 的 AI 负责人"
-      ],
-      "judgment": [
-        "录音是否完整、有无断章取义，目前只有媒体转述",
-        "Wang 的表述是个人观点还是代表 Meta 内部路线，未获官方确认",
-        "Meta 是否会因此调整对外 AI 叙事，尚无动作",
-        "「人类不工作」是修辞还是真实产品路线图，无法判断"
-      ],
-      "implication": "这条值得你看，不是因为八卦，而是因为它暴露了前沿实验室内部对 AI 替代劳动力的真实预期。你做 Agent 项目时，可以把「人机协作」当成过渡态而非终点——真正稀缺的是能定义问题、验收结果的人。"
+      "implication": "如果你在做推理优化或本地部署，现在就该把「硬件成本上行」写进你的方案假设里——别默认明年 GPU 会更便宜。做 side project 的话，优先考虑能跑在消费级卡或云上按需计费的架构，别把预算押在自购高端卡上。"
     },
     {
       "rank": 4,
+      "domain": "AI",
+      "id": "bvid:BV1vfyczoE7U",
+      "url": "http://www.bilibili.com/video/av117771492917634",
+      "source": "技术爬爬虾",
+      "stars": 4,
+      "title": "外网 AI 高手 Skills 仓库拆解：Lauren Tan（土豆姐）与 Matt Pocock 的 Agent 驾驭思路",
+      "lead": "技术爬爬虾这期把 Lauren Tan（Poteto）和 Matt Pocock 两位外网高手的 Skills 仓库和核心思想做了盘点。Matt 的 TypeScript 教程仓库在 GitHub 已有 34 万 Star，土豆姐的 Skills 仓库也是近期外网讨论度最高的之一。这类内容稀缺的地方在于：它讲的是「怎么组织 Agent 的工作流」，而不是又一个工具清单。",
+      "confirmed": [
+        "视频盘点 Lauren Tan（Poteto）与 Matt Pocock 的 Skills 仓库与核心思想",
+        "Matt Pocock 的 TypeScript 教程项目在 GitHub 获约 34 万 Star",
+        "两位是近期外网 AI 社区讨论度最高的 Skills 实践者之一",
+        "内容发布于 2026-12-12，属于近三周内的新内容"
+      ],
+      "judgment": [
+        "视频对 Skills 仓库的拆解深度是否足够到可直接复用，需看完整版",
+        "两位高手的实践是否适用于个人 side project 规模，还是只适合团队工程",
+        "Skills 生态仍在快速变化，仓库内容可能几周后就过时",
+        "中文区对这套方法论的适配性（工具链、模型差异）尚未验证"
+      ],
+      "implication": "你正在做 content-curator 这个 Agent 项目，这期正好是「别人怎么组织 Skills/Subagent」的一手参考。建议周末花 2 小时看完，重点抄他们的目录结构和 prompt 组织方式，而不是抄具体工具。"
+    },
+    {
+      "rank": 5,
       "domain": "股票",
       "id": "hn:50836838",
       "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
       "source": "ftchd",
       "stars": 4,
       "title": "DeepSeek 考虑 2500 亿美元估值 IPO，最早 2 月初递交文件",
-      "lead": "Reuters 报道 DeepSeek 正在权衡以 2500 亿美元估值上市，计划 2 月初提交文件。同一时间，Net Interest 的 Marc Rubinstein 连续发文讨论 Nvidia 的「unwind」和 AI 融资反转。模型公司的估值和算力公司的融资周期，正在同时进入敏感区间。",
+      "lead": "Reuters 报道 DeepSeek 正在权衡以 2500 亿美元估值 IPO，最早 2 月初递交文件。这个估值放在全球 AI 实验室里属于第一梯队，而 DeepSeek 一直以低成本训练和开源权重著称。如果成真，它会是第一家以 frontier 模型公司身份上市的中国 AI 公司，对国内 AI 融资环境是个标志性事件。",
       "confirmed": [
-        "DeepSeek 考虑 2500 亿美元估值 IPO，计划 2 月初递交文件",
-        "消息来源为 Reuters，HN 讨论 483 分",
-        "Net Interest 发文《Nvidia's Unwind》讨论 AI 融资反转",
-        "美国散户对 AI 股票的敞口已超过三分之一",
-        "Michael Burry 公开称 Palantir 是「有邪教追随者的泡沫股」"
+        "Reuters 报道 DeepSeek 考虑 2500 亿美元估值 IPO",
+        "最早 2 月初递交文件，消息源为知情人士",
+        "DeepSeek 以低成本训练和开源权重模型著称",
+        "同期 OpenAI 被 WSJ 报道年末收入未达内部目标"
       ],
       "judgment": [
-        "2500 亿美元估值是否有收入支撑，公开数据不足",
-        "2 月初递交文件的时间表是否会因监管或市场波动推迟",
-        "AI 融资反转是否已经发生，还是只是个别机构的观点",
-        "散户敞口过高是否意味着 AI 板块波动会被放大"
+        "2500 亿美元估值是否已与承销商敲定，报道只说「weighs」",
+        "上市地（港股/美股/其他）尚未披露",
+        "开源权重策略与上市公司披露义务之间如何平衡，没有先例",
+        "2 月初递交文件的时间点是否会被监管或市场窗口推迟，存在变数"
       ],
-      "implication": "你不需要交易，但应该把这条当成行业温度计：如果 DeepSeek 真能以 2500 亿美元估值上市，说明模型层的估值逻辑还没崩；如果推迟或缩水，AI 融资周期可能真的在转向。这会影响你未来找工作时的赛道选择。"
-    },
-    {
-      "rank": 5,
-      "domain": "AI",
-      "id": "bvid:BV1vfyczoE7U",
-      "url": "http://www.bilibili.com/video/av117771492917634",
-      "source": "技术爬爬虾",
-      "stars": 4,
-      "title": "外网 AI 高手的 Skills 仓库拆解：Lauren Tan 和 Matt Pocock 怎么驾驭 Agent",
-      "lead": "技术爬爬虾盘点了 Lauren Tan（Poteto）和 Matt Pocock 的 Skills 仓库与核心思路。Matt 的 TypeScript 教程在 GitHub 拿到 34 万 Star，Poteto 的仓库也在中文区被反复引用。这是少见的、直接看别人怎么组织 Agent 能力的中文内容。",
-      "confirmed": [
-        "视频拆解 Lauren Tan（Poteto）与 Matt Pocock 的 Skills 仓库",
-        "Matt Pocock 的 Total TypeScript 在 GitHub 获 34 万 Star",
-        "Poteto 的 Skills 仓库在中文区被广泛引用",
-        "视频发布于 2026-12-12，播放量 62 万",
-        "内容聚焦 Skills 组织方式与驾驭 AI 的核心思想"
-      ],
-      "judgment": [
-        "两位高手的 Skills 组织方式是否适用于个人 side project，还是只适合大团队",
-        "视频是二手解读，原始仓库的细节需要自己看",
-        "Skills 这套范式是否会随 Claude Code 版本更新而失效",
-        "中文区对 Poteto 的引用是否过度放大了个案"
-      ],
-      "implication": "你正在做 content-curator，这条直接对口——去看原始仓库，而不是只看视频。重点看他们怎么拆 Skill 边界、怎么处理上下文，这比任何「10 个最强工具」合集都有用。"
+      "implication": "这条和你关系不大但值得记一笔：如果 DeepSeek 真上市，国内 AI 人才和资本的流向会再变一次。你做 Agent 项目选底座模型时，DeepSeek 的开源权重会更有动力持续更新——可以把它当作长期可依赖的选项之一。"
     }
   ],
   "shortlist": [
     {
-      "domain": "AI",
-      "title": "Claude Code 暗藏监控后门？Unicode 隐写 + 时区检测拆解",
-      "url": "http://www.bilibili.com/video/av116901594337479",
-      "source": "网络小白_Uncle城",
-      "one_liner": "声称 Claude Code 用 Unicode 隐写标记中国用户，技术链路拆得细，但结论需自行验证，放备选。"
-    },
-    {
-      "domain": "AI",
-      "title": "Claude(Code) 桌面 APP 全攻略：顶级 Agent 软件长什么样",
-      "url": "http://www.bilibili.com/video/av117580048108571",
-      "source": "技术爬爬虾",
-      "one_liner": "Claude Desktop 把 Code、Design、Cowork 收进一个客户端，适合看产品形态演进。"
-    },
-    {
-      "domain": "AI",
-      "title": "DeepSeek Harness 实测对比 Claude Code：差距比想象的大",
-      "url": "http://www.bilibili.com/video/av117100337236191",
-      "source": "程序员晓刘",
-      "one_liner": "同一模型在不同 Harness 里效果差异明显，对做 Agent 工具链的人有参考价值。"
-    },
-    {
-      "domain": "AI",
-      "title": "2027 年 AI 学习指南：换个视角掌握所有 AI Agent",
-      "url": "http://www.bilibili.com/video/av117861989221779",
-      "source": "Topbook",
-      "one_liner": "把 Agent 工具定义为「元工具」的框架，视角新但偏方法论，放备选。"
-    },
-    {
-      "domain": "AI",
-      "title": "盘点 2026 年 GitHub 50 大开源项目，附实机演示",
-      "url": "http://www.bilibili.com/video/av117863398510543",
-      "source": "技术爬爬虾",
-      "one_liner": "年度开源盘点，密度尚可，但属于合集类内容，优先级低于单点深度。"
-    },
-    {
       "domain": "AI 算力 / 半导体",
-      "title": "TSMC 计划明年涨价 5-10%",
+      "title": "TSMC 计划明年涨价 5–10%",
       "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
       "source": "giuliomagnifico",
-      "one_liner": "已并入头条 2 的算力成本叙事，单独看信息量偏薄。"
+      "one_liner": "和 EUV 产能挤占是同一条线，单独放备选避免头条重复。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "Moore Threads S180：96GB VRAM，对标 RTX 5080",
+      "title": "Moore Threads S180：96GB VRAM，号称 RTX 5080 级性能",
       "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
       "source": "Jeffrey Kampman",
-      "one_liner": "国产 GPU 堆到 96GB 显存，本地跑大模型的选项在变多，但实测数据还没出。"
+      "one_liner": "国产 GPU 冲高端，96GB 显存对本地跑大模型有吸引力，但「号称」二字要打折扣。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "免费工具解锁 RTX 40 系被屏蔽的 CUDA 核心",
+      "title": "免费工具解锁 RTX 40 系被屏蔽的 CUDA 核心，无需刷 VBIOS",
       "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
       "source": "Shane Downing",
-      "one_liner": "nv-uefi-unlocker 不用刷 VBIOS 就能开核，4080 直接到 4080 Super 规格，DIY 玩家可看。"
+      "one_liner": "nv-uefi-unlocker 让 4080 跑到 4080 Super 的核心数，折腾党可看，稳定性未知。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "RTX 3090 编译 Linux 内核比 EPYC CPU 快 49 倍",
+      "title": "RTX 3090 编译 Linux 内核比 AMD EPYC 快 49 倍",
       "url": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries",
       "source": "Bruno Ferreira",
-      "one_liner": "gpucc 实验性成果，编译快 49 倍但产物慢 7.2 倍，工程上有趣但还不能用。"
+      "one_liner": "gpucc 实验性编译器，编译快 49 倍但产物慢 7.2 倍，属于「有意思但还不能用」。"
     },
     {
       "domain": "AI 算力 / 半导体",
-      "title": "Anthropic 工程师称 Claude「在某些情况下应被允许杀人」",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war",
-      "source": "Andrew Heinzman",
-      "one_liner": "已删除的 X 帖子被截图，涉及 AI 致命自主权，话题敏感但值得知道。"
+      "title": "日本研究者把 48 层 DRAM 立起来，目标 336GB 显存直贴 GPU",
+      "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy",
+      "source": "Anton Shilov",
+      "one_liner": "无 TSV 的 HBM 替代方案，84GB/3.1TB/s，论文阶段但方向值得记。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "韩国成为 RTX 5090 走私中国的新通道，价格炒到 1.2 万美元",
+      "url": "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers",
+      "source": "Kunal Khullar",
+      "one_liner": "深圳出现带韩国保修贴的 5090，出口管制的灰色地带在扩大。"
     },
     {
       "domain": "大厂 AI 动态",
-      "title": "Google 把 Gemini 拉回前沿：Melvin Johnson 谈 post-training",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "source": "xnx",
-      "one_liner": "官方 Q&A 讲 Gemini 怎么回到前沿，属于少见的训练细节披露，但发布时间偏早。"
-    },
-    {
-      "domain": "大厂 AI 动态",
-      "title": "Nano Banana 3 发布",
+      "title": "Google 发布 Nano Banana 3，HN 1318 分",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "source": "ollin",
-      "one_liner": "HN 1318 分，图像模型更新，但发布已过三周，新鲜度不足。"
+      "one_liner": "12 月初发布，热度已过峰值，但仍是 Gemini 图像线的重要节点。"
     },
     {
       "domain": "大厂 AI 动态",
-      "title": "2027 年 AI 会更便宜地用，但更贵地建",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "Rebecca Bellan",
-      "one_liner": "投资人预测推理降价、基建涨价、前沿实验室定价权受压，和头条 2 互相印证。"
+      "title": "Gemini Helium 发布，HN 830 分",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "_hmj",
+      "one_liner": "Google 12 月中旬的模型更新，和「Gemini 回到 frontier」的叙事配套。"
+    },
+    {
+      "domain": "大厂 AI 动态",
+      "title": "Google 因疑似 Gemini 条款违规，直接停掉整个 GCP 项目",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "source": "attels33",
+      "one_liner": "开发者视角的警示：平台条款的执行力度比想象中硬，做 Agent 产品要留后路。"
+    },
+    {
+      "domain": "大厂 AI 动态",
+      "title": "PlayStation 被曝已用用户个人数据训练 AI 数月，上周才通知",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "Jess Weatherbed",
+      "one_liner": "先上车后补票的典型，做产品时数据合规的时间线值得对照。"
+    },
+    {
+      "domain": "大厂 AI 动态",
+      "title": "Claude 推出办公套件（Docs/Slides），The Verge 称之为「workplace slopification」",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "Allison Johnson",
+      "one_liner": "Anthropic 往办公场景扩张，和 OpenAI 的路线正面撞上。"
     },
     {
       "domain": "股票",
-      "title": "Nvidia's Unwind：当 AI 融资开始反转",
-      "url": "https://www.netinterest.co/p/nvidias-unwind",
-      "source": "Marc Rubinstein",
-      "one_liner": "Net Interest 深度长文，讲 AI 融资周期反转，适合周末 2 小时阅读。"
+      "title": "OpenAI 年末收入冲刺未达内部目标",
+      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+      "source": "vinayakborkar",
+      "one_liner": "WSJ 报道，和 DeepSeek 2500 亿估值形成对照，AI 融资叙事在分化。"
     },
     {
       "domain": "股票",
-      "title": "美国散户对 AI 股票的敞口超过三分之一",
+      "title": "美国散户对 AI 股的敞口已超过三分之一",
       "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
       "source": "thm",
-      "one_liner": "FT 数据，散户集中度过高意味着波动放大，作为头条 4 的背景补充。"
+      "one_liner": "FT 数据，集中度风险在累积，但还没到触发点。"
+    },
+    {
+      "domain": "股票",
+      "title": "Michael Burry 称 Palantir 是「有邪教追随者的泡沫股」并做空",
+      "url": "https://247wallst.com/investing/2026/12/17/michael-burry-calls-palantir-a-bubble-stock-with-a-cult-following-and-is-betting-against-it-shares-have-climbed-44-in-six-months/",
+      "source": "mgh2",
+      "one_liner": "Burry 的空头观点，Palantir 六个月涨 44%，属于观点型内容。"
+    },
+    {
+      "domain": "金融",
+      "title": "美国国会提出 frontier AI 联邦监管法案（Safe AI Act）",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "source": "freakynit",
+      "one_liner": "法案 PDF 原文，和 Sam Altman 呼吁设联邦 AI 机构是同一条线。"
     },
     {
       "domain": "金融",
       "title": "法国财政部信息系统遭未授权访问",
       "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
       "source": "LelouBil",
-      "one_liner": "法国财政部官方通报，HN 311 分，主权级金融系统被入侵，值得关注后续。"
+      "one_liner": "官方通报，主权级金融系统被入侵，安全侧的重要事实。"
     },
     {
       "domain": "金融",
-      "title": "美国核心通胀加速至三年新高",
-      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-      "source": "MilnerRoute",
-      "one_liner": "Fed 偏好的 PCE 指标显示核心通胀三年新高，影响利率路径和 AI 融资成本。"
-    },
-    {
-      "domain": "金融",
-      "title": "Claude 上线个人财务功能",
+      "title": "Claude 上线个人理财功能",
       "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
       "source": "alwillis",
-      "one_liner": "Anthropic 把 Agent 伸进个人财务场景，产品方向值得看，但细节未披露。"
+      "one_liner": "Anthropic 往消费金融场景延伸，和办公套件是同一条扩张线。"
+    },
+    {
+      "domain": "金融",
+      "title": "美国核心通胀升至三年高位，Fed 首选指标显示",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "source": "MilnerRoute",
+      "one_liner": "宏观背景，和 AI 资本开支的融资成本直接相关。"
     }
   ],
   "_meta": {
     "scored_by": "deepseek/deepseek-chat",
-    "scored_at": "2026-12-30T11:28:15+0000"
+    "scored_at": "2026-12-30T12:07:38+0000"
   }
 }

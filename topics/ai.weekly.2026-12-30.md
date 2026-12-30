@@ -1,47 +1,33 @@
 # Curio · AI · 2026-12-30
 
-> 今日 1 条头条 + 5 条备选
+> 今日 1 条头条 + 0 条备选
 
-_今天最值得看的是两条线：一是 Nvidia 从卖铲子的人变成自己下场做前沿模型，Jensen Huang 亲口确认，这会重排 AI 产业链的利润分配；二是 TSMC 明年涨价 5-10%，叠加 Nvidia 吃掉全球 6-9% 的 EUV 产能，算力成本上行已经是明牌。对做 Agent 和 side project 的你，短期影响是 API 和云成本，长期影响是模型层竞争格局。_
+_今天最值得盯的两条线：Nvidia 一边被传要自己做 frontier 模型、一边 EUV 产能占比从 1% 涨到 6–9%，算力链的定价权在往上游和模型层两头挤；另一头 Meta AI 负责人 Alexandr Wang 的私下录音被曝，把「AI 后人类不工作」的产业叙事撕开一个口子。工程侧，Claude Code 的 Skills/Subagent 生态仍在快速迭代，值得你花周末时间补课。_
 
 ---
 
 ## 🌟 今日精选
 
-### 5. 外网 AI 高手的 Skills 仓库拆解：Lauren Tan 和 Matt Pocock 怎么驾驭 Agent
+### 4. 外网 AI 高手 Skills 仓库拆解：Lauren Tan（土豆姐）与 Matt Pocock 的 Agent 驾驭思路
 
 **[AI]** · ⭐⭐⭐⭐ · _技术爬爬虾_
 
-技术爬爬虾盘点了 Lauren Tan（Poteto）和 Matt Pocock 的 Skills 仓库与核心思路。Matt 的 TypeScript 教程在 GitHub 拿到 34 万 Star，Poteto 的仓库也在中文区被反复引用。这是少见的、直接看别人怎么组织 Agent 能力的中文内容。
+技术爬爬虾这期把 Lauren Tan（Poteto）和 Matt Pocock 两位外网高手的 Skills 仓库和核心思想做了盘点。Matt 的 TypeScript 教程仓库在 GitHub 已有 34 万 Star，土豆姐的 Skills 仓库也是近期外网讨论度最高的之一。这类内容稀缺的地方在于：它讲的是「怎么组织 Agent 的工作流」，而不是又一个工具清单。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 视频拆解 Lauren Tan（Poteto）与 Matt Pocock 的 Skills 仓库 | 两位高手的 Skills 组织方式是否适用于个人 side project，还是只适合大团队 |
-| Matt Pocock 的 Total TypeScript 在 GitHub 获 34 万 Star | 视频是二手解读，原始仓库的细节需要自己看 |
-| Poteto 的 Skills 仓库在中文区被广泛引用 | Skills 这套范式是否会随 Claude Code 版本更新而失效 |
-| 视频发布于 2026-12-12，播放量 62 万 | 中文区对 Poteto 的引用是否过度放大了个案 |
-| 内容聚焦 Skills 组织方式与驾驭 AI 的核心思想 |  |
+| 视频盘点 Lauren Tan（Poteto）与 Matt Pocock 的 Skills 仓库与核心思想 | 视频对 Skills 仓库的拆解深度是否足够到可直接复用，需看完整版 |
+| Matt Pocock 的 TypeScript 教程项目在 GitHub 获约 34 万 Star | 两位高手的实践是否适用于个人 side project 规模，还是只适合团队工程 |
+| 两位是近期外网 AI 社区讨论度最高的 Skills 实践者之一 | Skills 生态仍在快速变化，仓库内容可能几周后就过时 |
+| 内容发布于 2026-12-12，属于近三周内的新内容 | 中文区对这套方法论的适配性（工具链、模型差异）尚未验证 |
 
 **📖 主编点评**
 
-你正在做 content-curator，这条直接对口——去看原始仓库，而不是只看视频。重点看他们怎么拆 Skill 边界、怎么处理上下文，这比任何「10 个最强工具」合集都有用。
+你正在做 content-curator 这个 Agent 项目，这期正好是「别人怎么组织 Skills/Subagent」的一手参考。建议周末花 2 小时看完，重点抄他们的目录结构和 prompt 组织方式，而不是抄具体工具。
 
 📺 [打开原文](http://www.bilibili.com/video/av117771492917634)
 
 ---
-
-## 📋 备选阅读
-
-- [Claude Code 暗藏监控后门？Unicode 隐写 + 时区检测拆解](http://www.bilibili.com/video/av116901594337479) —— 声称 Claude Code 用 Unicode 隐写标记中国用户，技术链路拆得细，但结论需自行验证，放备选。
-  _网络小白_Uncle城_
-- [Claude(Code) 桌面 APP 全攻略：顶级 Agent 软件长什么样](http://www.bilibili.com/video/av117580048108571) —— Claude Desktop 把 Code、Design、Cowork 收进一个客户端，适合看产品形态演进。
-  _技术爬爬虾_
-- [DeepSeek Harness 实测对比 Claude Code：差距比想象的大](http://www.bilibili.com/video/av117100337236191) —— 同一模型在不同 Harness 里效果差异明显，对做 Agent 工具链的人有参考价值。
-  _程序员晓刘_
-- [2027 年 AI 学习指南：换个视角掌握所有 AI Agent](http://www.bilibili.com/video/av117861989221779) —— 把 Agent 工具定义为「元工具」的框架，视角新但偏方法论，放备选。
-  _Topbook_
-- [盘点 2026 年 GitHub 50 大开源项目，附实机演示](http://www.bilibili.com/video/av117863398510543) —— 年度开源盘点，密度尚可，但属于合集类内容，优先级低于单点深度。
-  _技术爬爬虾_
 
 ---
 
