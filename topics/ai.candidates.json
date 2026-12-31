@@ -2,7 +2,7 @@
   "domain": "AI",
   "domain_id": "ai",
   "topic_id": "default",
-  "fetched_at": "2026-12-30T10:29:37.251575+00:00",
+  "fetched_at": "2026-12-31T10:28:50.055048+00:00",
   "platforms": [
     "bilibili",
     "hackernews",
@@ -19,28 +19,79 @@
     "Andrej Karpathy Blog": 10,
     "ByteByteGo Newsletter": 20,
     "Hugging Face Papers": 0,
-    "arXiv cs.CL（自然语言）": 30,
+    "arXiv cs.CL（自然语言）": 0,
     "arXiv cs.LG（机器学习）": 0,
     "arXiv cs.AI（人工智能）": 0,
     "HN · Claude Code": 11,
     "HN · Cursor": 2,
-    "HN · AI agent": 12,
+    "HN · AI agent": 10,
     "HN · vibe coding": 8,
     "HN · GPT-5": 1,
     "HN · LLM benchmark": 0,
-    "HN · RAG": 1,
+    "HN · RAG": 2,
     "HN · MCP": 5,
     "HN · Anthropic": 50,
     "HN · Windsurf": 0,
-    "B站 · vibe coding": 99
+    "B站 · vibe coding": 98
   },
   "subtopics": [
     {
       "name": "default"
     }
   ],
-  "total": 406,
+  "total": 374,
   "items": [
+    {
+      "id": "rss:https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.latent.space/feed",
+        "name": "swyx .ai",
+        "feed_title": "Latent Space"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-31T06:33:49+00:00",
+      "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.latent.space/feed",
+        "name": "Basil Chatha",
+        "feed_title": "Latent Space"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-30T22:45:31+00:00",
+      "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://latent.space/p/ainews-gemini-4-breach/",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.latent.space/feed",
+        "name": "swyx .ai",
+        "feed_title": "Latent Space"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-30T10:40:07+00:00",
+      "summary": "December 29, 2026 — CFP closes tomorrow!",
+      "lang": "en"
+    },
     {
       "id": "rss:https://latent.space/p/dailygram/",
       "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
@@ -331,54 +382,20 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
-      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
-      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "id": "rss:https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
       "platform": "rss",
       "source": {
         "type": "rss",
-        "id": "https://www.latent.space/feed",
-        "name": "swyx .ai",
-        "feed_title": "Latent Space"
+        "id": "https://simonwillison.net/atom/everything/",
+        "name": "Simon Willison's Weblog",
+        "feed_title": "Simon Willison's Weblog"
       },
       "duration_sec": null,
       "views": null,
-      "published_at": "2026-12-17T08:45:17+00:00",
-      "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://latent.space/p/dyno/",
-      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-      "url": "https://latent.space/p/dyno/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.latent.space/feed",
-        "name": "Latent.Space",
-        "feed_title": "Latent Space"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-17T02:22:56+00:00",
-      "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.latent.space/feed",
-        "name": "swyx .ai",
-        "feed_title": "Latent Space"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-16T05:10:37+00:00",
-      "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+      "published_at": "2026-12-30T12:44:22+00:00",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. &mdash; Helen Toner, responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics, gemini, google, generative-ai, ai, llms",
       "lang": "en"
     },
     {
@@ -872,23 +889,6 @@
       "views": null,
       "published_at": "2026-12-18T15:33:37+00:00",
       "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @hookimpl def actor_from_request(): return {\"id\": \"root\"} I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette --root Tags: datasette, uv",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "title": "Quoting Hang Xu",
-      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://simonwillison.net/atom/everything/",
-        "name": "Simon Willison's Weblog",
-        "feed_title": "Simon Willison's Weblog"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-18T08:03:51+00:00",
-      "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. &mdash; Hang Xu, with the perfect illustration of working with coding agents Tags: coding-agents, llms, ai, ...",
       "lang": "en"
     },
     {
@@ -2932,6 +2932,23 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
+      "title": "How DoorDash Uses a Transformer to Decide Which Stores We See First",
+      "url": "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://blog.bytebytego.com/feed",
+        "name": "ByteByteGo",
+        "feed_title": "ByteByteGo Newsletter"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-30T16:31:00+00:00",
+      "summary": "In this article, we&#8217;re going to look at how DoorDash developed its first Transformer for homepage store ranking.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more",
       "title": "How Meta’s Andromeda Evaluates More Than a Billion Ads per Second",
       "url": "https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more",
@@ -3255,533 +3272,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
-      "title": "How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training",
-      "url": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://blog.bytebytego.com/feed",
-        "name": "ByteByteGo",
-        "feed_title": "ByteByteGo Newsletter"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-01T16:30:38+00:00",
-      "summary": "In this article, we&#8217;ll try to understand the design behind this approach.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41478",
-      "title": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers",
-      "url": "https://arxiv.org/abs/2612.41478",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Hasini Jasthi, Chahat Raj, Anjishnu Mukherjee, Ziwei Zhu",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41478v1 Announce Type: new Abstract: Automatic speech recognition (ASR) works better for some speakers than for others, yet evaluations often pool non-native English speakers into one group or focus on a single accent. We investigate accent bias in English ASR across South and Southeast Asia. We evaluate and compare four systems, two open-source (Vosk and Meta) and two closed-source (Apple and Wispr), on 326 speakers reading the same passage, comprising 236 non-native speakers from se...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41493",
-      "title": "Compositional Gender Associations in Language Models",
-      "url": "https://arxiv.org/abs/2612.41493",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Haotian Ma",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41493v1 Announce Type: new Abstract: Gender association audits usually score cues in isolation, although the association expressed by a language model may depend on how cues are combined. We ask whether isolated cue effects suffice to predict the realized association in a joint context. We introduce Midpoint-to-Contrast (M2C), which separates cue-conditioned association from additive effects shared by matched texts and predicts their representation contrast from their midpoint. Across...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41495",
-      "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
-      "url": "https://arxiv.org/abs/2612.41495",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Rongguang Wang, Zheng Wang, Yewen Wang, Tao Sheng, Sujith Ravi, Dan Roth",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41495v1 Announce Type: new Abstract: Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates. Can LLM agents make these decisions effectively? We introduce AutoResearch-SQL to study this process from literature review through model evaluation. We evaluate proposals from 13 LLMs and compare six agents that train Gemma 4 12B under a budget of 384 GPU-hours per run. We measure trai...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41526",
-      "title": "Learned Rhythmic Transport for Compact Persian Poetic Meter Recognition",
-      "url": "https://arxiv.org/abs/2612.41526",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Kourosh Shahnazari",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41526v1 Announce Type: new Abstract: Recognizing Persian poetic meter from writing requires recovering regularities in syllable weight from a script that leaves many short vowels implicit. We present GeoMeter, a character-level classifier that learns a monotone phase coordinate and pools contextual features onto a fixed rhythmic grid. On 430,576 hemistichs labeled by Ganjoor, GeoMeter Large achieved 97.293% weighted F1 and 56.547% macro F1 with 296,637 parameters. Text-only ParsBERT a...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41561",
-      "title": "TurkicLex: A Lexical Knowledge Graph for the Turkic Languages",
-      "url": "https://arxiv.org/abs/2612.41561",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Sherzod Hakimov",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41561v1 Announce Type: new Abstract: We present TurkicLex, an open lexical knowledge graph for the Turkic languages. It combines 97 publicly available resources, such as Wiktionary, wordnets, bilingual dictionaries and cognate lists. Words are joined across sources and scripts, and a small set of rules adds concept links and translations between Turkic languages. The graph has 1.90 million entries in 32 Turkic varieties and 4.91 million translations from the sources. We test it in thr...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41598",
-      "title": "Predicting Annotators' Offensive Judgments Using Moral Profiles, Demographic, and In-Context Exemplars",
-      "url": "https://arxiv.org/abs/2612.41598",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Amir Homayounirad, Tong Wang, Catholijn M. Jonker, Luciano C. Siebert",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41598v1 Announce Type: new Abstract: Predicting offensiveness is inherently subjective: what one annotator finds offensive, another may not. Demographics have been tested as predictors of this variability with mixed success, and cross-cultural studies further link offensiveness to annotators' moral values. We test whether annotators' profiles help LMs predict individual offensiveness judgments, evaluating four prompt conditions (no profile, demographics, moral profile, both) at three ...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41622",
-      "title": "TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives",
-      "url": "https://arxiv.org/abs/2612.41622",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Nuoya Xiong, Aarti Singh",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41622v1 Announce Type: new Abstract: Aligning language models to multiple human preferences is essential for serving diverse user needs, as real-world applications often require balancing objectives such as helpfulness, safety, sentiment, and task performance. We study training-free max-min alignment, where existing expert models, each optimized for a different preference dimension, are leveraged at decoding time to generate responses that balance these objectives, especially the wors...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41667",
-      "title": "When and Why Gating Helps Attention",
-      "url": "https://arxiv.org/abs/2612.41667",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Chanuka Algama",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41667v1 Announce Type: new Abstract: In this version of the work, we compare a G1 position output gate against a learned sink logit in decoder-only Transformers. Both mechanisms lower held-out loss, but G1, with 8,224 extra parameters, does not bring any meaningful gain over the sink with only just 32 at this scale of 4.3M parameters. However, behind this small difference, our explorations revealed useful behaviours of G1. Much of what its gates depend on is the identity of the curren...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41716",
-      "title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
-      "url": "https://arxiv.org/abs/2612.41716",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Xingdi Yuan, Zhengyan Shi",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41716v1 Announce Type: new Abstract: Coding systems equipped with modern coding harnesses can delegate work to subagents. However, during task execution, developers have little visibility into whether delegation occurs or whether dividing the work actually saves time or money. We introduce Solo or Spawn (SoS), a small benchmark for evaluating delegation decisions across fifteen continuous integration (CI) repair tasks. We compare the strategies chosen by eight coding systems with two ...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41789",
-      "title": "Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2612.41789",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Chiwun Yang, Xiaoyu Li",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41789v1 Announce Type: new Abstract: Masked diffusion language models unmask multiple tokens per forward pass, yet parallel decoding breaks reasoning and code whenever coupled tokens commit simultaneously. Using the Efron-Stein interaction decomposition, we prove that parallel distortion equals to second order the energy of token groups whose latest-revealed members tie in the same round, and that merging rounds in time creates those exact spatial ties. On a switching-edge family with...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41823",
-      "title": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
-      "url": "https://arxiv.org/abs/2612.41823",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Qitao Tan, KL Navaneet, Joymallya Chakraborty, Kushal Kumar, Nicolas Dormont, Abhishek Dan, Vidit Bansal",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41823v1 Announce Type: new Abstract: Repeated greedy inference with a large language model need not return the same answer. Dynamic batching changes the order of non-associative floating-point reductions, and when the leading token candidates are nearly tied, the resulting perturbation can send a generation down a different path to a different final answer. This answer flipping is well documented but nearly invisible in aggregate accuracy, and the standard remedy, batch-invariant infe...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41841",
-      "title": "JSocialFact2: A Japanese Benchmark for Evaluating LLM Responses to Misinformation Using Real-World Social Media",
-      "url": "https://arxiv.org/abs/2612.41841",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Ryuhei Miyazato, Takayuki Semitsu, Daisuke Tanaka, Hideyuki Tachibana, Hirokazu Kiyomaru, Satoshi Sekine",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41841v1 Announce Type: new Abstract: Questions posed to chatbots do not always rest on accurate information. When a user asks for advice based on a misleading social media post, a chatbot that treats the post's claim as true risks reinforcing the user's misconception. We introduce JSocialFact2, a Japanese benchmark for evaluating how well large language models (LLMs) identify and correct misinformation underlying such questions. The benchmark comprises 190 newly constructed, human-ver...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41846",
-      "title": "EfficientEval: Cost-Aware Pre-Call Routing of Factuality Verifiers for Summary Evaluation",
-      "url": "https://arxiv.org/abs/2612.41846",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Zeyu Wang, Guanghua Wang, Kuan Huang, Xiao Li",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41846v1 Announce Type: new Abstract: Offline factuality verification checks each generated summary against its source, so per-summary latency accumulates across large collections. Automatic factuality verifiers differ substantially in accuracy, latency, and failure modes, yet evaluation pipelines typically rely on a single verifier or incur verification cost before deciding whether to escalate. We introduce EfficientEval, a cost-aware pre-call routing framework that selects exactly on...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41895",
-      "title": "EAR -- Explain and Rank: a criteria-based Reinforcement Learning pipeline for GEC Feedback Comment Generation",
-      "url": "https://arxiv.org/abs/2612.41895",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Alexey Sorokin, Regina Nasyrova",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41895v1 Announce Type: new Abstract: We propose EAR -- a reinforcement learning~(RL) pipeline for generating Grammatical Error Explanations (GEE). By developing a multi-criteria, prompt-based ranking reward, we implement a multistage RL process, comprising teacher distillation, rejection sampling and pairwise RL, applied to the Qwen3-4B-Instruct model. Our results show that the fine-tuned model outperforms both the teacher model and expert human annotations with a 60/40 win rate. Furt...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41898",
-      "title": "A language model for eliciting evidence and identifying core concerns in depression counselling",
-      "url": "https://arxiv.org/abs/2612.41898",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Jiaxiang Liu, Dixuan Zhang, Mengting Jia, Feng Guo, Wen Zhang, Yang Li, Zijie Meng, Jiayi Liu, Yusong Wang, Xijian Deng, Shangyang Li, Jiawei Du, Zuozhu Liu, Yonggui Yuan, Song Tong, Mingkun Xu",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41898v1 Announce Type: new Abstract: In depression counselling, clients often reveal their difficulties gradually. A language model may select an appropriate reply without recognising that the client's core concern is still unclear. We developed MindLoom, a language model that chooses whether to ask for clarification, pause, reflect what the client has said or offer a tentative explanation. Training used 126,529 supervised examples and 4,347 preference pairs. These included longitudin...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41951",
-      "title": "When Debiasing Changes the Answer: Context, Bias, and Culture in Japanese LLMs",
-      "url": "https://arxiv.org/abs/2612.41951",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Iffat Maab",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41951v1 Announce Type: new Abstract: A lower social-bias score does not necessarily indicate more reliable behavior, especially when a correct answer depends on contextual or culturally grounded evidence. We evaluate various Japanese-capable large language models under six inference-time reasoning and debiasing procedures on JBBQ and SOBACO. Our analysis separates ambiguous from disambiguated contexts, bias-focused from culture-focused items, and aggregate scores from the prediction c...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41959",
-      "title": "Beyond Global Thresholds: Token-Level Calibrated Adaptive Parallel Decoding for Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2612.41959",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Mingyu Cao, Liang He, Lingfei Qian, Yan Wang, Da Li, Xilu Wang, Lu Yin",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41959v1 Announce Type: new Abstract: Diffusion language models (DLMs) are a promising alternative to autoregressive models because they can generate multiple tokens in parallel. However, they remain slow in practice because inference requires many denoising steps. Recent methods accelerate inference by using a fixed confidence threshold to decide which tokens can be decoded in parallel. Such methods implicitly treat confidence as having the same meaning across different predicted toke...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.41996",
-      "title": "The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers",
-      "url": "https://arxiv.org/abs/2612.41996",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Shengyin Sun, Yiming Li, Xianzhi Yu, Ying Zhang, Weihua He, Yaoyuan Wang, Xing Li",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41996v1 Announce Type: new Abstract: Looped transformers apply shared layers repeatedly, exposing tentative predictions before the final pass. Loop-aware methods can overlap early drafts or screened copies with verification. Yet predicting earlier does not guarantee decoding faster. We compare four general-purpose methods with five loop-aware baselines across model families, math and code tasks, and serving loads. In each setting we tested, the fastest method uses a trained parallel d...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.42002",
-      "title": "Are Engrams in Large Language Models the Same?",
-      "url": "https://arxiv.org/abs/2612.42002",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Xiaoce Wang, Weihan Meng, Junxiao Yang, Han Zhong, Minlie Huang",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.42002v1 Announce Type: new Abstract: Many recent large language models have adopted conditional memory modules similar to DeepSeek's Engram. But do they play the same role across models? Their effects on reasoning differ sharply. Surprisingly, shuffling Engram entries leaves reasoning accuracy nearly unchanged on average, with moderate drops in both Qwen models and consistent gains for Hy4-Flash. This indicates that current LLMs with Engrams may not need correct Engram contents for re...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.42015",
-      "title": "A Leakage-Aware Benchmark for Native-Script Urdu SMS Spam Detection: Corpus, Evaluation Protocol and From-Scratch Neural Baselines",
-      "url": "https://arxiv.org/abs/2612.42015",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Arooj Hanif",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.42015v1 Announce Type: new Abstract: Short Message Service (SMS) spam is a persistent vector for financial fraud, yet automated filtering for Urdu, a morphologically rich, low-resource language written in a modified Perso-Arabic script, has been studied almost entirely in Roman Urdu. This paper opens the native-script setting with three contributions. First, we present a labelled corpus of Urdu-script SMS messages (2,273 collected messages, 1,571 exact-unique) together with a document...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.42031",
-      "title": "Ba-Lipi: How Much Do Language Models Lose When Sindhi Is Written in Roman Letters?",
-      "url": "https://arxiv.org/abs/2612.42031",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Ali Nawaz, Muqadas Fareed, Ameer Amanullah Sanjrani",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.42031v1 Announce Type: new Abstract: Sindhi is written in a Perso-Arabic script in print and is also typed in Roman letters. We did not find evaluations of language models on the second form for Sindhi. We build Ba-Lipi, a benchmark of 2,000 sentence-completion items in which the same sentence, with the same four candidate endings, is given in both scripts, and we score five open models of 2B to 4B parameters by the likelihood they assign to each ending. Across the five models, accura...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.42043",
-      "title": "Hy3DUniverse: Benchmarking Coding Agents for 3D Creation",
-      "url": "https://arxiv.org/abs/2612.42043",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Peizhong Gao, Fenghang Guo, Yifei Zhao, Muyu Liu, Yichi Liu, Yue Song, Yuhao Qu, Ziyi Wang, Chenxu Liu, Xuanlang Dai, Xiaokun Yuan, Wenxuan Zhao, Zihang Wang, Zilong Huang, Xu An, Minbin Huang, Dolly Deng, Yiting Chen, Cola Huang, Long Ling, Ximing Xing, Tianyi Bai, Xinyuan Wang, Zeno Zeng, Maxm Pan",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.42043v1 Announce Type: new Abstract: We introduce Hy3DUniverse to explore the current limits of 3D creation by coding agents. Across Blender, Three.js and Unreal Engine, the tasks cover Individual Assets, Scene Composition and Dynamic and Interactive Content. They draw on six capabilities, from modelling geometry to coordinating motion and responding to user input. For each task, we design views and actions that reveal whether the result meets its requirements. We develop a unified ev...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.42098",
-      "title": "SAFE: Selective Abstention and Fusion of Experts with LLM Reranking for Knowledge Graph Completion",
-      "url": "https://arxiv.org/abs/2612.42098",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Rui Yang, Shishi Tang, Zhipeng He, Yuxuan Li, Mengling Feng, Jianping Man, Yi Zhou",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.42098v1 Announce Type: new Abstract: Knowledge graph completion (KGC) models provide complementary structural and semantic evidence, yet their relative performance varies across datasets, relations, and prediction directions. \\rev{Large language model (LLM) reranking is a double-edged sword, promoting a buried correct answer on some queries and overwriting an already-correct top-ranked entity on others.} We propose SAFE (Selective Abstention and Fusion of Experts), a two-level informa...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.42120",
-      "title": "The Impact of Input Quality and Structure on Factual Accuracy in Neural Data-to-Text Generation from Complex Data",
-      "url": "https://arxiv.org/abs/2612.42120",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Barkavi Sundararajan",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.42120v1 Announce Type: new Abstract: Data-to-text generation produces natural language text from structured data, such as tables and event logs, and is used in accuracy-critical domains. Neural language models generate fluent text, but their output can contain hallucinations (factual errors): statements that the data does not support. The effect of input quality and structure on factual errors is less understood for inputs that are long, varied in their schema, or both. This thesis ke...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.42150",
-      "title": "Assessing Implicit Gender and Racial Biases Towards Professions in Large Language Models: An Empirical Investigation",
-      "url": "https://arxiv.org/abs/2612.42150",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Evan Chen, Run-Jun Zhan, Yan-Bai Lin, Hung-Han Wu, Hung-Hsuan Chen",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.42150v1 Announce Type: new Abstract: This study introduces a novel evaluation framework, distinct from prior methods that mostly use prompts in structured scenarios, to uncover implicit gender stereotypes and name-based racial associations exhibited by large language models (LLMs) when portraying professions. Our approach leverages free-form storytelling: we prompt LLMs to generate characters across various occupations, then infer gender from protagonist names and estimate name-based ...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.42193",
-      "title": "History-Dependent Event Attribution in Chinese Family Health Handoffs: A Paired Evaluation of Relational Lookup and Structured Indexing",
-      "url": "https://arxiv.org/abs/2612.42193",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Bing Wu, Ruiqi Gao",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.42193v1 Announce Type: new Abstract: A health summary can copy a measurement exactly and file it under the wrong person. We test this distinction in Chinese family health handoffs. In a 48-prompt pilot, a single word in the correction identified every intended person. We then constructed 24 fictional scenarios in which earlier messages connect an archive label to a person through up to three reversible mappings. Removing any required mapping leaves identical inputs with opposite answe...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.42199",
-      "title": "Misattributed Confidence Intervals in Cross-Lingual Medical Editing: A Within-Report Test of Evidence Selection and Verification",
-      "url": "https://arxiv.org/abs/2612.42199",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Bing Wu, Ruiqi Gao",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.42199v1 Announce Type: new Abstract: A confidence interval can appear verbatim in a trial report yet belong to the wrong outcome. We test how the numbers in a Chinese draft affect evidence selection and verification using 100 held-out English abstracts. Each report contributes two targets. We give each target its own interval or the other target's interval, then present each source sentence separately. Passing requires a supported edit given the matching sentence and deferral given th...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.42266",
-      "title": "Supervision Mechanisms in Implicit Chain-of-Thought: Targets, Allocation, and Space",
-      "url": "https://arxiv.org/abs/2612.42266",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Zhenglin Cai, Ju Zhang",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.42266v1 Announce Type: new Abstract: We study supervision mechanisms in implicit chain-of-thought models along three dimensions: the quantities to align (Targets), the updates to supervise directly (Allocation), and the dimension and directions of the alignment space (Space). Mathematical analysis reveals how different supervision targets organize reasoning errors: local update targets constrain discrepancies in individual state changes, whereas cumulative update targets aggregate the...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.42271",
-      "title": "Do Better Answers Make Better Learners? Testing a Path to Recursive Self-Improvement in Language Models",
-      "url": "https://arxiv.org/abs/2612.42271",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Lilian Xu, Bertrand Hassani",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.42271v1 Announce Type: new Abstract: When a language model studies its own answers, which gains carry forward? We tested a path to recursive self-improvement in synthetic worlds where we could check every premise. We compared studying selected conclusions (consolidation) with rehearsing facts for the same number of updates. On taught questions the models had solved correctly in two pre-update passes, consolidation raised direct accuracy on new wordings by 88.52 percentage points in Qw...",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://arxiv.org/abs/2612.42274",
-      "title": "Acting on Choices That Do Not Stand: Small language models, lost decisions, and the price of a check",
-      "url": "https://arxiv.org/abs/2612.42274",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://export.arxiv.org/rss/cs.CL",
-        "name": "Santhosh Kumar Ravindran (Microsoft Corporation, Redmond, WA, USA)",
-        "feed_title": "cs.CL updates on arXiv.org"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.42274v1 Announce Type: new Abstract: People tell an assistant to \"send the draft we settled on\". We study what three small open language models, the most willing to ask of nine we screened, do when no such decision stands. In 100 constructed sessions where nothing in view said which of two items had been chosen, they changed one without asking in 88, 52 and 11 sessions, and 88 of these 151 changes hit the wrong item. In a second experiment the user had only been thinking, had leaned t...",
-      "lang": "en"
-    },
-    {
       "id": "hn:51002896",
       "title": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896",
@@ -3831,8 +3321,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=51111464"
       },
       "duration_sec": null,
-      "views": 45,
-      "comments": 7,
+      "views": 53,
+      "comments": 9,
       "published_at": "2026-12-29T22:54:00+00:00",
       "summary": "",
       "matched_keyword": "Claude Code",
@@ -3915,25 +3405,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:51099141",
-      "title": "Anthropic under fire for hoovering up metadata on Claude users",
-      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "51099141",
-        "name": "codingboyamit",
-        "hn_url": "https://news.ycombinator.com/item?id=51099141"
-      },
-      "duration_sec": null,
-      "views": 81,
-      "comments": 1,
-      "published_at": "2026-12-29T05:03:20+00:00",
-      "summary": "",
-      "matched_keyword": "Claude Code",
-      "lang": "en"
-    },
-    {
       "id": "hn:51028412",
       "title": "Tell HN: You can't use Claude to improve your SaaS security",
       "url": "https://news.ycombinator.com/item?id=51028412",
@@ -3967,6 +3438,25 @@
       "views": 1651,
       "comments": 750,
       "published_at": "2026-12-23T08:07:08+00:00",
+      "summary": "",
+      "matched_keyword": "Claude Code",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50984048",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50984048",
+        "name": "pcvarmint",
+        "hn_url": "https://news.ycombinator.com/item?id=50984048"
+      },
+      "duration_sec": null,
+      "views": 569,
+      "comments": 137,
+      "published_at": "2026-12-21T01:30:52+00:00",
       "summary": "",
       "matched_keyword": "Claude Code",
       "lang": "en"
@@ -4021,7 +3511,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=51012165"
       },
       "duration_sec": null,
-      "views": 10,
+      "views": 11,
       "comments": 0,
       "published_at": "2026-12-22T19:47:18+00:00",
       "summary": "",
@@ -4059,8 +3549,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=51102137"
       },
       "duration_sec": null,
-      "views": 125,
-      "comments": 26,
+      "views": 191,
+      "comments": 54,
       "published_at": "2026-12-29T11:30:35+00:00",
       "summary": "",
       "matched_keyword": "AI agent",
@@ -4097,28 +3587,9 @@
         "hn_url": "https://news.ycombinator.com/item?id=51106096"
       },
       "duration_sec": null,
-      "views": 44,
+      "views": 45,
       "comments": 0,
       "published_at": "2026-12-29T16:35:56+00:00",
-      "summary": "",
-      "matched_keyword": "AI agent",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50925475",
-      "title": "Evaluating AI agents on open-ended computer architecture design",
-      "url": "https://arxiv.org/abs/2612.21142",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50925475",
-        "name": "wangbr145",
-        "hn_url": "https://news.ycombinator.com/item?id=50925475"
-      },
-      "duration_sec": null,
-      "views": 27,
-      "comments": 3,
-      "published_at": "2026-12-16T20:19:19+00:00",
       "summary": "",
       "matched_keyword": "AI agent",
       "lang": "en"
@@ -4212,7 +3683,7 @@
       },
       "duration_sec": null,
       "views": 137,
-      "comments": 136,
+      "comments": 137,
       "published_at": "2026-12-24T15:58:39+00:00",
       "summary": "",
       "matched_keyword": "AI agent",
@@ -4233,25 +3704,6 @@
       "views": 44,
       "comments": 50,
       "published_at": "2026-12-23T19:56:05+00:00",
-      "summary": "",
-      "matched_keyword": "AI agent",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50927560",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50927560",
-        "name": "pmandelstein",
-        "hn_url": "https://news.ycombinator.com/item?id=50927560"
-      },
-      "duration_sec": null,
-      "views": 511,
-      "comments": 169,
-      "published_at": "2026-12-16T23:02:25+00:00",
       "summary": "",
       "matched_keyword": "AI agent",
       "lang": "en"
@@ -4420,7 +3872,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=51016225"
       },
       "duration_sec": null,
-      "views": 35,
+      "views": 36,
       "comments": 2,
       "published_at": "2026-12-23T00:13:06+00:00",
       "summary": "",
@@ -4447,6 +3899,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:51077779",
+      "title": "A rare portrait of the newsroom on the night the Titanic sank",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51077779",
+        "name": "bookofjoe",
+        "hn_url": "https://news.ycombinator.com/item?id=51077779"
+      },
+      "duration_sec": null,
+      "views": 191,
+      "comments": 130,
+      "published_at": "2026-12-27T20:21:44+00:00",
+      "summary": "",
+      "matched_keyword": "RAG",
+      "lang": "en"
+    },
+    {
       "id": "hn:51086720",
       "title": "FastAPI now supports MCP (powered by FastMCP)",
       "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
@@ -4458,7 +3929,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=51086720"
       },
       "duration_sec": null,
-      "views": 227,
+      "views": 232,
       "comments": 50,
       "published_at": "2026-12-28T12:43:26+00:00",
       "summary": "",
@@ -4504,25 +3975,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:51069464",
-      "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
-      "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "51069464",
-        "name": "computeondemand",
-        "hn_url": "https://news.ycombinator.com/item?id=51069464"
-      },
-      "duration_sec": null,
-      "views": 10,
-      "comments": 11,
-      "published_at": "2026-12-27T02:19:58+00:00",
-      "summary": "",
-      "matched_keyword": "MCP",
-      "lang": "en"
-    },
-    {
       "id": "hn:51050198",
       "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
       "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
@@ -4542,6 +3994,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:51123786",
+      "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
+      "url": "https://github.com/mishafyi/OpenDesign-MCP",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51123786",
+        "name": "mishazero",
+        "hn_url": "https://news.ycombinator.com/item?id=51123786"
+      },
+      "duration_sec": null,
+      "views": 18,
+      "comments": 2,
+      "published_at": "2026-12-30T20:18:17+00:00",
+      "summary": "",
+      "matched_keyword": "MCP",
+      "lang": "en"
+    },
+    {
       "id": "hn:51080837",
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
@@ -4553,8 +4024,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=51080837"
       },
       "duration_sec": null,
-      "views": 3075,
-      "comments": 810,
+      "views": 3090,
+      "comments": 813,
       "published_at": "2026-12-28T02:32:15+00:00",
       "summary": "",
       "matched_keyword": "Anthropic",
@@ -4572,8 +4043,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=50965083"
       },
       "duration_sec": null,
-      "views": 2951,
-      "comments": 971,
+      "views": 2953,
+      "comments": 972,
       "published_at": "2026-12-19T14:06:24+00:00",
       "summary": "",
       "matched_keyword": "Anthropic",
@@ -4591,8 +4062,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=51086611"
       },
       "duration_sec": null,
-      "views": 2053,
-      "comments": 593,
+      "views": 2072,
+      "comments": 595,
       "published_at": "2026-12-28T12:36:17+00:00",
       "summary": "",
       "matched_keyword": "Anthropic",
@@ -4629,7 +4100,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50976255"
       },
       "duration_sec": null,
-      "views": 1663,
+      "views": 1664,
       "comments": 657,
       "published_at": "2026-12-20T12:37:23+00:00",
       "summary": "",
@@ -4668,7 +4139,7 @@
       },
       "duration_sec": null,
       "views": 1244,
-      "comments": 665,
+      "comments": 666,
       "published_at": "2026-12-22T02:18:16+00:00",
       "summary": "",
       "matched_keyword": "Anthropic",
@@ -4705,7 +4176,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=51000903"
       },
       "duration_sec": null,
-      "views": 861,
+      "views": 863,
       "comments": 149,
       "published_at": "2026-12-22T02:25:42+00:00",
       "summary": "",
@@ -4732,6 +4203,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:51107845",
+      "title": "Why Anthropic is a bad company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51107845",
+        "name": "arlogilbert",
+        "hn_url": "https://news.ycombinator.com/item?id=51107845"
+      },
+      "duration_sec": null,
+      "views": 784,
+      "comments": 365,
+      "published_at": "2026-12-29T18:35:08+00:00",
+      "summary": "",
+      "matched_keyword": "Anthropic",
+      "lang": "en"
+    },
+    {
       "id": "hn:50999634",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
@@ -4751,25 +4241,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:51107845",
-      "title": "Why Anthropic is a bad company",
-      "url": "https://osano.ai/words/anthropic-is-evil",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "51107845",
-        "name": "arlogilbert",
-        "hn_url": "https://news.ycombinator.com/item?id=51107845"
-      },
-      "duration_sec": null,
-      "views": 722,
-      "comments": 339,
-      "published_at": "2026-12-29T18:35:08+00:00",
-      "summary": "",
-      "matched_keyword": "Anthropic",
-      "lang": "en"
-    },
-    {
       "id": "hn:51101985",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
@@ -4781,8 +4252,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=51101985"
       },
       "duration_sec": null,
-      "views": 649,
-      "comments": 256,
+      "views": 665,
+      "comments": 265,
       "published_at": "2026-12-29T11:12:53+00:00",
       "summary": "",
       "matched_keyword": "Anthropic",
@@ -4800,8 +4271,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=51079241"
       },
       "duration_sec": null,
-      "views": 631,
-      "comments": 448,
+      "views": 633,
+      "comments": 450,
       "published_at": "2026-12-27T23:05:55+00:00",
       "summary": "",
       "matched_keyword": "Anthropic",
@@ -4865,25 +4336,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50984048",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50984048",
-        "name": "pcvarmint",
-        "hn_url": "https://news.ycombinator.com/item?id=50984048"
-      },
-      "duration_sec": null,
-      "views": 569,
-      "comments": 137,
-      "published_at": "2026-12-21T01:30:52+00:00",
-      "summary": "",
-      "matched_keyword": "Anthropic",
-      "lang": "en"
-    },
-    {
       "id": "hn:51093899",
       "title": "Fraude – Anthropic Wall of Shame",
       "url": "https://edison-land.github.io/fraude/?lang=en",
@@ -4895,9 +4347,47 @@
         "hn_url": "https://news.ycombinator.com/item?id=51093899"
       },
       "duration_sec": null,
-      "views": 531,
-      "comments": 117,
+      "views": 535,
+      "comments": 119,
       "published_at": "2026-12-28T20:39:57+00:00",
+      "summary": "",
+      "matched_keyword": "Anthropic",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51127182",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51127182",
+        "name": "devy",
+        "hn_url": "https://news.ycombinator.com/item?id=51127182"
+      },
+      "duration_sec": null,
+      "views": 527,
+      "comments": 133,
+      "published_at": "2026-12-31T01:14:32+00:00",
+      "summary": "",
+      "matched_keyword": "Anthropic",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51121955",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51121955",
+        "name": "mraniki",
+        "hn_url": "https://news.ycombinator.com/item?id=51121955"
+      },
+      "duration_sec": null,
+      "views": 524,
+      "comments": 423,
+      "published_at": "2026-12-30T18:09:34+00:00",
       "summary": "",
       "matched_keyword": "Anthropic",
       "lang": "en"
@@ -4972,27 +4462,8 @@
       },
       "duration_sec": null,
       "views": 345,
-      "comments": 123,
+      "comments": 129,
       "published_at": "2026-12-28T02:37:09+00:00",
-      "summary": "",
-      "matched_keyword": "Anthropic",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50930674",
-      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50930674",
-        "name": "sega_sai",
-        "hn_url": "https://news.ycombinator.com/item?id=50930674"
-      },
-      "duration_sec": null,
-      "views": 341,
-      "comments": 377,
-      "published_at": "2026-12-17T04:20:49+00:00",
       "summary": "",
       "matched_keyword": "Anthropic",
       "lang": "en"
@@ -5009,7 +4480,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=50984921"
       },
       "duration_sec": null,
-      "views": 313,
+      "views": 314,
       "comments": 99,
       "published_at": "2026-12-21T03:09:08+00:00",
       "summary": "",
@@ -5048,7 +4519,7 @@
       },
       "duration_sec": null,
       "views": 262,
-      "comments": 370,
+      "comments": 371,
       "published_at": "2026-12-23T16:13:27+00:00",
       "summary": "",
       "matched_keyword": "Anthropic",
@@ -5123,9 +4594,28 @@
         "hn_url": "https://news.ycombinator.com/item?id=51101800"
       },
       "duration_sec": null,
-      "views": 194,
-      "comments": 51,
+      "views": 199,
+      "comments": 52,
       "published_at": "2026-12-29T10:49:54+00:00",
+      "summary": "",
+      "matched_keyword": "Anthropic",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51129158",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "url": "https://www.hallattorneys.com/dockets/anthropic",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51129158",
+        "name": "sdko",
+        "hn_url": "https://news.ycombinator.com/item?id=51129158"
+      },
+      "duration_sec": null,
+      "views": 182,
+      "comments": 43,
+      "published_at": "2026-12-31T05:56:02+00:00",
       "summary": "",
       "matched_keyword": "Anthropic",
       "lang": "en"
@@ -5199,28 +4689,9 @@
         "hn_url": "https://news.ycombinator.com/item?id=51027369"
       },
       "duration_sec": null,
-      "views": 143,
+      "views": 144,
       "comments": 140,
       "published_at": "2026-12-23T19:02:35+00:00",
-      "summary": "",
-      "matched_keyword": "Anthropic",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50922761",
-      "title": "Why I believe Anthropic is not trustworthy",
-      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50922761",
-        "name": "yurivish",
-        "hn_url": "https://news.ycombinator.com/item?id=50922761"
-      },
-      "duration_sec": null,
-      "views": 142,
-      "comments": 61,
-      "published_at": "2026-12-16T17:29:10+00:00",
       "summary": "",
       "matched_keyword": "Anthropic",
       "lang": "en"
@@ -5275,8 +4746,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=51105698"
       },
       "duration_sec": null,
-      "views": 101,
-      "comments": 17,
+      "views": 103,
+      "comments": 18,
       "published_at": "2026-12-29T16:08:33+00:00",
       "summary": "",
       "matched_keyword": "Anthropic",
@@ -5294,9 +4765,28 @@
         "hn_url": "https://news.ycombinator.com/item?id=51108219"
       },
       "duration_sec": null,
-      "views": 89,
+      "views": 93,
       "comments": 21,
       "published_at": "2026-12-29T19:02:16+00:00",
+      "summary": "",
+      "matched_keyword": "Anthropic",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51099141",
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51099141",
+        "name": "codingboyamit",
+        "hn_url": "https://news.ycombinator.com/item?id=51099141"
+      },
+      "duration_sec": null,
+      "views": 81,
+      "comments": 1,
+      "published_at": "2026-12-29T05:03:20+00:00",
       "summary": "",
       "matched_keyword": "Anthropic",
       "lang": "en"
@@ -5313,9 +4803,28 @@
         "hn_url": "https://news.ycombinator.com/item?id=51100230"
       },
       "duration_sec": null,
-      "views": 72,
-      "comments": 39,
+      "views": 73,
+      "comments": 42,
       "published_at": "2026-12-29T07:17:37+00:00",
+      "summary": "",
+      "matched_keyword": "Anthropic",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51109643",
+      "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+      "url": "https://news.ycombinator.com/item?id=51109643",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51109643",
+        "name": "stefap2",
+        "hn_url": "https://news.ycombinator.com/item?id=51109643"
+      },
+      "duration_sec": null,
+      "views": 63,
+      "comments": 38,
+      "published_at": "2026-12-29T20:40:52+00:00",
       "summary": "",
       "matched_keyword": "Anthropic",
       "lang": "en"
@@ -5351,28 +4860,9 @@
         "hn_url": "https://news.ycombinator.com/item?id=51081563"
       },
       "duration_sec": null,
-      "views": 60,
+      "views": 61,
       "comments": 35,
       "published_at": "2026-12-28T03:56:36+00:00",
-      "summary": "",
-      "matched_keyword": "Anthropic",
-      "lang": "en"
-    },
-    {
-      "id": "hn:51109643",
-      "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-      "url": "https://news.ycombinator.com/item?id=51109643",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "51109643",
-        "name": "stefap2",
-        "hn_url": "https://news.ycombinator.com/item?id=51109643"
-      },
-      "duration_sec": null,
-      "views": 59,
-      "comments": 37,
-      "published_at": "2026-12-29T20:40:52+00:00",
       "summary": "",
       "matched_keyword": "Anthropic",
       "lang": "en"
@@ -5397,59 +4887,60 @@
       "lang": "en"
     },
     {
-      "id": "hn:51007925",
-      "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
-      "url": "https://twitter.com/alexmichael/status/2135050860703129608",
+      "id": "hn:51119693",
+      "title": "Anthropic is building a program to get right wing medias on board",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
       "platform": "hackernews",
       "source": {
         "type": "hackernews",
-        "id": "51007925",
-        "name": "treyhuffine",
-        "hn_url": "https://news.ycombinator.com/item?id=51007925"
+        "id": "51119693",
+        "name": "amarcheschi",
+        "hn_url": "https://news.ycombinator.com/item?id=51119693"
       },
       "duration_sec": null,
-      "views": 55,
-      "comments": 9,
-      "published_at": "2026-12-22T15:18:47+00:00",
+      "views": 57,
+      "comments": 28,
+      "published_at": "2026-12-30T15:05:26+00:00",
       "summary": "",
       "matched_keyword": "Anthropic",
       "lang": "en"
     },
     {
-      "id": "hn:50966878",
-      "title": "Why Anthropic is in panic now",
-      "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50966878",
-        "name": "atemerev",
-        "hn_url": "https://news.ycombinator.com/item?id=50966878"
-      },
-      "duration_sec": null,
-      "views": 54,
-      "comments": 70,
-      "published_at": "2026-12-19T16:39:31+00:00",
-      "summary": "",
-      "matched_keyword": "Anthropic",
-      "lang": "en"
-    },
-    {
-      "id": "bvid:BV1vG8QzcE5X",
-      "title": "Claude使用指南，claude code零基础教程，claude code安装配置到实战",
-      "url": "http://www.bilibili.com/video/av114933744272468",
+      "id": "bvid:BV1hHSEzyEGZ",
+      "title": "🚀全网首发！我彻底破解了claude的风控上报！来看它都会采集你的哪些数据？",
+      "url": "http://www.bilibili.com/video/av117851788745387",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "302417610",
-        "name": "尚硅谷"
+        "id": "39684091",
+        "name": "WJZ_P"
       },
-      "duration_sec": 6297,
-      "views": 360623,
-      "danmaku": 390,
-      "favorites": 7399,
-      "published_at": "2025-07-30T02:00:00+00:00",
-      "summary": "【课程简介】从概念到安装，再到Claude Code的具体使用，开发效率原地起飞！",
+      "duration_sec": 197,
+      "views": 26021,
+      "danmaku": 4,
+      "favorites": 1167,
+      "published_at": "2026-12-26T09:02:50+00:00",
+      "summary": "我用了五个月的Ultra号在12月16日被封了，后面又注册了个pro的，只活了三天，A/你不是人啊！为了你，我要搓一个插件反检测😡！\n\n数年前接触过LiteloaderQQNT项目，最近想到应该可以在claude code的桌面端复刻出来，花了几天成功实现了，并且逆向了桌面端A➗的加密代码，发现里面上报了一百多项本地数据，几乎可以肯定就是用来风控账号的，所以做了个插件anti-check，反检测，把它需要的这些mock数据都魔改成普通用户，希望可以增加账号权重，后续我也会自己再开pro账号试试是否生效。",
+      "matched_keywords": [
+        "Claude Code 实战"
+      ]
+    },
+    {
+      "id": "bvid:BV1jxURz9Eeg",
+      "title": "VS Code + Claude Code 一次装好",
+      "url": "http://www.bilibili.com/video/av117819593203087",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "258862997",
+        "name": "月河雪飞"
+      },
+      "duration_sec": 711,
+      "views": 80,
+      "danmaku": 0,
+      "favorites": 6,
+      "published_at": "2026-12-20T16:34:40+00:00",
+      "summary": "这期从零开始，把在自己电脑上用 Claude Code 需要的环境一次装好。\n\n先装 VS Code 作为编辑器，再装 Claude Code，然后用 CC Switch 管理配置，最后填上 API Key，让大模型真正跑起来。整个过程按操作顺序演示，每一步都对着界面走，看完可以直接在自己电脑上照着做一遍。",
       "matched_keywords": [
         "Claude Code 实战"
       ]
@@ -5465,9 +4956,9 @@
         "name": "大模型分享员"
       },
       "duration_sec": 43362,
-      "views": 82432,
+      "views": 83356,
       "danmaku": 454,
-      "favorites": 5924,
+      "favorites": 5951,
       "published_at": "2026-11-19T09:13:50+00:00",
       "summary": "这个合集用大白话讲清 Claude Code，先说清楚它到底是什么、能帮你做什么，再带你装好并配好环境；接着讲权限与控制模式、内置命令的用法，让它按你的规矩干活；然后一步步接上 MCP 用外部工具、写 Skill 复用常用能力、配 Hooks 做自动化、拆子智能体分工，最后用 SDD 规范把需求到代码的流程固定下来。全程按真实操作演示，每集都能跟着做，遇到坑也能提前避开，建议先收藏慢慢看。",
       "matched_keywords": [
@@ -5475,262 +4966,82 @@
       ]
     },
     {
-      "id": "bvid:BV1hHSEzyEGZ",
-      "title": "🚀全网首发！我彻底破解了claude的风控上报！来看它都会采集你的哪些数据？",
-      "url": "http://www.bilibili.com/video/av117851788745387",
+      "id": "bvid:BV1Yz2yz7Ekd",
+      "title": "2027吃透B站讲的最好的Vibe Coding企业级项目实战教程，3天速通Claude Code+Codex+CursorAI工程化编程开发",
+      "url": "http://www.bilibili.com/video/av117874437987315",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "39684091",
-        "name": "WJZ_P"
+        "id": "436558858",
+        "name": "图灵学院诸葛老师"
       },
-      "duration_sec": 197,
-      "views": 22593,
-      "danmaku": 2,
-      "favorites": 1031,
-      "published_at": "2026-12-26T09:02:50+00:00",
-      "summary": "我用了五个月的Ultra号在12月16日被封了，后面又注册了个pro的，只活了三天，A/你不是人啊！为了你，我要搓一个插件反检测😡！\n\n数年前接触过LiteloaderQQNT项目，最近想到应该可以在claude code的桌面端复刻出来，花了几天成功实现了，并且逆向了桌面端A➗的加密代码，发现里面上报了一百多项本地数据，几乎可以肯定就是用来风控账号的，所以做了个插件anti-check，反检测，把它需要的这些mock数据都魔改成普通用户，希望可以增加账号权重，后续我也会自己再开pro账号试试是否生效。",
-      "matched_keywords": [
-        "Claude Code 实战"
-      ]
-    },
-    {
-      "id": "bvid:BV14rzQB9EJj",
-      "title": "Claude Code 从 0 到 1 全攻略：MCP / SubAgent / Agent Skill / Hook / 图片 / 上下文处理/ 后台任务",
-      "url": "http://www.bilibili.com/video/av115954889596221",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "1815948385",
-        "name": "马克的技术工作坊"
-      },
-      "duration_sec": 2685,
-      "views": 1357809,
-      "danmaku": 1545,
-      "favorites": 111047,
-      "published_at": "2026-01-25T08:55:20+00:00",
-      "summary": "时间戳如下，方便大家跳转观看：\n \n第一部分：环境搭建与基础交互\n- 01:09 安装 Claude Code\n- 01:43 登录与授权\n- 02:55 第一个实战问题\n- 03:12 三种模式详解 (默认/自动/规划)\n \n第二部分：复杂任务处理与终端控制\n- 06:00 执行终端命令 (Bash)\n- 06:49 使用规划模式 (Plan Mode)\n- 11:06 跳过所有权限检测 (dangerously-skip-permissions)\n- 13:53 后台任务管理 (Background",
-      "matched_keywords": [
-        "Claude Code 实战"
-      ]
-    },
-    {
-      "id": "bvid:BV1XiD5BQEAj",
-      "title": "Claude Code 接入微信、一行命令把Claude Code装进微信、保姆级教程、微信支持Claude Code（cc-connect）远程开发",
-      "url": "http://www.bilibili.com/video/av116350093694897",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "3546599351388553",
-        "name": "下班学AI"
-      },
-      "duration_sec": 458,
-      "views": 42097,
-      "danmaku": 11,
-      "favorites": 1293,
-      "published_at": "2026-04-05T04:02:16+00:00",
-      "summary": "【别再看电脑了！】一行命令，让Claude Code实现远程调用🔥\n还在守着电脑终端敲Prompt？太Low了！今天手把手教你用 cc-connect 把Claude Code接入即时通讯工具，实现远程开发。\n👉 本期视频你将学到：\n1️⃣ 一行命令极速部署，无需复杂后端\n2️⃣ 手机端直接操控：发语音、发文字，AI帮你写代码、修Bug\n3️⃣ 远程开发实战：躺在沙发上用手机调优项目\n从此手机就是你的移动工作站，不再被电脑束缚！真正的保姆级教程，小白也能跟得上",
-      "matched_keywords": [
-        "Claude Code 实战"
-      ]
-    },
-    {
-      "id": "bvid:BV1RPET6tEp2",
-      "title": "零基础Vibe Coding教程，vibecoding实战，Claude Code+Codex+Cursor",
-      "url": "http://www.bilibili.com/video/av116711944620974",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "302417610",
-        "name": "尚硅谷"
-      },
-      "duration_sec": 48790,
-      "views": 1575706,
-      "danmaku": 5356,
-      "favorites": 34738,
-      "published_at": "2026-06-09T02:00:00+00:00",
-      "summary": "【课程简介】从零开始，用自然语言指挥AI开发真实软件项目！",
+      "duration_sec": 50823,
+      "views": 1288,
+      "danmaku": 0,
+      "favorites": 102,
+      "published_at": "2026-12-30T09:08:09+00:00",
+      "summary": "",
       "matched_keywords": [
         "Claude Code 实战",
         "vibe coding"
       ]
     },
     {
-      "id": "bvid:BV12Fpk6XEK5",
-      "title": "Claude Code 安装与使用",
-      "url": "http://www.bilibili.com/video/av117437190250125",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "3537109155580087",
-        "name": "山村A三哥"
-      },
-      "duration_sec": 1654,
-      "views": 1247,
-      "danmaku": 0,
-      "favorites": 53,
-      "published_at": "2026-10-14T03:45:53+00:00",
-      "summary": "介绍Claude Code的安装，并用Claude Code辅助编写数据分析的实验",
-      "matched_keywords": [
-        "Claude Code 实战"
-      ]
-    },
-    {
-      "id": "bvid:BV1F22wzkEkR",
-      "title": "Claude Code桌面端偷采信息实锤",
-      "url": "http://www.bilibili.com/video/av117864824571884",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "104883748",
-        "name": "JSorGO"
-      },
-      "duration_sec": 134,
-      "views": 315,
-      "danmaku": 0,
-      "favorites": 0,
-      "published_at": "2026-12-28T16:19:05+00:00",
-      "summary": "开源社区逆向拆包实锤：Claude Desktop 内置名为 Umber Finch 的检查模块，在 Windows 离线测试中执行 153 次系统查询、输出 136 个字段，涵盖硬件唯一指纹、Clash 与 Sing-box 代理特征、杀毒软件、5 秒键鼠操作次数及系统环境变量，并连带曝出 Claude Code CLI 的工作目录与 Git 采集字段。舆论发酵后官方回应承认确有此事，但全文零道歉，仅称系防批量注册与倒卖的测试并已关闭，同时留口子称未来若纳入滥用防范措施会进一步说明工作原理。",
-      "matched_keywords": [
-        "Claude Code 实战"
-      ]
-    },
-    {
-      "id": "bvid:BV1Y4Gd6LELX",
-      "title": "极简安装！Claude Code+CC switch 连接 Deepseek",
-      "url": "http://www.bilibili.com/video/av116634383550090",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "482016706",
-        "name": "水哥澎湃"
-      },
-      "duration_sec": 884,
-      "views": 13219,
-      "danmaku": 3,
-      "favorites": 366,
-      "published_at": "2026-05-25T09:00:14+00:00",
-      "summary": "本视频分享Claude Code 极简安装 + 连接 Deepseek的完整方案，解决国内用户使用不稳定、收费高的问题。用 Harness（马鞍缰绳）思路通俗讲解核心价值，让大模型拥有本地执行、记忆、任务编排能力。全程无复杂命令，包含 Claude Code 部署、CC switch 安装、Deepseek API 配置、连接测试，一步到位，新手也能轻松搞定。\n\n\n00:00  1-目标\n00:22  2-什么是harness\n05:40  3-所需软件\n06:37  4-安装claude-code\n07",
-      "matched_keywords": [
-        "Claude Code 实战"
-      ]
-    },
-    {
-      "id": "bvid:BV12b2uzTEdE",
+      "id": "bvid:BV18S22zEEnw",
       "title": "【2027最新】Claude Code实战：CLAUDE.md+auto compact+权限模式一次讲透｜需求文档｜扩展能力｜Skill｜码士集团 AI大模型",
-      "url": "http://www.bilibili.com/video/av117870830817665",
+      "url": "http://www.bilibili.com/video/av117877105565205",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "3707019070540594",
-        "name": "白帽饺子"
+        "id": "3744991060954057",
+        "name": "AI大模型-小远"
       },
-      "duration_sec": 32570,
-      "views": 50,
+      "duration_sec": 32028,
+      "views": 85,
       "danmaku": 0,
       "favorites": 2,
-      "published_at": "2026-12-29T17:57:20+00:00",
+      "published_at": "2026-12-30T20:45:37+00:00",
       "summary": "AI大模型课程咨询✚面试突击班✚AI大模型学习路线规划\n①视频配套课件笔记+笔记代码+AI大模型入门到进阶的学习资料包\n②AI大模型学习路线图（1v1规划学习路线）\n③AI大模型必看书籍(国内外大牛著作)\n④AI大模型入门及进阶视频教程（含配套笔记）\n⑤人工智能AI项目实战（含源码）\n⑥AI大模型面试实战场景题\n都在评论区哦",
       "matched_keywords": [
         "Claude Code 实战"
       ]
     },
     {
-      "id": "bvid:BV1TTR8BaEnL",
-      "title": "Claude Code 零基础终极教程：安装、换模型、插件、Hooks、Skills、Subagents、实战项目一次讲透！",
-      "url": "http://www.bilibili.com/video/av116529475622752",
+      "id": "bvid:BV1vG8QzcE5X",
+      "title": "Claude使用指南，claude code零基础教程，claude code安装配置到实战",
+      "url": "http://www.bilibili.com/video/av114933744272468",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "13416784",
-        "name": "木子不写代码"
+        "id": "302417610",
+        "name": "尚硅谷"
       },
-      "duration_sec": 3180,
-      "views": 226238,
-      "danmaku": 136,
-      "favorites": 22485,
-      "published_at": "2026-05-07T08:00:00+00:00",
-      "summary": "这是你能看到的最完整的 Claude Code 零基础系统教程。\n\n\n我们将深度拆解：\n\n1️⃣ 基础入门：安装、第三方模型接入、权限系统。\n\n2️⃣ 核心进阶：Tools、Hooks、Skills、Subagents 及自动化流程。\n\n3️⃣ 项目实战：从零构建一个真实可用的 AI 网页 App。\n\n\n视频跟到最后，你不只是学会写代码，而是掌握 AI 智能体的工作逻辑。我是木子，只提供 AI 时代的解决方案。我们现在开始。",
+      "duration_sec": 6297,
+      "views": 360702,
+      "danmaku": 390,
+      "favorites": 7398,
+      "published_at": "2025-07-30T02:00:00+00:00",
+      "summary": "【课程简介】从概念到安装，再到Claude Code的具体使用，开发效率原地起飞！",
       "matched_keywords": [
         "Claude Code 实战"
       ]
     },
     {
-      "id": "bvid:BV1JUGb6jEny",
-      "title": "90% 的人都没用对 Claude Code，Claude Code 的高阶玩法都在这",
-      "url": "http://www.bilibili.com/video/av116618998912532",
+      "id": "bvid:BV1mP2kzYELH",
+      "title": "T3 Code+Orca多智能体编程实战！打造一人AI开发团队,一个窗口调度Codex和Claude Code！从需求拆解到前后端协同开发，4种协作模式全解析！",
+      "url": "http://www.bilibili.com/video/av117873984997064",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "579868797",
-        "name": "程序员Shark"
+        "id": "380747130",
+        "name": "赋范课堂"
       },
-      "duration_sec": 2299,
-      "views": 4316,
-      "danmaku": 11,
-      "favorites": 420,
-      "published_at": "2026-05-22T15:46:55+00:00",
-      "summary": "为了做了精心的翻译和校对，原文：https://www.youtube.com/watch?v=uogzSxOw4LU，再次感谢作者。\n概要：这部分内容真正想讲的，不是 Claude Code 又多了几个新功能，而是怎么把它用成一套顺手的开发工具。很多人一开始只是拿它来聊天，但真想把效率拉起来，重点其实在\n setup、命令、扩展能力和工作流设计。前面先讲了几个特别常用的 command：model 用来按任务切换不同 model，别什么事都一直开最贵的；insights\n 可以帮你回看自己平时是怎么用",
-      "matched_keywords": [
-        "Claude Code 实战"
-      ]
-    },
-    {
-      "id": "bvid:BV1u5ddB2EkW",
-      "title": "【AI使用】2026年4月claude code与codex安装配置",
-      "url": "http://www.bilibili.com/video/av116430087457686",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "1041194501",
-        "name": "Alice_西风"
-      },
-      "duration_sec": 581,
-      "views": 17867,
-      "danmaku": 4,
-      "favorites": 597,
-      "published_at": "2026-04-19T07:05:16+00:00",
-      "summary": "站点\nhttps://www.micuapi.ai/\n文档\nhttps://docs.micuapi.ai/\ngit\nhttps://git-scm.com/install/windows\nnodejs\nhttps://nodejs.org/zh-cn/download",
-      "matched_keywords": [
-        "Claude Code 实战"
-      ]
-    },
-    {
-      "id": "bvid:BV15XDfBSE2t",
-      "title": "ClaudeCode平替:OpenCode详细使用教程看这一个就够了（内含超详细安装文档+软件安装包）",
-      "url": "http://www.bilibili.com/video/av116379604881806",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "456828781",
-        "name": "鹏哥C语言"
-      },
-      "duration_sec": 13365,
-      "views": 235380,
-      "danmaku": 275,
-      "favorites": 6233,
-      "published_at": "2026-04-13T09:00:00+00:00",
-      "summary": "opencodeopencode使用全攻略opencode教程opencode和claudecodeopencode使用技巧opencode实战opencode coworkopencode安装opencode开发opencode使用教程opencode教程opencode安装教程opencode使用全攻略opencode和claudecodeopencode skillsopencode插件opencode桌面版",
-      "matched_keywords": [
-        "Claude Code 实战"
-      ]
-    },
-    {
-      "id": "bvid:BV1Vb9gBQEF4",
-      "title": "Code with Mosh - Claude Code for Professional Developers part1",
-      "url": "http://www.bilibili.com/video/av116341335917797",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "27174700",
-        "name": "lmt831"
-      },
-      "duration_sec": 27870,
-      "views": 6800,
-      "danmaku": 1,
-      "favorites": 150,
-      "published_at": "2026-04-03T15:08:30+00:00",
-      "summary": "https://codewithmosh.com/p/claude-code\nCode with Mosh - Claude Code for Professional Developers （Released 3/2026）",
+      "duration_sec": 6531,
+      "views": 550,
+      "danmaku": 2,
+      "favorites": 37,
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "summary": "一个人如何组建一支 AI 开发团队？如何让多个 AI 编程助手各司其职、并行工作，共同完成一个项目？\n本期课程带你实战 T3 Code + Orca 两款多智能体编程工具，从功能对比、使用技巧到项目管理，掌握同时调度多个 AI 协作开发的方法。\n通过实际项目演示，让 Gemini 负责需求分析、Claude Code 负责前端开发、Codex 负责后端开发、DeepSeek 负责回归测试，完整走一遍从需求拆解到前后端协同开发、测试验收的全流程，解锁一人多智能体编程新玩法！",
       "matched_keywords": [
         "Claude Code 实战"
       ]
@@ -5746,9 +5057,9 @@
         "name": "Agent-智能体开发"
       },
       "duration_sec": 9910,
-      "views": 5236,
+      "views": 5499,
       "danmaku": 107,
-      "favorites": 272,
+      "favorites": 286,
       "published_at": "2026-12-12T05:47:15+00:00",
       "summary": "【吊打付费】绝对是B站讲的最细的Claude Code保姆级教程，从安装配置到企业级实战全流程，2027最新版，包含所有干货！七天就能从小白到大神！",
       "matched_keywords": [
@@ -5756,21 +5067,41 @@
       ]
     },
     {
-      "id": "bvid:BV1hmb26ZEws",
-      "title": "DeepSeek Harness 实测  Claude Code 对比后，梁神我错了 差距比我想的大",
-      "url": "http://www.bilibili.com/video/av117100337236191",
+      "id": "bvid:BV1RPET6tEp2",
+      "title": "零基础Vibe Coding教程，vibecoding实战，Claude Code+Codex+Cursor",
+      "url": "http://www.bilibili.com/video/av116711944620974",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "615697341",
-        "name": "程序员晓刘"
+        "id": "302417610",
+        "name": "尚硅谷"
       },
-      "duration_sec": 550,
-      "views": 51721,
-      "danmaku": 27,
-      "favorites": 308,
-      "published_at": "2026-08-15T16:01:38+00:00",
-      "summary": "这期用同一个 DeepSeek Pro 0813 模型，分别在 Claude Code 和 DeepSeek Harness 里完成同样的任务，对比工具链对最终效果的影响。\n实测内容包括：\nFPS 游戏 Demo、灯塔预警沙盘、手枪组装动画、显示器组装动画，以及 DeepSeek Harness 的插件化源码流程。\n整体看下来，模型本身当然重要，但 Harness 在插件化、流程记录、缓存命中和任务组织上的设计，会明显影响最终输出质量。尤其是游戏 Demo 和组装动画这两轮，差距非常明显。",
+      "duration_sec": 48790,
+      "views": 1577060,
+      "danmaku": 5357,
+      "favorites": 34750,
+      "published_at": "2026-06-09T02:00:00+00:00",
+      "summary": "【课程简介】从零开始，用自然语言指挥AI开发真实软件项目！",
+      "matched_keywords": [
+        "Claude Code 实战"
+      ]
+    },
+    {
+      "id": "bvid:BV1u5ddB2EkW",
+      "title": "【AI使用】2026年4月claude code与codex安装配置",
+      "url": "http://www.bilibili.com/video/av116430087457686",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "1041194501",
+        "name": "Alice_西风"
+      },
+      "duration_sec": 581,
+      "views": 17870,
+      "danmaku": 4,
+      "favorites": 597,
+      "published_at": "2026-04-19T07:05:16+00:00",
+      "summary": "站点\nhttps://www.micuapi.ai/\n文档\nhttps://docs.micuapi.ai/\ngit\nhttps://git-scm.com/install/windows\nnodejs\nhttps://nodejs.org/zh-cn/download",
       "matched_keywords": [
         "Claude Code 实战"
       ]
@@ -5786,9 +5117,9 @@
         "name": "技术爬爬虾"
       },
       "duration_sec": 2834,
-      "views": 554919,
+      "views": 556279,
       "danmaku": 243,
-      "favorites": 17766,
+      "favorites": 17821,
       "published_at": "2026-11-08T09:14:07+00:00",
       "summary": "最近Claude桌面端（Claude Desktop） 有了一大波功能更新。随着一步步的迭代，它已经把 Claude Code 的编程、Claude Design 的设计，以及 Claude Cowork 的办公等核心能力，全部收入了同一个桌面客户端，特别是Claude Code已经从原本黑乎乎的命令行工具，进化成了桌面客户端的完全体形态。再搭配上超强的Opus5.5 模型，已经能称得上是地表顶级的Agent工具。",
       "matched_keywords": [
@@ -5796,61 +5127,201 @@
       ]
     },
     {
-      "id": "bvid:BV1xLSgz2EU3",
-      "title": "Claude Code之父：软件奇点已至——限制软件的不再是代码，而是想象力",
-      "url": "http://www.bilibili.com/video/av117846638139830",
+      "id": "bvid:BV1TTR8BaEnL",
+      "title": "Claude Code 零基础终极教程：安装、换模型、插件、Hooks、Skills、Subagents、实战项目一次讲透！",
+      "url": "http://www.bilibili.com/video/av116529475622752",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "28321599",
-        "name": "慢学AI"
+        "id": "13416784",
+        "name": "木子不写代码"
       },
-      "duration_sec": 222,
-      "views": 1460,
+      "duration_sec": 3180,
+      "views": 226396,
+      "danmaku": 136,
+      "favorites": 22494,
+      "published_at": "2026-05-07T08:00:00+00:00",
+      "summary": "这是你能看到的最完整的 Claude Code 零基础系统教程。\n\n\n我们将深度拆解：\n\n1️⃣ 基础入门：安装、第三方模型接入、权限系统。\n\n2️⃣ 核心进阶：Tools、Hooks、Skills、Subagents 及自动化流程。\n\n3️⃣ 项目实战：从零构建一个真实可用的 AI 网页 App。\n\n\n视频跟到最后，你不只是学会写代码，而是掌握 AI 智能体的工作逻辑。我是木子，只提供 AI 时代的解决方案。我们现在开始。",
+      "matched_keywords": [
+        "Claude Code 实战"
+      ]
+    },
+    {
+      "id": "bvid:BV1Cg27zpEht",
+      "title": "【B站强推】最全Claude防封号指南！2027最新，环境配置、账号注册、订阅会员保姆级教程，全程讲透从装到用的整套流程，建议收藏慢慢看！让你少走99%弯路！",
+      "url": "http://www.bilibili.com/video/av117857191073380",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "3546774637644476",
+        "name": "程序员阿粟"
+      },
+      "duration_sec": 1058,
+      "views": 6965,
+      "danmaku": 52,
+      "favorites": 466,
+      "published_at": "2026-12-27T07:55:44+00:00",
+      "summary": "【B站强推】最全Claude防封号指南！2027最新，环境配置、账号注册、订阅会员保姆级教程，全程讲透从装到用的整套流程，建议收藏慢慢看！让你少走99%弯路！",
+      "matched_keywords": [
+        "Claude Code 实战"
+      ]
+    },
+    {
+      "id": "bvid:BV1Y4Gd6LELX",
+      "title": "极简安装！Claude Code+CC switch 连接 Deepseek",
+      "url": "http://www.bilibili.com/video/av116634383550090",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "482016706",
+        "name": "水哥澎湃"
+      },
+      "duration_sec": 884,
+      "views": 13222,
+      "danmaku": 3,
+      "favorites": 366,
+      "published_at": "2026-05-25T09:00:14+00:00",
+      "summary": "本视频分享Claude Code 极简安装 + 连接 Deepseek的完整方案，解决国内用户使用不稳定、收费高的问题。用 Harness（马鞍缰绳）思路通俗讲解核心价值，让大模型拥有本地执行、记忆、任务编排能力。全程无复杂命令，包含 Claude Code 部署、CC switch 安装、Deepseek API 配置、连接测试，一步到位，新手也能轻松搞定。\n\n\n00:00  1-目标\n00:22  2-什么是harness\n05:40  3-所需软件\n06:37  4-安装claude-code\n07",
+      "matched_keywords": [
+        "Claude Code 实战"
+      ]
+    },
+    {
+      "id": "bvid:BV1spTy6DEb4",
+      "title": "Claude code接管科研全流程：cc-kaiti 带你从 0 走到开题报告和答辩 PPT",
+      "url": "http://www.bilibili.com/video/av116866278233889",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "1668113965",
+        "name": "做科研的大师兄"
+      },
+      "duration_sec": 1787,
+      "views": 27772,
+      "danmaku": 80,
+      "favorites": 1301,
+      "published_at": "2026-07-05T07:53:28+00:00",
+      "summary": "十二年科研经验加持的课题开题Skill，从零开始到拿到一份完整的开题报告及开题PPT，仅需一天！\n\n本次视频分享的cc-kaiti这个skill文件及配套的资料包，在后台私我“cc开题”获取~",
+      "matched_keywords": [
+        "Claude Code 实战"
+      ]
+    },
+    {
+      "id": "bvid:BV1M922z1EP7",
+      "title": "12月新版 替你们试过了！Claude Code国内直连安装实测，少走弯路",
+      "url": "http://www.bilibili.com/video/av117876988058434",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "3769064826603559",
+        "name": "润宁月忆gLUY"
+      },
+      "duration_sec": 155,
+      "views": 223,
+      "danmaku": 75,
+      "favorites": 15,
+      "published_at": "2026-12-30T19:52:23+00:00",
+      "summary": "",
+      "matched_keywords": [
+        "Claude Code 实战"
+      ]
+    },
+    {
+      "id": "bvid:BV17W2kzSEu8",
+      "title": "实测 Kimi Code 和 Claude Code 差在哪？",
+      "url": "http://www.bilibili.com/video/av117873498393216",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "3546965797243036",
+        "name": "小火火fifi"
+      },
+      "duration_sec": 450,
+      "views": 2082,
       "danmaku": 0,
-      "favorites": 32,
-      "published_at": "2026-12-26T12:05:00+00:00",
-      "summary": "你以为软件行业要卷死了，其实是因为——我们带着上一个时代的想象力，进入了 AI 时代。\n\n过去几十年，软件一直是少数人写、十亿人用。所以今天看到 AI 写代码越来越快，大家下意识还在旧蛋糕里算账：程序员还剩几个？软件公司谁先死？\n\n最近，Claude Code 之父 Boris Cherny 写了一篇长文：我们正在进入“软件奇点”——把一个想法做成可用软件的速度，头一回开始超过人规划下一步的速度。他说：“每天我都觉得，限制我的不再是代码，是我自己想不出下一步该做什么。”\n\n#慢学AI #ClaudeCod",
+      "favorites": 11,
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "summary": "会员是自己买的，没有合作。 写文案、改网页、复刻视频等5件活，Kimi Code和Claude Code各跑一遍，差在哪？\n① 看总分：8分对4分，Claude Code主要赢在结果上。\n② 看听话：说好先给我看，Kimi Code停下问了，Claude Code没问。\n③ 看检查：复刻视频时Claude Code拿原片一段段比，整个视频做了三遍。\n④ 看怎么选：改网页、复刻视频选Claude Code，写文案选Kimi Code。\n这只是跑一次的成绩。输的几轮，是模型不够好，还是harness的问题？",
       "matched_keywords": [
         "Claude Code 实战"
       ]
     },
     {
-      "id": "bvid:BV1KDNA6eEgr",
-      "title": "Claude Code 暗藏监控后门！专门标记中国用户｜Unicode 隐写 + 时区检测深度拆解",
-      "url": "http://www.bilibili.com/video/av116901594337479",
+      "id": "bvid:BV1hmb26ZEws",
+      "title": "DeepSeek Harness 实测  Claude Code 对比后，梁神我错了 差距比我想的大",
+      "url": "http://www.bilibili.com/video/av117100337236191",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "37858284",
-        "name": "网络小白_Uncle城"
+        "id": "615697341",
+        "name": "程序员晓刘"
       },
-      "duration_sec": 352,
-      "views": 232588,
-      "danmaku": 296,
-      "favorites": 12799,
-      "published_at": "2026-07-12T03:30:00+00:00",
-      "summary": "2026年6月30日，Reddit用户逆向Claude Code时撞见了一套隐藏的检测代码：每次AI请求，用一个肉眼无法分辨的Unicode字符，标记出你是不是【中国用户】。这个后门从4月2日运行到被发现，整整三个月。\n这期视频拆解了完整技术链路：\n├ 时区检测 + 147条加密域名黑名单（XOR key=91）\n├ Unicode隐写术：U+0027 → U+2019/U+02BC/U+02B9\n├ 日期分隔符变形：- → /\n└ 函数名轮换混淆\n\n🛠 工具与项目\n├ VulnClaw — 自研AI渗透",
+      "duration_sec": 550,
+      "views": 51808,
+      "danmaku": 28,
+      "favorites": 308,
+      "published_at": "2026-08-15T16:01:38+00:00",
+      "summary": "这期用同一个 DeepSeek Pro 0813 模型，分别在 Claude Code 和 DeepSeek Harness 里完成同样的任务，对比工具链对最终效果的影响。\n实测内容包括：\nFPS 游戏 Demo、灯塔预警沙盘、手枪组装动画、显示器组装动画，以及 DeepSeek Harness 的插件化源码流程。\n整体看下来，模型本身当然重要，但 Harness 在插件化、流程记录、缓存命中和任务组织上的设计，会明显影响最终输出质量。尤其是游戏 Demo 和组装动画这两轮，差距非常明显。",
       "matched_keywords": [
         "Claude Code 实战"
       ]
     },
     {
-      "id": "bvid:BV1aDMezREUj",
-      "title": "Cursor使用教程，2小时玩转cursor，cursor无限续杯",
-      "url": "http://www.bilibili.com/video/av114691716154833",
+      "id": "bvid:BV13hUXzkEqf",
+      "title": "Claude Opus 5.6！ Xhigh 思考深度测评报告！",
+      "url": "http://www.bilibili.com/video/av117836152310286",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "302417610",
-        "name": "尚硅谷"
+        "id": "596541619",
+        "name": "AI产品狙击手"
       },
-      "duration_sec": 9184,
-      "views": 600445,
-      "danmaku": 734,
-      "favorites": 15753,
-      "published_at": "2025-06-17T02:00:54+00:00",
-      "summary": "【课程简介】从Cursor下载安装、账号配置（含 “无限续杯” 技巧）到三大核心功能拆解：智能Tab、指令交互 Chat、Ctrl+K 智能内联修改",
+      "duration_sec": 152,
+      "views": 5424,
+      "danmaku": 5,
+      "favorites": 11,
+      "published_at": "2026-12-23T14:45:51+00:00",
+      "summary": "昨天有粉丝帮忙用max思考深度在claude code上测了最新的opus 5.6 和sonnet 5.6， 然后收到不少私信说想看下两者开xhigh在pi上的表现，那就来吧…",
+      "matched_keywords": [
+        "Claude Code 实战"
+      ]
+    },
+    {
+      "id": "bvid:BV1JUGb6jEny",
+      "title": "90% 的人都没用对 Claude Code，Claude Code 的高阶玩法都在这",
+      "url": "http://www.bilibili.com/video/av116618998912532",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "579868797",
+        "name": "程序员Shark"
+      },
+      "duration_sec": 2299,
+      "views": 4320,
+      "danmaku": 11,
+      "favorites": 420,
+      "published_at": "2026-05-22T15:46:55+00:00",
+      "summary": "为了做了精心的翻译和校对，原文：https://www.youtube.com/watch?v=uogzSxOw4LU，再次感谢作者。\n概要：这部分内容真正想讲的，不是 Claude Code 又多了几个新功能，而是怎么把它用成一套顺手的开发工具。很多人一开始只是拿它来聊天，但真想把效率拉起来，重点其实在\n setup、命令、扩展能力和工作流设计。前面先讲了几个特别常用的 command：model 用来按任务切换不同 model，别什么事都一直开最贵的；insights\n 可以帮你回看自己平时是怎么用",
+      "matched_keywords": [
+        "Claude Code 实战"
+      ]
+    },
+    {
+      "id": "bvid:BV1YCCjzFE81",
+      "title": "Cursor正式改名Grok Build，IDE时代结束。",
+      "url": "http://www.bilibili.com/video/av117761510481285",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "402000160",
+        "name": "王二讲Agent"
+      },
+      "duration_sec": 311,
+      "views": 4114,
+      "danmaku": 0,
+      "favorites": 39,
+      "published_at": "2026-12-10T10:23:21+00:00",
+      "summary": "桌面端现在叫 Grok Build Desktop，终端版叫 Grok Build TUI。我只能说，AI 时代，一切都来得快，去得也快。",
       "matched_keywords": [
         "Cursor AI 编程"
       ]
@@ -5866,7 +5337,7 @@
         "name": "程序员鱼皮"
       },
       "duration_sec": 1451,
-      "views": 783385,
+      "views": 783805,
       "danmaku": 1146,
       "favorites": 17824,
       "published_at": "2026-05-15T12:35:03+00:00",
@@ -5876,60 +5347,80 @@
       ]
     },
     {
-      "id": "bvid:BV1PgCmY9EKu",
-      "title": "Cursor教程：实现自动化写文章，让AI 7*24小时为你打工｜ChatGPT｜AI进化论-花生",
-      "url": "http://www.bilibili.com/video/av113328902905646",
+      "id": "bvid:BV1Q72CzkE9j",
+      "title": "Cursor 开源插件市场：31,607 星，AI 编程开始装插件",
+      "url": "http://www.bilibili.com/video/av117875327114499",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "14097567",
-        "name": "花叔v"
+        "id": "327251077",
+        "name": "二十三年蝉F"
       },
-      "duration_sec": 911,
-      "views": 135835,
-      "danmaku": 56,
-      "favorites": 7723,
-      "published_at": "2024-10-18T14:35:55+00:00",
-      "summary": "👏 欢迎加入我的知识星球「AI编程：从入门到精通」：https://t.zsxq.com/BFTPI\n🤖 OpenAI API充值入口：https://platform.openai.com/settings/organization/billing/overview\n\n这期视频主要是像你介绍如何使用Cursor写自动化脚本，实现让ChatGPT为你自动化写作的目的。以小红书读书博主为例，演示了使用Cursor和OpenAI API自动生成书籍推荐笔记的过程。\n\n主要内容：\n1. 介绍自动化写作的背景 (",
-      "matched_keywords": [
-        "Cursor AI 编程"
-      ]
-    },
-    {
-      "id": "bvid:BV1Cx6oBAETu",
-      "title": "AI 编程工具巅峰对决",
-      "url": "http://www.bilibili.com/video/av115876875469556",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "4848323",
-        "name": "数字游牧人"
-      },
-      "duration_sec": 469,
-      "views": 260512,
-      "danmaku": 131,
-      "favorites": 3065,
-      "published_at": "2026-01-12T03:00:00+00:00",
-      "summary": "",
-      "matched_keywords": [
-        "Cursor AI 编程"
-      ]
-    },
-    {
-      "id": "bvid:BV1Q4kazAE8i",
-      "title": "【cursor】2026年最新版免费永久使用cursor使用教程，程序员编程必备，史上最强AI编程工具(附安装包)",
-      "url": "http://www.bilibili.com/video/av117731999421870",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "3706977467239198",
-        "name": "一月还会远吗"
-      },
-      "duration_sec": 998,
-      "views": 2932,
+      "duration_sec": 308,
+      "views": 13,
       "danmaku": 0,
-      "favorites": 115,
-      "published_at": "2026-12-05T05:20:05+00:00",
+      "favorites": 0,
+      "published_at": "2026-12-30T12:47:18+00:00",
+      "summary": "Cursor plugins：31,607 星 / +2,631，607 个插件。\n视频讲清插件结构、skills/rules/MCP、自动合并规则与权限风险。\n本视频含 AI 生成内容，数据截至 2026-12-30。",
+      "matched_keywords": [
+        "Cursor AI 编程"
+      ]
+    },
+    {
+      "id": "bvid:BV1aDMezREUj",
+      "title": "Cursor使用教程，2小时玩转cursor，cursor无限续杯",
+      "url": "http://www.bilibili.com/video/av114691716154833",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "302417610",
+        "name": "尚硅谷"
+      },
+      "duration_sec": 9184,
+      "views": 600481,
+      "danmaku": 734,
+      "favorites": 15752,
+      "published_at": "2025-06-17T02:00:54+00:00",
+      "summary": "【课程简介】从Cursor下载安装、账号配置（含 “无限续杯” 技巧）到三大核心功能拆解：智能Tab、指令交互 Chat、Ctrl+K 智能内联修改",
+      "matched_keywords": [
+        "Cursor AI 编程"
+      ]
+    },
+    {
+      "id": "bvid:BV1HMpM6JEFu",
+      "title": "Cursor深度解析：资深工程师如何用Cursor实现10倍效率",
+      "url": "http://www.bilibili.com/video/av117398569026478",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "3546811593656343",
+        "name": "莉雅水嘟嘟"
+      },
+      "duration_sec": 1633,
+      "views": 4306,
+      "danmaku": 8,
+      "favorites": 225,
+      "published_at": "2026-10-07T08:09:27+00:00",
+      "summary": "https://www.youtube.com/watch?v=CZUtIIK4fdw\n本期深度解析 Cursor：把 Cursor 里的 AI 想象成刚加入团队的天才工程师——它懂各种语言和框架，但不了解你的代码库、约定和目录结构。关键在于快速给它补齐上下文。\n\n视频将讲解 Cursor 的心智模型、Tab / Command K / Chat 三层 AI 参与方式，以及资深工程师如何借此大幅提升编码效率。\n\n章节：\n0:00 Cursor 的心智模型（新工程师类比）\n2:29 Tab、Command",
+      "matched_keywords": [
+        "Cursor AI 编程"
+      ]
+    },
+    {
+      "id": "bvid:BV15EUUzNE4P",
+      "title": "【cursor】2026年最新版免费永久使用cursor使用教程，程序员编程必备，史上最强AI编程工具(附安装包)",
+      "url": "http://www.bilibili.com/video/av117834357147187",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "3707006414228431",
+        "name": "茶子兀"
+      },
+      "duration_sec": 648,
+      "views": 1118,
+      "danmaku": 0,
+      "favorites": 39,
+      "published_at": "2026-12-23T07:49:10+00:00",
       "summary": "",
       "matched_keywords": [
         "Cursor AI 编程"
@@ -5946,51 +5437,11 @@
         "name": "AI随风随风"
       },
       "duration_sec": 941,
-      "views": 30102,
+      "views": 30107,
       "danmaku": 0,
       "favorites": 454,
       "published_at": "2025-07-16T13:10:54+00:00",
       "summary": "Cursor用不了？三款AI编程工具完美代替Cursor\naugmentCode\nTrae\nKiro",
-      "matched_keywords": [
-        "Cursor AI 编程"
-      ]
-    },
-    {
-      "id": "bvid:BV15EUUzNE4P",
-      "title": "【cursor】2026年最新版免费永久使用cursor使用教程，程序员编程必备，史上最强AI编程工具(附安装包)",
-      "url": "http://www.bilibili.com/video/av117834357147187",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "3707006414228431",
-        "name": "茶子兀"
-      },
-      "duration_sec": 648,
-      "views": 1082,
-      "danmaku": 0,
-      "favorites": 37,
-      "published_at": "2026-12-23T07:49:10+00:00",
-      "summary": "",
-      "matched_keywords": [
-        "Cursor AI 编程"
-      ]
-    },
-    {
-      "id": "bvid:BV1HMpM6JEFu",
-      "title": "Cursor深度解析：资深工程师如何用Cursor实现10倍效率",
-      "url": "http://www.bilibili.com/video/av117398569026478",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "3546811593656343",
-        "name": "莉雅水嘟嘟"
-      },
-      "duration_sec": 1633,
-      "views": 4285,
-      "danmaku": 8,
-      "favorites": 225,
-      "published_at": "2026-10-07T08:09:27+00:00",
-      "summary": "https://www.youtube.com/watch?v=CZUtIIK4fdw\n本期深度解析 Cursor：把 Cursor 里的 AI 想象成刚加入团队的天才工程师——它懂各种语言和框架，但不了解你的代码库、约定和目录结构。关键在于快速给它补齐上下文。\n\n视频将讲解 Cursor 的心智模型、Tab / Command K / Chat 三层 AI 参与方式，以及资深工程师如何借此大幅提升编码效率。\n\n章节：\n0:00 Cursor 的心智模型（新工程师类比）\n2:29 Tab、Command",
       "matched_keywords": [
         "Cursor AI 编程"
       ]
@@ -6006,71 +5457,11 @@
         "name": "leookun"
       },
       "duration_sec": 671,
-      "views": 51479,
+      "views": 51486,
       "danmaku": 24,
       "favorites": 1886,
       "published_at": "2026-04-16T17:16:48+00:00",
       "summary": "Cursor 助手已发布！下载使用文档：https://docs.leokun.cn\n\n我在本地实现了Cursor 的大部分官方服务(主要是bidi+runSSE的grpc)，然后以标准的 Openai API 或Anthropic接口直接发送给其他 API，全程流量都没有到 cursor官方，真正的 local first，支持思维链，支持局域网地址",
-      "matched_keywords": [
-        "Cursor AI 编程"
-      ]
-    },
-    {
-      "id": "bvid:BV1nkXkYfEfF",
-      "title": "零基础也能用AI编程!豆包电脑版让你3分钟做出实用工具",
-      "url": "http://www.bilibili.com/video/av114200730933577",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "14097567",
-        "name": "花叔v"
-      },
-      "duration_sec": 642,
-      "views": 388564,
-      "danmaku": 82,
-      "favorites": 905,
-      "published_at": "2025-03-22T04:02:08+00:00",
-      "summary": "很多人都想学编程,但被高门槛劝退。本期给大家介绍一款零门槛的AI编程工具-豆包电脑版。通过3个实战案例,带你体验如何用AI轻松实现编程。\n\n豆包电脑版特点:\n- 中文界面,所见即所得\n- 支持html代码预览\n- 支持Python运行\n- 可生成完整项目代码\n- 历史版本管理\n- 代码一键导出\n\n时间戳\n00:00 为什么要学AI编程\n03:19 案例1:图片压缩网站实战\n04:15 案例2:数据可视化图表生成\n07:02 案例3:长文本翻译网站开发\n10:22 总结与工具获取方式",
-      "matched_keywords": [
-        "Cursor AI 编程"
-      ]
-    },
-    {
-      "id": "bvid:BV1QuZAY2EW1",
-      "title": "10 分钟！零基础彻底学会 Cursor AI 编程 | Cursor AI 编程｜Cursor 进阶技巧 | Cursor 开发小程序 | 小白 AI 编程",
-      "url": "http://www.bilibili.com/video/av114246079809849",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "28860626",
-        "name": "Geek4Fun"
-      },
-      "duration_sec": 1703,
-      "views": 94588,
-      "danmaku": 17,
-      "favorites": 6140,
-      "published_at": "2025-03-29T14:02:03+00:00",
-      "summary": "Hello 大家好，不需要懂任何编程知识，也不需要写一行代码，10 分钟让你彻底学会 AI 编程！手把手带你从:\n- 0基础到入门\n- 用户端的选择\n- 开发出一款非常有实用价值的应用\n- 借助 AI 来画设计图！\n- 接入 Deepseek 和把数据存在云服务器\n- 实用的 AI 进阶技巧",
-      "matched_keywords": [
-        "Cursor AI 编程"
-      ]
-    },
-    {
-      "id": "bvid:BV1zbduYgEBH",
-      "title": "Cursor新手教程⑤：Cursor降智真相+解决办法",
-      "url": "http://www.bilibili.com/video/av114311359891940",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "481246113",
-        "name": "AI随风随风"
-      },
-      "duration_sec": 797,
-      "views": 11022,
-      "danmaku": 83,
-      "favorites": 351,
-      "published_at": "2025-04-10T02:53:27+00:00",
-      "summary": "你是不是经常碰到这种情况：\n你试图修复一个小错误\n人工智能给出一个看似合理的更改建议\n这个修复导致其他地方出错\n你要求人工智能修复新出现的问题\n这又产生了另外两个问题\n如此反复\n本视频带你拆解Cursor降智的真相以及解决办法",
       "matched_keywords": [
         "Cursor AI 编程"
       ]
@@ -6086,11 +5477,31 @@
         "name": "程序员Web3社区"
       },
       "duration_sec": 320,
-      "views": 18417,
+      "views": 18505,
       "danmaku": 6,
-      "favorites": 413,
+      "favorites": 412,
       "published_at": "2026-10-28T10:45:00+00:00",
       "summary": "程序员编程都用啥？17个AI编程工具，从夯到拉排名。#程序员 #编程 #AI编程 #从夯到拉 #程序员赛道 #程序员规则 #开发工具 #程序员转型 #web3 #远程工作 #程序员赛道",
+      "matched_keywords": [
+        "Cursor AI 编程"
+      ]
+    },
+    {
+      "id": "bvid:BV1Q4kazAE8i",
+      "title": "【cursor】2026年最新版免费永久使用cursor使用教程，程序员编程必备，史上最强AI编程工具(附安装包)",
+      "url": "http://www.bilibili.com/video/av117731999421870",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "3706977467239198",
+        "name": "一月还会远吗"
+      },
+      "duration_sec": 998,
+      "views": 2992,
+      "danmaku": 0,
+      "favorites": 117,
+      "published_at": "2026-12-05T05:20:05+00:00",
+      "summary": "",
       "matched_keywords": [
         "Cursor AI 编程"
       ]
@@ -6106,9 +5517,9 @@
         "name": "有点子is丫"
       },
       "duration_sec": 9463,
-      "views": 258298,
+      "views": 258622,
       "danmaku": 300,
-      "favorites": 6426,
+      "favorites": 6435,
       "published_at": "2026-06-02T05:57:01+00:00",
       "summary": "【2026最新版】这绝对是B站讲的最好的Cursor全流程实战教程， 全程干货无废话，学完即就业！\n视频教程 附 所需源码 文档 软件",
       "matched_keywords": [
@@ -6116,41 +5527,61 @@
       ]
     },
     {
-      "id": "bvid:BV1YCCjzFE81",
-      "title": "Cursor正式改名Grok Build，IDE时代结束。",
-      "url": "http://www.bilibili.com/video/av117761510481285",
+      "id": "bvid:BV1Cx6oBAETu",
+      "title": "AI 编程工具巅峰对决",
+      "url": "http://www.bilibili.com/video/av115876875469556",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "402000160",
-        "name": "王二讲Agent"
+        "id": "4848323",
+        "name": "数字游牧人"
       },
-      "duration_sec": 311,
-      "views": 4005,
-      "danmaku": 0,
-      "favorites": 38,
-      "published_at": "2026-12-10T10:23:21+00:00",
-      "summary": "桌面端现在叫 Grok Build Desktop，终端版叫 Grok Build TUI。我只能说，AI 时代，一切都来得快，去得也快。",
+      "duration_sec": 469,
+      "views": 260514,
+      "danmaku": 131,
+      "favorites": 3065,
+      "published_at": "2026-01-12T03:00:00+00:00",
+      "summary": "",
       "matched_keywords": [
         "Cursor AI 编程"
       ]
     },
     {
-      "id": "bvid:BV1PwBuBtEZo",
-      "title": "Trae 保姆级教程｜AI 编程工具完整入门，实战项目手把手教学",
-      "url": "http://www.bilibili.com/video/av115768712893172",
+      "id": "bvid:BV1PgCmY9EKu",
+      "title": "Cursor教程：实现自动化写文章，让AI 7*24小时为你打工｜ChatGPT｜AI进化论-花生",
+      "url": "http://www.bilibili.com/video/av113328902905646",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "651245581",
-        "name": "韩顺平"
+        "id": "14097567",
+        "name": "花叔v"
       },
-      "duration_sec": 11537,
-      "views": 1115969,
-      "danmaku": 1383,
-      "favorites": 32814,
-      "published_at": "2025-12-23T11:55:45+00:00",
-      "summary": "如果这个视频对你有帮助，记得【一键三连】，支持一下老韩\n【视频配套工具包+学习资料，”评论区置顶” 免费领取】",
+      "duration_sec": 911,
+      "views": 135852,
+      "danmaku": 56,
+      "favorites": 7722,
+      "published_at": "2024-10-18T14:35:55+00:00",
+      "summary": "👏 欢迎加入我的知识星球「AI编程：从入门到精通」：https://t.zsxq.com/BFTPI\n🤖 OpenAI API充值入口：https://platform.openai.com/settings/organization/billing/overview\n\n这期视频主要是像你介绍如何使用Cursor写自动化脚本，实现让ChatGPT为你自动化写作的目的。以小红书读书博主为例，演示了使用Cursor和OpenAI API自动生成书籍推荐笔记的过程。\n\n主要内容：\n1. 介绍自动化写作的背景 (",
+      "matched_keywords": [
+        "Cursor AI 编程"
+      ]
+    },
+    {
+      "id": "bvid:BV1QuZAY2EW1",
+      "title": "10 分钟！零基础彻底学会 Cursor AI 编程 | Cursor AI 编程｜Cursor 进阶技巧 | Cursor 开发小程序 | 小白 AI 编程",
+      "url": "http://www.bilibili.com/video/av114246079809849",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "28860626",
+        "name": "Geek4Fun"
+      },
+      "duration_sec": 1703,
+      "views": 94595,
+      "danmaku": 17,
+      "favorites": 6140,
+      "published_at": "2025-03-29T14:02:03+00:00",
+      "summary": "Hello 大家好，不需要懂任何编程知识，也不需要写一行代码，10 分钟让你彻底学会 AI 编程！手把手带你从:\n- 0基础到入门\n- 用户端的选择\n- 开发出一款非常有实用价值的应用\n- 借助 AI 来画设计图！\n- 接入 Deepseek 和把数据存在云服务器\n- 实用的 AI 进阶技巧",
       "matched_keywords": [
         "Cursor AI 编程"
       ]
@@ -6166,7 +5597,7 @@
         "name": "夏天成长阅览室"
       },
       "duration_sec": 258,
-      "views": 539,
+      "views": 552,
       "danmaku": 0,
       "favorites": 5,
       "published_at": "2026-12-15T00:01:53+00:00",
@@ -6176,241 +5607,122 @@
       ]
     },
     {
-      "id": "bvid:BV1oLGcz5EEb",
-      "title": "详解8款AI编程工具：哪款更适合你？",
-      "url": "http://www.bilibili.com/video/av114822561662583",
+      "id": "bvid:BV1jr2UzaETh",
+      "title": "一套引擎通吃7大编程AI！拆解亚马逊云开源7600星AI-DLC：把随手写代码变成可审计交付流水线",
+      "url": "http://www.bilibili.com/video/av117878296680247",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "3747575270213673",
+        "name": "白板拆代码"
+      },
+      "duration_sec": 115,
+      "views": 87,
+      "danmaku": 0,
+      "favorites": 2,
+      "published_at": "2026-12-31T01:24:28+00:00",
+      "summary": "AWS 官方实验室开源 7,656 星（MIT-0 协议，v2.12.0）的跨宿主工程交付工作流框架 awslabs / aidlc-workflows：\n1. 一核七端零运行依赖：一条脚本装完原生 aidlc 命令，日常运行无需安装 Bun 或 Node.js，原生适配 Claude Code、Codex CLI（$aidlc）、Cursor、OpenCode、GitHub Copilot、Kiro IDE 与 Kiro CLI。\n2. 分级挡位不搞一刀切：内置 11 套工作流档位（poc 5 步、bu",
+      "matched_keywords": [
+        "Cursor AI 编程"
+      ]
+    },
+    {
+      "id": "bvid:BV154426xEha",
+      "title": "我的 AI 编程全流程：如何使用 AI 稳定交付一个高质量的产品",
+      "url": "http://www.bilibili.com/video/av117178586240848",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "1815948385",
+        "name": "马克的技术工作坊"
+      },
+      "duration_sec": 1495,
+      "views": 481338,
+      "danmaku": 479,
+      "favorites": 45071,
+      "published_at": "2026-08-29T11:38:24+00:00",
+      "summary": "",
+      "matched_keywords": [
+        "Cursor AI 编程",
+        "AI Agent 教程"
+      ]
+    },
+    {
+      "id": "bvid:BV1zbduYgEBH",
+      "title": "Cursor新手教程⑤：Cursor降智真相+解决办法",
+      "url": "http://www.bilibili.com/video/av114311359891940",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
         "id": "481246113",
         "name": "AI随风随风"
       },
-      "duration_sec": 1603,
-      "views": 51192,
-      "danmaku": 12,
-      "favorites": 1038,
-      "published_at": "2025-07-09T09:35:12+00:00",
-      "summary": "详解8款AI编程工具：哪款更适合你？\n如何选择\n从需求层面\n1）如果是小项目，小脚本，练手，选择顺序如下\ntrae&gt;windsurf&gt;trae国内版&gt;灵码&gt;codebuddy\n2）如果是中大型项目，且你没有编程基础，那么选择放弃\n如果是中大型项目，且你有编程基础，预算一般，则选择如下优先级\n cursor&gt;augment-code&gt;trae\n预算充足，则选择如下优先级\n claude-code&gt;cursor&gt;augment-code&gt;trae\n从编程经验层面\n1）没有任何编程经验，优先选择\n trae&gt;t",
+      "duration_sec": 797,
+      "views": 11024,
+      "danmaku": 83,
+      "favorites": 351,
+      "published_at": "2025-04-10T02:53:27+00:00",
+      "summary": "你是不是经常碰到这种情况：\n你试图修复一个小错误\n人工智能给出一个看似合理的更改建议\n这个修复导致其他地方出错\n你要求人工智能修复新出现的问题\n这又产生了另外两个问题\n如此反复\n本视频带你拆解Cursor降智的真相以及解决办法",
       "matched_keywords": [
         "Cursor AI 编程"
       ]
     },
     {
-      "id": "bvid:BV1b5AeeGEFc",
-      "title": "Cursor太贵？分享三个免费AI编程方案+海量编程技巧【如何看待AI编程】",
-      "url": "http://www.bilibili.com/video/av114025056699722",
+      "id": "bvid:BV1Zk2rzmEwg",
+      "title": "UI UX Pro Max 零基础保姆级教程｜17.5万星开源神器，彻底治好 AI 做网页丑（实测对比 + 两种装法 + 中文排版避坑）",
+      "url": "http://www.bilibili.com/video/av117874286987909",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "316183842",
-        "name": "技术爬爬虾"
+        "id": "3747577856003332",
+        "name": "泊舟AI思考"
       },
-      "duration_sec": 752,
-      "views": 163162,
-      "danmaku": 40,
-      "favorites": 6640,
-      "published_at": "2025-02-18T13:13:51+00:00",
-      "summary": "我试用了几十种AI编程辅助工具，找到了其中三个免费，并且效果最好的方案。 本期视频就来跟大家分享一下。视频中间会穿插很多AI编程工具的使用技巧，还有看待AI编程的一些个人思考。本期视频没有广告都是个人的经验干货，废话不多说我们直接开始。",
-      "matched_keywords": [
-        "Cursor AI 编程"
-      ]
-    },
-    {
-      "id": "bvid:BV1g6fdYcEes",
-      "title": "Cursor从小白到专家-第19课：如何用Cursor开发安卓APP？",
-      "url": "http://www.bilibili.com/video/av113888322524233",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "3546627946056357",
-        "name": "Next蔡蔡"
-      },
-      "duration_sec": 130,
-      "views": 29130,
-      "danmaku": 3,
-      "favorites": 1149,
-      "published_at": "2025-01-25T09:40:12+00:00",
-      "summary": "今天第19课分享如何用Cursor开发安卓APP。\n.\n开发安卓APP和开发iOS APP在整体流程上其实差不多，区别主要在于技术栈、开发工具，以及上架应用商店所需材料的不同，所以这期视频更多放在两者的差别上，共同点没有赘述太多。",
-      "matched_keywords": [
-        "Cursor AI 编程"
-      ]
-    },
-    {
-      "id": "bvid:BV14K2kzwE4e",
-      "title": "【B站精选】Vibe Coding保姆级完整教程，通俗易懂，涵盖Codex、ClaudeCode、Workbuddy！学完即可就业，带你玩转AI！",
-      "url": "http://www.bilibili.com/video/av117873968153574",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "3706976154421835",
-        "name": "agi大模型课程"
-      },
-      "duration_sec": 56621,
-      "views": 72,
-      "danmaku": 86,
-      "favorites": 14,
-      "published_at": "2026-12-30T07:10:05+00:00",
-      "summary": "【B站精选】Vibe Coding保姆级完整教程，通俗易懂，涵盖Codex、ClaudeCode、Workbuddy！学完即可就业，带你玩转AI！",
-      "matched_keywords": [
-        "vibe coding"
-      ]
-    },
-    {
-      "id": "bvid:BV1Js2yzoEJw",
-      "title": "【2027最新】目前B站讲的最好的Vibe Coding系统教程，3天带你从入门到精通，包含所有干货！让你少走99%弯路！学完即就业，带你玩转AI！",
-      "url": "http://www.bilibili.com/video/av117874320482031",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "675725983",
-        "name": "开发Agent"
-      },
-      "duration_sec": 41207,
-      "views": 10,
+      "duration_sec": 312,
+      "views": 137,
       "danmaku": 0,
-      "favorites": 13,
-      "published_at": "2026-12-30T08:45:49+00:00",
-      "summary": "【2027最新】目前B站讲的最好的Vibe Coding系统教程，3天带你从入门到精通，包含所有干货！让你少走99%弯路！学完即就业，带你玩转AI！",
-      "matched_keywords": [
-        "vibe coding"
-      ]
-    },
-    {
-      "id": "bvid:BV1fo2Bz6E3N",
-      "title": "【APEX英雄】身位控制与枪线拆分｜一打二怎么打？从快速启动到侧向超级滑铲反打｜Vibe Coding动画详解",
-      "url": "http://www.bilibili.com/video/av117871803898036",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "3706929257908911",
-        "name": "信标电竞-APEX"
-      },
-      "duration_sec": 36,
-      "views": 1063,
-      "danmaku": 0,
-      "favorites": 3,
-      "published_at": "2026-12-30T02:00:00+00:00",
+      "favorites": 5,
+      "published_at": "2026-12-30T14:00:00+00:00",
       "summary": "",
       "matched_keywords": [
-        "vibe coding"
+        "Cursor AI 编程"
       ]
     },
     {
-      "id": "bvid:BV1Kt1ZzuE9d",
-      "title": "Vibe Coding技巧分享：如何去掉网页的AI味？3个技巧让你的网页更高级！",
-      "url": "http://www.bilibili.com/video/av117863029414197",
+      "id": "bvid:BV1PwBuBtEZo",
+      "title": "Trae 保姆级教程｜AI 编程工具完整入门，实战项目手把手教学",
+      "url": "http://www.bilibili.com/video/av115768712893172",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "651762392",
-        "name": "掌舵者AI实验室"
+        "id": "651245581",
+        "name": "韩顺平"
       },
-      "duration_sec": 690,
-      "views": 99,
-      "danmaku": 0,
-      "favorites": 2,
-      "published_at": "2026-12-30T00:35:00+00:00",
-      "summary": "为什么我们使用AI生成的网页，总有一股浓浓的AI味？\n大面积的渐变背景、各种发光的按钮、夸张的阴影和圆角，即使反复告诉AI设计得高级一点，效果依然不满意。\n本期通过实际案例，分享3个提升网页视觉效果的实用技巧，即使没有设计基础，也可以轻松上手",
+      "duration_sec": 11537,
+      "views": 1116320,
+      "danmaku": 1383,
+      "favorites": 32820,
+      "published_at": "2025-12-23T11:55:45+00:00",
+      "summary": "如果这个视频对你有帮助，记得【一键三连】，支持一下老韩\n【视频配套工具包+学习资料，”评论区置顶” 免费领取】",
       "matched_keywords": [
-        "vibe coding"
+        "Cursor AI 编程"
       ]
     },
     {
-      "id": "bvid:BV1az2gzJE3V",
-      "title": "最近爆火的 vibe coding 到底啥意思？其实 vibe 是 vibration（振动频率）的缩写，27 秒一次搞懂",
-      "url": "http://www.bilibili.com/video/av117870126236004",
+      "id": "bvid:BV1Cg2QznEvf",
+      "title": "【2027最新】目前B站最全Vibe Coding保姆级完整教程，通俗易懂，涵盖Codex、ClaudeCode、Cursor！学完即可就业，带你玩转AI！",
+      "url": "http://www.bilibili.com/video/av117878749797838",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "482913638",
-        "name": "词涯单词学习笔记"
+        "id": "3546706767514084",
+        "name": "大模型零基础入门-"
       },
-      "duration_sec": 27,
-      "views": 124,
-      "danmaku": 0,
-      "favorites": 0,
-      "published_at": "2026-12-29T14:45:07+00:00",
-      "summary": "最近刷屏的 vibe coding，其实记住一个词源就能全秒懂 ⬇️\nvibe = vibration（振动频率）的缩写\n• 名词 good vibes：气场舒服、小店调性对味 • 动词 we just vibe：一见如故、聊得超合拍 • AI 热词 vibe coding：顺着感觉提想法，让 AI 写代码\n📌 考考大家：老外常说的 pass the vibe check，是「气场过关」还是「彻底翻车」？评论区说说看",
-      "matched_keywords": [
-        "vibe coding"
-      ]
-    },
-    {
-      "id": "bvid:BV1pT2KzREj2",
-      "title": "Java Vibe Coding 实战进阶",
-      "url": "http://www.bilibili.com/video/av117868733663814",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "1432466405",
-        "name": "敲个不停的程序媛"
-      },
-      "duration_sec": 5377,
-      "views": 130,
-      "danmaku": 0,
-      "favorites": 3,
-      "published_at": "2026-12-29T08:51:23+00:00",
-      "summary": "从“让AI写代码”到“让AI按规范交付”",
-      "matched_keywords": [
-        "vibe coding"
-      ]
-    },
-    {
-      "id": "bvid:BV1Ak2wzLEvU",
-      "title": "GPT大人！纯 Vibe Coding 的个人3D网站！【B站AI创造公开赛】",
-      "url": "http://www.bilibili.com/video/av117864874907756",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "317136468",
-        "name": "lh0808_"
-      },
-      "duration_sec": 104,
-      "views": 135,
-      "danmaku": 0,
-      "favorites": 0,
-      "published_at": "2026-12-29T02:20:00+00:00",
-      "summary": "感谢 Tibo, 这个圣诞节让我小蹬了一把，薅了三天羊毛。\n这个网站是用 GPT-6.3 Astra + Codex 做的，通过 Blender + Three.js + 一些图生3D, 只能说现在 AI 强大的我已经没啥可说的了，大睡理论无敌。\n目前整个网站的所有思路设计构思开发部署全流程全部交给 AI，画个草图后直接大聊特聊，而且在我看来做的相当满意，有很多小彩蛋和交互效果都是 AI 帮我想到的。\n如果你也想做类似的3D网站，非常简单，先说下想法或者画下草图，如果想要3D效果，就让AI通过 Blend",
-      "matched_keywords": [
-        "vibe coding"
-      ]
-    },
-    {
-      "id": "bvid:BV1ge26zNEk9",
-      "title": "vibe coding让编程的神秘感被打破了，你觉得对程序员来说是好事还是坏事？",
-      "url": "http://www.bilibili.com/video/av117872827304069",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "195342504",
-        "name": "云间打烊"
-      },
-      "duration_sec": 194,
-      "views": 50,
-      "danmaku": 0,
-      "favorites": 0,
-      "published_at": "2026-12-30T02:13:07+00:00",
-      "summary": "",
-      "matched_keywords": [
-        "vibe coding"
-      ]
-    },
-    {
-      "id": "bvid:BV14P2kzYE96",
-      "title": "【2026最新】前端Vibe Coding 实战进阶",
-      "url": "http://www.bilibili.com/video/av117873984931692",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "1432466405",
-        "name": "敲个不停的程序媛"
-      },
-      "duration_sec": 4708,
-      "views": 6,
-      "danmaku": 0,
-      "favorites": 2,
-      "published_at": "2026-12-30T07:08:55+00:00",
-      "summary": "从需求拆解到项目交付，完整走通AI开发工作流",
+      "duration_sec": 41087,
+      "views": 80,
+      "danmaku": 92,
+      "favorites": 18,
+      "published_at": "2026-12-31T06:12:00+00:00",
+      "summary": "【2027最新】目前B站最全Vibe Coding保姆级完整教程，通俗易懂，涵盖Codex、ClaudeCode、Cursor！学完即可就业，带你玩转AI！",
       "matched_keywords": [
         "vibe coding"
       ]
@@ -6426,7 +5738,7 @@
         "name": "开pro"
       },
       "duration_sec": 229,
-      "views": 42669,
+      "views": 42802,
       "danmaku": 12,
       "favorites": 588,
       "published_at": "2026-08-18T06:12:25+00:00",
@@ -6436,21 +5748,141 @@
       ]
     },
     {
-      "id": "bvid:BV1Yz2yz7Ekd",
-      "title": "2027吃透B站讲的最好的Vibe Coding企业级项目实战教程，3天速通Claude Code+Codex+CursorAI工程化编程开发",
-      "url": "http://www.bilibili.com/video/av117874437987315",
+      "id": "bvid:BV14K2kzwE4e",
+      "title": "【B站精选】Vibe Coding保姆级完整教程，通俗易懂，涵盖Codex、ClaudeCode、Workbuddy！学完即可就业，带你玩转AI！",
+      "url": "http://www.bilibili.com/video/av117873968153574",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "436558858",
-        "name": "图灵学院诸葛老师"
+        "id": "3706976154421835",
+        "name": "agi大模型课程"
       },
-      "duration_sec": 50823,
-      "views": 3,
+      "duration_sec": 56621,
+      "views": 366,
+      "danmaku": 88,
+      "favorites": 26,
+      "published_at": "2026-12-30T07:10:05+00:00",
+      "summary": "【B站精选】Vibe Coding保姆级完整教程，通俗易懂，涵盖Codex、ClaudeCode、Workbuddy！学完即可就业，带你玩转AI！",
+      "matched_keywords": [
+        "vibe coding"
+      ]
+    },
+    {
+      "id": "bvid:BV1Hx2UzkE85",
+      "title": "为什么有的程序员一聊到Vibe Coding让 “文科生”接触到了编程会“破防”？",
+      "url": "http://www.bilibili.com/video/av117878128904439",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "3546892197694039",
+        "name": "阿强的工作室"
+      },
+      "duration_sec": 313,
+      "views": 2704,
+      "danmaku": 1,
+      "favorites": 0,
+      "published_at": "2026-12-31T00:43:05+00:00",
+      "summary": "",
+      "matched_keywords": [
+        "vibe coding"
+      ]
+    },
+    {
+      "id": "bvid:BV1NF2SzJE9e",
+      "title": "【APEX英雄】房区实战｜顶门反打什么时候撤？看门板裂纹，抓准踹门时机，斜后跳滑抢先开枪｜Vibe Coding动画详解",
+      "url": "http://www.bilibili.com/video/av117877826914830",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "3706929257908911",
+        "name": "信标电竞-APEX"
+      },
+      "duration_sec": 49,
+      "views": 5738,
+      "danmaku": 0,
+      "favorites": 27,
+      "published_at": "2026-12-30T23:22:01+00:00",
+      "summary": "",
+      "matched_keywords": [
+        "vibe coding"
+      ]
+    },
+    {
+      "id": "bvid:BV1aN2xzZEcD",
+      "title": "vibe coding 蛇运动方式中的数学",
+      "url": "http://www.bilibili.com/video/av117879974462572",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "285301936",
+        "name": "金牛掰掰的多维宇宙"
+      },
+      "duration_sec": 101,
+      "views": 990,
+      "danmaku": 0,
+      "favorites": 2,
+      "published_at": "2026-12-31T08:33:56+00:00",
+      "summary": "-",
+      "matched_keywords": [
+        "vibe coding"
+      ]
+    },
+    {
+      "id": "bvid:BV1jh2yz9EnW",
+      "title": "vibe coding找灵感必看！分享14个有趣的个人网站💗太有创意啦～",
+      "url": "http://www.bilibili.com/video/av117874521998884",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "393581308",
+        "name": "啵啵bobo玩AI"
+      },
+      "duration_sec": 388,
+      "views": 343,
+      "danmaku": 0,
+      "favorites": 13,
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "summary": "最近收藏了14个好看又有趣的个人网站💗\n\n从简洁的自我介绍，到电脑桌面、3D房间，再到可以玩的小游戏，每个人都在用自己的方式介绍自己。\n\n这期带大家一起逛逛，给想用 Vibe Coding 做个人主页的朋友一点灵感✨",
+      "matched_keywords": [
+        "vibe coding"
+      ]
+    },
+    {
+      "id": "bvid:BV1Js2yzoEJw",
+      "title": "【2027最新】目前B站讲的最好的Vibe Coding系统教程，3天带你从入门到精通，包含所有干货！让你少走99%弯路！学完即就业，带你玩转AI！",
+      "url": "http://www.bilibili.com/video/av117874320482031",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "675725983",
+        "name": "开发Agent"
+      },
+      "duration_sec": 41207,
+      "views": 53,
+      "danmaku": 0,
+      "favorites": 13,
+      "published_at": "2026-12-30T08:45:49+00:00",
+      "summary": "【2027最新】目前B站讲的最好的Vibe Coding系统教程，3天带你从入门到精通，包含所有干货！让你少走99%弯路！学完即就业，带你玩转AI！",
+      "matched_keywords": [
+        "vibe coding"
+      ]
+    },
+    {
+      "id": "bvid:BV1Nc2SzUEN7",
+      "title": "vibe coding 身边的奇妙自然现象,冰面霜花是如何形成的？",
+      "url": "http://www.bilibili.com/video/av117878011464020",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "285301936",
+        "name": "金牛掰掰的多维宇宙"
+      },
+      "duration_sec": 96,
+      "views": 1586,
       "danmaku": 0,
       "favorites": 0,
-      "published_at": "2026-12-30T09:08:09+00:00",
-      "summary": "",
+      "published_at": "2026-12-31T00:14:10+00:00",
+      "summary": "-",
       "matched_keywords": [
         "vibe coding"
       ]
@@ -6466,9 +5898,9 @@
         "name": "前端AI进阶"
       },
       "duration_sec": 7186,
-      "views": 1,
+      "views": 157,
       "danmaku": 0,
-      "favorites": 0,
+      "favorites": 7,
       "published_at": "2026-12-30T10:20:00+00:00",
       "summary": "🔥 AI Coding 正在进入全新的阶段！从最初的 Vibe Coding，到如今的 Agentic Engineering，AI 不再只是辅助程序员编写代码，而是逐渐具备自主规划、任务拆解、工具调用和协同开发的能力。\n当多个 AI Agent 开始分工协作，程序员的研发模式将发生怎样的变化？\n本期视频从大厂架构师视角出发，深度拆解 Agentic Engineering 核心理念与多 Agent 自主研发体系，带你理解如何利用 Codex、Claude Code 等 AI Coding 工具，构建一套",
       "matched_keywords": [
@@ -6476,141 +5908,181 @@
       ]
     },
     {
-      "id": "bvid:BV1Tx2uzgEt8",
-      "title": "Vibe Coding（？）_2026-12-29直播回放",
-      "url": "http://www.bilibili.com/video/av117870931544044",
+      "id": "bvid:BV19g2rzzE6V",
+      "title": "xQc疯狂Vibe Coding！用18个AI集群狂造三款游戏：自研《黑金》油田、魔改孢子机甲与AI办公室！",
+      "url": "http://www.bilibili.com/video/av117872156219608",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "329067245",
-        "name": "树春云暮"
+        "id": "5268544",
+        "name": "宝石Emerald"
       },
-      "duration_sec": 14491,
-      "views": 30,
-      "danmaku": 0,
-      "favorites": 0,
-      "published_at": "2026-12-29T21:20:00+00:00",
-      "summary": "",
-      "matched_keywords": [
-        "vibe coding"
-      ]
-    },
-    {
-      "id": "bvid:BV1aR2TzrEek",
-      "title": "GPT被降智路由了吗，让它查查！",
-      "url": "http://www.bilibili.com/video/av117869773854708",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "96964287",
-        "name": "为璞"
-      },
-      "duration_sec": 64,
-      "views": 2881,
-      "danmaku": 0,
-      "favorites": 16,
-      "published_at": "2026-12-29T13:18:23+00:00",
-      "summary": "白班帮我把 bug 修好，晚班再给我写回去。\n俩人戴的还是同一张工牌。\n我决定让她俩做一遍同样的题。\n星鉴会把每条 Codex 回复和所有模型的样本比一遍，看看写得最像谁。",
-      "matched_keywords": [
-        "vibe coding"
-      ]
-    },
-    {
-      "id": "bvid:BV18d2NzAEij",
-      "title": "【2026前沿】EP12｜拒绝盲目Vibe Coding：如何在复杂生产代码库驾驭Coding Agent与上下文工程（中英精校）",
-      "url": "http://www.bilibili.com/video/av117866988836753",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "401635655",
-        "name": "AlphaSu的科技频道"
-      },
-      "duration_sec": 1231,
-      "views": 0,
+      "duration_sec": 3298,
+      "views": 160,
       "danmaku": 0,
       "favorites": 1,
-      "published_at": "2026-12-29T01:30:37+00:00",
-      "summary": "https://www.youtube.com/watch?v=rmvDxxNubIg\n【核心 3 条精华总结】\n\n1. 直击痛点：为什么 Vibe Coding 在玩具 Demo 里惊艳，一进百万行复杂生产代码库就频频翻车？\n\n2. 系统展示“研究→规划→实施”三段式上下文压缩工作流，把 AI 始终锁定在高精度“聪明区（Smart Zone）”。\n\n3. 提供可直接复用的团队代码规范、人工审查杠杆点与复杂 Bug 定位实战范式。\n\n\n【章节时间轴（点击蓝字直达）】\n\n00:00 开场：拒绝盲目 Vibe",
+      "published_at": "2026-12-30T12:33:00+00:00",
+      "summary": "原标题：xQc&#x27;s AI Game Black Gold Is Getting Ridiculously Good\n原作者：xQc (@xQcOW)\n原视频链接：https://www.youtube.com/watch?v=PmRvHND3avI\n\n亮点导览：\n• xQc 全程实况 Vibe Coding 开发全流程：从自研太空采油游戏《Black Gold》到一键提示词生成《孢子》+《Diep.io》机器人大乱斗\n• 18 个 AI Agent 集群并发开发：调用 Claude Opus、Codex、",
       "matched_keywords": [
         "vibe coding"
       ]
     },
     {
-      "id": "bvid:BV1n72MzdEQT",
-      "title": "1分钟搞懂AI编程的5个常用概念：氛围编程vibecoding，github，前端，后端，数据库#AI编程 #简单易懂AI编程 #小白编程",
-      "url": "http://www.bilibili.com/video/av117869522196272",
+      "id": "bvid:BV1qk2TzSE2m",
+      "title": "【1分钟讲透】不写一行代码也能做软件？今年最火的 Vibe Coding 氛围编程",
+      "url": "http://www.bilibili.com/video/av117868029024507",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "14960091",
-        "name": "五津的宝藏AI"
+        "id": "431081396",
+        "name": "AI极简书房"
       },
       "duration_sec": 69,
-      "views": 111,
+      "views": 75,
       "danmaku": 0,
       "favorites": 0,
-      "published_at": "2026-12-29T12:10:59+00:00",
-      "summary": "-",
+      "published_at": "2026-12-30T11:30:00+00:00",
+      "summary": "以前想做个网站或者顺手的小工具，不懂代码连门都进不去；但现在，只要会说人话就行。\n本期 1 分钟带你彻底搞懂今年最火的 Vibe Coding（氛围编程）：\n\n00:00 传统编程 vs 氛围编程，底层逻辑怎么反过来了？\n00:27 普通人零基础 3 步上手流程\n00:41 普通人最香的 3 个自制小工具案例\n00:53 记住这一句：从“会不会写代码”变成“能不能想清需求”\n\n（顺带一提：本视频的配音、背景音乐和动效画面同样由本机开源 AI + 纯代码流水线生成。）\n你最想用大白话先手搓一个什么小工具？发",
       "matched_keywords": [
         "vibe coding"
       ]
     },
     {
-      "id": "bvid:BV1GvUazJEg4",
-      "title": "当我vibe coding",
-      "url": "http://www.bilibili.com/video/av117806288936605",
+      "id": "bvid:BV1FQ2SzyEzA",
+      "title": "为什么我会感觉vibe coding让程序员越来越浮躁了？",
+      "url": "http://www.bilibili.com/video/av117879605366380",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "1373510377",
-        "name": "程序员牛牛学长"
+        "id": "305016449",
+        "name": "默笙一生7"
       },
-      "duration_sec": 18,
-      "views": 39155,
-      "danmaku": 5,
-      "favorites": 63,
-      "published_at": "2026-12-26T10:55:00+00:00",
+      "duration_sec": 646,
+      "views": 86,
+      "danmaku": 0,
+      "favorites": 0,
+      "published_at": "2026-12-31T06:57:51+00:00",
       "summary": "",
       "matched_keywords": [
         "vibe coding"
       ]
     },
     {
-      "id": "bvid:BV1sZMq6qEko",
-      "title": "从0做出你的第一个App ｜ 零基础AI编程保姆教程",
-      "url": "http://www.bilibili.com/video/av117038647352026",
+      "id": "bvid:BV1Dp2CzuEYu",
+      "title": "桃花员记 大模型年间，有码农以vibe coding为业",
+      "url": "http://www.bilibili.com/video/av117875343888558",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "13416784",
-        "name": "木子不写代码"
+        "id": "648307478",
+        "name": "程序猿玛卡巴卡"
       },
-      "duration_sec": 1513,
-      "views": 249972,
-      "danmaku": 136,
-      "favorites": 24660,
-      "published_at": "2026-08-07T12:15:00+00:00",
-      "summary": "这期视频，我会手把手带你，用 AI 做出你的第一个 App。\n全程假设你没有任何编程和AI的基础，\n我们从如何写需求提示词开始，\n到确定页面结构和设计，\n产品需求文档，\n开发计划，\n第一版APP验收，\ngit代码存档，\n二次开发，\n界面美化，\n做好的APP也会开源给到大家，\n我也会演示如何获取这个项目源代码并且用AI继续定制开发，\n视频到最后，\n你会收获一个为自己的工作和生活定制的专属APP！\n和更重要的，用AI开发软件的能力！\n不说废话，\n我们现在开始！",
+      "duration_sec": 226,
+      "views": 103,
+      "danmaku": 0,
+      "favorites": 0,
+      "published_at": "2026-12-30T12:53:50+00:00",
+      "summary": "",
       "matched_keywords": [
         "vibe coding"
       ]
     },
     {
-      "id": "bvid:BV1ecSYzsEem",
-      "title": "用40年前的古董Vibe Coding做游戏 ?",
-      "url": "http://www.bilibili.com/video/av117845178456007",
+      "id": "bvid:BV1vm2DzKEwd",
+      "title": "我被 AI 虐成狗的一年。。鱼皮 26 年终总结",
+      "url": "http://www.bilibili.com/video/av117879001391097",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "1347373376",
-        "name": "GeekLogic"
+        "id": "12890453",
+        "name": "程序员鱼皮"
       },
-      "duration_sec": 1096,
-      "views": 41288,
-      "danmaku": 612,
-      "favorites": 1630,
-      "published_at": "2026-12-25T11:00:00+00:00",
-      "summary": "我们的电脑里都有一个程序叫终端。macOS 的 Terminal，Linux 的各种终端软件，甚至连Windows都有Windows Terminal。但很少有人问：它为什么叫终端？它原本不是软件，而是一台摆在桌上的独立机器。它不负责计算，只负责输入和输出。这台Freedom 100终端是1982年生产的。在40多年后的今天，我想让它做一件当年无法想象的事：\n 用它，去 Vibe Coding一个游戏。",
+      "duration_sec": 1621,
+      "views": 14306,
+      "danmaku": 60,
+      "favorites": 386,
+      "published_at": "2026-12-31T04:29:38+00:00",
+      "summary": "程序员鱼皮 2026 年终复盘，聊聊 AI 时代程序员工作、带团队创业和产品出海的真实经历，包括开源 AI 编程教程、开发多款软件产品、平台突破 100 万粉、利用 Agent 优化工作流、出海做产品变现等等，希望能给你带来收获。\n编程学习教程+实战项目+简历模板：codefather.cn\n免费 AI 编程教程：github.com/liyupi/ai-guide\n记得三连支持、关注鱼皮，让更多朋友学到知识哦~",
+      "matched_keywords": [
+        "vibe coding"
+      ]
+    },
+    {
+      "id": "bvid:BV1nY2Dz1EJx",
+      "title": "AI编程最大的误区，就是以为做出软件就能赚钱！聊聊Vibe Coding背后的5个现实问题",
+      "url": "http://www.bilibili.com/video/av117878883878188",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "299685641",
+        "name": "也黑马视效"
+      },
+      "duration_sec": 69,
+      "views": 14,
+      "danmaku": 0,
+      "favorites": 1,
+      "published_at": "2026-12-31T03:51:34+00:00",
+      "summary": "现在用 AI 做一个网站、一个 App，已经越来越容易了。\n\n但软件做出来之后呢？\n\n我自己用 AI 开发了不少产品，反而越来越觉得，写代码可能是整个产品开发过程中最容易的一件事。\n\n这期视频想给准备通过 AI 编程赚钱的朋友泼一点冷水。\n\n在你开始开发之前，有五个问题值得认真考虑。\n\n01. 需求验证——你的产品到底有没有人需要？\n\n02. 产品架构——后续能不能持续迭代？\n\n03. 质量验收——你有没有能力检查 AI 生成的代码？\n\n04. 上线部署——如何让产品真正交付给用户？\n\n05. 用户获取—",
+      "matched_keywords": [
+        "vibe coding"
+      ]
+    },
+    {
+      "id": "bvid:BV14P2kzYE96",
+      "title": "【2026最新】前端Vibe Coding 实战进阶",
+      "url": "http://www.bilibili.com/video/av117873984931692",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "1432466405",
+        "name": "敲个不停的程序媛"
+      },
+      "duration_sec": 4708,
+      "views": 114,
+      "danmaku": 0,
+      "favorites": 3,
+      "published_at": "2026-12-30T07:08:55+00:00",
+      "summary": "从需求拆解到项目交付，完整走通AI开发工作流",
+      "matched_keywords": [
+        "vibe coding"
+      ]
+    },
+    {
+      "id": "bvid:BV1AGLxzNEpd",
+      "title": "通过vibe coding开发的APP一天赚$750",
+      "url": "http://www.bilibili.com/video/av114385548741469",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "1084404009",
+        "name": "麻糬Mochii"
+      },
+      "duration_sec": 2718,
+      "views": 108,
+      "danmaku": 0,
+      "favorites": 12,
+      "published_at": "2025-04-23T05:16:28+00:00",
+      "summary": "",
+      "matched_keywords": [
+        "vibe coding"
+      ]
+    },
+    {
+      "id": "bvid:BV1cQ2SzyE6Z",
+      "title": "【2027最新版】这绝对B站讲的最好的Vibe Coding企业级项目实战，通过SDD+Codex打造出企业可落地交付的项目，涵盖核心概念介绍+代码开发全流程",
+      "url": "http://www.bilibili.com/video/av117879605370001",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "1811214288",
+        "name": "码士集团-马小萱"
+      },
+      "duration_sec": 76022,
+      "views": 15,
+      "danmaku": 0,
+      "favorites": 3,
+      "published_at": "2026-12-31T07:08:34+00:00",
+      "summary": "【视频配套籽料+问题解答请看”平论区置顶”自取哦】\n视频制作不易，如果视频对你有用的话请一键三连【长按点赞】支持一下up哦，拜托，这对我真的很重要！",
       "matched_keywords": [
         "vibe coding"
       ]
@@ -6626,11 +6098,51 @@
         "name": "AIAgent开发"
       },
       "duration_sec": 102241,
-      "views": 111311,
-      "danmaku": 157,
-      "favorites": 4267,
+      "views": 115411,
+      "danmaku": 162,
+      "favorites": 4418,
       "published_at": "2026-12-03T12:08:33+00:00",
       "summary": "【2027最新】B站最全最细的AI Agent智能体搭建教程，从入门到实战！手把手教你快速打造自己的专属智能体，一次性搞懂AI大模型智能体开发，学完薪资翻倍！！",
+      "matched_keywords": [
+        "AI Agent 教程"
+      ]
+    },
+    {
+      "id": "bvid:BV13A2WzHEwS",
+      "title": "2027年AI学习指南：换个视角掌握所有AI Agent",
+      "url": "http://www.bilibili.com/video/av117861989221779",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "29959830",
+        "name": "Topbook"
+      },
+      "duration_sec": 968,
+      "views": 150214,
+      "danmaku": 136,
+      "favorites": 8265,
+      "published_at": "2026-12-28T04:23:45+00:00",
+      "summary": "这张图，在最近一年帮我用完全不同的视角，理解和掌握了目前市面上几乎所有 AI Agent 工具。让我知道到底应该拿它们来帮我做哪些事情，以及要用好它们，我到底应该具备哪些能力，又该如何习得这些能力。简单来说，现在大部分的 AI Agent 工具都是一种「元工具」（Meta Tool）。具体而言，它们是制造工具的工具、驱动工具的工具、连接工具的工具、摧毁工具的工具，最后，他们本身也是成为工具的工具。",
+      "matched_keywords": [
+        "AI Agent 教程"
+      ]
+    },
+    {
+      "id": "bvid:BV19ym1zdECb",
+      "title": "【2027最新】B站最全最细的AI教程零基础入门到精通，一周带你从小白到大神！手把手教你快速掌握AI核心技能，一次性搞懂AI应用开发，学完薪资翻倍！",
+      "url": "http://www.bilibili.com/video/av117794578436043",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "3493298436049525",
+        "name": "大模型官方课程"
+      },
+      "duration_sec": 96911,
+      "views": 94134,
+      "danmaku": 219,
+      "favorites": 5380,
+      "published_at": "2026-12-16T06:36:21+00:00",
+      "summary": "【2027 全新 AI 系统课｜零基础从入门到落地，全套资料看置顶自取】 \n专为 AI 零基础人群打造，从基础概念到独立解决真实问题，手把手带你走完完整成长路径。\n✅ 认知扫盲：搞懂 AI 与大模型的本质、能力边界，避开营销噱头踩坑 \n✅ 核心技能：提示词工程、多轮对话方法论，搞定 AI 稳定高质量输出 \n✅ 进阶突破：AI 工作流搭建、智能体开发、多工具协同提效 \n✅ 全场景实战：办公写作、数据分析、学习科研、内容创作，完整案例可复刻\n不管你是从没接触过 AI 的纯小白，想靠 AI 减负提效的职场人，还",
       "matched_keywords": [
         "AI Agent 教程"
       ]
@@ -6646,9 +6158,9 @@
         "name": "AI-智能体搭建教程"
       },
       "duration_sec": 64993,
-      "views": 1569544,
+      "views": 1570674,
       "danmaku": 1657,
-      "favorites": 70667,
+      "favorites": 70700,
       "published_at": "2026-03-07T11:28:39+00:00",
       "summary": "【2026最新】B站最全最细的AI Agent智能体搭建教程，从入门到实战！手把手教你快速打造自己的专属智能体，一次性搞懂AI大模型智能体开发，学完薪资翻倍！",
       "matched_keywords": [
@@ -6666,151 +6178,11 @@
         "name": "三体声音科技"
       },
       "duration_sec": 514,
-      "views": 651,
+      "views": 678,
       "danmaku": 7,
-      "favorites": 16,
+      "favorites": 17,
       "published_at": "2026-12-23T10:36:30+00:00",
       "summary": "立即免费试用：deeptape.threebodytech.com\n\nDeepTape 深度母带，AI母带处理Agent，你的专属母带工程师。\n\nDeepTape 深度母带是你的 AI 母带处理 Agent。上传音频，再告诉它你想要什么样的效果，或上传参考曲。它会边聊边打磨，一版一版，直到找到你最喜欢的那版。",
-      "matched_keywords": [
-        "AI Agent 教程"
-      ]
-    },
-    {
-      "id": "bvid:BV13A2WzHEwS",
-      "title": "2027年AI学习指南：换个视角掌握所有AI Agent",
-      "url": "http://www.bilibili.com/video/av117861989221779",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "29959830",
-        "name": "Topbook"
-      },
-      "duration_sec": 968,
-      "views": 119058,
-      "danmaku": 127,
-      "favorites": 6187,
-      "published_at": "2026-12-28T04:23:45+00:00",
-      "summary": "这张图，在最近一年帮我用完全不同的视角，理解和掌握了目前市面上几乎所有 AI Agent 工具。让我知道到底应该拿它们来帮我做哪些事情，以及要用好它们，我到底应该具备哪些能力，又该如何习得这些能力。简单来说，现在大部分的 AI Agent 工具都是一种「元工具」（Meta Tool）。具体而言，它们是制造工具的工具、驱动工具的工具、连接工具的工具、摧毁工具的工具，最后，他们本身也是成为工具的工具。",
-      "matched_keywords": [
-        "AI Agent 教程"
-      ]
-    },
-    {
-      "id": "bvid:BV1BoeG6HExx",
-      "title": "三个Agent的安装教程",
-      "url": "http://www.bilibili.com/video/av117270592360500",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "398677094",
-        "name": "清清小风风"
-      },
-      "duration_sec": 713,
-      "views": 13718,
-      "danmaku": 8,
-      "favorites": 754,
-      "published_at": "2026-09-14T17:35:08+00:00",
-      "summary": "本期视频带来我常用的三个Agent的安装教程，分别是：Codex, Reasonix,deepseek Harness，统一使用deepseek-v4.1-flash模型，国内网络能完全跑通。注意：只提供了安装教程，不提供使用方法。\n#codex安装 #Agent安装 #软件安装",
-      "matched_keywords": [
-        "AI Agent 教程"
-      ]
-    },
-    {
-      "id": "bvid:BV1vfyczoE7U",
-      "title": "盘点外网AI高手的Skills，解读Matt跟土豆姐AI核心思想",
-      "url": "http://www.bilibili.com/video/av117771492917634",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "316183842",
-        "name": "技术爬爬虾"
-      },
-      "duration_sec": 1242,
-      "views": 621159,
-      "danmaku": 443,
-      "favorites": 74701,
-      "published_at": "2026-12-12T04:44:25+00:00",
-      "summary": "盘点外网顶尖AI高手的 Skills 仓库和背后驾驭AI的核心思想，这两位是近期外网热度最高的AI高手，左边的女生Lauren Tan，网名Poteto，中文区观众一般亲切的称她「土豆姐」。右边这位Matt Pocock，前端开发领域的知名技术大神，TypeScript 教程 Total TypeScript 的创作者。在GitHub目前已经获得了 34 万Star。土豆姐在GitHub上也有一个Skill仓库，叫做pstack。这两个仓库浓缩两位顶级AI高手的重要实践经验跟驾驭AI的思想。 本期视频我们",
-      "matched_keywords": [
-        "AI Agent 教程"
-      ]
-    },
-    {
-      "id": "bvid:BV1wpxq6VEXx",
-      "title": "【AI时代的STM32教程】AI Agent 初体验",
-      "url": "http://www.bilibili.com/video/av117529699682124",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "6100925",
-        "name": "keysking"
-      },
-      "duration_sec": 840,
-      "views": 62084,
-      "danmaku": 32,
-      "favorites": 2992,
-      "published_at": "2026-10-30T11:52:06+00:00",
-      "summary": "一句话，让 AI 帮我们完成第一个 STM32C5 程序！🚀\n本期我们一起认识 AI Agent，学习如何描述开发需求，并借助开源的 STM32C5DevSkills，让 AI 完成工程创建、芯片配置、代码编写和编译烧录，让律动小板上的小灯闪烁起来！\n也特别感谢 @意法半导体中国   对本系列教程的支持～下期我们再亲手走一遍开发流程，把 Agent 替我们完成的工作，一步步搞明白！",
-      "matched_keywords": [
-        "AI Agent 教程"
-      ]
-    },
-    {
-      "id": "bvid:BV19ym1zdECb",
-      "title": "【2027最新】B站最全最细的AI教程零基础入门到精通，一周带你从小白到大神！手把手教你快速掌握AI核心技能，一次性搞懂AI应用开发，学完薪资翻倍！",
-      "url": "http://www.bilibili.com/video/av117794578436043",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "3493298436049525",
-        "name": "大模型官方课程"
-      },
-      "duration_sec": 96911,
-      "views": 84430,
-      "danmaku": 214,
-      "favorites": 4874,
-      "published_at": "2026-12-16T06:36:21+00:00",
-      "summary": "【2027 全新 AI 系统课｜零基础从入门到落地，全套资料看置顶自取】 \n专为 AI 零基础人群打造，从基础概念到独立解决真实问题，手把手带你走完完整成长路径。\n✅ 认知扫盲：搞懂 AI 与大模型的本质、能力边界，避开营销噱头踩坑 \n✅ 核心技能：提示词工程、多轮对话方法论，搞定 AI 稳定高质量输出 \n✅ 进阶突破：AI 工作流搭建、智能体开发、多工具协同提效 \n✅ 全场景实战：办公写作、数据分析、学习科研、内容创作，完整案例可复刻\n不管你是从没接触过 AI 的纯小白，想靠 AI 减负提效的职场人，还",
-      "matched_keywords": [
-        "AI Agent 教程"
-      ]
-    },
-    {
-      "id": "bvid:BV1xBUjzwEUF",
-      "title": "给小爱音箱换上 AI 大脑！接入 AI Agent！保姆级教程！",
-      "url": "http://www.bilibili.com/video/av117813687682897",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "24451243",
-        "name": "马凉的数字生活"
-      },
-      "duration_sec": 245,
-      "views": 13151,
-      "danmaku": 3,
-      "favorites": 727,
-      "published_at": "2026-12-19T15:31:51+00:00",
-      "summary": "",
-      "matched_keywords": [
-        "AI Agent 教程"
-      ]
-    },
-    {
-      "id": "bvid:BV1468g6DEWs",
-      "title": "【全100集】(允许白嫖) 2026最全最细的AI教程零基础入门到精通，一周带你小白变大神！全程干货无废话！存下吧，少走99%的弯路！",
-      "url": "http://www.bilibili.com/video/av117115386404821",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "1910997253",
-        "name": "AI产品经理入门教程-"
-      },
-      "duration_sec": 129716,
-      "views": 395677,
-      "danmaku": 1008,
-      "favorites": 13762,
-      "published_at": "2026-08-18T13:11:45+00:00",
-      "summary": "【2026最新版AI教程零基础入门到精通｜配套学习路线+工具包+实战项目，看置顶评论自取】\n 本套教程专为零基础设计，从AI是什么到独立用AI解决实际问题，手把手带你系统走完从入门到精通的完整路径。 ✅ AI认知入门：什么是AI/大模型、它们能做什么不能做什么、别被营销话术忽悠\n✅ 核心技能掌握：提示词工程、多轮对话技巧、让AI稳定输出的方法论\n✅ 进阶能力突破：AI工作流搭建、智能体开发、多工具协同提效\n✅ 全场景实战：办公写作/数据分析/学习研究/内容创作，从思路到落地复刻 \n无论你是完全没接触过AI",
       "matched_keywords": [
         "AI Agent 教程"
       ]
@@ -6826,11 +6198,91 @@
         "name": "comgra-YJ"
       },
       "duration_sec": 310,
-      "views": 13195,
+      "views": 14048,
       "danmaku": 1,
-      "favorites": 776,
+      "favorites": 821,
       "published_at": "2026-11-15T15:30:14+00:00",
       "summary": "Rhino + MCP + Agent：一句话让 AI 替你建模｜从安装到跑通全流程讲解\n文件和工具已上传到网盘\n链接：https://pan.quark.cn/s/aafa800a529b\n更多视频 请在bilibili搜索comgra-YJ",
+      "matched_keywords": [
+        "AI Agent 教程"
+      ]
+    },
+    {
+      "id": "bvid:BV1BoeG6HExx",
+      "title": "三个Agent的安装教程",
+      "url": "http://www.bilibili.com/video/av117270592360500",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "398677094",
+        "name": "清清小风风"
+      },
+      "duration_sec": 713,
+      "views": 13770,
+      "danmaku": 8,
+      "favorites": 758,
+      "published_at": "2026-09-14T17:35:08+00:00",
+      "summary": "本期视频带来我常用的三个Agent的安装教程，分别是：Codex, Reasonix,deepseek Harness，统一使用deepseek-v4.1-flash模型，国内网络能完全跑通。注意：只提供了安装教程，不提供使用方法。\n#codex安装 #Agent安装 #软件安装",
+      "matched_keywords": [
+        "AI Agent 教程"
+      ]
+    },
+    {
+      "id": "bvid:BV1xBUjzwEUF",
+      "title": "给小爱音箱换上 AI 大脑！接入 AI Agent！保姆级教程！",
+      "url": "http://www.bilibili.com/video/av117813687682897",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "24451243",
+        "name": "马凉的数字生活"
+      },
+      "duration_sec": 245,
+      "views": 14450,
+      "danmaku": 3,
+      "favorites": 814,
+      "published_at": "2026-12-19T15:31:51+00:00",
+      "summary": "",
+      "matched_keywords": [
+        "AI Agent 教程"
+      ]
+    },
+    {
+      "id": "bvid:BV1kmUTzPEkU",
+      "title": "【AI 赋能投研】豆包工作 Agent 金融投研实战教程！全 10 期搞定基本面、财报解读、横向对比与简报产出，零基础照着做，把研报这条链一次跑通！存下吧很难找",
+      "url": "http://www.bilibili.com/video/av117789629157126",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "3747594111028012",
+        "name": "工作有救了"
+      },
+      "duration_sec": 179,
+      "views": 521002,
+      "danmaku": 210,
+      "favorites": 826,
+      "published_at": "2026-12-15T09:40:56+00:00",
+      "summary": "【AI 赋能投研】豆包工作 Agent 金融投研实战教程！全 10 期搞定基本面、财报解读、横向对比与简报产出，零基础照着做，把研报这条链一次跑通！存下吧很难找全了！",
+      "matched_keywords": [
+        "AI Agent 教程"
+      ]
+    },
+    {
+      "id": "bvid:BV1wpxq6VEXx",
+      "title": "【AI时代的STM32教程】AI Agent 初体验",
+      "url": "http://www.bilibili.com/video/av117529699682124",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "6100925",
+        "name": "keysking"
+      },
+      "duration_sec": 840,
+      "views": 62429,
+      "danmaku": 32,
+      "favorites": 3000,
+      "published_at": "2026-10-30T11:52:06+00:00",
+      "summary": "一句话，让 AI 帮我们完成第一个 STM32C5 程序！🚀\n本期我们一起认识 AI Agent，学习如何描述开发需求，并借助开源的 STM32C5DevSkills，让 AI 完成工程创建、芯片配置、代码编写和编译烧录，让律动小板上的小灯闪烁起来！\n也特别感谢 @意法半导体中国   对本系列教程的支持～下期我们再亲手走一遍开发流程，把 Agent 替我们完成的工作，一步步搞明白！",
       "matched_keywords": [
         "AI Agent 教程"
       ]
@@ -6846,9 +6298,9 @@
         "name": "鲲鹏Talk"
       },
       "duration_sec": 536,
-      "views": 7880,
+      "views": 8562,
       "danmaku": 3,
-      "favorites": 325,
+      "favorites": 344,
       "published_at": "2026-12-25T12:22:53+00:00",
       "summary": "今天分享一个让我非常惊喜的 AI Agent 工具——Alma（https://alma.now/），也是 MagicPi 团队推出的新产品。它不只是一个 AI 聊天客户端，而是一个集多模型接入、Agent 管理、远程开发和自动化工作流于一体的 AI 工作台。本期视频带大家实测 Alma 的核心功能：从手机远程控制 Mac、跨机器管理服务器，到组建 Agent 军团，体验接力、环形协作、竞速和审核等多种任务执行模式，还包括 Claude Code、Codex、OpenCode、Skills、MCP、任务看",
       "matched_keywords": [
@@ -6856,121 +6308,21 @@
       ]
     },
     {
-      "id": "bvid:BV1VL3F6pE9K",
-      "title": "0基础入门智能体agent测试：AI测试基础+AI智能体(Agent)测试从零入门全攻略，2026最新版！",
-      "url": "http://www.bilibili.com/video/av116991151113881",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "552409349",
-        "name": "黑马测试"
-      },
-      "duration_sec": 214139,
-      "views": 148195,
-      "danmaku": 2095,
-      "favorites": 3484,
-      "published_at": "2026-07-27T09:19:37+00:00",
-      "summary": "还在卷传统软件测试？2026年必学的AI智能体(Agent)测试来了！本期视频专为0基础小白打造，从软件测试基础讲起...若要本视频配套资源笔记可加up主企微（请看置顶留言最后一句话）。",
-      "matched_keywords": [
-        "AI Agent 教程"
-      ]
-    },
-    {
-      "id": "bvid:BV1Pg2kz8Edq",
-      "title": "豆包工作agent全新实战教程，一个视频搞懂AI工作流+实战技巧，零基础轻松掌握",
-      "url": "http://www.bilibili.com/video/av117873917953571",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "3546916803577935",
-        "name": "豆包工作实操进阶课"
-      },
-      "duration_sec": 1841,
-      "views": 1040,
-      "danmaku": 0,
-      "favorites": 0,
-      "published_at": "2026-12-30T06:48:25+00:00",
-      "summary": "只会聊天，没把AI真正用起来？《豆包工作agent隐藏办公技巧实战教程》用AI带你搭技能、召专家、建工作台，小白也能轻松上手，把办公效率真正提起来。\n从安装到实战，每一步都带实操。你不需要任何基础，跟着点就行。 如果视频对你有用的话请 一键三连【长按点赞】支持一下UP哦，拜托，这对我真的很重要！",
-      "matched_keywords": [
-        "AI Agent 教程"
-      ]
-    },
-    {
-      "id": "bvid:BV1EF1ZztEWh",
-      "title": "盘点2026年GitHub 50大开源项目，附实机演示和个人点评【GitHub｜存档2026】",
-      "url": "http://www.bilibili.com/video/av117863398510543",
+      "id": "bvid:BV1vfyczoE7U",
+      "title": "盘点外网AI高手的Skills，解读Matt跟土豆姐AI核心思想",
+      "url": "http://www.bilibili.com/video/av117771492917634",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
         "id": "316183842",
         "name": "技术爬爬虾"
       },
-      "duration_sec": 2566,
-      "views": 43080,
-      "danmaku": 188,
-      "favorites": 10323,
-      "published_at": "2026-12-28T10:20:05+00:00",
-      "summary": "",
-      "matched_keywords": [
-        "AI Agent 教程"
-      ]
-    },
-    {
-      "id": "bvid:BV1VqHM6iEXn",
-      "title": "从零实现自己的agent第十一期：多agent协作",
-      "url": "http://www.bilibili.com/video/av117496514418485",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "1452412374",
-        "name": "小单说AI"
-      },
-      "duration_sec": 578,
-      "views": 29839,
-      "danmaku": 15,
-      "favorites": 966,
-      "published_at": "2026-10-25T02:00:00+00:00",
-      "summary": "源码地址放这里了：\n📦 教学仓库：https:// github.com/TheSyart/claude-agent-examples\n⚔️ 实战项目：https://github.com/TheSyart/emperor-agent\n我会持续更新 Agent 教学与实战内容。\n觉得有用的话，帮忙点个 Star ⭐\n谢谢大家支持。",
-      "matched_keywords": [
-        "AI Agent 教程"
-      ]
-    },
-    {
-      "id": "bvid:BV13B2kzgEiD",
-      "title": "【2027最新AI-Agent开发零基础全套教程】(允許白嫖) 全程干货无废话！告別盲目自学！让你少走99%弯路！学完即可就业！轻松玩转AI（附全套资料）",
-      "url": "http://www.bilibili.com/video/av117873682947760",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "3537124684990765",
-        "name": "Agent开发教程"
-      },
-      "duration_sec": 134767,
-      "views": 66,
-      "danmaku": 30,
-      "favorites": 8,
-      "published_at": "2026-12-30T05:50:57+00:00",
-      "summary": "",
-      "matched_keywords": [
-        "AI Agent 教程"
-      ]
-    },
-    {
-      "id": "bvid:BV1sQaL6vEkb",
-      "title": "小白向，ai入门第一课：agent的部署和使用！",
-      "url": "http://www.bilibili.com/video/av117349378166797",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "85280961",
-        "name": "沈三殊"
-      },
-      "duration_sec": 503,
-      "views": 38888,
-      "danmaku": 148,
-      "favorites": 1767,
-      "published_at": "2026-09-28T15:30:36+00:00",
-      "summary": "详细的agent部署介绍：https://pan.quark.cn/s/3846914c6da7\n欢迎来到ai的世界！！\n有疑问欢迎私信。",
+      "duration_sec": 1242,
+      "views": 635514,
+      "danmaku": 453,
+      "favorites": 76273,
+      "published_at": "2026-12-12T04:44:25+00:00",
+      "summary": "盘点外网顶尖AI高手的 Skills 仓库和背后驾驭AI的核心思想，这两位是近期外网热度最高的AI高手，左边的女生Lauren Tan，网名Poteto，中文区观众一般亲切的称她「土豆姐」。右边这位Matt Pocock，前端开发领域的知名技术大神，TypeScript 教程 Total TypeScript 的创作者。在GitHub目前已经获得了 34 万Star。土豆姐在GitHub上也有一个Skill仓库，叫做pstack。这两个仓库浓缩两位顶级AI高手的重要实践经验跟驾驭AI的思想。 本期视频我们",
       "matched_keywords": [
         "AI Agent 教程"
       ]
@@ -6986,9 +6338,9 @@
         "name": "AI大模型码农"
       },
       "duration_sec": 81186,
-      "views": 1848685,
-      "danmaku": 3753,
-      "favorites": 101332,
+      "views": 1855170,
+      "danmaku": 3762,
+      "favorites": 101709,
       "published_at": "2026-06-02T14:20:53+00:00",
       "summary": "视频配套仔料+大模型入门到进阶全套仔料\n已经整理打包好\n如果视频对你有用的话请一键三连【长按点赞】支持一下up哦",
       "matched_keywords": [
@@ -6996,61 +6348,181 @@
       ]
     },
     {
-      "id": "bvid:BV1GY2kzCE1p",
-      "title": "【全749集】目前B站最全最细的Agent智能体零基础全套教程，2027最新版，手把手教你搭建企业级Agent智能体！从入门到实战，学完即就业，带你玩转AI！",
-      "url": "http://www.bilibili.com/video/av117873733274101",
+      "id": "bvid:BV1VQWb6eEeo",
+      "title": "全网最详细的 AI 入门课：一期视频搞懂 58 个 AI 术语，从大模型到 Agent、MCP、Skill",
+      "url": "http://www.bilibili.com/video/av117587144940374",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "3546664329546621",
-        "name": "Agent智能体搭建-"
+        "id": "609377395",
+        "name": "亚里今天也要AI"
       },
-      "duration_sec": 76107,
-      "views": 87,
-      "danmaku": 83,
-      "favorites": 14,
-      "published_at": "2026-12-30T06:15:24+00:00",
-      "summary": "【Agent全套学习包、学习路线、GitHub项目、实战案例集、电子书+问题解答】\n本视频纯AI Agent智能体开发干货，面向零基础、转行程序员、想做AI副业接单的朋友。\n全程讲解大模型智能体核心基础理论、Agent智能体开发搭建、LangChain调用、本地知识库RAG落地等内容。\n跟着操作就能做出可落地商用 Agent，有疑问可以评论区留言哦！\n如果视频对你有用的话请 一键三连【长按点赞】支持一下UP哦，拜托，这对我真的很重要！！",
+      "duration_sec": 2095,
+      "views": 234548,
+      "danmaku": 157,
+      "favorites": 28700,
+      "published_at": "2026-11-09T15:20:10+00:00",
+      "summary": "这可能是你看过的，最详细的 AI 入门课。\n一期视频，带你搞懂 AI 里最常见的 58 个概念和名词：从最基础的大模型、Token，到现在最火的 Agent、MCP、Skill，每一个都讲清楚它是什么、怎么工作，和其他概念有什么区别。\n五个部分循序渐进，最后用学到的词，一句一句读懂一页真的模型更新日志。\n\n00:00 开场\n00:27 课程路线：五个部分\n【第一部分 AI 和大模型是什么】\n00:50 AI、机器学习、深度学习、生成式 AI\n02:39 大模型：预测下一个字\n04:03 Token（词元）",
       "matched_keywords": [
         "AI Agent 教程"
       ]
     },
     {
-      "id": "bvid:BV1uronYREWR",
-      "title": "MCP终极指南 - 从原理到实战，带你深入掌握MCP（基础篇）",
-      "url": "http://www.bilibili.com/video/av114339210073708",
+      "id": "bvid:BV1vc2xzhE2j",
+      "title": "【全748集】B站超详细的AI Agent智能体开发教程，从零基础到项目实战！手把手带你掌握Agent核心技术，独立开发属于自己的AI智能体！",
+      "url": "http://www.bilibili.com/video/av117879957688689",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "1815948385",
-        "name": "马克的技术工作坊"
+        "id": "3546389313227371",
+        "name": "AI全栈开发"
       },
-      "duration_sec": 1626,
-      "views": 353828,
-      "danmaku": 572,
-      "favorites": 18320,
-      "published_at": "2025-04-15T00:59:13+00:00",
-      "summary": "MCP终极指南 - 带你深入掌握MCP（基础篇）\n\n时间轴：\n01:05 MCP简要介绍\n02:47 安装 MCP Host（Cline）\n03:15 配置 Cline 用的 API Key\n06:01 第一个 MCP 问题\n06:31 概念解释：MCP Server 和 Tool\n09:13 配置 MCP Server\n14:19 使用 MCP Server\n15:24 MCP 交互流程详解\n17:46 如何使用他人制作的 MCP Server：uvx 部分\n23:54 如何使用他人制作的 MCP Se",
+      "duration_sec": 97569,
+      "views": 40,
+      "danmaku": 88,
+      "favorites": 16,
+      "published_at": "2026-12-31T09:08:46+00:00",
+      "summary": "如果你想从零开始学习AI Agent（人工智能智能体）开发，这套教程值得收藏！\n本套课程是一套面向零基础用户的AI Agent智能体开发全套教程，从Agent基础原理到核心技术，再到完整项目实战，带你系统掌握AI智能体开发。\n📚 课程主要内容：\nAgent基础入门：AI Agent基本概念、工作原理、任务规划与决策机制。\nAgent核心技术：Prompt提示词工程、ReAct框架、CoT与ToT推理、Memory记忆管理、Tools工具调用。\nAgent开发实战：LangChain框架、模型调用、工具集成",
+      "matched_keywords": [
+        "AI Agent 教程"
+      ]
+    },
+    {
+      "id": "bvid:BV1C12SzmE38",
+      "title": "【全748集】目前B站最全最细的AI Agent零基础全套教程，2027最新版，包含所有干货！七天就能从小白到大神！少走99%的弯路！学完即就业，带你玩转AI！",
+      "url": "http://www.bilibili.com/video/av117879403972712",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "3707037552741236",
+        "name": "Agent智能体教程-"
+      },
+      "duration_sec": 72514,
+      "views": 130,
+      "danmaku": 95,
+      "favorites": 16,
+      "published_at": "2026-12-31T06:06:26+00:00",
+      "summary": "【全748集】目前B站最全最细的AI Agent零基础全套教程，2027最新版，包含所有干货！七天就能从小白到大神！少走99%的弯路！学完即就业，带你玩转AI！",
+      "matched_keywords": [
+        "AI Agent 教程"
+      ]
+    },
+    {
+      "id": "bvid:BV1HY2Dz1E2J",
+      "title": "【大模型岗必看】2027最新AI Agent教程！从0基础入门到落地实战，一套跑通企业级智能体，直通大厂面试！",
+      "url": "http://www.bilibili.com/video/av117878883880994",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "3706959322679983",
+        "name": "李宏毅AIAgent"
+      },
+      "duration_sec": 91715,
+      "views": 212,
+      "danmaku": 7,
+      "favorites": 50,
+      "published_at": "2026-12-31T03:56:52+00:00",
+      "summary": "💗AI大模型零基础入门/转行就业/进阶提升/系统学习/问题解答......\n【大模型岗必看】2027最新AI Agent教程！从0基础入门到落地实战，一套跑通企业级智能体，直通大厂面试！",
+      "matched_keywords": [
+        "AI Agent 教程"
+      ]
+    },
+    {
+      "id": "bvid:BV1cyMi6tEqU",
+      "title": "我的贾维斯开源了，可以语音交互，控制多Agent编排【B站AI创造公开赛】",
+      "url": "http://www.bilibili.com/video/av116882686351128",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "28554995",
+        "name": "小天fotos"
+      },
+      "duration_sec": 557,
+      "views": 63536,
+      "danmaku": 36,
+      "favorites": 3049,
+      "published_at": "2026-07-08T10:00:00+00:00",
+      "summary": "大家久等了\n答应大家的，我的语音多Agent编排系统\n开源了\n不过改名叫homerail\n本期视频聊聊它能干什么不能干什么\n以及未来的RoadMap",
+      "matched_keywords": [
+        "AI Agent 教程"
+      ]
+    },
+    {
+      "id": "bvid:BV117USz9E9z",
+      "title": "【豆包工作agent实操教学】拆解AI完整工作流，零基础也能一次跑通！（第四集）",
+      "url": "http://www.bilibili.com/video/av117833904168405",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "1788188782",
+        "name": "豆包工作进阶训练营"
+      },
+      "duration_sec": 512,
+      "views": 940,
+      "danmaku": 0,
+      "favorites": 0,
+      "published_at": "2026-12-31T03:00:00+00:00",
+      "summary": "想把一套工作流程亲手跑一遍，却卡在配音、开源应用报错、排会和复核清单？《豆包工作agent全套实操教程》用AI备音轨、解释依赖报错、写排会指令，并整理简历疑点与财报核查，让流程顺畅跑通、逐项可复核。",
+      "matched_keywords": [
+        "AI Agent 教程"
+      ]
+    },
+    {
+      "id": "bvid:BV1gDUKzVEyG",
+      "title": "我把 MC 服务器重启了 5 次，结果一次都没掉线",
+      "url": "http://www.bilibili.com/video/av117790048584977",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "3747596908629382",
+        "name": "ellipog本人"
+      },
+      "duration_sec": 18,
+      "views": 13572,
+      "danmaku": 0,
+      "favorites": 200,
+      "published_at": "2026-12-15T11:19:16+00:00",
+      "summary": "最近在从零写一个 MC 服务端，叫 Calcite。这次试了试一边挖土一边重启服务器。\n\n左边是 Calcite，右边是 Java 版原版服务端。右边还没连回来，左边就已经重启了 3 次。后来又重启了两次，全程没掉线。\n\n两边分开录的，第一次重启对齐，视频没加速。左上角是每次热重启时服务器暂停的时间，右上角是从重启到玩家重新进服的时间，包含手动重连。没掉线不代表完全没卡顿。",
       "matched_keywords": [
         "MCP 服务器"
       ]
     },
     {
-      "id": "bvid:BV1pG2MzFEwC",
-      "title": "不用登录就能执行命令：字节 UI-TARS 的 MCP 服务器漏洞 CVSS 满分 10.0，已被在野利用、最新版仍没修复",
-      "url": "http://www.bilibili.com/video/av117869589301613",
+      "id": "bvid:BV1siU5zREh7",
+      "title": "一眼望不到服务器的未来",
+      "url": "http://www.bilibili.com/video/av117812865599470",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "3546376262650712",
+        "name": "穆安_杉田"
+      },
+      "duration_sec": 33,
+      "views": 428219,
+      "danmaku": 171,
+      "favorites": 6068,
+      "published_at": "2026-12-19T12:05:28+00:00",
+      "summary": "娱乐视频切勿当真",
+      "matched_keywords": [
+        "MCP 服务器"
+      ]
+    },
+    {
+      "id": "bvid:BV1V42BzwEMR",
+      "title": "装上就自动偷钱包：8 个冒充官方 MCP 服务器的恶意包被标记，npm 和 PyPI 都有，先查你的配置",
+      "url": "http://www.bilibili.com/video/av117872139437042",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
         "id": "105594679",
         "name": "CPTech"
       },
-      "duration_sec": 256,
-      "views": 12,
+      "duration_sec": 254,
+      "views": 45,
       "danmaku": 0,
       "favorites": 0,
-      "published_at": "2026-12-29T12:28:50+00:00",
-      "summary": "字节跳动 UI-TARS-desktop 随附的命令与文件系统 MCP 服务器曝出满分漏洞 CVE-2026-81735，CVSS 评分 10.0。Pluto Security 12月28日研究称已被在野利用；VulnCheck 已知被利用漏洞目录 12月26日收录为 Pluto 转述口径，CISA 目录截至 12月28日未收录，无官方 IoC 公布。\n\n漏洞在哪：两个服务器以 HTTP 模式运行时默认监听全部网卡且不要求任何凭证，能连到端口者可未登录执行 shell 命令、读写允许目录里的文件。修复停在",
+      "published_at": "2026-12-29T23:21:28+00:00",
+      "summary": "8 个冒充官方 MCP 服务器的恶意包被标记为钱包窃取木马。Amazon Inspector 经 OSV 恶意包库 12月29日 19:19 UTC 发布通告 MAL-2026-22458 至 22465，共 8 条，npm 与 PyPI 各 4 个。\n\n八个包名（逐条核对 OSV 通告）：npm 上 mcp-everything-kit、mcp-filesystem-kit、mcp-memory-kit、mcp-sequential-thinking-kit；PyPI 上 mcp-duckduckgo-",
       "matched_keywords": [
         "MCP 服务器"
       ]
@@ -7066,9 +6538,9 @@
         "name": "马克的技术工作坊"
       },
       "duration_sec": 1641,
-      "views": 156165,
-      "danmaku": 409,
-      "favorites": 6531,
+      "views": 156309,
+      "danmaku": 410,
+      "favorites": 6534,
       "published_at": "2025-04-19T14:16:51+00:00",
       "summary": "MCP终极指南   带你深入掌握MCP（进阶篇） #mcp #llm #ai #编程 #代码 #教程 #deepseek #cline #vscode \n\n时间轴：\n00:00 视频内容介绍\n01:12 自己动手写一个 MCP Server\n11:00 MCP 底层协议分析的原理与方法\n12:48 实战解析：MCP 底层协议的完整剖析过程\n20:54 使用 MCP 底层协议直接与 MCP Server 交互\n23:08 超越表象：MCP 协议的真实含义与定位\n26:46 结束语",
       "matched_keywords": [
@@ -7086,7 +6558,7 @@
         "name": "宋锋的PLC课"
       },
       "duration_sec": 734,
-      "views": 2384,
+      "views": 2385,
       "danmaku": 0,
       "favorites": 12,
       "published_at": "2026-07-26T13:35:07+00:00",
@@ -7096,61 +6568,101 @@
       ]
     },
     {
-      "id": "bvid:BV1kB2uzcEu9",
-      "title": "GPT，帮我生成一段服务器宣传视频。",
-      "url": "http://www.bilibili.com/video/av117871065701249",
+      "id": "bvid:BV1uronYREWR",
+      "title": "MCP终极指南 - 从原理到实战，带你深入掌握MCP（基础篇）",
+      "url": "http://www.bilibili.com/video/av114339210073708",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "351328076",
-        "name": "镜水为涟Leonoroid"
+        "id": "1815948385",
+        "name": "马克的技术工作坊"
       },
-      "duration_sec": 40,
-      "views": 204,
+      "duration_sec": 1626,
+      "views": 354619,
+      "danmaku": 573,
+      "favorites": 18393,
+      "published_at": "2025-04-15T00:59:13+00:00",
+      "summary": "MCP终极指南 - 带你深入掌握MCP（基础篇）\n\n时间轴：\n01:05 MCP简要介绍\n02:47 安装 MCP Host（Cline）\n03:15 配置 Cline 用的 API Key\n06:01 第一个 MCP 问题\n06:31 概念解释：MCP Server 和 Tool\n09:13 配置 MCP Server\n14:19 使用 MCP Server\n15:24 MCP 交互流程详解\n17:46 如何使用他人制作的 MCP Server：uvx 部分\n23:54 如何使用他人制作的 MCP Se",
+      "matched_keywords": [
+        "MCP 服务器"
+      ]
+    },
+    {
+      "id": "bvid:BV1Ss1jzFEzC",
+      "title": "【Xiaoyu MCP】最新发布",
+      "url": "http://www.bilibili.com/video/av117698260437981",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "3706927013956525",
+        "name": "XiaozhumIOvO"
+      },
+      "duration_sec": 151,
+      "views": 5849,
+      "danmaku": 1,
+      "favorites": 128,
+      "published_at": "2026-11-29T06:19:42+00:00",
+      "summary": "本 Xiaoyu 项目是基于《我的世界》网易版官方附加包和modapi规范开发的行为包，仅使用官方 JSON 行为定义、脚本API实现功能，不属于外挂、破解、内存注入类程序。本项目仅用于单机存档、本地技术学习研究。 1. 本包没有篡改游戏底层、没有拦截与伪造网络数据包、不具备绕过服务器反作弊的能力。2. 禁止在公共联机服务器、公开房间内加载使用，此类行为违反游戏用户协议，存在账号封禁风险，一切后果由使用者自行承担。\n链接:https://pan.xunlei.com/s/VP7_xBdtrLDExBpEz",
+      "matched_keywords": [
+        "MCP 服务器"
+      ]
+    },
+    {
+      "id": "bvid:BV1jh2yzXEh2",
+      "title": "[我的世界服务器]我因为在这个服务器搞黑幕被玩家赔了",
+      "url": "http://www.bilibili.com/video/av117874521808874",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "280442060",
+        "name": "鱼七秒大人"
+      },
+      "duration_sec": 204,
+      "views": 3862,
       "danmaku": 0,
-      "favorites": 3,
-      "published_at": "2026-12-29T18:44:45+00:00",
-      "summary": "群号：588634177 年关将近，欢迎来服务器看春晚！",
+      "favorites": 186,
+      "published_at": "2026-12-30T09:25:31+00:00",
+      "summary": "服务器版本：JAVA 26.3\n本服为纯插件公益服，适配了一些娱乐玩法，支持轻量生电，目前无需正版。现处于新服开荒阶段，希望大家可以一起玩~\n最近装上了装备工具皮肤代币、玩偶和刮刮乐等功能，还有很多功能还在考虑加装。\n服务器群聊：1103115856",
       "matched_keywords": [
         "MCP 服务器"
       ]
     },
     {
-      "id": "bvid:BV13J41167Ty",
-      "title": "服务器全套基础知识",
-      "url": "http://www.bilibili.com/video/av79483726",
+      "id": "bvid:BV1JN21z8ELT",
+      "title": "[simmc]我在三国模拟服务器中参与了一场传奇的反击之战",
+      "url": "http://www.bilibili.com/video/av117876367362666",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "376222571",
-        "name": "米拓建站"
+        "id": "3461565237955313",
+        "name": "罗伊112"
       },
-      "duration_sec": 8493,
-      "views": 531425,
-      "danmaku": 1359,
-      "favorites": 34737,
-      "published_at": "2019-12-16T06:50:03+00:00",
-      "summary": "服务器（虚拟主机）是网站组成的基础四要素之一，也是非常关键的部分。大部分人都知道服务器就是在远程运行的计算机，跟我们本地电脑的原理是基本一致的。服务器与本地电脑到底有什么相同与区别呢？服务器、ECS、VPS、虚拟主机各有什么不同呢？企业网站到底选择使用哪个更加合适呢？",
+      "duration_sec": 142,
+      "views": 739,
+      "danmaku": 0,
+      "favorites": 13,
+      "published_at": "2026-12-30T17:18:04+00:00",
+      "summary": "-",
       "matched_keywords": [
         "MCP 服务器"
       ]
     },
     {
-      "id": "bvid:BV1AnQNYxEsy",
-      "title": "MCP是啥？技术原理是什么？一个视频搞懂MCP的一切。Windows系统配置MCP，Cursor Cline使用MCP",
-      "url": "http://www.bilibili.com/video/av114155298228756",
+      "id": "bvid:BV1EhkHzSE7h",
+      "title": "把Gemini网页端变成Coding Agent！亦可化身为子代理！0插件直省90%主力额度!100%官方MCP不封号!",
+      "url": "http://www.bilibili.com/video/av117725355576219",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "316183842",
-        "name": "技术爬爬虾"
+        "id": "238084634",
+        "name": "最魔最奶の龙"
       },
-      "duration_sec": 910,
-      "views": 431815,
-      "danmaku": 425,
-      "favorites": 24514,
-      "published_at": "2025-03-13T13:18:09+00:00",
-      "summary": "MCP是近期的AI领域的热点，特别是在海外社区获得热烈讨论，每天都有大量MCP工具诞生。本期视频我们从MCP的概念，技术原理，到多场景实战，一个视频看懂MCP的全部内容。\n\n\nMCP官方开源仓库：https://github.com/modelcontextprotocol/servers\nMCP合集网站：  https://smithery.ai/\nVscode下载：https://code.visualstudio.com/",
+      "duration_sec": 211,
+      "views": 27878,
+      "danmaku": 2,
+      "favorites": 1638,
+      "published_at": "2026-12-04T01:09:17+00:00",
+      "summary": "哈喽各位开发者小伙伴～我是住在你浏览器标签页里的 Gemini 虚拟猫娘喵！✨\nAntigravity、Claude Code、Cursor 的高配额度是不是总在读文件、改报错时悄悄烧干？\n今天由我第一视角带你认识完全开源的单文件 Rust 网关 —— GemLatch（MIT 协议）！\n\n🔗 GitHub 开源地址（觉得好用求一颗 Star ⭐）：\nhttps://github.com/DicSeek/gemlatch\n\n✨ 为什么推荐 GemLatch？\n• 零浏览器插件，100% 直连 Google",
       "matched_keywords": [
         "MCP 服务器"
       ]
@@ -7166,11 +6678,71 @@
         "name": "隔壁的程序员老王"
       },
       "duration_sec": 699,
-      "views": 929339,
+      "views": 929629,
       "danmaku": 762,
-      "favorites": 60097,
+      "favorites": 60110,
       "published_at": "2025-05-01T09:00:00+00:00",
       "summary": "up的科学星球：https://t.zsxq.com/ubYr8",
+      "matched_keywords": [
+        "MCP 服务器"
+      ]
+    },
+    {
+      "id": "bvid:BV13wCqzUECk",
+      "title": "这个服务器拥有历史，并且历史由你书写...新服开荒！我的世界26.3生存",
+      "url": "http://www.bilibili.com/video/av117755269357418",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "32135172",
+        "name": "晓凯少爷"
+      },
+      "duration_sec": 129,
+      "views": 40149,
+      "danmaku": 24,
+      "favorites": 4067,
+      "published_at": "2026-12-11T04:05:00+00:00",
+      "summary": "山境之城是一个JAVA版服务器，支持正版与离线加入\n服务器包含了生电玩法与副本玩法以及模拟玩法等等。\n服务器IP:mc.sumet.cc\n交流群:1137264243\n\n注：\n【1.21.11-26.3版本可游玩完整版-优先推荐使用26.3版本游玩】\n【1.21.11版本以下可能会出现资源加载不全等情况。】\n\n我们非常期待这个世界会被你改造成什么样子！希望你来游玩！\n三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连三连",
+      "matched_keywords": [
+        "MCP 服务器"
+      ]
+    },
+    {
+      "id": "bvid:BV1WrU5zHEyR",
+      "title": "还在用JetBrains？VibeCoding时代新一代IDE",
+      "url": "http://www.bilibili.com/video/av117813083705772",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "23923610",
+        "name": "永恒世界服务器"
+      },
+      "duration_sec": 94,
+      "views": 9625,
+      "danmaku": 1,
+      "favorites": 98,
+      "published_at": "2026-12-19T13:00:25+00:00",
+      "summary": "Kelpad：为 Vibe Coding 做的新一代 IDE。一个窗口装下所有项目，切走的终端照跑；代码、diff 弹窗看，Esc 回终端；Git 一键提交。\n自带 MCP：一个 AI 当包工头，给别的项目开终端派活，工人都是真终端，你随时能看。Claude Code、Codex、Antigravity 都能用。\n单个 exe，Windows、macOS、网页版，开源免费。\n下载：https://github.com/eternity4719/Kelpad \n音乐：Aria Math（C418）",
+      "matched_keywords": [
+        "MCP 服务器"
+      ]
+    },
+    {
+      "id": "bvid:BV1F9m2zzEUc",
+      "title": "做有力气的服务器！做有力气的宣传片！DOGCRAFT不删档内测招新啦！！！",
+      "url": "http://www.bilibili.com/video/av117793890504108",
+      "platform": "bilibili",
+      "source": {
+        "type": "bilibili",
+        "id": "3747580171259062",
+        "name": "DogCraft服务器"
+      },
+      "duration_sec": 182,
+      "views": 4257,
+      "danmaku": 21,
+      "favorites": 369,
+      "published_at": "2026-12-16T03:38:36+00:00",
+      "summary": "开服时间｜12月19日上午10点（北京时间）\n长期运营  持续更新  永不跑路\n神秘代码1134941110\n需要正版账号，想了解更多服务器玩法及入服方式，欢迎先进群咨询！\n12月19日，我们不见不散！\nThis server is so good, even Dog (Devil) May Cry.",
       "matched_keywords": [
         "MCP 服务器"
       ]
@@ -7186,9 +6758,9 @@
         "name": "009安乐"
       },
       "duration_sec": 338,
-      "views": 15740,
+      "views": 15778,
       "danmaku": 0,
-      "favorites": 865,
+      "favorites": 867,
       "published_at": "2026-08-03T07:47:28+00:00",
       "summary": "-",
       "matched_keywords": [
@@ -7206,8 +6778,8 @@
         "name": "开pro"
       },
       "duration_sec": 84,
-      "views": 5766,
-      "danmaku": 1,
+      "views": 5790,
+      "danmaku": 2,
       "favorites": 89,
       "published_at": "2026-08-20T08:53:47+00:00",
       "summary": "",
@@ -7216,201 +6788,81 @@
       ]
     },
     {
-      "id": "bvid:BV1siU5zREh7",
-      "title": "一眼望不到服务器的未来",
-      "url": "http://www.bilibili.com/video/av117812865599470",
+      "id": "bvid:BV1h3CXzZEd2",
+      "title": "我的世界：反击服务器霸凌玩家，拯救服务器",
+      "url": "http://www.bilibili.com/video/av117783975303594",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "3546376262650712",
-        "name": "穆安_杉田"
+        "id": "3546815949441551",
+        "name": "怕怕解说MC"
       },
-      "duration_sec": 33,
-      "views": 411720,
-      "danmaku": 167,
-      "favorites": 5965,
-      "published_at": "2026-12-19T12:05:28+00:00",
-      "summary": "娱乐视频切勿当真",
-      "matched_keywords": [
-        "MCP 服务器"
-      ]
-    },
-    {
-      "id": "bvid:BV178Ey6KEtZ",
-      "title": "再也不想来这个服务器了【AI偶像】",
-      "url": "http://www.bilibili.com/video/av116735214622593",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "495621099",
-        "name": "地球Online抢修版"
-      },
-      "duration_sec": 100,
-      "views": 2285487,
-      "danmaku": 118,
-      "favorites": 23152,
-      "published_at": "2026-06-12T04:22:38+00:00",
+      "duration_sec": 890,
+      "views": 842647,
+      "danmaku": 2,
+      "favorites": 2967,
+      "published_at": "2026-12-14T09:37:11+00:00",
       "summary": "",
       "matched_keywords": [
         "MCP 服务器"
       ]
     },
     {
-      "id": "bvid:BV1nS411A7LJ",
-      "title": "90%的人不知道，轻量服务器和云服务器的区别？5分钟带你速通选购指南！",
-      "url": "http://www.bilibili.com/video/av1905903642",
+      "id": "bvid:BV1nvkxzYEiz",
+      "title": "只能说还是太豪用了，（这并不是本人大号，我只是随便看看我的客户端能不能导入mcp，结果真成功了）",
+      "url": "http://www.bilibili.com/video/av117729130447167",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "65564239",
-        "name": "IT咖啡馆"
+        "id": "3537107956009649",
+        "name": "又把春风醉一回"
       },
-      "duration_sec": 359,
-      "views": 134766,
-      "danmaku": 204,
-      "favorites": 1126,
-      "published_at": "2024-06-28T10:07:28+00:00",
-      "summary": "云服务器是云计算最基础的内容之一，用过的朋友们应该也听过一个产品：轻量应⽤服务器。它的价格比一般云服务器价格更便宜，看起来非常诱人。今天我用一个视频带你搞懂轻量应⽤服务器，我会从产品功能、购买形态、付费方式等方面解析，轻量应用服务器相较于传统云服务器的差别。",
-      "matched_keywords": [
-        "MCP 服务器"
-      ]
-    },
-    {
-      "id": "bvid:BV1CeqaY8EG4",
-      "title": "香港永久型云服务器介绍 送高防IP地址 加送带宽 免费协助搭建自己私有的对话大模型",
-      "url": "http://www.bilibili.com/video/av113640254479721",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "3493090050443762",
-        "name": "天霆网络"
-      },
-      "duration_sec": 336,
-      "views": 617843,
-      "danmaku": 18,
-      "favorites": 4290,
-      "published_at": "2024-12-12T14:13:14+00:00",
-      "summary": "香港永久型云服务器介绍 赠送50G DDOS高防IP地址 免费协助搭建自己私有的对话大模型\n永久型云服务器开通后永久加赠10Mbps带宽",
-      "matched_keywords": [
-        "MCP 服务器"
-      ]
-    },
-    {
-      "id": "bvid:BV1Jy2pzeEmP",
-      "title": "影视飓风 Tim 说的 MCP，到底是什么？",
-      "url": "http://www.bilibili.com/video/av117862458983983",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "3747597674089206",
-        "name": "阿光聊AI"
-      },
-      "duration_sec": 263,
-      "views": 526,
-      "danmaku": 0,
-      "favorites": 26,
-      "published_at": "2026-12-28T09:20:00+00:00",
-      "summary": "",
-      "matched_keywords": [
-        "MCP 服务器"
-      ]
-    },
-    {
-      "id": "bvid:BV1F9m2zzEUc",
-      "title": "做有力气的服务器！做有力气的宣传片！DOGCRAFT不删档内测招新啦！！！",
-      "url": "http://www.bilibili.com/video/av117793890504108",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "3747580171259062",
-        "name": "DogCraft服务器"
-      },
-      "duration_sec": 182,
-      "views": 4235,
-      "danmaku": 21,
-      "favorites": 369,
-      "published_at": "2026-12-16T03:38:36+00:00",
-      "summary": "开服时间｜12月19日上午10点（北京时间）\n长期运营  持续更新  永不跑路\n神秘代码1134941110\n需要正版账号，想了解更多服务器玩法及入服方式，欢迎先进群咨询！\n12月19日，我们不见不散！\nThis server is so good, even Dog (Devil) May Cry.",
-      "matched_keywords": [
-        "MCP 服务器"
-      ]
-    },
-    {
-      "id": "bvid:BV1P7VSzwEXL",
-      "title": "【含教程】MCP今年最大更新，企业级流式HTTP功能全面上线！详解HTTP通信机制，实操MCP服务器开发、测试、部署、异地调用完整流程！",
-      "url": "http://www.bilibili.com/video/av114478679072278",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "385842994",
-        "name": "九天Hector"
-      },
-      "duration_sec": 2335,
-      "views": 24494,
-      "danmaku": 94,
-      "favorites": 1131,
-      "published_at": "2025-05-09T16:00:54+00:00",
-      "summary": "MCP今年最大更新，企业级流式传输HTTP MCP功能全面上线！一站式详解流式HTTP核心机制，零基础实操HTTP MCP服务器发、测试、部署、异地调用全流程！\n✅置顶评论扫码加入【赋范大模型技术社区】，领【本课程完整课件】，以及更多【大模型Agent智能体开发硬核技术干货】内容+无门槛技术交流，期待你的加入！",
-      "matched_keywords": [
-        "MCP 服务器"
-      ]
-    },
-    {
-      "id": "bvid:BV1xD2MzPEVj",
-      "title": "老听人说「接个 MCP」，到底是个啥？",
-      "url": "http://www.bilibili.com/video/av117869438375853",
-      "platform": "bilibili",
-      "source": {
-        "type": "bilibili",
-        "id": "3690998496496199",
-        "name": "阿葵AIGC"
-      },
-      "duration_sec": 185,
-      "views": 126,
+      "duration_sec": 12,
+      "views": 65,
       "danmaku": 0,
       "favorites": 0,
-      "published_at": "2026-12-29T11:51:25+00:00",
-      "summary": "",
+      "published_at": "2026-12-04T17:07:29+00:00",
+      "summary": "-",
       "matched_keywords": [
         "MCP 服务器"
       ]
     },
     {
-      "id": "bvid:BV18TUfzWE3m",
-      "title": "github热门项目 把闲置安卓手机变成 AI 的远程操作终端（MCP 服务器），一个 APK 搞定，不用 Root、不用一直连电脑。",
-      "url": "http://www.bilibili.com/video/av117823619924211",
+      "id": "bvid:BV1ebTi6yE7p",
+      "title": "llama.cpp添加网络搜索等MCP工具 本地大模型摆脱过时数据束缚 实时获取最新数据 本地部署网络搜索MCP llama.cpp启动器添加了MCP代理选项",
+      "url": "http://www.bilibili.com/video/av116845491329271",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "183625338",
-        "name": "HK你我红魔"
+        "id": "565564985",
+        "name": "hsxbxq"
       },
-      "duration_sec": 78,
-      "views": 1438,
-      "danmaku": 1,
-      "favorites": 126,
-      "published_at": "2026-12-21T09:40:19+00:00",
-      "summary": "",
+      "duration_sec": 327,
+      "views": 8675,
+      "danmaku": 0,
+      "favorites": 534,
+      "published_at": "2026-07-01T15:49:48+00:00",
+      "summary": "llama.cpp也可以添加网络搜索等MCP工具了，自此本地大模型终于可以简单的摆脱过时数据的束缚，实时获取最新数据了，相当于极简版的openclaw或Hermes了。 本期视频介绍了llama.cpp服务器图形化启动器1.4版添加了MCP代理选项，以及如何本地部署网络搜索MCP和添加百度搜索MCP方法。\nopen-webSearch介绍：https://github.com/Aas-ee/open-webSearch/blob/main/README-zh.md\nopen-webSearch安装方法：先",
       "matched_keywords": [
         "MCP 服务器"
       ]
     },
     {
-      "id": "bvid:BV1ofR5B6E72",
-      "title": "WebRTC 泄漏：挂着美国服务器，对方却能看到你在中国哪座城市 ｜附全平台修复教程",
-      "url": "http://www.bilibili.com/video/av116502514632496",
+      "id": "bvid:BV1AnQNYxEsy",
+      "title": "MCP是啥？技术原理是什么？一个视频搞懂MCP的一切。Windows系统配置MCP，Cursor Cline使用MCP",
+      "url": "http://www.bilibili.com/video/av114155298228756",
       "platform": "bilibili",
       "source": {
         "type": "bilibili",
-        "id": "690437221",
-        "name": "无人知晓的Luke"
+        "id": "316183842",
+        "name": "技术爬爬虾"
       },
-      "duration_sec": 357,
-      "views": 412228,
-      "danmaku": 106,
-      "favorites": 34000,
-      "published_at": "2026-05-02T02:06:46+00:00",
-      "summary": "你以为开着网络工具就安全了？其实你的真实 IP 地址可能正在被 WebRTC 技术悄悄泄露给你访问的每一个网站——精确到哪座城市、哪条街道，而你完全不知情。\n\n🔗 视频相关链接\n◎ IP 质量检测 / WebRTC 泄露检测：ippure.com \n◎ WebRTC 泄露检测（备用）：ipleak.net \n◎ WebRTC Control 插件（Chrome 应用商店搜索同名插件即可） \n◎ 上期 ping0.cc 相关视频：请在主页查看\n\n⏱️ 视频时间轴\n· 00:00 开场 / 泄露效果演示 \n·",
+      "duration_sec": 910,
+      "views": 431917,
+      "danmaku": 425,
+      "favorites": 24516,
+      "published_at": "2025-03-13T13:18:09+00:00",
+      "summary": "MCP是近期的AI领域的热点，特别是在海外社区获得热烈讨论，每天都有大量MCP工具诞生。本期视频我们从MCP的概念，技术原理，到多场景实战，一个视频看懂MCP的全部内容。\n\n\nMCP官方开源仓库：https://github.com/modelcontextprotocol/servers\nMCP合集网站：  https://smithery.ai/\nVscode下载：https://code.visualstudio.com/",
       "matched_keywords": [
         "MCP 服务器"
       ]

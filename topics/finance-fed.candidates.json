@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-30T10:30:48.156636+00:00",
+  "fetched_at": "2026-12-31T10:29:24.579995+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -14,12 +14,12 @@
     "arXiv q-fin（量化金融论文）": 0,
     "HN · Federal Reserve": 1,
     "HN · inflation": 2,
-    "HN · Tesla": 2,
-    "HN · finance": 9,
+    "HN · Tesla": 4,
+    "HN · finance": 13,
     "HN · fed": 12
   },
   "subtopics": [],
-  "total": 56,
+  "total": 62,
   "items": [
     {
       "id": "rss:https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
@@ -627,6 +627,44 @@
       "lang": "en"
     },
     {
+      "id": "hn:51120816",
+      "title": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models: NYT",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51120816",
+        "name": "keltex",
+        "hn_url": "https://news.ycombinator.com/item?id=51120816"
+      },
+      "duration_sec": null,
+      "views": 19,
+      "comments": 4,
+      "published_at": "2026-12-30T16:32:34+00:00",
+      "summary": "",
+      "matched_keyword": "Tesla",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51002157",
+      "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+      "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51002157",
+        "name": "gmays",
+        "hn_url": "https://news.ycombinator.com/item?id=51002157"
+      },
+      "duration_sec": null,
+      "views": 16,
+      "comments": 2,
+      "published_at": "2026-12-22T05:24:05+00:00",
+      "summary": "",
+      "matched_keyword": "Tesla",
+      "lang": "en"
+    },
+    {
       "id": "hn:50897197",
       "title": "Unauthorized access to the information system of France's Ministry of Finance",
       "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
@@ -779,6 +817,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:51125579",
+      "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+      "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51125579",
+        "name": "goodcanadian",
+        "hn_url": "https://news.ycombinator.com/item?id=51125579"
+      },
+      "duration_sec": null,
+      "views": 29,
+      "comments": 2,
+      "published_at": "2026-12-30T22:35:23+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
       "id": "hn:50766296",
       "title": "AI may not be a bubble. But the way we're financing it might be",
       "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
@@ -793,6 +850,63 @@
       "views": 28,
       "comments": 8,
       "published_at": "2026-12-04T20:23:20+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50722408",
+      "title": "Warren Buffett, the 'Oracle of Omaha,' Dies at 96",
+      "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50722408",
+        "name": "dcgudeman",
+        "hn_url": "https://news.ycombinator.com/item?id=50722408"
+      },
+      "duration_sec": null,
+      "views": 21,
+      "comments": 1,
+      "published_at": "2026-12-01T23:12:56+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50844779",
+      "title": "Is Bitcoin dead, for real this time?",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50844779",
+        "name": "FabHK",
+        "hn_url": "https://news.ycombinator.com/item?id=50844779"
+      },
+      "duration_sec": null,
+      "views": 20,
+      "comments": 16,
+      "published_at": "2026-12-10T21:26:55+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51022778",
+      "title": "States must act to protect ICC from US sanctions – top court official",
+      "url": "https://www.reuters.com/business/finance/states-must-act-right-now-protect-icc-us-sanctions-top-court-official-says-2026-12-22/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51022778",
+        "name": "Vinnl",
+        "hn_url": "https://news.ycombinator.com/item?id=51022778"
+      },
+      "duration_sec": null,
+      "views": 20,
+      "comments": 1,
+      "published_at": "2026-12-23T13:26:46+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
