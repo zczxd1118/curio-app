@@ -2,23 +2,23 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2026-12-31T10:29:17.348201+00:00",
+  "fetched_at": "2027-01-01T10:52:45.321425+00:00",
   "platforms": [
     "hackernews",
     "rss"
   ],
   "source_stats": {
     "华尔街见闻 API": 0,
-    "HN · stock market": 3,
+    "HN · stock market": 2,
     "HN · IPO": 4,
     "HN · earnings": 0,
-    "HN · Federal Reserve": 1,
+    "HN · Federal Reserve": 0,
     "Bilibili · 股票分析": 0,
     "Bilibili · A股": 0,
     "Net Interest": 20
   },
   "subtopics": [],
-  "total": 28,
+  "total": 26,
   "items": [
     {
       "id": "hn:50987780",
@@ -35,25 +35,6 @@
       "views": 334,
       "comments": 57,
       "published_at": "2026-12-21T08:55:01+00:00",
-      "summary": "",
-      "matched_keyword": "stock",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50940952",
-      "title": "Michael Burry Calls Palantir 'A Bubble Stock with a Cult Following'",
-      "url": "https://247wallst.com/investing/2026/12/17/michael-burry-calls-palantir-a-bubble-stock-with-a-cult-following-and-is-betting-against-it-shares-have-climbed-44-in-six-months/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50940952",
-        "name": "mgh2",
-        "hn_url": "https://news.ycombinator.com/item?id=50940952"
-      },
-      "duration_sec": null,
-      "views": 28,
-      "comments": 2,
-      "published_at": "2026-12-17T19:12:30+00:00",
       "summary": "",
       "matched_keyword": "stock",
       "lang": "en"
@@ -151,25 +132,6 @@
       "published_at": "2026-12-04T11:26:34+00:00",
       "summary": "",
       "matched_keyword": "IPO",
-      "lang": "en"
-    },
-    {
-      "id": "hn:51018962",
-      "title": "Meta's Secretive Expansion into Alberta Deserves a Federal Investigation",
-      "url": "https://thewalrus.ca/meta-alberta-data-centre/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "51018962",
-        "name": "emptybits",
-        "hn_url": "https://news.ycombinator.com/item?id=51018962"
-      },
-      "duration_sec": null,
-      "views": 13,
-      "comments": 0,
-      "published_at": "2026-12-23T05:57:52+00:00",
-      "summary": "",
-      "matched_keyword": "Federal Reserve",
       "lang": "en"
     },
     {

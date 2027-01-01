@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2026-12-31T10:29:24.579995+00:00",
+  "fetched_at": "2027-01-01T10:52:52.775204+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -13,10 +13,10 @@
     "华尔街见闻 API": 0,
     "arXiv q-fin（量化金融论文）": 0,
     "HN · Federal Reserve": 1,
-    "HN · inflation": 2,
+    "HN · inflation": 3,
     "HN · Tesla": 4,
-    "HN · finance": 13,
-    "HN · fed": 12
+    "HN · finance": 11,
+    "HN · fed": 13
   },
   "subtopics": [],
   "total": 62,
@@ -551,6 +551,25 @@
       "lang": "en"
     },
     {
+      "id": "hn:51130664",
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51130664",
+        "name": "jansan",
+        "hn_url": "https://news.ycombinator.com/item?id=51130664"
+      },
+      "duration_sec": null,
+      "views": 70,
+      "comments": 26,
+      "published_at": "2026-12-31T09:58:59+00:00",
+      "summary": "",
+      "matched_keyword": "inflation",
+      "lang": "en"
+    },
+    {
       "id": "hn:50785433",
       "title": "US home prices: record highs in dollars, but not after inflation",
       "url": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
@@ -698,6 +717,25 @@
       "views": 218,
       "comments": 214,
       "published_at": "2026-12-04T00:23:05+00:00",
+      "summary": "",
+      "matched_keyword": "finance",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51133483",
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51133483",
+        "name": "cainxinth",
+        "hn_url": "https://news.ycombinator.com/item?id=51133483"
+      },
+      "duration_sec": null,
+      "views": 428,
+      "comments": 291,
+      "published_at": "2026-12-31T14:48:13+00:00",
       "summary": "",
       "matched_keyword": "finance",
       "lang": "en"
@@ -855,63 +893,6 @@
       "lang": "en"
     },
     {
-      "id": "hn:50722408",
-      "title": "Warren Buffett, the 'Oracle of Omaha,' Dies at 96",
-      "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50722408",
-        "name": "dcgudeman",
-        "hn_url": "https://news.ycombinator.com/item?id=50722408"
-      },
-      "duration_sec": null,
-      "views": 21,
-      "comments": 1,
-      "published_at": "2026-12-01T23:12:56+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50844779",
-      "title": "Is Bitcoin dead, for real this time?",
-      "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50844779",
-        "name": "FabHK",
-        "hn_url": "https://news.ycombinator.com/item?id=50844779"
-      },
-      "duration_sec": null,
-      "views": 20,
-      "comments": 16,
-      "published_at": "2026-12-10T21:26:55+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
-      "id": "hn:51022778",
-      "title": "States must act to protect ICC from US sanctions – top court official",
-      "url": "https://www.reuters.com/business/finance/states-must-act-right-now-protect-icc-us-sanctions-top-court-official-says-2026-12-22/",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "51022778",
-        "name": "Vinnl",
-        "hn_url": "https://news.ycombinator.com/item?id=51022778"
-      },
-      "duration_sec": null,
-      "views": 20,
-      "comments": 1,
-      "published_at": "2026-12-23T13:26:46+00:00",
-      "summary": "",
-      "matched_keyword": "finance",
-      "lang": "en"
-    },
-    {
       "id": "hn:50833479",
       "title": "A bill to provide for federal oversight of frontier AI [pdf]",
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
@@ -961,7 +942,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=51094527"
       },
       "duration_sec": null,
-      "views": 69,
+      "views": 70,
       "comments": 13,
       "published_at": "2026-12-28T21:22:32+00:00",
       "summary": "",
@@ -1097,6 +1078,25 @@
       "views": 19,
       "comments": 4,
       "published_at": "2026-12-23T21:03:47+00:00",
+      "summary": "",
+      "matched_keyword": "fed",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51131263",
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51131263",
+        "name": "jeena",
+        "hn_url": "https://news.ycombinator.com/item?id=51131263"
+      },
+      "duration_sec": null,
+      "views": 211,
+      "comments": 32,
+      "published_at": "2026-12-31T11:11:00+00:00",
       "summary": "",
       "matched_keyword": "fed",
       "lang": "en"

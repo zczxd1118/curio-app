@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2026-12-31T10:29:29.728615+00:00",
+  "fetched_at": "2027-01-01T10:52:58.669687+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -11,12 +11,12 @@
     "SemiAnalysis（半导体深度）": 10,
     "EE Times": 10,
     "HN · TSMC": 3,
-    "HN · Nvidia": 9,
+    "HN · Nvidia": 14,
     "HN · semiconductor": 1,
     "HN · 电子信息与芯片": 0
   },
   "subtopics": [],
-  "total": 33,
+  "total": 38,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -189,6 +189,40 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/",
+      "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
+      "url": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "EE Times",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-31T20:00:00+00:00",
+      "summary": "See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy. The post 2026 in Review: 10 Major Semiconductor and Electronics Acquisitions appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/2026-in-review-readers-top-10-articles/",
+      "title": "2026 in Review: Readers’ Top 10 Articles",
+      "url": "https://www.eetimes.com/2026-in-review-readers-top-10-articles/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "EE Times",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2026-12-31T15:39:42+00:00",
+      "summary": "Explore 2026’s top 10 reader picks, from RISC-V CPUs and AI chips to ROCm, EV motors, chip cooling, and laser ignition. The post 2026 in Review: Readers’ Top 10 Articles appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth/",
       "title": "Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth",
       "url": "https://www.eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth/",
@@ -325,40 +359,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
-      "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
-      "url": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Ron Honig",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-28T09:15:42+00:00",
-      "summary": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure. The post From Silicon Fabs to AI Factories: Moore&#8217;s Law and the Economics of Capital Replacement appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
-      "title": "What Do You Want to Build This Holiday?",
-      "url": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Moshe Zalcberg",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-24T17:16:22+00:00",
-      "summary": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
       "id": "hn:51106320",
       "title": "TSMC is looking to raise prices by 5% to 10% next year",
       "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
@@ -427,7 +427,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=51036170"
       },
       "duration_sec": null,
-      "views": 1288,
+      "views": 1289,
       "comments": 760,
       "published_at": "2026-12-24T11:33:09+00:00",
       "summary": "",
@@ -447,7 +447,7 @@
       },
       "duration_sec": null,
       "views": 438,
-      "comments": 345,
+      "comments": 346,
       "published_at": "2026-12-27T13:29:24+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
@@ -582,6 +582,101 @@
       "views": 29,
       "comments": 1,
       "published_at": "2026-12-21T05:32:57+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51110632",
+      "title": "NVIDIA open weight model Nemotron 4 reported to beat Claude Fable 5.2",
+      "url": "https://twitter.com/QadmiriOmar/status/2137953039151755546",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51110632",
+        "name": "bigwheels",
+        "hn_url": "https://news.ycombinator.com/item?id=51110632"
+      },
+      "duration_sec": null,
+      "views": 28,
+      "comments": 8,
+      "published_at": "2026-12-29T21:48:17+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:50983059",
+      "title": "A $0.60 open Nvidia model beat every paid API at who spoke when",
+      "url": "https://peoplemakethings.com/diarize",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "50983059",
+        "name": "ohy",
+        "hn_url": "https://news.ycombinator.com/item?id=50983059"
+      },
+      "duration_sec": null,
+      "views": 27,
+      "comments": 0,
+      "published_at": "2026-12-20T23:28:01+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51016703",
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself – Nvidia Nemotron",
+      "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51016703",
+        "name": "qainsights",
+        "hn_url": "https://news.ycombinator.com/item?id=51016703"
+      },
+      "duration_sec": null,
+      "views": 26,
+      "comments": 1,
+      "published_at": "2026-12-23T00:55:07+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51069581",
+      "title": "Nvidia GPUs and foundation models are obsolete",
+      "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51069581",
+        "name": "epoxyboard",
+        "hn_url": "https://news.ycombinator.com/item?id=51069581"
+      },
+      "duration_sec": null,
+      "views": 24,
+      "comments": 23,
+      "published_at": "2026-12-27T02:36:47+00:00",
+      "summary": "",
+      "matched_keyword": "Nvidia",
+      "lang": "en"
+    },
+    {
+      "id": "hn:51131300",
+      "title": "Open-source Nvidia drivers reach 60% of proprietary driver performance",
+      "url": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
+      "platform": "hackernews",
+      "source": {
+        "type": "hackernews",
+        "id": "51131300",
+        "name": "freelaptops",
+        "hn_url": "https://news.ycombinator.com/item?id=51131300"
+      },
+      "duration_sec": null,
+      "views": 23,
+      "comments": 3,
+      "published_at": "2026-12-31T11:13:53+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"
