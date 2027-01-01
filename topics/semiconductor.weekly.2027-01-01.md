@@ -2,45 +2,44 @@
 
 > 今日 1 条头条 + 4 条备选
 
-_今天最重要的信号是 Anthropic 的信任危机：Claude Desktop 被曝内置隐蔽扫描与第三方追踪，用户集体诉讼、HN 上大量迁移讨论，同时 SpaceX/Tesla 因偷模型被断供。另一条线是 AI 算力与半导体：TSMC 涨价 5-10%、Nvidia 自称前沿模型公司、Broadcom 3000W 芯片封装，算力供应链正在重新定价。_
+_今天最重要的信号有两个：Anthropic 因 Claude Desktop 隐私问题被集体诉讼，同时 SpaceX 和 Tesla 因窃取模型被切断访问——模型厂商的信任危机正在从舆论走向法律和商业后果。另一边，Nvidia 宣布要做前沿模型公司，TSMC 明年涨价 5-10%，算力供应链的定价权正在重新分配。_
 
 ---
 
 ## 🌟 今日精选
 
-### 2. TSMC 计划 2027 年涨价 5%-10%，AI 算力成本传导至消费电子
+### 2. 黄仁勋宣布 Nvidia 将成为前沿 AI 模型公司，同时 TSMC 明年涨价 5-10%
 
-**[AI 算力 / 半导体]** · ⭐⭐⭐⭐ · _giuliomagnifico_
+**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _theanonymousone / Hacker News_
 
-据 Neowin 报道，TSMC 正考虑在 2027 年将代工价格上调 5% 至 10%，这是继 AI 芯片需求推高产能利用率后的直接定价动作。与此同时，Nvidia 的 AI 芯片已占用全球 EUV 产能的 6%-9%（2023 年仅 1%），Broadcom 下一代 AI 封装功耗达 3000W。算力供应链的每一环都在涨价。
+黄仁勋在最新表态中称 Nvidia 将转型为前沿 AI 模型公司，不再只是芯片供应商。同期，TSMC 据报计划在 2027 年将代工价格上调 5% 至 10%，而 Nvidia 的 AI 芯片已占用全球 EUV 产能的 6-9%（2023 年仅 1%）。两条消息叠加，意味着算力供应链的利润分配正在从代工和芯片向模型层转移，Nvidia 试图在每一层都占位。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| TSMC 计划 2027 年涨价 5%-10%，报道来自 Neowin | 涨价是否会被苹果、高通等大客户接受尚待观察 |
-| Nvidia AI 芯片占用全球 EUV 产能 6%-9%，2023 年为 1%（Epoch AI 数据） | EUV 产能占比上升是否意味着消费级芯片排期进一步延后尚属判断 |
-| Broadcom 下一代 AI 芯片封装功耗达 3000W，含 12 层 HBM 堆叠 | Nvidia 转型前沿模型公司是战略宣言还是营销话术尚不明朗 |
-| Jensen Huang 称 Nvidia 将成为前沿 AI 模型公司 | 3000W 封装是否会在 2027 年量产尚无时间表 |
-| Oracle 430 亿美元密歇根数据中心 12 年免税资格被法官叫停 | 数据中心免税争议是否引发更多地方性抵制尚属判断 |
-| High-NA EUV 实现曲线互连，1nm 级工艺频率提升 2.5%（imec/Samsung/ASML） |  |
+| 黄仁勋公开表示 Nvidia 将成为前沿 AI 模型公司 | Nvidia 做前沿模型是防御性布局还是真正战略转型，尚需观察其模型发布节奏 |
+| TSMC 计划 2027 年将代工价格上调 5% 至 10% | TSMC 涨价能否被客户接受，取决于 AI 芯片需求的持续性 |
+| Nvidia AI 芯片占用全球 EUV 产能比例从 2023 年的 1% 升至 6-9% | EUV 产能占比上升是否会挤压其他芯片的供应，目前没有明确数据 |
+| Nvidia 与 SpaceXSI 加入 Frontier Model Forum | Nvidia 模型业务与芯片业务之间是否存在利益冲突，尚未明朗 |
+| Nvidia 开源模型 Nemotron Dory2.0 4B 在基准测试中与 Gemma 4 26B、Qwen 3.6 35B 竞争 | Frontier Model Forum 的成员扩张是否意味着行业自律框架正在形成，有待观察 |
 
 **📖 主编点评**
 
-你是电子信息工程大四，TSMC 涨价和 EUV 产能分配直接影响你未来两年看到的芯片就业市场和硬件成本。建议把“算力供应链成本结构”作为你 content-curator 的一个追踪维度——比如自动抓取 TSMC 月度营收和 EUV 产能新闻，这比泛泛的 AI 新闻更有信息差。
+你正在做 AI 产品，算力成本是绕不开的变量。TSMC 涨价会传导到云厂商和 API 价格，Nvidia 做模型则可能让开源模型生态更卷。建议关注 Nvidia 的 Nemotron 系列——如果 4B 模型真能打 26B，你的 Agent 项目在本地推理上的选项会多一个。
 
-📺 [打开原文](https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/)
+📺 [打开原文](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
 
 ---
 
 ## 📋 备选阅读
 
-- [Nvidia 开源模型 Nemotron Dory2.0 4B 对标 Gemma 4 26B](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF) —— 小模型循环架构有新颖度，但 HN 票数低，放备选池。
-  _nateb2022_
-- [NSA、CISA、NIST 确认 AI 发现公钥密码学弱点](https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027) —— 影响面大但偏安全政策，与用户 AI 工程主线距离稍远。
-  _Andrew Heinzman_
-- [Broadcom 下一代 AI 芯片封装功耗达 3000W](https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots) —— 散热工程细节好，但属于头条 TSMC 涨价线的子条目。
-  _Anton Shilov_
-- [中国 Innosilicon 展示 DRAM-on-Logic 芯片，32TB/s 带宽对标 16 层 HBM4](https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps) —— 数字惊人但客户和应用未披露，信息完整度不足以上头条。
-  _Anton Shilov_
+- [NSA、CISA、NIST 确认 AI 发现公钥密码学弱点，Chrome 和 Firefox 将在 2027 年 3 月前弃用 P-256 证书](https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027) —— AI 发现密码学弱点并触发浏览器厂商行动，是 AI 安全影响基础设施的早期信号，但对你当前项目关联度低。
+  _Andrew Heinzman / Tom's Hardware_
+- [Broadcom 下一代 AI 芯片封装功耗达 3000W，Frore 液冷方案应对](https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots) —— 3000W 封装和 12 层 HBM 堆叠，说明 AI 芯片的散热和封装正在成为瓶颈，工程细节有意思但离你较远。
+  _Anton Shilov / Tom's Hardware_
+- [High-NA EUV 实现曲线互连，1nm 级工艺频率提升 2.5%](https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process) —— Samsung、imec、ASML 联合演示曲线互连，是先进制程的增量进展，适合半导体方向读者。
+  _Anton Shilov / Tom's Hardware_
+- [开源 Nouveau Linux 驱动达到 Nvidia 闭源驱动 60% 性能](https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers) —— 开源驱动一年提升 10 个百分点，对 Linux 游戏玩家是好消息，但和 AI 工程关联不大。
+  _Bruno Ferreira / Tom's Hardware_
 
 ---
 

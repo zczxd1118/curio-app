@@ -2,30 +2,29 @@
 
 > 今日 1 条头条 + 3 条备选
 
-_今天最重要的信号是 Anthropic 的信任危机：Claude Desktop 被曝内置隐蔽扫描与第三方追踪，用户集体诉讼、HN 上大量迁移讨论，同时 SpaceX/Tesla 因偷模型被断供。另一条线是 AI 算力与半导体：TSMC 涨价 5-10%、Nvidia 自称前沿模型公司、Broadcom 3000W 芯片封装，算力供应链正在重新定价。_
+_今天最重要的信号有两个：Anthropic 因 Claude Desktop 隐私问题被集体诉讼，同时 SpaceX 和 Tesla 因窃取模型被切断访问——模型厂商的信任危机正在从舆论走向法律和商业后果。另一边，Nvidia 宣布要做前沿模型公司，TSMC 明年涨价 5-10%，算力供应链的定价权正在重新分配。_
 
 ---
 
 ## 🌟 今日精选
 
-### 3. Gemini Flash API 价格 1 月 1 日翻倍，Google 同步收紧 Gemini 生态
+### 3. Gemini Flash API 价格 1 月 1 日翻倍，Google 的定价策略转向
 
-**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _jansan_
+**[大厂 AI 动态]** · ⭐⭐⭐⭐ · _jansan / Hacker News_
 
-HN 上一条“2027 inflation comes early: Gemini Flash API prices double Jan 1”获得关注，Google 将 Gemini Flash API 价格上调一倍。同期 Google 还发生了 Gemini 聊天标题泄露事件（855 票）、GCP 项目因疑似违反 Gemini 条款被整项目封禁（463 票），以及 FBI 调查 Gemini 代码被盗案。Google 在“开放”与“管控”之间明显在收紧。
+HN 用户发现 Gemini Flash API 的价格在 1 月 1 日翻倍，帖子标题调侃「2027 通胀提前到来」。这是 Google 在 Gemini 系列密集发布（Helium、Titanium、Agent、Decision 2 等）后的首次明显涨价。与此同时，Google 的 Gemini 代码泄露事件正被 FBI 调查，两件事叠加让开发者对 Google AI 平台的成本和安全预期都在重新评估。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Gemini Flash API 价格于 2027 年 1 月 1 日翻倍 | 涨价是否针对所有 Flash 层级还是仅部分区域尚不明确 |
-| 研究者发现可实时读取所有人 Gemini 聊天标题的漏洞（855 票） | 聊天标题泄露是配置错误还是设计缺陷尚无官方定性 |
-| Google 因疑似 Gemini 条款违规暂停某 GCP 项目（463 票） | GCP 整项目封禁是否成为常态尚属判断 |
-| FBI 正在调查针对 Google 的 Gemini 代码窃取网络攻击 | FBI 调查是否会影响 Gemini 模型发布节奏尚不明朗 |
-| Google 发布 Gemini Helium、Gemini Titanium、Gemini Agent 等多款模型 | Google 密集发布模型是否意味着内部路线图在加速尚属判断 |
-| Google 称已让 Gemini 回到前沿水平（DeepMind 后训练 QA） |  |
+| Gemini Flash API 价格于 2027 年 1 月 1 日翻倍 | 涨价是成本压力还是策略性提价，Google 未说明 |
+| Google 在 12 月密集发布 Gemini Helium、Titanium、Agent、Decision 2、Transcribe 1 等多个模型 | 开发者是否会因此迁移到开源模型或竞品，取决于替代品的性价比 |
+| FBI 正在调查针对 Google 的 cyberattack，黑客窃取了两个 Gemini 模型的代码 | FBI 调查是否会影响 Gemini 的企业客户信心，尚不确定 |
+| Google 曾因疑似 Gemini 条款违规暂停整个 GCP 项目（HN 463 分） | Google 是否会推出新的免费额度或折扣来缓冲涨价影响，有待观察 |
+| Gemini 聊天标题曾被曝可被实时获取（HN 855 分） | Gemini 系列密集发布后的质量是否稳定，需要更多实测数据 |
 
 **📖 主编点评**
 
-如果你在 content-curator 里调用 Gemini API 做摘要或分类，今天就要检查账单——Flash 翻倍后成本结构会变。建议把模型调用抽象成可切换的 provider 层，并在配置里记录单价，这样涨价时你能一键切到 DeepSeek 或本地模型，而不是被单一供应商锁死。
+如果你在 content-curator 里用了 Gemini Flash 做摘要或分类，现在该算一下成本了。翻倍后如果调用量大，可以考虑切换到开源小模型（比如 Nvidia 的 Nemotron 4B）做本地推理，或者用 Claude Haiku 做对比。API 定价变化是 Agent 项目最容易被忽略的隐性成本。
 
 📺 [打开原文](https://news.ycombinator.com/item?id=51130664)
 
@@ -33,12 +32,12 @@ HN 上一条“2027 inflation comes early: Gemini Flash API prices double Jan 1�
 
 ## 📋 备选阅读
 
-- [Google 让 Gemini 回到前沿：DeepMind 后训练 QA](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) —— 官方复盘有信息量，但属于“已知信息再拼装”，放备选池。
-  _xnx_
-- [Nvidia 资助的 neocloud 公司可能被“晾在半空”](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing) —— 融资结构分析好，但与股票域 DeepSeek IPO 线重叠，放备选池。
-  _Elizabeth Lopatto_
-- [AI 正在产出连专家都觉得奇怪的数学](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/) —— 新颖但偏抽象，与用户“要工程细节”偏好不符。
-  _Connie Loizos_
+- [Google 的 Gemini AI 代码泄露事件正被 FBI 调查](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) —— 黑客窃取两个 Gemini 模型代码，FBI 介入，是 Google AI 安全问题的升级，但细节有限。
+  _Jess Weatherbed / The Verge_
+- [Nvidia 资助的 AI 公司可能被「晾在一边」](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing) —— neocloud 行业 2027 年面临动荡，和 Net Interest 的 Nvidia's Unwind 是同一主题的不同角度。
+  _Elizabeth Lopatto / The Verge_
+- [Lucebox：把 coding agent 跑在你桌下的盒子里](https://www.producthunt.com/products/lucebox) —— 本地优先的 coding agent 硬件方案，概念有趣但产品早期，适合关注 Agent 部署形态的你。
+  _Nico Lumma / Product Hunt_
 
 ---
 

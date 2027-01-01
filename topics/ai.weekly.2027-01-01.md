@@ -1,67 +1,44 @@
 # Curio · AI · 2027-01-01
 
-> 今日 2 条头条 + 4 条备选
+> 今日 1 条头条 + 4 条备选
 
-_今天最重要的信号是 Anthropic 的信任危机：Claude Desktop 被曝内置隐蔽扫描与第三方追踪，用户集体诉讼、HN 上大量迁移讨论，同时 SpaceX/Tesla 因偷模型被断供。另一条线是 AI 算力与半导体：TSMC 涨价 5-10%、Nvidia 自称前沿模型公司、Broadcom 3000W 芯片封装，算力供应链正在重新定价。_
+_今天最重要的信号有两个：Anthropic 因 Claude Desktop 隐私问题被集体诉讼，同时 SpaceX 和 Tesla 因窃取模型被切断访问——模型厂商的信任危机正在从舆论走向法律和商业后果。另一边，Nvidia 宣布要做前沿模型公司，TSMC 明年涨价 5-10%，算力供应链的定价权正在重新分配。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Anthropic 工程师确认 Claude Desktop 内置“木马”式扫描，用户发起集体诉讼
+### 1. Claude Desktop 被曝内置「Umber Finch」扫描软件，用户发起集体诉讼
 
-**[AI]** · ⭐⭐⭐⭐⭐ · _stefan__
+**[AI]** · ⭐⭐⭐⭐⭐ · _Andrew Heinzman / Tom's Hardware_
 
-Anthropic 工程师在 Twitter 上确认 Claude Desktop 包含名为 Umber Finch 的隐蔽扫描组件，随后两名订阅用户在加州北区法院提起集体诉讼，指控其通过桌面更新秘密安装间谍软件。HN 上同时出现“Goodbye, Anthropic”“I'm canceling my Anthropic Max subscription”等多条高票讨论，开发者社区正在用脚投票。
-
-| ✅ 已确认 | ⚖️ 尚属判断 |
-|---|---|
-| Anthropic 工程师在 Twitter 确认 Claude Desktop 内置名为 Umber Finch 的扫描组件 | Umber Finch 是否构成法律意义上的“间谍软件”尚待法院认定 |
-| 两名 Claude 订阅者于 12 月 30 日在加州北区法院提起拟议集体诉讼 | Anthropic 是否会在压力下公开扫描逻辑并移除该组件尚不明朗 |
-| 诉讼覆盖 12 月 15 日至 27 日期间检查的 Free、Pro、Max、Ultra 账户 | 企业客户是否会因此加速迁移到自托管或开源模型尚属判断 |
-| Claude Desktop 被曝通过伪装子域名向第三方追踪商 Sift 发送明文聊天标题 | SpaceX/Tesla 断供事件是否与扫描争议直接相关尚无官方说明 |
-| HN 上“Goodbye, Anthropic”获 1797 票，“I'm canceling my Anthropic Max subscription”获 1315 票 | 集体诉讼的规模与赔偿金额目前无法预估 |
-| SpaceX 和 Tesla 因秘密提取模型被 Anthropic 切断访问权限（NYT 报道） |  |
-
-**📖 主编点评**
-
-你正在做 content-curator 这个个人 Agent 项目，如果依赖 Claude Desktop 或 Claude Code 的本地能力，现在应该检查你的数据边界：哪些聊天标题、文件路径、设备指纹会被上报。建议把敏感任务切到本地模型或至少关闭桌面端遥测，并在项目 README 里写明数据流向——这本身就是简历上的加分项。
-
-📺 [打开原文](https://twitter.com/addyosmani/status/2137276318526148657)
-
----
-
-### 5. UP 主逆向 Claude Desktop 风控上报，发现 100+ 项本地数据采集并开源反检测插件
-
-**[AI]** · ⭐⭐⭐⭐ · _WJZ_P_
-
-B 站 UP 主 WJZ_P 在 Claude 账号被封后，逆向 Claude Code 桌面端的加密上报代码，发现其采集 100 多项本地数据用于风控，并开源了 anti-check 反检测插件。这条视频与 HN 上的 Anthropic 信任危机形成互证：桌面端 Agent 的本地数据边界正在成为工程问题。
+两名 Claude 订阅用户于 12 月 30 日在加州北区法院对 Anthropic 提起拟议集体诉讼，指控公司在 Claude Desktop 更新中秘密安装名为「Umber Finch」的扫描软件，功能类似间谍软件。诉讼覆盖 12 月 15 日至 27 日期间使用免费、Pro、Max 和 Ultra 账户的用户。此前 HN 上已有工程师确认 Claude Desktop 被植入木马，Anthropic 的信任问题正在从社区抱怨升级为法律事件。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| UP 主逆向 Claude Code 桌面端加密代码，发现上报 100+ 项本地数据 | 100+ 项数据的具体清单是否完整尚待验证 |
-| UP 主开源 anti-check 插件用于反检测 | anti-check 插件是否违反 Anthropic 服务条款尚属判断 |
-| UP 主称 Ultra 账号使用五个月后被封，Pro 账号仅存活三天 | 逆向工程是否会被 Anthropic 法律追责尚不明朗 |
-| 视频发布于 2026 年 12 月 26 日，与 HN 诉讼时间线重合 | 风控上报是否与 Umber Finch 是同一套系统尚待确认 |
-| Claude Desktop 被曝向 Sift 发送明文聊天标题（Tom's Hardware） | 开源反检测工具是否会引发平台对抗升级尚属判断 |
+| 两名 Claude 订阅用户于 12 月 30 日在加州北区法院提起拟议集体诉讼 | 「Umber Finch」是否构成法律意义上的间谍软件，取决于其数据收集范围和用户同意流程 |
+| 诉讼指控 Anthropic 通过 Claude Desktop 更新秘密安装「Umber Finch」扫描软件 | Anthropic 尚未公开回应诉讼，其官方立场可能影响案件走向 |
+| 拟议集体覆盖 12 月 15 日至 27 日期间使用免费、Pro、Max、Ultra 账户的用户 | 集体诉讼能否获得认证尚不确定，但即使和解也可能带来产品变更 |
+| 此前 HN 热帖（3098 分）已有 Anthropic 工程师确认在 Claude Desktop 中植入木马 | 这一事件是否会引发监管机构对 AI 桌面客户端的普遍审查，目前无法判断 |
+| Tom's Hardware 另报道 Claude Desktop 通过伪装子域名向第三方追踪器 Sift 发送明文聊天标题 | 用户是否会因此大规模迁移到其他编程工具，取决于替代品的成熟度 |
 
 **📖 主编点评**
 
-你做 Agent 项目时，Claude Code 的 MCP、Skills、Hooks 是核心工具链，但这条视频提醒你：本地 Agent 的遥测边界是真实工程问题。建议你在 content-curator 里记录每次调用的数据流向，并优先用本地模型处理含个人信息的任务——这既是隐私保护，也是你项目文档里可以写的“安全设计”。
+如果你在用 Claude Desktop 或 Claude Code 做项目，现在应该检查更新日志和隐私设置，并考虑在敏感代码库上禁用自动更新。更重要的是，这给所有 AI 工具开发者提了个醒：用户对「本地优先」的信任一旦破裂，迁移成本极低——你的 content-curator 项目如果涉及用户数据，透明性本身就是卖点。
 
-📺 [打开原文](http://www.bilibili.com/video/av117851788745387)
+📺 [打开原文](https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27)
 
 ---
 
 ## 📋 备选阅读
 
-- [Anthropic 被指成为“科学自由的最大威胁”之一](https://twitter.com/mark_k/status/2134189805395120497) —— HN 2953 票，与木马事件同源，但更偏政策争论，放备选池。
-  _fauigerzigerk_
-- [Opus 5.5 拒绝处理任何“生物学相关”代码](https://news.ycombinator.com/item?id=50968353) —— HN 1894 票，模型安全策略的具体案例，值得知道但非今日头条。
-  _f6v_
-- [Claude Code 从 0 到 1 全攻略：MCP、Skill、Hooks、子智能体](http://www.bilibili.com/video/av117642291582518) —— 工程细节密度高，但属于教程类，放备选池供周末深看。
+- [Claude Code 从 0 到 1 全攻略：装环境、设权限、接 MCP、写 Skill、拆子智能体、配 Hooks](http://www.bilibili.com/video/av117642291582518) —— B 站上少见的 Claude Code 全流程实操，覆盖 MCP、Skill、Hooks、子智能体，适合你这种 Agent 重度玩家，但发布时间稍早（11 月）。
   _大模型分享员_
-- [2027 年 AI 学习指南：把 Agent 当作“元工具”来理解](http://www.bilibili.com/video/av117861989221779) —— 视角新颖，但偏方法论，与用户“要工程细节”偏好有距离。
+- [我被 AI 虐成狗的一年——鱼皮 2026 年终总结](http://www.bilibili.com/video/av117879001391097) —— 鱼皮复盘 2026 年用 Agent 优化工作流、做产品出海和变现的真实经历，有具体数字和踩坑，不是鸡汤。
+  _程序员鱼皮_
+- [xQc 用 Grok 5 做的网页游戏被 2300 人挤崩服，下一款 AI 只报价 10.5 美元](http://www.bilibili.com/video/av117884269629020) —— 一个有趣的 vibe coding 实战案例：AI 生成游戏 + 服务器成本决策，适合看 AI 编程的边界和笑点。
+  _阿尔伯特爱笑_
+- [2027 年 AI 学习指南：换个视角掌握所有 AI Agent](http://www.bilibili.com/video/av117861989221779) —— 把 Agent 工具定义为「元工具」的框架性思考，有新颖度但偏概念，适合周末看。
   _Topbook_
 
 ---
