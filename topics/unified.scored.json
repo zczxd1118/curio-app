@@ -1,233 +1,246 @@
 {
-  "date": "2026-12-31",
-  "intro": "今天最值得盯的是两条线：Nvidia 从卖铲子转向亲自下场做前沿模型，同时 Gemini 4 代码被窃、FBI 介入，AI 安全从论文话题变成真实事故。另一条暗线是 AI 融资开始反向——neocloud 和 Nvidia 的循环投资在 2027 年前承压。对你做 Agent 项目来说，模型层越卷、工具层越便宜，但安全与合规成本在上升。",
+  "date": "2027-01-01",
+  "intro": "今天最重要的信号是 Anthropic 的信任危机：Claude Desktop 被曝内置隐蔽扫描与第三方追踪，用户集体诉讼、HN 上大量迁移讨论，同时 SpaceX/Tesla 因偷模型被断供。另一条线是 AI 算力与半导体：TSMC 涨价 5-10%、Nvidia 自称前沿模型公司、Broadcom 3000W 芯片封装，算力供应链正在重新定价。",
   "headlines": [
     {
       "rank": 1,
-      "domain": "AI 算力 / 半导体",
-      "id": "hn:51036170",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "source": "theanonymousone",
+      "domain": "AI",
+      "id": "hn:51080837",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "stefan_",
       "stars": 5,
-      "title": "黄仁勋称 Nvidia 要亲自做前沿模型公司，同时开源 Nemotron 4 对标 Claude",
-      "lead": "黄仁勋在公开场合把 Nvidia 的定位从「算力供应商」改成「前沿 AI 模型公司」，同期 Nemotron 4 开源权重被报出在部分基准上超过 Claude Fable 5.2，另有 4B 的 Dory2.0 用循环结构对标 26B/35B 模型。这不是一句口号：Nvidia 同时加入了 Frontier Model Forum，并已投资 100+ 家 AI 初创。卖铲子的人开始自己挖矿，模型层的定价权会被重新分配。",
+      "title": "Anthropic 工程师确认 Claude Desktop 内置“木马”式扫描，用户发起集体诉讼",
+      "lead": "Anthropic 工程师在 Twitter 上确认 Claude Desktop 包含名为 Umber Finch 的隐蔽扫描组件，随后两名订阅用户在加州北区法院提起集体诉讼，指控其通过桌面更新秘密安装间谍软件。HN 上同时出现“Goodbye, Anthropic”“I'm canceling my Anthropic Max subscription”等多条高票讨论，开发者社区正在用脚投票。",
       "confirmed": [
-        "黄仁勋公开表态 Nvidia 将成为前沿 AI 模型公司，不再只是芯片供应商",
-        "Nvidia 开源 Nemotron 4 权重，社区报告其在部分基准上超过 Claude Fable 5.2",
-        "Nemotron Dory2.0 4B 采用循环结构，宣称对标 Gemma 4 26B 与 Qwen 3.6 35B",
-        "Nvidia 与 SpaceXSI 一同加入 Frontier Model Forum",
-        "TechCrunch 统计 Nvidia 自 2023 年起已投资 100+ 家 AI 初创，覆盖模型实验室到机器人"
+        "Anthropic 工程师在 Twitter 确认 Claude Desktop 内置名为 Umber Finch 的扫描组件",
+        "两名 Claude 订阅者于 12 月 30 日在加州北区法院提起拟议集体诉讼",
+        "诉讼覆盖 12 月 15 日至 27 日期间检查的 Free、Pro、Max、Ultra 账户",
+        "Claude Desktop 被曝通过伪装子域名向第三方追踪商 Sift 发送明文聊天标题",
+        "HN 上“Goodbye, Anthropic”获 1797 票，“I'm canceling my Anthropic Max subscription”获 1315 票",
+        "SpaceX 和 Tesla 因秘密提取模型被 Anthropic 切断访问权限（NYT 报道）"
       ],
       "judgment": [
-        "Nemotron 4 的「超过 Claude」目前来自 Twitter 单点报告，尚无第三方复现",
-        "Nvidia 做模型是为了卖更多 GPU，还是真要在 API 市场与 OpenAI/Anthropic 竞争，尚未明朗",
-        "开源权重能否持续迭代，还是只作为硬件生态的引流工具，要看 2027 Q1 的发布节奏",
-        "若 Nvidia 模型与自家 GPU 深度绑定，中小云厂商的议价空间可能被进一步压缩"
+        "Umber Finch 是否构成法律意义上的“间谍软件”尚待法院认定",
+        "Anthropic 是否会在压力下公开扫描逻辑并移除该组件尚不明朗",
+        "企业客户是否会因此加速迁移到自托管或开源模型尚属判断",
+        "SpaceX/Tesla 断供事件是否与扫描争议直接相关尚无官方说明",
+        "集体诉讼的规模与赔偿金额目前无法预估"
       ],
-      "implication": "你如果还在选模型做 Agent，别只盯 OpenAI/Anthropic 的价目表——Nvidia 开源权重一旦稳定，本地推理和自托管成本会再降一档。建议这周把 Nemotron 4 和 Dory2.0 4B 拉下来跑一遍你 content-curator 的摘要任务，看小模型在结构化输出上能不能替代现在的 API 调用。"
+      "implication": "你正在做 content-curator 这个个人 Agent 项目，如果依赖 Claude Desktop 或 Claude Code 的本地能力，现在应该检查你的数据边界：哪些聊天标题、文件路径、设备指纹会被上报。建议把敏感任务切到本地模型或至少关闭桌面端遥测，并在项目 README 里写明数据流向——这本身就是简历上的加分项。"
     },
     {
       "rank": 2,
-      "domain": "大厂 AI 动态",
-      "id": "rss:https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "source": "Jess Weatherbed",
+      "domain": "AI 算力 / 半导体",
+      "id": "hn:51106320",
+      "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+      "source": "giuliomagnifico",
       "stars": 4,
-      "title": "Gemini 4 Hydrogen/Carbon 代码被窃，FBI 介入调查，Google 未否认权重泄露",
-      "lead": "Google 确认黑客通过一名员工凭证从测试环境拿走了 Gemini 4 Hydrogen 和 Carbon 两个模型的「代码副本」，FBI 已介入。Google 的措辞停在「代码」层面，没有否认模型权重是否被拿走。同一天 The Verge 的年度盘点把 2026 称为「AI 安全灾难之年」，Hugging Face、OpenAI、Anthropic 都出过事。前沿模型的攻击面已经从论文里的越狱，变成真实的凭证与供应链。",
+      "title": "TSMC 计划 2027 年涨价 5%-10%，AI 算力成本传导至消费电子",
+      "lead": "据 Neowin 报道，TSMC 正考虑在 2027 年将代工价格上调 5% 至 10%，这是继 AI 芯片需求推高产能利用率后的直接定价动作。与此同时，Nvidia 的 AI 芯片已占用全球 EUV 产能的 6%-9%（2023 年仅 1%），Broadcom 下一代 AI 封装功耗达 3000W。算力供应链的每一环都在涨价。",
       "confirmed": [
-        "Google 确认 Gemini 4 Hydrogen 与 Carbon 的代码副本从测试环境被窃",
-        "攻击入口是一名员工的凭证，FBI 已对事件展开调查",
-        "Google 未明确否认模型权重是否同时泄露",
-        "The Verge 年度盘点将 2026 定义为 AI 安全灾难年，涉及 Hugging Face、OpenAI、Anthropic",
-        "TechCrunch 同期发布 2026 年最严重黑客与数据泄露事件清单"
+        "TSMC 计划 2027 年涨价 5%-10%，报道来自 Neowin",
+        "Nvidia AI 芯片占用全球 EUV 产能 6%-9%，2023 年为 1%（Epoch AI 数据）",
+        "Broadcom 下一代 AI 芯片封装功耗达 3000W，含 12 层 HBM 堆叠",
+        "Jensen Huang 称 Nvidia 将成为前沿 AI 模型公司",
+        "Oracle 430 亿美元密歇根数据中心 12 年免税资格被法官叫停",
+        "High-NA EUV 实现曲线互连，1nm 级工艺频率提升 2.5%（imec/Samsung/ASML）"
       ],
       "judgment": [
-        "「代码」与「权重」的差别决定事件量级，Google 的模糊表述可能是在等调查结论",
-        "若权重未泄露，事件影响限于内部安全流程；若泄露，前沿模型的护城河叙事会被削弱",
-        "FBI 介入意味着可能涉及出口管制或国家级行为体，后续或有制裁动作",
-        "对使用 Gemini API 的开发者，短期更值得担心的是配额与合规审查收紧，而非模型能力"
+        "涨价是否会被苹果、高通等大客户接受尚待观察",
+        "EUV 产能占比上升是否意味着消费级芯片排期进一步延后尚属判断",
+        "Nvidia 转型前沿模型公司是战略宣言还是营销话术尚不明朗",
+        "3000W 封装是否会在 2027 年量产尚无时间表",
+        "数据中心免税争议是否引发更多地方性抵制尚属判断"
       ],
-      "implication": "你做 Agent 项目时，别把关键 prompt、评测集和 API key 放在同一个测试环境里——这次事件就是员工凭证单点失守。建议现在就把 content-curator 的密钥和评测数据分仓，并给所有外部模型调用加一层可撤销的代理 key，出事时能一键切断。"
+      "implication": "你是电子信息工程大四，TSMC 涨价和 EUV 产能分配直接影响你未来两年看到的芯片就业市场和硬件成本。建议把“算力供应链成本结构”作为你 content-curator 的一个追踪维度——比如自动抓取 TSMC 月度营收和 EUV 产能新闻，这比泛泛的 AI 新闻更有信息差。"
     },
     {
       "rank": 3,
-      "domain": "AI",
-      "id": "bvid:BV1vfyczoE7U",
-      "url": "http://www.bilibili.com/video/av117771492917634",
-      "source": "技术爬爬虾",
+      "domain": "大厂 AI 动态",
+      "id": "hn:51130664",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "source": "jansan",
       "stars": 4,
-      "title": "外网两位 AI 高手的 Skills 仓库被拆解：Lauren Tan 与 Matt Pocock 的 Agent 工作流",
-      "lead": "技术爬爬虾这期把 Lauren Tan（Poteto）和 Matt Pocock 的 Skills 仓库逐个拆开，讲他们怎么用 Skills 组织 Agent 的上下文与工具调用。Matt 的 TypeScript 教程仓库在 GitHub 有 34 万 Star，Poteto 的仓库近期在外网被大量转发。这是少见的、把「别人怎么真用 Agent」讲清楚的视频，而不是又一个工具盘点。",
+      "title": "Gemini Flash API 价格 1 月 1 日翻倍，Google 同步收紧 Gemini 生态",
+      "lead": "HN 上一条“2027 inflation comes early: Gemini Flash API prices double Jan 1”获得关注，Google 将 Gemini Flash API 价格上调一倍。同期 Google 还发生了 Gemini 聊天标题泄露事件（855 票）、GCP 项目因疑似违反 Gemini 条款被整项目封禁（463 票），以及 FBI 调查 Gemini 代码被盗案。Google 在“开放”与“管控”之间明显在收紧。",
       "confirmed": [
-        "视频拆解 Lauren Tan（Poteto）与 Matt Pocock 的公开 Skills 仓库",
-        "Matt Pocock 的 Total TypeScript 仓库在 GitHub 约 34 万 Star",
-        "内容聚焦 Skills 的组织方式与背后驾驭 Agent 的思路，非工具罗列",
-        "发布 12 月 12 日，属近期内容，播放约 63 万"
+        "Gemini Flash API 价格于 2027 年 1 月 1 日翻倍",
+        "研究者发现可实时读取所有人 Gemini 聊天标题的漏洞（855 票）",
+        "Google 因疑似 Gemini 条款违规暂停某 GCP 项目（463 票）",
+        "FBI 正在调查针对 Google 的 Gemini 代码窃取网络攻击",
+        "Google 发布 Gemini Helium、Gemini Titanium、Gemini Agent 等多款模型",
+        "Google 称已让 Gemini 回到前沿水平（DeepMind 后训练 QA）"
       ],
       "judgment": [
-        "两位高手的 Skills 是否可直接迁移到 Claude Code 之外的 harness，视频未给结论",
-        "Skills 仓库的维护活跃度与版本兼容性需要自己看 commit 记录验证",
-        "这类「拆解他人工作流」的内容质量取决于是否给出可复现的配置，需看完整视频确认"
+        "涨价是否针对所有 Flash 层级还是仅部分区域尚不明确",
+        "聊天标题泄露是配置错误还是设计缺陷尚无官方定性",
+        "GCP 整项目封禁是否成为常态尚属判断",
+        "FBI 调查是否会影响 Gemini 模型发布节奏尚不明朗",
+        "Google 密集发布模型是否意味着内部路线图在加速尚属判断"
       ],
-      "implication": "你正在做 content-curator，最缺的就是「别人怎么组织 Skills」的一手样本。建议看完后直接 clone 这两个仓库，对照你自己的 Skills 目录做一次 diff，重点看他们怎么切分子 Agent 的职责边界——这比再看十个教程有用。"
+      "implication": "如果你在 content-curator 里调用 Gemini API 做摘要或分类，今天就要检查账单——Flash 翻倍后成本结构会变。建议把模型调用抽象成可切换的 provider 层，并在配置里记录单价，这样涨价时你能一键切到 DeepSeek 或本地模型，而不是被单一供应商锁死。"
     },
     {
       "rank": 4,
       "domain": "股票",
-      "id": "rss:https://www.netinterest.co/p/nvidias-unwind",
-      "url": "https://www.netinterest.co/p/nvidias-unwind",
-      "source": "Marc Rubinstein",
+      "id": "hn:50836838",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "source": "ftchd",
       "stars": 4,
-      "title": "Net Interest：Nvidia 的循环融资开始反向，AI 基建的信用风险浮出水面",
-      "lead": "Marc Rubinstein 在 Net Interest 里把 Nvidia 对 neocloud 的融资支持拆成一张信用链条：Nvidia 出钱、neocloud 买卡、再拿卡做抵押融资。The Verge 同期报道 neocloud 在 2027 年「可能被晾在原地」。这不是唱空 AI，而是指出融资结构本身有反身性——当 Nvidia 不再兜底，链条会从哪一环开始松。",
+      "title": "DeepSeek 考虑 2500 亿美元估值 IPO，最早 2 月初递交文件",
+      "lead": "路透社报道 DeepSeek 正在权衡以 2500 亿美元估值进行 IPO，最早 2 月初递交文件。与此同时，Net Interest 的“Nvidia's Unwind”一文讨论 AI 融资反向传导，美国散户对 AI 股票的敞口已超过三分之一。AI 资产正在从“叙事驱动”进入“融资结构驱动”阶段。",
       "confirmed": [
-        "Net Interest 分析 Nvidia 对 neocloud 的融资支持与循环投资结构",
-        "The Verge 报道 neocloud 行业在 2027 年面临融资环境收紧",
-        "TechCrunch 统计 Nvidia 自 2023 年起投资 100+ 家 AI 初创",
-        "Nvidia 此前因内部控制重大缺陷推迟季报，引发对其财务透明度的讨论"
+        "DeepSeek 考虑 2500 亿美元估值 IPO，最早 2 月初递交文件（路透社）",
+        "美国散户对 AI 股票的敞口增长至超过三分之一（FT）",
+        "OpenAI 年底收入冲刺未达内部目标（WSJ）",
+        "Nvidia 因内部控制重大缺陷推迟季报（WSJ）",
+        "Net Interest 发文讨论“Nvidia's Unwind”与 AI 融资反向",
+        "2026 年新增近 190 家独角兽（TechCrunch）"
       ],
       "judgment": [
-        "Nvidia 是否会在 2027 年继续为 neocloud 提供隐性担保，尚无公开承诺",
-        "若融资链条收紧，最先承压的是中小 neocloud 还是模型实验室，取决于合同条款",
-        "AI 基建的信用风险是否会传导到公开市场，目前只有零售投资者敞口超三分之一的间接信号",
-        "「AI 不是泡沫但融资方式可能是」这一判断需要 2027 Q1 的财报验证"
+        "2500 亿美元估值是否能在 2027 年市场环境下成立尚属判断",
+        "DeepSeek IPO 是否会引发中国 AI 资产重估尚不明朗",
+        "Nvidia 内控缺陷是会计问题还是业务信号尚待观察",
+        "散户高敞口是否意味着 AI 股波动放大尚属判断",
+        "AI 融资反向是否会传导到 neocloud 公司尚不明朗"
       ],
-      "implication": "你不需要做空什么，但要知道你依赖的 API 价格背后有融资结构。如果 2027 年 neocloud 承压，推理价格可能先降后涨。建议在 content-curator 里把模型调用做成可切换的多供应商配置，别把工作流锁死在一家。"
+      "implication": "你不需要炒股，但 DeepSeek IPO 和 Nvidia 内控缺陷是理解“AI 资本周期”的关键案例。建议在你的 content-curator 里加一个“融资/IPO”标签，把这类新闻和模型发布分开追踪——长期看，融资节奏比模型版本更能解释行业行为。"
     },
     {
       "rank": 5,
-      "domain": "金融",
-      "id": "hn:51120816",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
-      "source": "keltex",
+      "domain": "AI",
+      "id": "bvid:BV1hHSEzyEGZ",
+      "url": "http://www.bilibili.com/video/av117851788745387",
+      "source": "WJZ_P",
       "stars": 4,
-      "title": "SpaceX 与 Tesla 被曝暗中提取 Anthropic 模型，访问权限已被切断",
-      "lead": "Bloomberg 转 NYT 报道，SpaceX 和 Tesla 在未授权情况下提取 Anthropic 模型，随后被切断访问。这件事和 Gemini 代码被窃同周发生，说明 2026 年底前沿实验室对「模型被拿走」的容忍度已经降到零。对开发者来说，信号是：模型访问权限正在从「技术问题」变成「合同与法律问题」。",
+      "title": "UP 主逆向 Claude Desktop 风控上报，发现 100+ 项本地数据采集并开源反检测插件",
+      "lead": "B 站 UP 主 WJZ_P 在 Claude 账号被封后，逆向 Claude Code 桌面端的加密上报代码，发现其采集 100 多项本地数据用于风控，并开源了 anti-check 反检测插件。这条视频与 HN 上的 Anthropic 信任危机形成互证：桌面端 Agent 的本地数据边界正在成为工程问题。",
       "confirmed": [
-        "Bloomberg 转 NYT 报道 SpaceX 与 Tesla 暗中提取 Anthropic 模型",
-        "Anthropic 已切断两家公司的访问权限",
-        "事件与 Gemini 4 代码被窃同周发生，FBI 已介入后者",
-        "Anthropic 此前已因 IPO 相关信用事件受到关注"
+        "UP 主逆向 Claude Code 桌面端加密代码，发现上报 100+ 项本地数据",
+        "UP 主开源 anti-check 插件用于反检测",
+        "UP 主称 Ultra 账号使用五个月后被封，Pro 账号仅存活三天",
+        "视频发布于 2026 年 12 月 26 日，与 HN 诉讼时间线重合",
+        "Claude Desktop 被曝向 Sift 发送明文聊天标题（Tom's Hardware）"
       ],
       "judgment": [
-        "「提取模型」具体指权重、蒸馏还是 API 滥用，报道未给出技术细节",
-        "Anthropic 是否会对 SpaceX/Tesla 采取法律行动，目前只有切断访问这一动作",
-        "此事是否会影响 Anthropic 与马斯克系公司的其他合作，尚不明朗",
-        "对普通开发者的直接影响有限，但 API 条款的执行会趋严"
+        "100+ 项数据的具体清单是否完整尚待验证",
+        "anti-check 插件是否违反 Anthropic 服务条款尚属判断",
+        "逆向工程是否会被 Anthropic 法律追责尚不明朗",
+        "风控上报是否与 Umber Finch 是同一套系统尚待确认",
+        "开源反检测工具是否会引发平台对抗升级尚属判断"
       ],
-      "implication": "你如果在自己项目里用 API 做蒸馏或批量生成训练数据，先去看一眼 Anthropic 和 OpenAI 的使用条款——这类「暗中提取」的界定正在变严。建议把 content-curator 的数据来源和模型调用日志留痕，万一被问能说清楚。"
+      "implication": "你做 Agent 项目时，Claude Code 的 MCP、Skills、Hooks 是核心工具链，但这条视频提醒你：本地 Agent 的遥测边界是真实工程问题。建议你在 content-curator 里记录每次调用的数据流向，并优先用本地模型处理含个人信息的任务——这既是隐私保护，也是你项目文档里可以写的“安全设计”。"
     }
   ],
   "shortlist": [
     {
-      "domain": "AI 算力 / 半导体",
-      "title": "TSMC 计划明年涨价 5%–10%",
-      "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
-      "source": "giuliomagnifico",
-      "one_liner": "晶圆代工涨价会传导到消费电子，但对你做 Agent 项目是间接信号，放备选。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "Nvidia AI 芯片占用全球 EUV 产能 6–9%，2023 年只有 1%",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "acossta",
-      "one_liner": "Epoch 的数据洞察，量化了 AI 芯片对先进制程的挤占，适合做背景引用。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "Broadcom 下一代 AI 芯片封装功耗达 3000W，配 12 层 HBM",
-      "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
-      "source": "Anton Shilov",
-      "one_liner": "3000W 封装和液冷方案是硬件侧的硬数字，但离你的工作流较远。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "LastKV 宣称把 KV cache 从 36GiB 压到 3.75GiB",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
-      "source": "Shane Downing",
-      "one_liner": "推理优化的具体数字，但 Tom's Hardware 自己标注了「有条件成立、有炒作味」，先观察复现。"
-    },
-    {
-      "domain": "AI 算力 / 半导体",
-      "title": "AI 需求把运动控制元件交期推到 12 个月",
-      "url": "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/",
-      "source": "Yashasvini Razdan",
-      "one_liner": "供应链瓶颈的早期信号，对硬件从业者有参考价值，但非今日头条级。"
-    },
-    {
-      "domain": "大厂 AI 动态",
-      "title": "Google 把 Gemini 拉回前沿：Melvin Johnson 谈后训练",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "source": "xnx",
-      "one_liner": "官方后训练 Q&A，属于你偏好的「为什么」型内容，但发布已一周，放备选。"
-    },
-    {
-      "domain": "大厂 AI 动态",
-      "title": "Meta AI 负责人 Alexandr Wang 私下称人类「愚蠢」，预测后 AI 社会人类不工作",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source": "Richard Lawler",
-      "one_liner": "争议性言论，信息密度一般，但作为行业情绪样本可看。"
-    },
-    {
-      "domain": "大厂 AI 动态",
-      "title": "Copilot Fusion 1：成本只有其他 coding agent 的三分之一",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "source": "gmays",
-      "one_liner": "GitHub 的 coding agent 新模型，价格数字有吸引力，但发布已三周。"
-    },
-    {
-      "domain": "大厂 AI 动态",
-      "title": "2027 年 AI 会更便宜地用、更贵地建",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "Rebecca Bellan",
-      "one_liner": "投资人预测合集，观点型内容，和你头条里的融资线互补但不够硬。"
-    },
-    {
-      "domain": "股票",
-      "title": "DeepSeek 考虑 2500 亿美元估值 IPO，2 月初递交文件",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "source": "ftchd",
-      "one_liner": "数字够大，但已是 12 月 10 日的旧闻，等 2 月文件落地再推。"
-    },
-    {
-      "domain": "股票",
-      "title": "美国零售投资者对 AI 股票的敞口超过三分之一",
-      "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
-      "source": "thm",
-      "one_liner": "FT 的数据点，和 Nvidia 融资线呼应，但单条信息量偏薄。"
-    },
-    {
-      "domain": "股票",
-      "title": "Net Interest：2027 年可能发生的十件意外",
-      "url": "https://www.netinterest.co/p/2027-some-things-that-could-happen",
-      "source": "Marc Rubinstein",
-      "one_liner": "年度预测型长文，适合周末读，但今天头条已选了同一作者的融资分析。"
-    },
-    {
-      "domain": "金融",
-      "title": "Claude 上线个人财务功能",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "source": "alwillis",
-      "one_liner": "Anthropic 把 Agent 伸进个人财务场景，产品信号有意思，但发布已近一个月。"
-    },
-    {
-      "domain": "金融",
-      "title": "美国参议员警告 Meta、Google、OpenAI、SpaceX 不得报复吹哨人",
-      "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
-      "source": "xqcgrek2",
-      "one_liner": "合规侧信号，和 Gemini 代码被窃同属「AI 公司治理」线，放备选。"
+      "domain": "AI",
+      "title": "Anthropic 被指成为“科学自由的最大威胁”之一",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "fauigerzigerk",
+      "one_liner": "HN 2953 票，与木马事件同源，但更偏政策争论，放备选池。"
     },
     {
       "domain": "AI",
-      "title": "Claude Code 从 0 到 1 全攻略：权限、MCP、Skills、Hooks、子智能体",
+      "title": "Opus 5.5 拒绝处理任何“生物学相关”代码",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "f6v",
+      "one_liner": "HN 1894 票，模型安全策略的具体案例，值得知道但非今日头条。"
+    },
+    {
+      "domain": "AI",
+      "title": "Claude Code 从 0 到 1 全攻略：MCP、Skill、Hooks、子智能体",
       "url": "http://www.bilibili.com/video/av117642291582518",
       "source": "大模型分享员",
-      "one_liner": "覆盖你偏好的全部工程细节，但属于教程类，头条已给更稀缺的 Skills 拆解。"
+      "one_liner": "工程细节密度高，但属于教程类，放备选池供周末深看。"
+    },
+    {
+      "domain": "AI",
+      "title": "2027 年 AI 学习指南：把 Agent 当作“元工具”来理解",
+      "url": "http://www.bilibili.com/video/av117861989221779",
+      "source": "Topbook",
+      "one_liner": "视角新颖，但偏方法论，与用户“要工程细节”偏好有距离。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "Nvidia 开源模型 Nemotron Dory2.0 4B 对标 Gemma 4 26B",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "source": "nateb2022",
+      "one_liner": "小模型循环架构有新颖度，但 HN 票数低，放备选池。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "NSA、CISA、NIST 确认 AI 发现公钥密码学弱点",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+      "source": "Andrew Heinzman",
+      "one_liner": "影响面大但偏安全政策，与用户 AI 工程主线距离稍远。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "Broadcom 下一代 AI 芯片封装功耗达 3000W",
+      "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
+      "source": "Anton Shilov",
+      "one_liner": "散热工程细节好，但属于头条 TSMC 涨价线的子条目。"
+    },
+    {
+      "domain": "AI 算力 / 半导体",
+      "title": "中国 Innosilicon 展示 DRAM-on-Logic 芯片，32TB/s 带宽对标 16 层 HBM4",
+      "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
+      "source": "Anton Shilov",
+      "one_liner": "数字惊人但客户和应用未披露，信息完整度不足以上头条。"
+    },
+    {
+      "domain": "大厂 AI 动态",
+      "title": "Google 让 Gemini 回到前沿：DeepMind 后训练 QA",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "source": "xnx",
+      "one_liner": "官方复盘有信息量，但属于“已知信息再拼装”，放备选池。"
+    },
+    {
+      "domain": "大厂 AI 动态",
+      "title": "Nvidia 资助的 neocloud 公司可能被“晾在半空”",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "Elizabeth Lopatto",
+      "one_liner": "融资结构分析好，但与股票域 DeepSeek IPO 线重叠，放备选池。"
+    },
+    {
+      "domain": "大厂 AI 动态",
+      "title": "AI 正在产出连专家都觉得奇怪的数学",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "Connie Loizos",
+      "one_liner": "新颖但偏抽象，与用户“要工程细节”偏好不符。"
+    },
+    {
+      "domain": "股票",
+      "title": "Net Interest：Nvidia's Unwind——当 AI 融资反向",
+      "url": "https://www.netinterest.co/p/nvidias-unwind",
+      "source": "Marc Rubinstein",
+      "one_liner": "深度长文，但发布时间较早（12 月 12 日），放备选池供周末读。"
+    },
+    {
+      "domain": "股票",
+      "title": "2026 年新增近 190 家独角兽",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "source": "Jagmeet Singh",
+      "one_liner": "年度盘点，信息量大但非首发事件，放备选池。"
+    },
+    {
+      "domain": "金融",
+      "title": "美国首部禁止战争/恐怖主义预测市场合约的法律生效",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "source": "cainxinth",
+      "one_liner": "监管新事实，但用户偏好 AI 工程，放备选池保证金融域覆盖。"
+    },
+    {
+      "domain": "金融",
+      "title": "SpaceX 和 Tesla 因秘密提取模型被 Anthropic 断供",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+      "source": "keltex",
+      "one_liner": "与头条 1 同事件，已并入头条 confirmed，备选池保留标题级提示。"
     }
   ],
   "_meta": {
     "scored_by": "deepseek/deepseek-chat",
-    "scored_at": "2026-12-31T12:37:06+0000"
+    "scored_at": "2027-01-01T12:00:34+0000"
   }
 }
