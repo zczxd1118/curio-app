@@ -1,44 +1,38 @@
 # Curio · AI · 2027-01-02
 
-> 今日 1 条头条 + 4 条备选
+> 今日 1 条头条 + 1 条备选
 
-_今天最重要的信号是 AI 算力格局松动：Google TPU 已占 AI 算力 25%+，Nvidia 份额首次明显下滑；同时 Anthropic 隐私风波升级为集体诉讼，本地 AI 与开源权重重新被认真讨论。对你来说，Agent 工具链的工程细节（Claude Code 配置、MCP 实战）仍是最高性价比的阅读方向。_
+_今天最重要的信号是 AI 基础设施与算力格局正在重新洗牌：Google TPU 已拿下超过 25% 的 AI 算力份额，Nvidia 则宣布转型为前沿模型公司；同时 Anthropic 的隐私风波和 Claude 用户集体诉讼让本地 AI 与数据主权成为 2027 年的核心议题。金融侧，DeepSeek 2500 亿美元 IPO 与 AI 融资反转值得盯紧。_
 
 ---
 
 ## 🌟 今日精选
 
-### 3. Claude Code 从 0 到 1 全攻略：装环境、接 MCP、写 Skill、拆子智能体、配 Hooks
+### 5. 盘点外网 AI 高手的 Skills 仓库：Lauren Tan 与 Matt Pocock 的 Agent 核心思想
 
-**[AI]** · ⭐⭐⭐⭐ · _大模型分享员_
+**[AI]** · ⭐⭐⭐⭐ · _技术爬爬虾_
 
-这条视频把 Claude Code 的完整工程链路拆成了可跟做的步骤：环境安装、权限与控制模式、内置命令、MCP 接入、Skill 复用、Hooks 自动化、子智能体分工，最后用 SDD 规范把需求到代码的流程固定下来。对正在做 content-curator 的你来说，这是一份可以直接对照自己项目缺哪一环的清单。
+技术爬爬虾盘点了外网两位高热度 AI 高手的 Skills 仓库：Lauren Tan（网名 Poteto，中文区称土豆姐）和 Matt Pocock（Total TypeScript 创作者，GitHub 34 万 Star）。视频解读两人驾驭 AI 的核心思想与 Skills 组织方式。这是少见的把 Skills 实践拆到具体仓库层面的内容。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| 视频覆盖 Claude Code 安装、权限模式、内置命令的完整流程 | 视频中的配置是否适配最新版 Claude Code，需自行验证 |
-| 演示了 MCP 接入外部工具、Skill 复用、Hooks 自动化、子智能体拆分 | SDD 规范是否适合个人 side project 的轻量场景 |
-| 用 SDD 规范把需求到代码的流程固定下来 | 子智能体拆分在单人项目里是否过度设计 |
-| 全程按真实操作演示，每集可跟做 | Hooks 自动化的边界与安全风险未在视频中展开 |
+| 视频盘点 Lauren Tan（Poteto）与 Matt Pocock 的 Skills 仓库 | 两人的 Skills 组织方式是否可直接迁移到 Claude Code 尚需实测 |
+| Matt Pocock 的 GitHub 项目获得 34 万 Star | 视频对核心思想的解读深度是否足够，需看完整内容判断 |
+| Lauren Tan 在 GitHub 上也有公开 Skills 仓库 | Skills 仓库的维护活跃度与长期可用性未知 |
+| 视频发布于 2026 年 12 月 12 日，属于近期内容 | 是否包含可复用的 prompt 与配置细节尚不明确 |
 
 **📖 主编点评**
 
-你的 content-curator 正好卡在“工具链怎么搭”这一步。建议直接拿这条视频的目录当 checklist，逐项对照你的项目：MCP 接了吗？Skill 复用了吗？Hooks 配了吗？缺哪补哪，比看十个“10 个最强工具”合集有用。
+你正在做 content-curator 这个 Agent 项目，Skills 的组织方式是直接可借鉴的工程实践。建议看完后直接 clone 两人的仓库，对照你自己的 Skills 目录结构做一次重构，重点看他们如何拆分可复用能力与子 Agent 边界。
 
-📺 [打开原文](http://www.bilibili.com/video/av117642291582518)
+📺 [打开原文](http://www.bilibili.com/video/av117771492917634)
 
 ---
 
 ## 📋 备选阅读
 
-- [盘点外网 AI 高手的 Skills：Matt Pocock 与土豆姐的核心思想](http://www.bilibili.com/video/av117771492917634) —— 拆解两位外网高手的 Skills 仓库和驾驭 AI 的思路，对做 Agent 项目有直接参考，但偏观点输出，放备选。
-  _技术爬爬虾_
-- [从 0 到 1 上手多 Agent 协作工具 Orca](http://www.bilibili.com/video/av117728140597336) —— 多 Agent 协作工具的实操上手，工具较新、样本少，先放备选观察。
-  _oil欧呦_
-- [把 Gemini 网页端变成 Coding Agent：GemLatch 开源网关](http://www.bilibili.com/video/av117725355576219) —— 单文件 Rust 网关把 Gemini 网页端接成 Coding Agent，工程细节足，但项目较新需自行验证稳定性。
-  _最魔最奶の龙_
-- [2027 年 AI 学习指南：换个视角掌握所有 AI Agent](http://www.bilibili.com/video/av117861989221779) —— 把 Agent 工具定义为“元工具”的视角有启发，但偏框架性，适合周末翻。
-  _Topbook_
+- [Claude Code 从 0 到 1 全攻略：装环境、接 MCP、写 Skill、拆子智能体、配 Hooks](http://www.bilibili.com/video/av117642291582518) —— 覆盖你偏好的全部 Claude Code 工程细节，但属教程类，放备选。
+  _大模型分享员_
 
 ---
 

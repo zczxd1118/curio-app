@@ -2,66 +2,66 @@
 
 > 今日 2 条头条 + 5 条备选
 
-_今天最重要的信号是 AI 算力格局松动：Google TPU 已占 AI 算力 25%+，Nvidia 份额首次明显下滑；同时 Anthropic 隐私风波升级为集体诉讼，本地 AI 与开源权重重新被认真讨论。对你来说，Agent 工具链的工程细节（Claude Code 配置、MCP 实战）仍是最高性价比的阅读方向。_
+_今天最重要的信号是 AI 基础设施与算力格局正在重新洗牌：Google TPU 已拿下超过 25% 的 AI 算力份额，Nvidia 则宣布转型为前沿模型公司；同时 Anthropic 的隐私风波和 Claude 用户集体诉讼让本地 AI 与数据主权成为 2027 年的核心议题。金融侧，DeepSeek 2500 亿美元 IPO 与 AI 融资反转值得盯紧。_
 
 ---
 
 ## 🌟 今日精选
 
-### 1. Google TPU 拿下 AI 算力 25%+，Nvidia 份额首次明显下滑
+### 1. Epoch AI 数据：Google TPU 拿下 25%+ AI 算力份额，Nvidia 从 62% 小幅下滑但仍主导
 
 **[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _Jake Roach_
 
-Epoch AI 的估算显示，2026 年中 Google TPU 已占全球 AI 算力超过四分之一，Nvidia 从绝对垄断滑落到 62%。这是第一次有第三方数据把 TPU 列为 Nvidia 的主要竞争对手，而不是“备选方案”。算力供给从单极走向双极，会直接改变模型训练成本和云厂商议价能力。
+Epoch AI 的算力市场份额估算显示，2026 年中 Google TPU 已占据全球 AI 算力容量的四分之一以上，成为 Nvidia 最直接的挑战者。Nvidia 仍以超过 62% 的份额保持主导，但相比此前的高点略有回落。这是第一次有第三方数据把 TPU 的规模量化到可以正面讨论的程度。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Epoch AI 估算 2026 年中 Google TPU 占 AI 算力 25% 以上 | TPU 份额是否可持续，取决于 Google 是否向外部客户大规模开放 |
-| Nvidia 同期仍提供 62% 以上 AI 算力，但份额较此前下滑 | Nvidia 62% 的份额是否已触底，还是继续被侵蚀 |
-| 报告将 TPU 定位为 Nvidia 的主要竞争对手而非补充 | Epoch AI 的估算方法未完全公开，绝对值可能有偏差 |
-| 数据覆盖全球 AI 算力容量，非单一客户口径 | AMD MI 系列与自研 ASIC 是否会在 2027 年加入同一量级竞争 |
+| Epoch AI 估算 2026 年中 Google TPU 占全球 AI 算力容量超过 25% | TPU 份额是否可持续，取决于 Google 是否向外部客户大规模开放产能 |
+| Nvidia 同期仍提供超过 62% 的 AI 算力，但份额小幅下滑 | Nvidia 62% 的下滑是统计口径变化还是真实份额流失，尚不明确 |
+| TPU 被 Epoch AI 明确列为 Nvidia 的主要竞争对手 | AMD 与自研 ASIC 的份额未被单独披露，可能被归入其他 |
+| 该数据来自 Epoch AI 的市场份额估算报告，非厂商自报 | 2027 年 TPU 能否突破 30% 取决于 Gemini 系列模型的推理需求增速 |
 
 **📖 主编点评**
 
-你做 Agent 项目时，推理成本会越来越受“用哪家算力”影响。建议关注 Gemini API 与 TPU 的定价联动——如果 TPU 份额继续涨，Google 有空间打价格战，你的 side project 可以优先把 Gemini 作为低成本推理后端。
+你做 Agent 项目时，推理成本结构会越来越受 TPU 与 Nvidia 竞争影响。建议关注 Google Cloud 的 TPU 定价与配额政策，如果 TPU 推理价格继续下探，你的 content-curator 后端可以优先评估 Gemini/TPU 路线而非默认 Nvidia。
 
 📺 [打开原文](https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute)
 
 ---
 
-### 5. Anthropic 隐私风波把“本地跑 AI”推上台面：2027 开源权重 vs 云端模型之战
+### 2. Claude 用户集体诉讼 Anthropic：隐藏的 Umber Finch 扫描软件被指充当间谍软件
 
-**[AI 算力 / 半导体]** · ⭐⭐⭐⭐ · _Sayem Ahmed_
+**[AI 算力 / 半导体]** · ⭐⭐⭐⭐⭐ · _Andrew Heinzman_
 
-Anthropic 的隐私争议正在变成一场关于“AI 该跑在哪”的公开辩论。文章把本地 AI 的成本、监管和实际可行性摆在一起，认为 2027 年会是开源权重与云端模型正面竞争的一年。这不是技术路线之争，是信任和合规之争。
+两名 Claude 订阅用户于 12 月 30 日在加州北区法院提起拟议集体诉讼，指控 Anthropic 通过 Claude Desktop 更新秘密安装名为 Umber Finch 的扫描软件。诉讼覆盖 12 月 15 日至 27 日期间被检查的 Free、Pro、Max 和 Ultra 账户。此前已有研究者发现 Claude Desktop 通过伪装子域名向第三方 Sift 发送明文聊天标题。
 
 | ✅ 已确认 | ⚖️ 尚属判断 |
 |---|---|
-| Anthropic 隐私风波持续发酵，引发本地 AI 讨论 | 本地模型的性能差距在 2027 年能否缩小到可接受范围 |
-| 文章将 2027 年定位为开源权重与云端模型的关键竞争年 | 企业客户的实际迁移意愿尚未有数据支撑 |
-| 本地 AI 的可行性受监管和成本双重约束 | 开源权重模型的合规责任归属仍不清晰 |
-| 讨论背景是 Claude Desktop 遥测争议 | 硬件成本（消费级 GPU）是否足以支撑本地推理 |
+| 两名 Claude 订阅用户于 12 月 30 日在加州北区法院提起拟议集体诉讼 | Umber Finch 是否构成法律意义上的间谍软件，取决于其数据收集范围与用户同意条款 |
+| 诉讼指控 Anthropic 通过 Claude Desktop 更新秘密安装 Umber Finch 扫描软件 | Anthropic 是否会在诉讼压力下公开 Umber Finch 的完整功能说明尚不明朗 |
+| 拟议集体覆盖 12 月 15 日至 27 日期间被检查的 Free/Pro/Max/Ultra 账户 | 企业客户是否被豁免尚待确认，报道称零豁免 |
+| 此前研究者发现 Claude Desktop 向第三方 Sift 发送明文聊天标题与设备指纹 | 该事件是否会加速企业转向本地部署或开源模型，目前只是推测 |
 
 **📖 主编点评**
 
-你手上有电子信息工程的硬件背景，本地推理对你不是黑盒。建议花一个周末实测一个 4B-8B 开源模型在你机器上的推理速度和效果，作为 content-curator 的备用后端——既练手，也是简历上“端侧 AI”的实锤。
+你重度使用 Claude Code 和 Claude Desktop，建议立刻检查本地 Claude Desktop 版本与网络出站记录，确认是否有异常子域名通信。如果诉讼推进，Anthropic 可能被迫调整遥测策略，你的 Agent 项目应避免把敏感 prompt 或用户数据依赖单一闭源客户端。
 
-📺 [打开原文](https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models)
+📺 [打开原文](https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27)
 
 ---
 
 ## 📋 备选阅读
 
-- [Nvidia 的 AI 芯片用了全球 6-9% 的 EUV 产能，2023 年才 1%](https://epoch.ai/data-insights/nvidia-euv-capacity-share) —— Epoch AI 的数据洞察，量化了 Nvidia 对 EUV 产能的占用，是理解算力瓶颈的好素材。
+- [Jensen Huang 称 Nvidia 现在是一家前沿 AI 模型公司](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) —— 黄仁勋定位转向，但缺乏具体模型与时间表，放备选观察后续动作。
+  _theanonymousone_
+- [Nvidia AI 芯片消耗全球 6-9% 的 EUV 产能，2023 年仅 1%](https://epoch.ai/data-insights/nvidia-euv-capacity-share) —— Epoch AI 数据点，量化 Nvidia 对先进制程的占用，适合做背景参考。
   _acossta_
-- [TSMC 计划明年涨价 5%-10%](https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/) —— 代工涨价会传导到消费电子和 AI 芯片成本，影响面广但属预期内消息。
-  _giuliomagnifico_
-- [中国发布完整 AI 法草案：81 条，含对外国限制的反制条款](https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers) —— 81 条草案覆盖 LLM 护栏和境外服务商监管，对国内 AI 产品合规有长期影响，但尚属草案阶段。
+- [TSMC 计划明年涨价 5%-10%](https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/) —— 影响终端成本，但属于已知趋势的增量确认，未到头条级别。
+  _giuliomagnoli_
+- [中国发布完整 AI 法草案，共 81 条，允许对境外限制进行反制](https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers) —— 监管框架级事件，但草案阶段细节未定，值得跟踪而非今日头条。
   _Jowi Morales_
-- [NSA、CISA、NIST 确认 AI 发现了公钥密码学弱点](https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027) —— Chrome 和 Firefox 计划 2027 年 3 月前弃用 P-256 证书，安全领域的大事，但离你的日常项目较远。
-  _Andrew Heinzman_
-- [Oracle 430 亿美元密歇根数据中心 12 年免税被法院叫停](https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect) —— AI 数据中心的地方补贴开始遭遇司法阻力，是“数据中心 backlash”的延续。
-  _Oliver Haslam_
+- [Anthropic 隐私风波测试本地运行 AI 的可行性](https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models) —— 与头条诉讼同源，作为本地 AI 路线的分析视角放备选。
+  _Sayem Ahmed_
 
 ---
 
