@@ -2,7 +2,7 @@
   "domain": "电子信息与芯片",
   "domain_id": "tech-chip",
   "topic_id": "default",
-  "fetched_at": "2027-01-01T10:52:58.669687+00:00",
+  "fetched_at": "2027-01-02T10:06:48.654919+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -11,12 +11,12 @@
     "SemiAnalysis（半导体深度）": 10,
     "EE Times": 10,
     "HN · TSMC": 3,
-    "HN · Nvidia": 14,
+    "HN · Nvidia": 12,
     "HN · semiconductor": 1,
     "HN · 电子信息与芯片": 0
   },
   "subtopics": [],
-  "total": 38,
+  "total": 36,
   "items": [
     {
       "id": "rss:https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -189,6 +189,40 @@
       "lang": "en"
     },
     {
+      "id": "rss:https://www.eetimes.com/long-life-systems-short-life-silicon-closing-the-obsolescence-gap/",
+      "title": "Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap",
+      "url": "https://www.eetimes.com/long-life-systems-short-life-silicon-closing-the-obsolescence-gap/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "Rochester Electronics",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2027-01-01T14:00:00+00:00",
+      "summary": "Connected systems now outlast the chips inside them. Why obsolescence planning starts at design. The post Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.eetimes.com/lab-device-manufacturer-replaces-outdated-erp-gains-better-control/",
+      "title": "Lab Device Manufacturer Replaces Outdated ERP, Gains Better Control",
+      "url": "https://www.eetimes.com/lab-device-manufacturer-replaces-outdated-erp-gains-better-control/",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.eetimes.com/feed",
+        "name": "MRPeasy",
+        "feed_title": "EE Times"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2027-01-01T13:00:00+00:00",
+      "summary": "When Oxford Optronix hit a wall with its legacy ERP, the team found a user-friendly, flexible, and affordable alternative The post Lab Device Manufacturer Replaces Outdated ERP, Gains Better Control appeared first on EE Times.",
+      "lang": "en"
+    },
+    {
       "id": "rss:https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/",
       "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
       "url": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/",
@@ -325,40 +359,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/",
-      "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
-      "url": "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Yashasvini Razdan",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-29T09:00:00+00:00",
-      "summary": "Chip tool makers wait on encoders and bearings as AI demand outpaces suppliers. The post AI Demand Pushes Lead Times for Motion Control Components to 12 Months appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/",
-      "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
-      "url": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.eetimes.com/feed",
-        "name": "Yashasvini Razdan",
-        "feed_title": "EE Times"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-12-28T16:00:00+00:00",
-      "summary": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy. The post MacDermid Alpha Brings SiC, GaN Packaging Materials to India appeared first on EE Times.",
-      "lang": "en"
-    },
-    {
       "id": "hn:51106320",
       "title": "TSMC is looking to raise prices by 5% to 10% next year",
       "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
@@ -487,44 +487,6 @@
       "views": 98,
       "comments": 42,
       "published_at": "2026-12-24T00:49:37+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50952722",
-      "title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
-      "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50952722",
-        "name": "JumpCrisscross",
-        "hn_url": "https://news.ycombinator.com/item?id=50952722"
-      },
-      "duration_sec": null,
-      "views": 57,
-      "comments": 50,
-      "published_at": "2026-12-18T15:26:17+00:00",
-      "summary": "",
-      "matched_keyword": "Nvidia",
-      "lang": "en"
-    },
-    {
-      "id": "hn:50957659",
-      "title": "The Issue with Nvidia No One Is Talking About",
-      "url": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
-      "platform": "hackernews",
-      "source": {
-        "type": "hackernews",
-        "id": "50957659",
-        "name": "mooreds",
-        "hn_url": "https://news.ycombinator.com/item?id=50957659"
-      },
-      "duration_sec": null,
-      "views": 50,
-      "comments": 41,
-      "published_at": "2026-12-18T21:36:10+00:00",
       "summary": "",
       "matched_keyword": "Nvidia",
       "lang": "en"

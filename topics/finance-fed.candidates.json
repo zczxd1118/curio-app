@@ -2,7 +2,7 @@
   "domain": "金融",
   "domain_id": "finance-fed",
   "topic_id": "default",
-  "fetched_at": "2027-01-01T10:52:52.775204+00:00",
+  "fetched_at": "2027-01-02T10:06:42.999907+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -189,6 +189,23 @@
       "views": null,
       "published_at": "2026-12-11T11:00:00+00:00",
       "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.netinterest.co/p/net-interest-survey",
+      "title": "Net Interest Survey",
+      "url": "https://www.netinterest.co/p/net-interest-survey",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.netinterest.co/feed",
+        "name": "Marc Rubinstein",
+        "feed_title": "Net Interest"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2027-01-01T14:57:59+00:00",
+      "summary": "Happy New Year, readers.",
       "lang": "en"
     },
     {
@@ -515,23 +532,6 @@
       "lang": "en"
     },
     {
-      "id": "rss:https://www.netinterest.co/p/financing-the-ai-boom-3",
-      "title": "Financing the AI Boom 3",
-      "url": "https://www.netinterest.co/p/financing-the-ai-boom-3",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.netinterest.co/feed",
-        "name": "Marc Rubinstein",
-        "feed_title": "Net Interest"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-08-14T16:46:59+00:00",
-      "summary": "Nvidia, Guarantor of Last Resort",
-      "lang": "en"
-    },
-    {
       "id": "hn:51018962",
       "title": "Meta's Secretive Expansion into Alberta Deserves a Federal Investigation",
       "url": "https://thewalrus.ca/meta-alberta-data-centre/",
@@ -733,8 +733,8 @@
         "hn_url": "https://news.ycombinator.com/item?id=51133483"
       },
       "duration_sec": null,
-      "views": 428,
-      "comments": 291,
+      "views": 443,
+      "comments": 315,
       "published_at": "2026-12-31T14:48:13+00:00",
       "summary": "",
       "matched_keyword": "finance",
@@ -1094,7 +1094,7 @@
         "hn_url": "https://news.ycombinator.com/item?id=51131263"
       },
       "duration_sec": null,
-      "views": 211,
+      "views": 214,
       "comments": 32,
       "published_at": "2026-12-31T11:11:00+00:00",
       "summary": "",

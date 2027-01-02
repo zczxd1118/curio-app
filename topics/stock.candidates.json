@@ -2,7 +2,7 @@
   "domain": "股票",
   "domain_id": "stock",
   "topic_id": "default",
-  "fetched_at": "2027-01-01T10:52:45.321425+00:00",
+  "fetched_at": "2027-01-02T10:06:35.193234+00:00",
   "platforms": [
     "hackernews",
     "rss"
@@ -132,6 +132,23 @@
       "published_at": "2026-12-04T11:26:34+00:00",
       "summary": "",
       "matched_keyword": "IPO",
+      "lang": "en"
+    },
+    {
+      "id": "rss:https://www.netinterest.co/p/net-interest-survey",
+      "title": "Net Interest Survey",
+      "url": "https://www.netinterest.co/p/net-interest-survey",
+      "platform": "rss",
+      "source": {
+        "type": "rss",
+        "id": "https://www.netinterest.co/feed",
+        "name": "Marc Rubinstein",
+        "feed_title": "Net Interest"
+      },
+      "duration_sec": null,
+      "views": null,
+      "published_at": "2027-01-01T14:57:59+00:00",
+      "summary": "Happy New Year, readers.",
       "lang": "en"
     },
     {
@@ -455,23 +472,6 @@
       "views": null,
       "published_at": "2026-08-21T17:35:18+00:00",
       "summary": "Challenges Facing the Bond Trader in Chief",
-      "lang": "en"
-    },
-    {
-      "id": "rss:https://www.netinterest.co/p/financing-the-ai-boom-3",
-      "title": "Financing the AI Boom 3",
-      "url": "https://www.netinterest.co/p/financing-the-ai-boom-3",
-      "platform": "rss",
-      "source": {
-        "type": "rss",
-        "id": "https://www.netinterest.co/feed",
-        "name": "Marc Rubinstein",
-        "feed_title": "Net Interest"
-      },
-      "duration_sec": null,
-      "views": null,
-      "published_at": "2026-08-14T16:46:59+00:00",
-      "summary": "Nvidia, Guarantor of Last Resort",
       "lang": "en"
     }
   ]
